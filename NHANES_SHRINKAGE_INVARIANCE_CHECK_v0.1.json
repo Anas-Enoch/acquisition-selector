@@ -1,0 +1,916 @@
+{
+  "version": "0.1.0",
+  "label": "post hoc; saved 2011-12 covariance only; no participant data or new evaluation",
+  "inputs_sha256": {
+    "nhanes_fa_stab_out/dev_fit.json": "e9d894aa2e0b549ce4c02712cbbbcb2fd679ffddbac85ce9539420125dc46669",
+    "nhanes_fa_blocks_v0.4.json": "e3e1d8ac636afd9690e4b5b00b884e21ccf79dad77993e4a75d8776ef3a14338",
+    "nhanes_shrinkage_invariance.py": "613a129600c96f33a3980eb28f5dc3399be512ae7e3b29c052e615961c18b8be",
+    "nhanes_fa_stability.py": "24b5daf3a49b6db9f000cba2ffcd6ffa81a05d05b45146d8a74cc8593cd1bc61",
+    "nhanes_fa/frozen/p5_gate3a.py": "4600e2f3e3bb652affadcc6f6935380d8b9a77a4237e7cb306f056f849478130"
+  },
+  "n_eligible": 1725,
+  "full_sample_nofloor_alpha": 0.01653363740022805,
+  "development_outer_training_size": 1380,
+  "development_outer_nofloor_alpha": 0.0205819730305181,
+  "floor_active_at_full_and_outer_training_sizes": true,
+  "max_frozen_score_relative_difference": 4.114135165395973e-14,
+  "blocks": [
+    {
+      "block": 1,
+      "n_full_development": 1725,
+      "d": 29,
+      "settings": {
+        "frozen": {
+          "alpha": 0.05,
+          "epsilon": 1e-06,
+          "pick": 0,
+          "pick_name": "LBXTSA",
+          "runner_up": "LBXAR1",
+          "relative_top_two_gap": 0.23536190158610992,
+          "candidate_names": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXDP3",
+            "LBXLNA",
+            "LBXSD1",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.7228638663566909,
+            0.5527292521830924,
+            0.12907589262135494,
+            0.14996669973089696,
+            0.17739259580329453,
+            0.16395126416935887,
+            0.4753640613143282,
+            0.12437140105706312,
+            0.19719635922533763
+          ],
+          "ranking": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXLNA",
+            "LBXGLA",
+            "LBXPL1",
+            "LBXDP3",
+            "LBXNR1",
+            "LBXST1",
+            "LBXSD1"
+          ],
+          "minimum_unclipped_residual_variance": 0.19002634599010848
+        },
+        "no_floor": {
+          "alpha": 0.01653363740022805,
+          "epsilon": 1e-06,
+          "pick": 0,
+          "pick_name": "LBXTSA",
+          "runner_up": "LBXAR1",
+          "relative_top_two_gap": 0.22304914744417326,
+          "candidate_names": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXDP3",
+            "LBXLNA",
+            "LBXSD1",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.7699820259522788,
+            0.5982381915162858,
+            0.16394005954478577,
+            0.15449100239788435,
+            0.21031921726088712,
+            0.17570009938208503,
+            0.5362304022658546,
+            0.13661597499794215,
+            0.20768615293401912
+          ],
+          "ranking": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXLNA",
+            "LBXPL1",
+            "LBXGLA",
+            "LBXDP3",
+            "LBXST1",
+            "LBXNR1",
+            "LBXSD1"
+          ],
+          "minimum_unclipped_residual_variance": 0.14239841112173302
+        },
+        "zero_joint_shrinkage": {
+          "alpha": 0.0,
+          "epsilon": 1e-06,
+          "pick": 0,
+          "pick_name": "LBXTSA",
+          "runner_up": "LBXAR1",
+          "relative_top_two_gap": 0.2158692167360483,
+          "candidate_names": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXDP3",
+            "LBXLNA",
+            "LBXSD1",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.7932058999776409,
+            0.6219771636390553,
+            0.19620886776575475,
+            0.15831768123393294,
+            0.24735139889538024,
+            0.18344763273177975,
+            0.573295263813327,
+            0.14466767786325993,
+            0.21276797447212398
+          ],
+          "ranking": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXLNA",
+            "LBXPL1",
+            "LBXGLA",
+            "LBXST1",
+            "LBXDP3",
+            "LBXNR1",
+            "LBXSD1"
+          ],
+          "minimum_unclipped_residual_variance": 0.10618882095477467
+        },
+        "zero_joint_shrinkage_and_zero_ridge": {
+          "alpha": 0.0,
+          "epsilon": 0.0,
+          "pick": 0,
+          "pick_name": "LBXTSA",
+          "runner_up": "LBXAR1",
+          "relative_top_two_gap": 0.21586897681262196,
+          "candidate_names": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXDP3",
+            "LBXLNA",
+            "LBXSD1",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.793205183945926,
+            0.6219767924850513,
+            0.1962096017484585,
+            0.1583176215974252,
+            0.2473525638208893,
+            0.1834474470748334,
+            0.5732952712856769,
+            0.14466770500008852,
+            0.212767532288604
+          ],
+          "ranking": [
+            "LBXTSA",
+            "LBXAR1",
+            "LBXLNA",
+            "LBXPL1",
+            "LBXGLA",
+            "LBXST1",
+            "LBXDP3",
+            "LBXNR1",
+            "LBXSD1"
+          ],
+          "minimum_unclipped_residual_variance": 0.10618718307040298
+        }
+      },
+      "frozen_scores_max_relative_difference": 1.5912441539968074e-14,
+      "reported_three_setting_winners_identical": true,
+      "all_four_setting_winners_identical": true,
+      "reported_three_full_rankings_identical": false
+    },
+    {
+      "block": 2,
+      "n_full_development": 1725,
+      "d": 29,
+      "settings": {
+        "frozen": {
+          "alpha": 0.05,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXGLA",
+          "relative_top_two_gap": 0.11279327449913013,
+          "candidate_names": [
+            "LBXPEN",
+            "LBXDA1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXOL1",
+            "LBXDP3",
+            "LBXEPA",
+            "LBXLNA",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.10915510699387684,
+            0.038874152102960496,
+            0.1556450999513704,
+            0.13582324442323898,
+            0.13399034816886404,
+            0.17950770673506597,
+            0.3566380856142188,
+            0.09770184587582466,
+            0.31641170812668995
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXGLA",
+            "LBXDP3",
+            "LBXST1",
+            "LBXNR1",
+            "LBXOL1",
+            "LBXPEN",
+            "LBXLNA",
+            "LBXDA1"
+          ],
+          "minimum_unclipped_residual_variance": 0.14531097348461341
+        },
+        "no_floor": {
+          "alpha": 0.01653363740022805,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXGLA",
+          "relative_top_two_gap": 0.09230884985122079,
+          "candidate_names": [
+            "LBXPEN",
+            "LBXDA1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXOL1",
+            "LBXDP3",
+            "LBXEPA",
+            "LBXLNA",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.1283751138217838,
+            0.04160242910739738,
+            0.17113153933553826,
+            0.14063854086106375,
+            0.16079514283672308,
+            0.18959581390823366,
+            0.381978456386897,
+            0.10444837039683368,
+            0.3467184644098778
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXGLA",
+            "LBXDP3",
+            "LBXST1",
+            "LBXOL1",
+            "LBXNR1",
+            "LBXPEN",
+            "LBXLNA",
+            "LBXDA1"
+          ],
+          "minimum_unclipped_residual_variance": 0.10524294751953878
+        },
+        "zero_joint_shrinkage": {
+          "alpha": 0.0,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXGLA",
+          "relative_top_two_gap": 0.07478966979580304,
+          "candidate_names": [
+            "LBXPEN",
+            "LBXDA1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXOL1",
+            "LBXDP3",
+            "LBXEPA",
+            "LBXLNA",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.14120161952795973,
+            0.04579391915664165,
+            0.18082681279876245,
+            0.14330089975921156,
+            0.18513435378799822,
+            0.1946971403104623,
+            0.3950725042150625,
+            0.10818631604173327,
+            0.365525162079417
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXGLA",
+            "LBXDP3",
+            "LBXOL1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPEN",
+            "LBXLNA",
+            "LBXDA1"
+          ],
+          "minimum_unclipped_residual_variance": 0.0851261897931449
+        },
+        "zero_joint_shrinkage_and_zero_ridge": {
+          "alpha": 0.0,
+          "epsilon": 0.0,
+          "pick": 6,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXGLA",
+          "relative_top_two_gap": 0.07479020017097959,
+          "candidate_names": [
+            "LBXPEN",
+            "LBXDA1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXOL1",
+            "LBXDP3",
+            "LBXEPA",
+            "LBXLNA",
+            "LBXGLA"
+          ],
+          "scores": [
+            0.1412017517249292,
+            0.0457937928179592,
+            0.18082628204419027,
+            0.14330064813089843,
+            0.18513385801760432,
+            0.19469674286244523,
+            0.3950723641109352,
+            0.10818593101322882,
+            0.36552482291705624
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXGLA",
+            "LBXDP3",
+            "LBXOL1",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPEN",
+            "LBXLNA",
+            "LBXDA1"
+          ],
+          "minimum_unclipped_residual_variance": 0.085125880775889
+        }
+      },
+      "frozen_scores_max_relative_difference": 2.299321507435753e-14,
+      "reported_three_setting_winners_identical": true,
+      "all_four_setting_winners_identical": true,
+      "reported_three_full_rankings_identical": false
+    },
+    {
+      "block": 3,
+      "n_full_development": 1725,
+      "d": 29,
+      "settings": {
+        "frozen": {
+          "alpha": 0.05,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXMR1",
+          "relative_top_two_gap": 0.20797419345528934,
+          "candidate_names": [
+            "LBXMR1",
+            "LBXLAR",
+            "LBXMRG",
+            "LBXNR1",
+            "LBXVC1",
+            "LBXGLA",
+            "LBXDTA",
+            "LBXARA",
+            "LBXSD1"
+          ],
+          "scores": [
+            0.302266291814174,
+            0.0755556711025753,
+            0.23078034230141609,
+            0.08846323801631488,
+            0.07712262998777138,
+            0.096984234125806,
+            0.3816369230856757,
+            0.28079744674673923,
+            0.11669008552107007
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXMR1",
+            "LBXARA",
+            "LBXMRG",
+            "LBXSD1",
+            "LBXGLA",
+            "LBXNR1",
+            "LBXVC1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.19144703336029045
+        },
+        "no_floor": {
+          "alpha": 0.01653363740022805,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXMR1",
+          "relative_top_two_gap": 0.1742446867309858,
+          "candidate_names": [
+            "LBXMR1",
+            "LBXLAR",
+            "LBXMRG",
+            "LBXNR1",
+            "LBXVC1",
+            "LBXGLA",
+            "LBXDTA",
+            "LBXARA",
+            "LBXSD1"
+          ],
+          "scores": [
+            0.36279854946619977,
+            0.07987504678974415,
+            0.25532704725528427,
+            0.09710652412951709,
+            0.10282019189568707,
+            0.1006619360027123,
+            0.4393535756130308,
+            0.3061675466572128,
+            0.12046503461930846
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXMR1",
+            "LBXARA",
+            "LBXMRG",
+            "LBXSD1",
+            "LBXVC1",
+            "LBXGLA",
+            "LBXNR1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.1499666262857815
+        },
+        "zero_joint_shrinkage": {
+          "alpha": 0.0,
+          "epsilon": 1e-06,
+          "pick": 6,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXMR1",
+          "relative_top_two_gap": 0.14905704470772363,
+          "candidate_names": [
+            "LBXMR1",
+            "LBXLAR",
+            "LBXMRG",
+            "LBXNR1",
+            "LBXVC1",
+            "LBXGLA",
+            "LBXDTA",
+            "LBXARA",
+            "LBXSD1"
+          ],
+          "scores": [
+            0.4034973684360977,
+            0.0821621216007994,
+            0.268705519923409,
+            0.10276016126983431,
+            0.12513385639480726,
+            0.1026120497784682,
+            0.4741767540663252,
+            0.3196246584567608,
+            0.12245824207091673
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXMR1",
+            "LBXARA",
+            "LBXMRG",
+            "LBXVC1",
+            "LBXSD1",
+            "LBXNR1",
+            "LBXGLA",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.1285328324273991
+        },
+        "zero_joint_shrinkage_and_zero_ridge": {
+          "alpha": 0.0,
+          "epsilon": 0.0,
+          "pick": 6,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXMR1",
+          "relative_top_two_gap": 0.14905676736894824,
+          "candidate_names": [
+            "LBXMR1",
+            "LBXLAR",
+            "LBXMRG",
+            "LBXNR1",
+            "LBXVC1",
+            "LBXGLA",
+            "LBXDTA",
+            "LBXARA",
+            "LBXSD1"
+          ],
+          "scores": [
+            0.4034977397529833,
+            0.08216207632973893,
+            0.268705259325597,
+            0.1027602490639563,
+            0.1251344227144228,
+            0.1026117971371912,
+            0.47417703588216925,
+            0.31962459463155696,
+            0.12245797319596234
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXMR1",
+            "LBXARA",
+            "LBXMRG",
+            "LBXVC1",
+            "LBXSD1",
+            "LBXNR1",
+            "LBXGLA",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.12853238324309957
+        }
+      },
+      "frozen_scores_max_relative_difference": 1.2056276909526932e-14,
+      "reported_three_setting_winners_identical": true,
+      "all_four_setting_winners_identical": true,
+      "reported_three_full_rankings_identical": false
+    },
+    {
+      "block": 4,
+      "n_full_development": 1725,
+      "d": 29,
+      "settings": {
+        "frozen": {
+          "alpha": 0.05,
+          "epsilon": 1e-06,
+          "pick": 8,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXARA",
+          "relative_top_two_gap": 0.5053962480696124,
+          "candidate_names": [
+            "LBXLAR",
+            "LBXTSA",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXARA",
+            "LBXDP3",
+            "LBXET1",
+            "LBXEPA"
+          ],
+          "scores": [
+            0.029334052239450282,
+            0.15986408834527613,
+            0.042134232550280544,
+            0.23235670184168447,
+            0.0691964793382872,
+            0.23276463765699595,
+            0.23077812251068644,
+            0.06360415184890564,
+            0.47060831372293366
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXARA",
+            "LBXNR1",
+            "LBXDP3",
+            "LBXTSA",
+            "LBXPL1",
+            "LBXET1",
+            "LBXST1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.1715279337790585
+        },
+        "no_floor": {
+          "alpha": 0.01653363740022805,
+          "epsilon": 1e-06,
+          "pick": 8,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXDP3",
+          "relative_top_two_gap": 0.49559204636106546,
+          "candidate_names": [
+            "LBXLAR",
+            "LBXTSA",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXARA",
+            "LBXDP3",
+            "LBXET1",
+            "LBXEPA"
+          ],
+          "scores": [
+            0.027620429100509214,
+            0.1638338521156416,
+            0.04369312983948928,
+            0.24241146573057643,
+            0.08790786218579201,
+            0.24434592456049867,
+            0.25310782770288387,
+            0.061688101737707224,
+            0.501791904502885
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXDP3",
+            "LBXARA",
+            "LBXNR1",
+            "LBXTSA",
+            "LBXPL1",
+            "LBXET1",
+            "LBXST1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.12360575248381422
+        },
+        "zero_joint_shrinkage": {
+          "alpha": 0.0,
+          "epsilon": 1e-06,
+          "pick": 8,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXDP3",
+          "relative_top_two_gap": 0.48863352864558585,
+          "candidate_names": [
+            "LBXLAR",
+            "LBXTSA",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXARA",
+            "LBXDP3",
+            "LBXET1",
+            "LBXEPA"
+          ],
+          "scores": [
+            0.026672841048058702,
+            0.166794843077826,
+            0.046689861744361336,
+            0.24719187733219897,
+            0.10745048162483695,
+            0.2502044400791076,
+            0.2645804168968291,
+            0.06041664779499542,
+            0.517398835703985
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXDP3",
+            "LBXARA",
+            "LBXNR1",
+            "LBXTSA",
+            "LBXPL1",
+            "LBXET1",
+            "LBXST1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.09917183739424151
+        },
+        "zero_joint_shrinkage_and_zero_ridge": {
+          "alpha": 0.0,
+          "epsilon": 0.0,
+          "pick": 8,
+          "pick_name": "LBXEPA",
+          "runner_up": "LBXDP3",
+          "relative_top_two_gap": 0.48863373155308154,
+          "candidate_names": [
+            "LBXLAR",
+            "LBXTSA",
+            "LBXST1",
+            "LBXNR1",
+            "LBXPL1",
+            "LBXARA",
+            "LBXDP3",
+            "LBXET1",
+            "LBXEPA"
+          ],
+          "scores": [
+            0.026672715546080212,
+            0.1667944031876236,
+            0.046689683877996706,
+            0.2471915709699608,
+            0.10745084612011736,
+            0.25020398892346546,
+            0.2645802180734784,
+            0.060416366295407024,
+            0.5173986521970656
+          ],
+          "ranking": [
+            "LBXEPA",
+            "LBXDP3",
+            "LBXARA",
+            "LBXNR1",
+            "LBXTSA",
+            "LBXPL1",
+            "LBXET1",
+            "LBXST1",
+            "LBXLAR"
+          ],
+          "minimum_unclipped_residual_variance": 0.09917124406805733
+        }
+      },
+      "frozen_scores_max_relative_difference": 1.7647977942278048e-14,
+      "reported_three_setting_winners_identical": true,
+      "all_four_setting_winners_identical": true,
+      "reported_three_full_rankings_identical": false
+    },
+    {
+      "block": 5,
+      "n_full_development": 1725,
+      "d": 29,
+      "settings": {
+        "frozen": {
+          "alpha": 0.05,
+          "epsilon": 1e-06,
+          "pick": 5,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXARA",
+          "relative_top_two_gap": 0.2546081868292138,
+          "candidate_names": [
+            "LBXPM1",
+            "LBXDA1",
+            "LBXMR1",
+            "LBXVC1",
+            "LBXML1",
+            "LBXDTA",
+            "LBXARA",
+            "LBXHGL",
+            "LBXDP3"
+          ],
+          "scores": [
+            0.15109395472177026,
+            0.24637589834732385,
+            0.038960423694498696,
+            0.12114462252009817,
+            0.041384158153796695,
+            0.4156780694831299,
+            0.30984302990736223,
+            0.1520064551756816,
+            0.10047906476911517
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXARA",
+            "LBXDA1",
+            "LBXHGL",
+            "LBXPM1",
+            "LBXVC1",
+            "LBXDP3",
+            "LBXML1",
+            "LBXMR1"
+          ],
+          "minimum_unclipped_residual_variance": 0.16304054941043855
+        },
+        "no_floor": {
+          "alpha": 0.01653363740022805,
+          "epsilon": 1e-06,
+          "pick": 5,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXARA",
+          "relative_top_two_gap": 0.2766316156658659,
+          "candidate_names": [
+            "LBXPM1",
+            "LBXDA1",
+            "LBXMR1",
+            "LBXVC1",
+            "LBXML1",
+            "LBXDTA",
+            "LBXARA",
+            "LBXHGL",
+            "LBXDP3"
+          ],
+          "scores": [
+            0.1600551130418019,
+            0.2681770450001556,
+            0.05162120396681017,
+            0.1269312821084483,
+            0.06942988895393493,
+            0.43601869182779984,
+            0.31540213664695826,
+            0.15577163825014098,
+            0.1112004319391192
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXARA",
+            "LBXDA1",
+            "LBXPM1",
+            "LBXHGL",
+            "LBXVC1",
+            "LBXDP3",
+            "LBXML1",
+            "LBXMR1"
+          ],
+          "minimum_unclipped_residual_variance": 0.12221713344129204
+        },
+        "zero_joint_shrinkage": {
+          "alpha": 0.0,
+          "epsilon": 1e-06,
+          "pick": 5,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXARA",
+          "relative_top_two_gap": 0.2899498569458804,
+          "candidate_names": [
+            "LBXPM1",
+            "LBXDA1",
+            "LBXMR1",
+            "LBXVC1",
+            "LBXML1",
+            "LBXDTA",
+            "LBXARA",
+            "LBXHGL",
+            "LBXDP3"
+          ],
+          "scores": [
+            0.16869388744242653,
+            0.28132966513512553,
+            0.06333264132035996,
+            0.13512520446853024,
+            0.09342376200823947,
+            0.4461176804205479,
+            0.31676592280158206,
+            0.15806241293504114,
+            0.1175744639847194
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXARA",
+            "LBXDA1",
+            "LBXPM1",
+            "LBXHGL",
+            "LBXVC1",
+            "LBXDP3",
+            "LBXML1",
+            "LBXMR1"
+          ],
+          "minimum_unclipped_residual_variance": 0.10166869786027499
+        },
+        "zero_joint_shrinkage_and_zero_ridge": {
+          "alpha": 0.0,
+          "epsilon": 0.0,
+          "pick": 5,
+          "pick_name": "LBXDTA",
+          "runner_up": "LBXARA",
+          "relative_top_two_gap": 0.28995005849328437,
+          "candidate_names": [
+            "LBXPM1",
+            "LBXDA1",
+            "LBXMR1",
+            "LBXVC1",
+            "LBXML1",
+            "LBXDTA",
+            "LBXARA",
+            "LBXHGL",
+            "LBXDP3"
+          ],
+          "scores": [
+            0.16869277499794869,
+            0.28132917697055954,
+            0.06333284451141061,
+            0.13512465848614985,
+            0.09342472509778935,
+            0.4461166044167318,
+            0.316765068871275,
+            0.1580620487415183,
+            0.11757436514979455
+          ],
+          "ranking": [
+            "LBXDTA",
+            "LBXARA",
+            "LBXDA1",
+            "LBXPM1",
+            "LBXHGL",
+            "LBXVC1",
+            "LBXDP3",
+            "LBXML1",
+            "LBXMR1"
+          ],
+          "minimum_unclipped_residual_variance": 0.10166834392832369
+        }
+      },
+      "frozen_scores_max_relative_difference": 4.114135165395973e-14,
+      "reported_three_setting_winners_identical": true,
+      "all_four_setting_winners_identical": true,
+      "reported_three_full_rankings_identical": false
+    }
+  ],
+  "scope": "Four stated parameter settings on one full-development covariance; no inference about all alpha, resampled fits or counterfactual 2013-14 choices",
+  "source_files_unchanged": true
+}

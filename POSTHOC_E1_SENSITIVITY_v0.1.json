@@ -1,0 +1,88 @@
+{
+ "record": "POSTHOC_E1_SENSITIVITY",
+ "version": "0.1.0",
+ "status": "POST_HOC_AGGREGATE_REPRODUCTION",
+ "inputs": {
+  "H_result_sha256": "e850cfbf0b52e1fd0d2cb48295f73b09ad0696bd3733a2f1bc4cfe933b67d4b3",
+  "development_result_sha256": "de017cba8489943e5fcd2275a087d76c20e8218da3a657f07209d6f2479e94aa",
+  "development_result_kind": "labelled redacted development result"
+ },
+ "software": {
+  "python": "3.13.18",
+  "scipy": "1.18.1"
+ },
+ "E1": {
+  "estimate": 0.18640343155997008,
+  "se": 0.009981519431004322,
+  "ci95": [
+   0.16512832650475984,
+   0.20767853661518032
+  ],
+  "benchmark": 0.11828095881172637,
+  "df": 15,
+  "t975": 2.131449545559776,
+  "development_estimate": 0.15770794508230182,
+  "development_se": 0.012535474690176884
+ },
+ "benchmark_fraction_cutoff_fixed_reference": 1.047051411509963,
+ "benchmark_fraction_cutoff_propagated_se_approximate": 0.9694152047041165,
+ "strict_total_se_threshold": 0.03196063115364662,
+ "loss_excess": {
+  "family_size": 40,
+  "familywise_one_sided_alpha": 0.05,
+  "t_critical": 3.6239176108577182,
+  "blocks": [
+   {
+    "block": 1,
+    "fixed_choice": "LBXTSA",
+    "loss_excess_upper_limit_fraction_base_loss": 0.0,
+    "smallest_margin": {
+     "alternative": "LBXAR1",
+     "estimate": 0.06681807522387424,
+     "se": 0.013136097311407776
+    }
+   },
+   {
+    "block": 2,
+    "fixed_choice": "LBXEPA",
+    "loss_excess_upper_limit_fraction_base_loss": 0.042664590454893674,
+    "smallest_margin": {
+     "alternative": "LBXGLA",
+     "estimate": 0.055552678788787856,
+     "se": 0.027102511643589827
+    }
+   },
+   {
+    "block": 3,
+    "fixed_choice": "LBXDTA",
+    "loss_excess_upper_limit_fraction_base_loss": 0.015105463287999846,
+    "smallest_margin": {
+     "alternative": "LBXARA",
+     "estimate": 0.062478859617292146,
+     "se": 0.01726987517082949
+    }
+   },
+   {
+    "block": 4,
+    "fixed_choice": "LBXEPA",
+    "loss_excess_upper_limit_fraction_base_loss": 0.042119683290892815,
+    "smallest_margin": {
+     "alternative": "LBXARA",
+     "estimate": 0.07864579894406791,
+     "se": 0.03332456617477505
+    }
+   },
+   {
+    "block": 5,
+    "fixed_choice": "LBXDTA",
+    "loss_excess_upper_limit_fraction_base_loss": 0.0,
+    "smallest_margin": {
+     "alternative": "LBXDA1",
+     "estimate": 0.050079770965893396,
+     "se": 0.013310904266166058
+    }
+   }
+  ]
+ },
+ "scope": "Post hoc; conditional on the fitted predictions; omits refitting and fold-assignment variability; does not justify the 75% benchmark on assay-relevance grounds; a zero clipped limit is not certainty that population regret is zero."
+}

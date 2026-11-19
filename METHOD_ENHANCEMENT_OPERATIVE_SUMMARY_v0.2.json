@@ -1,0 +1,274 @@
+{
+  "version": "0.2.0",
+  "status": "post hoc, descriptive; existing population rows and frozen aggregate records only",
+  "inputs_sha256": {
+    "METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.json": "d1867d70a80b66ee5996692d2816ab9b4b0d8199b3e41cffa3e14ee5e0d728a8",
+    "METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.md": "98cd670f5977784ef8846d7c208fd4909a2550115458e82379010260db0f4019",
+    "method_enhancement_population_audit_v0.1.py": "efc173a882596a39d8f6ec553f0b983d6f529c2bc1c4093ba6090c23e1be6127",
+    "g1r_out/g1r_result.json": "2fc9ac74ab33626947cbc051563dc9a70327bd08ca799a1154524eac00fe37f7",
+    "g1r_run.py": "93026388861c758799ed572b690789d0a5813b7bc9a20c77daf32fc288af333f"
+  },
+  "groups_defined_by": "operative population argmax differs from frozen Gaussian jstar",
+  "summary_by_training_size": [
+    {
+      "n_train": 102,
+      "alpha": 0.37037037037037035,
+      "n_conditions": 72,
+      "n_operative_population_flips": 38,
+      "n_nonflips": 34,
+      "groups": {
+        "flipped": {
+          "n_conditions": 38,
+          "A2p": {
+            "mean_recovery": 0.0036562161969551964,
+            "signed_recovery_sum": 0.13893621548429747
+          },
+          "A2": {
+            "mean_recovery": 0.003582648061099919,
+            "signed_recovery_sum": 0.1361406263217969
+          }
+        },
+        "nonflipped": {
+          "n_conditions": 34,
+          "A2p": {
+            "mean_recovery": 0.0028579060223585086,
+            "signed_recovery_sum": 0.0971688047601893
+          },
+          "A2": {
+            "mean_recovery": 0.0029124091000689726,
+            "signed_recovery_sum": 0.09902190940234507
+          }
+        }
+      },
+      "A2p_flipped_share_of_signed_recovery": 0.5884509162085119,
+      "A2_flipped_share_of_signed_recovery": 0.5789214081340619
+    },
+    {
+      "n_train": 410,
+      "alpha": 0.1276595744680851,
+      "n_conditions": 72,
+      "n_operative_population_flips": 24,
+      "n_nonflips": 48,
+      "groups": {
+        "flipped": {
+          "n_conditions": 24,
+          "A2p": {
+            "mean_recovery": 0.003022586015701302,
+            "signed_recovery_sum": 0.07254206437683125
+          },
+          "A2": {
+            "mean_recovery": 0.002994807560875446,
+            "signed_recovery_sum": 0.0718753814610107
+          }
+        },
+        "nonflipped": {
+          "n_conditions": 48,
+          "A2p": {
+            "mean_recovery": 0.0007751079146639247,
+            "signed_recovery_sum": 0.03720517990386839
+          },
+          "A2": {
+            "mean_recovery": 0.0007994420338936895,
+            "signed_recovery_sum": 0.0383732176268971
+          }
+        }
+      },
+      "A2p_flipped_share_of_signed_recovery": 0.6609921265201977,
+      "A2_flipped_share_of_signed_recovery": 0.6519391815917784
+    },
+    {
+      "n_train": 820,
+      "alpha": 0.06818181818181818,
+      "n_conditions": 72,
+      "n_operative_population_flips": 20,
+      "n_nonflips": 52,
+      "groups": {
+        "flipped": {
+          "n_conditions": 20,
+          "A2p": {
+            "mean_recovery": 0.003122571459154163,
+            "signed_recovery_sum": 0.06245142918308325
+          },
+          "A2": {
+            "mean_recovery": 0.0030963266624749694,
+            "signed_recovery_sum": 0.061926533249499385
+          }
+        },
+        "nonflipped": {
+          "n_conditions": 52,
+          "A2p": {
+            "mean_recovery": 0.0002569184506794063,
+            "signed_recovery_sum": 0.013359759435329127
+          },
+          "A2": {
+            "mean_recovery": 0.0002586725055858332,
+            "signed_recovery_sum": 0.013450970290463325
+          }
+        }
+      },
+      "A2p_flipped_share_of_signed_recovery": 0.8237758874541057,
+      "A2_flipped_share_of_signed_recovery": 0.821551926519667
+    },
+    {
+      "n_train": 1640,
+      "alpha": 0.05,
+      "n_conditions": 72,
+      "n_operative_population_flips": 16,
+      "n_nonflips": 56,
+      "groups": {
+        "flipped": {
+          "n_conditions": 16,
+          "A2p": {
+            "mean_recovery": 0.001909835806155597,
+            "signed_recovery_sum": 0.030557372898489553
+          },
+          "A2": {
+            "mean_recovery": 0.0019053057349795778,
+            "signed_recovery_sum": 0.030484891759673245
+          }
+        },
+        "nonflipped": {
+          "n_conditions": 56,
+          "A2p": {
+            "mean_recovery": 0.00016926616833462107,
+            "signed_recovery_sum": 0.009478905426738779
+          },
+          "A2": {
+            "mean_recovery": 0.00017159299969863947,
+            "signed_recovery_sum": 0.00960920798312381
+          }
+        }
+      },
+      "A2p_flipped_share_of_signed_recovery": 0.7632420938395322,
+      "A2_flipped_share_of_signed_recovery": 0.7603336140537708
+    },
+    {
+      "n_train": 3280,
+      "alpha": 0.05,
+      "n_conditions": 72,
+      "n_operative_population_flips": 19,
+      "n_nonflips": 53,
+      "groups": {
+        "flipped": {
+          "n_conditions": 19,
+          "A2p": {
+            "mean_recovery": 0.0026756170137720078,
+            "signed_recovery_sum": 0.050836723261668146
+          },
+          "A2": {
+            "mean_recovery": 0.0026726796602312575,
+            "signed_recovery_sum": 0.050780913544393895
+          }
+        },
+        "nonflipped": {
+          "n_conditions": 53,
+          "A2p": {
+            "mean_recovery": 0.00021806201710393325,
+            "signed_recovery_sum": 0.011557286906508462
+          },
+          "A2": {
+            "mean_recovery": 0.00021820803912682213,
+            "signed_recovery_sum": 0.011565026073721573
+          }
+        }
+      },
+      "A2p_flipped_share_of_signed_recovery": 0.8147692883442338,
+      "A2_flipped_share_of_signed_recovery": 0.8145023373685558
+    }
+  ],
+  "D1": {
+    "population": {
+      "idx": 110,
+      "n_train": 410,
+      "phi": 0.8,
+      "gamma": 0.02,
+      "A": 0.15,
+      "hetero": 0,
+      "population_covariance_sha256": "0334df5c59175987e8e1b9d4bcc50dcd0c8fc7c11ca93058448e55d11d626135",
+      "floor_pick": 1,
+      "vanishing_alpha_limit_pick": 0,
+      "unregularised_pick": 0,
+      "operative_pick": 1,
+      "nofloor_operative_pick": 1,
+      "floor_limit_regret": 0.0030000000000000022,
+      "vanishing_alpha_limit_regret": 0.0,
+      "unregularised_regret": 0.0,
+      "operative_regret": 0.0030000000000000022,
+      "nofloor_operative_regret": 0.0030000000000000022,
+      "floor_score_top_two_gap": 0.015569489263677516,
+      "saved_A0_mean_regret": 0.0025735106460963593,
+      "saved_A3_mean_regret": 0.0025735106460963593,
+      "saved_A2p_mean_regret": 0.00131983688203212,
+      "saved_A2_mean_regret": 0.0013318368820321197,
+      "stuck": true
+    },
+    "arms": {
+      "A0": {
+        "mean_regret": 0.0025735106460963593,
+        "p_optimal": 0.17800000000000005,
+        "nonzero": 822,
+        "cp95_upper_misselection": 0.8416751422210098
+      },
+      "A2": {
+        "mean_regret": 0.0013318368820321197,
+        "p_optimal": 0.5680000000000001,
+        "nonzero": 432,
+        "cp95_upper_misselection": 0.4583898065769896
+      },
+      "A2S": {
+        "mean_regret": 0.00151183688203212,
+        "p_optimal": 0.508,
+        "nonzero": 492,
+        "cp95_upper_misselection": 0.5184964364770752
+      },
+      "A2p": {
+        "mean_regret": 0.00131983688203212,
+        "p_optimal": 0.5720000000000001,
+        "nonzero": 428,
+        "cp95_upper_misselection": 0.45436919785500784
+      },
+      "A3": {
+        "mean_regret": 0.0025735106460963593,
+        "p_optimal": 0.17800000000000005,
+        "nonzero": 822,
+        "cp95_upper_misselection": 0.8416751422210098
+      },
+      "A4": {
+        "mean_regret": 0.0016435106460963586,
+        "p_optimal": 0.488,
+        "nonzero": 512,
+        "cp95_upper_misselection": 0.5384485567201476
+      },
+      "A2_b0.5": {
+        "mean_regret": 0.0014991844101605967,
+        "p_optimal": 0.56,
+        "nonzero": 440,
+        "cp95_upper_misselection": 0.46642590651261473
+      },
+      "A2_b1": {
+        "mean_regret": 0.001911553230481788,
+        "p_optimal": 0.542,
+        "nonzero": 458,
+        "cp95_upper_misselection": 0.48448236486549756
+      }
+    },
+    "contrast_mean_rA2_minus_rA2p": {
+      "mean": 1.2000000000000009e-05,
+      "lcb95": 3.000000000000002e-06,
+      "ci95": [
+        3.000000000000002e-06,
+        2.407499999999961e-05
+      ]
+    },
+    "note": "Positive difference favours A2p; closeness is not equality or an equivalence result"
+  },
+  "normal_decision_constant": {
+    "definition": "max_{z>=0} z Phi(-z)",
+    "maximiser": 0.7517915246935644,
+    "value": 0.16997120747990366,
+    "source": "https://arxiv.org/pdf/2403.01386",
+    "location": "Lemma 2.2 and supplement equations S41-S44",
+    "distinction": "Not the 1/(4 sqrt(2)) Pinsker/KL constant; transfer requires matching loss and information scaling"
+  },
+  "source_files_unchanged": true
+}

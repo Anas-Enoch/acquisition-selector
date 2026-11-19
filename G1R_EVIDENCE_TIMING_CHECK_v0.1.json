@@ -1,0 +1,125 @@
+{
+  "version": "0.1.0",
+  "inputs_sha256": {
+    "g1r_out/selftest.json": "eeb12459b8f095c188ad49a15af7545656bedbd8d449d5e46ec21907420ec729",
+    "g1r_out/FREEZE.json": "885cd87d9bcaeda6a610d1101ff7cf83109f72691734b5c473801fe65c9f8013",
+    "g1r_out/g1r_result.json": "2fc9ac74ab33626947cbc051563dc9a70327bd08ca799a1154524eac00fe37f7",
+    "G1_REGULARISATION_PROTOCOL_v0.5.md": "cf1b08ad721b5821403583c4d3a42e76faf2a7f0f0022b6cef0736b4b8214b27",
+    "G1R_RESULT_v1.1.md": "3855d57ad8c8038c67d0c5160784ca13d07acdff23a00a1a2171e1d8aa8562d2",
+    "METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.json": "d1867d70a80b66ee5996692d2816ab9b4b0d8199b3e41cffa3e14ee5e0d728a8",
+    "METHOD_ENHANCEMENT_OPERATIVE_SUMMARY_v0.2.json": "8563e2c14ad34050ac771fd8edb29966f8c9f6bde08e25ee14e849b7fe1e91da",
+    "NHANES_FA_ADJACENT_CYCLE_H_RESULT.json": "e850cfbf0b52e1fd0d2cb48295f73b09ad0696bd3733a2f1bc4cfe933b67d4b3",
+    "nhanes_fa_adjacent_cycle.py": "57dcb3a8ec2e18bd5458bb508a70022c877443b87f152350efc19ac76dba6b34",
+    "nhanes_fa/frozen/p5_gate3a.py": "4600e2f3e3bb652affadcc6f6935380d8b9a77a4237e7cb306f056f849478130"
+  },
+  "pre_run_provenance": {
+    "freeze_commit": "833c072",
+    "selftest_sha256": "eeb12459b8f095c188ad49a15af7545656bedbd8d449d5e46ec21907420ec729",
+    "selftest_and_freeze_bytes_match_historical_commit": true,
+    "selftest_hash_matches_freeze": true,
+    "protocol_hash_matches_freeze": true,
+    "frozen_utc": "2026-11-07T22:21:00Z"
+  },
+  "objective_A": [
+    {
+      "n_train": 102,
+      "n_conditions": 72,
+      "A0_population_reorderings": 38,
+      "A3_population_reorderings": 38,
+      "A2p_population_reorderings": 0
+    },
+    {
+      "n_train": 410,
+      "n_conditions": 72,
+      "A0_population_reorderings": 24,
+      "A3_population_reorderings": 24,
+      "A2p_population_reorderings": 0
+    },
+    {
+      "n_train": 820,
+      "n_conditions": 72,
+      "A0_population_reorderings": 20,
+      "A3_population_reorderings": 20,
+      "A2p_population_reorderings": 0
+    },
+    {
+      "n_train": 1640,
+      "n_conditions": 72,
+      "A0_population_reorderings": 16,
+      "A3_population_reorderings": 14,
+      "A2p_population_reorderings": 0
+    },
+    {
+      "n_train": 3280,
+      "n_conditions": 72,
+      "A0_population_reorderings": 19,
+      "A3_population_reorderings": 7,
+      "A2p_population_reorderings": 0
+    }
+  ],
+  "objective_A_all_360_match_prior_audit": true,
+  "secondary": {
+    "A2S_vs_A2_form_effect": {
+      "n_assessable": 301,
+      "mean_over_assessable": -0.00011118354823791371,
+      "one_sided_LB5_positive": 122,
+      "two_sided_CI95_upper_negative": 128,
+      "two_sided_CI95_lower_positive": 115,
+      "D1": {
+        "mean": -0.0001800000000000001,
+        "lcb95": -0.00021600000000000013,
+        "ci95": [
+          -0.00022200000000000014,
+          -0.0001380000000000001
+        ]
+      },
+      "D2": {
+        "mean": 0.00014999999999999993,
+        "lcb95": 5.9999999999999974e-05,
+        "ci95": [
+          2.9999999999999987e-05,
+          0.00029999999999999987
+        ]
+      }
+    },
+    "A2p_vs_A2_tuning_effect": {
+      "n_assessable": 302,
+      "mean_over_assessable": 2.7319997486049664e-06,
+      "one_sided_LB5_positive": 48,
+      "two_sided_CI95_upper_negative": 46,
+      "two_sided_CI95_lower_positive": 37,
+      "D1": {
+        "mean": 1.2000000000000009e-05,
+        "lcb95": 3.000000000000002e-06,
+        "ci95": [
+          3.000000000000002e-06,
+          2.407499999999961e-05
+        ]
+      },
+      "D2": {
+        "mean": 0.0,
+        "lcb95": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "E1_SE_sensitivity": {
+    "estimate": 0.18640343155997008,
+    "benchmark": 0.11828095881172637,
+    "design_df": 15,
+    "t_critical": 2.131449545559776,
+    "strict_total_SE_upper_threshold": 0.03196063115364662,
+    "threshold_percentage_points": 3.196063115364662,
+    "class_at_equality": "unresolved",
+    "note": "Holding estimate, benchmark and df fixed; an algebraic sensitivity threshold, not an estimate or bound for omitted fitting variability"
+  },
+  "folds": {
+    "participant_based_not_PSU_grouped": true,
+    "note": "Verified from folds_for(subjects, seed) and evaluation use of SEQN; actual PSU-by-fold overlap was not recomputed from participant files"
+  },
+  "status_of_new_summaries": "Objective A recorded pre-run; secondary contrasts prespecified. Recovery cross-tabulation and floor-limit analyses remain post hoc.",
+  "source_files_unchanged": true
+}

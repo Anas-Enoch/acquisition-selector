@@ -1,0 +1,13 @@
+# Participant-level NHANES material must never be committed.
+*.xpt
+*.XPT
+DATA/
+*_participants.csv
+nhanes_fa_stab_out/dev_rows.npy
+nhanes_fa_stab_out/dev_ids.json
+nhanes_fa_stab_out/parts/
+# Local re-run outputs and Python caches
+NEW*.json
+g1r_out/replicates.jsonl
+__pycache__/
+.venv/
