@@ -1,0 +1,5 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_TV, x_U, x_nTeff, x_dTeff, x_PDL1, x_TVd
+[ Info: Parameters: p_K_D, p_Kpdl, p_Ktcd, p_S_L, p_S_R, p_TVmax, p_alpha, p_d0, p_delta, p_kLN, p_k_el, p_kapo, p_kdif, p_kpdl, p_kpro, p_mAb, p_mu, p_n_e, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6

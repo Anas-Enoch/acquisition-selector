@@ -1,0 +1,94 @@
+records 628; ok 628; 
+SBML sha256 equal to v4.3 record: 628 of 628
+same active reactions in both interpretations: 628 of 628
+decimal literals: {'rewritten': 4566, 'kept_overflow': 1, 'kept_unparsed': 0, 'kept_other_type': 0}
+declared path: models with Float atoms left 1, with Float exponents left 0
+engine path: models with Float exponents 21
+fixed exponent parameters: 419; values differing 0; not exactly recoverable 9
+  exponent not exact: BIOMD0000000225.xml FBP
+  exponent not exact: BIOMD0000000236.xml FBP
+  exponent not exact: BIOMD0000000507.xml ModelValue_5
+  exponent not exact: BIOMD0000000779.xml ModelValue_35_0
+  exponent not exact: BIOMD0000000784.xml ModelValue_2
+  exponent not exact: BIOMD0000000843.xml ModelValue_27
+  exponent not exact: BIOMD0000000913.xml ModelValue_2
+  exponent not exact: BIOMD0000001047.xml ModelValue_3
+  exponent not exact: BIOMD0000001047.xml ModelValue_4
+
+== dynamic regime
+constraint systems identical (declared vs engine interpretation): 616 of 628
+n_constraints equal to v4.3: 628 of 628
+nonrational coefficients: 0
+exact (engine interpretation) = v4.3:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+exact (declared) = v4.3:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+declared = engine interpretation:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+  BIOMD0000000023.xml: system_equal=False gap={'smallest_kept': 0.06200374428394855, 'largest_dropped': 4.456533366212705e-16}
+  BIOMD0000000068.xml: system_equal=False gap={'smallest_kept': 0.24382992454708532, 'largest_dropped': 2.3108268071287224e-17}
+  BIOMD0000000182.xml: system_equal=False gap={'smallest_kept': 0.020265867492124667, 'largest_dropped': 4.440892098500626e-16}
+  BIOMD0000000211.xml: system_equal=False gap={'smallest_kept': 0.03169158556135039, 'largest_dropped': 4.440892098500626e-16}
+  BIOMD0000000385.xml: system_equal=False gap={'smallest_kept': 0.008522258216277754, 'largest_dropped': 1.6737712296350157e-15}
+  BIOMD0000000393.xml: system_equal=False gap={'smallest_kept': 0.008211981059933907, 'largest_dropped': 4.4408920985006084e-16}
+  BIOMD0000000426.xml: system_equal=False gap={'smallest_kept': 0.01899109749050144, 'largest_dropped': 4.440892098500626e-16}
+  BIOMD0000000506.xml: system_equal=False gap={'smallest_kept': 0.007883269757048712, 'largest_dropped': 4.591298039121449e-16}
+  BIOMD0000000637.xml: system_equal=False gap={'smallest_kept': 0.09646026316737621, 'largest_dropped': 1.0502651360440797e-16}
+  BIOMD0000000638.xml: system_equal=False gap={'smallest_kept': 0.07487428368659581, 'largest_dropped': 4.440892098500626e-16}
+  BIOMD0000000827.xml: system_equal=False gap={'smallest_kept': 0.09622310903613288, 'largest_dropped': 4.488575194929779e-17}
+  BIOMD0000000844.xml: system_equal=False gap={'smallest_kept': 0.04491708008215589, 'largest_dropped': 6.702984032595839e-17}
+
+== steady regime
+constraint systems identical (declared vs engine interpretation): 616 of 628
+n_constraints equal to v4.3: 628 of 628
+nonrational coefficients: 0
+exact (engine interpretation) = v4.3:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+exact (declared) = v4.3:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+declared = engine interpretation:
+  dim_g                                628 of 628
+  param_acting_dim                     628 of 628
+  rank_abs_conc                        628 of 628
+  rank_conc_and_flux                   628 of 628
+  param_dim_after_all_abs_conc         628 of 628
+  param_dim_after_all_conc_and_flux    628 of 628
+  BIOMD0000000023.xml: system_equal=False gap={'smallest_kept': 0.09333470937803258, 'largest_dropped': 1.6334702686284666e-16}
+  BIOMD0000000068.xml: system_equal=False gap={'smallest_kept': 0.2438299245470854, 'largest_dropped': 1.2871781839232285e-16}
+  BIOMD0000000182.xml: system_equal=False gap={'smallest_kept': 0.0436262457722555, 'largest_dropped': 1.4944888303064849e-16}
+  BIOMD0000000211.xml: system_equal=False gap={'smallest_kept': 0.018465046588808664, 'largest_dropped': 4.440892098500626e-16}
+  BIOMD0000000385.xml: system_equal=False gap={'smallest_kept': 0.009431584231613045, 'largest_dropped': 3.403402761927637e-15}
+  BIOMD0000000393.xml: system_equal=False gap={'smallest_kept': 0.006898940810939904, 'largest_dropped': 4.4408920984998975e-16}
+  BIOMD0000000426.xml: system_equal=False gap={'smallest_kept': 0.022974355284691307, 'largest_dropped': 4.594336687681951e-16}
+  BIOMD0000000506.xml: system_equal=False gap={'smallest_kept': 0.004446969010401687, 'largest_dropped': 4.584754760181544e-16}
+  BIOMD0000000637.xml: system_equal=False gap={'smallest_kept': 0.12653711568692355, 'largest_dropped': 1.2796218441884278e-16}
+  BIOMD0000000638.xml: system_equal=False gap={'smallest_kept': 0.057673757103867865, 'largest_dropped': 1.934327501662158e-16}
+  BIOMD0000000827.xml: system_equal=False gap={'smallest_kept': 0.09660490623223597, 'largest_dropped': 8.395231652760522e-17}
+  BIOMD0000000844.xml: system_equal=False gap={'smallest_kept': 0.045860371467587646, 'largest_dropped': 4.447345927963565e-16}
+
+seconds per model: median 0.09, max 11.71, total 117.5

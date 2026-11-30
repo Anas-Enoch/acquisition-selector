@@ -1,0 +1,215 @@
+{
+ "method": "exact rational directions from the ODE-level (summed-term) homogeneity algebra; each verified by the finite transformation f_i(lambda^w x) = lambda^{s_i} f_i(x), lambda = e^0.3, at 3 random points in 60-digit arithmetic with SBML decimals as exact rationals",
+ "missed_by_reaction_wise_engine": [
+  {
+   "model": "BIOMD0000000320",
+   "mode": "dynamic",
+   "direction": {
+    "A_dopa": "-1",
+    "F_G": "1"
+   },
+   "residual_60d": 1.1081211637278714e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000320",
+   "mode": "dynamic",
+   "direction": {
+    "A_B": "-1",
+    "F_B": "1"
+   },
+   "residual_60d": 1.0100424614764807e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000320",
+   "mode": "dynamic",
+   "direction": {
+    "A_dopa": "1",
+    "f_COMT": "-1",
+    "C_dopa": "1"
+   },
+   "residual_60d": 4.446394191383496e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000320",
+   "mode": "steady",
+   "direction": {
+    "ka_c": "1",
+    "F_G": "-1",
+    "s_0": "1"
+   },
+   "residual_60d": 4.666494564449522e-62,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000320",
+   "mode": "steady",
+   "direction": {
+    "ka_B": "1",
+    "F_B": "-1",
+    "s_1": "1"
+   },
+   "residual_60d": 1.4008462661613813e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000320",
+   "mode": "steady",
+   "direction": {
+    "f_H": "-1",
+    "CL_dopa0": "1",
+    "f_COMT": "-1",
+    "F_G": "1",
+    "s_3": "1"
+   },
+   "residual_60d": 9.369395914952184e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "dynamic",
+   "direction": {
+    "f_AADC": "1"
+   },
+   "residual_60d": 1.332057839646829e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "dynamic",
+   "direction": {
+    "A_dopa": "-1",
+    "F_G": "1"
+   },
+   "residual_60d": 5.081672488177253e-62,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "dynamic",
+   "direction": {
+    "A_dopa": "1",
+    "f_COMT": "-1",
+    "C_dopa": "1"
+   },
+   "residual_60d": 1.1919687214911242e-60,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "steady",
+   "direction": {
+    "f_AADC": "1"
+   },
+   "residual_60d": 4.654243570838397e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "steady",
+   "direction": {
+    "ka_b": "1",
+    "F_G": "-1",
+    "s_0": "1"
+   },
+   "residual_60d": 1.3404718122951893e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000321",
+   "mode": "steady",
+   "direction": {
+    "f_H": "-1",
+    "CL_dopa0": "1",
+    "f_COMT": "-1",
+    "F_G": "1",
+    "s_1": "1"
+   },
+   "residual_60d": 3.775776686130573e-60,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000463",
+   "mode": "dynamic",
+   "direction": {
+    "parameter_1": "1",
+    "species_3": "-1",
+    "species_1": "-1",
+    "parameter_47": "1",
+    "species_2": "-1",
+    "parameter_2": "1",
+    "species_4": "-1",
+    "parameter_48": "1",
+    "species_5": "-1",
+    "parameter_6": "1",
+    "species_6": "-1",
+    "parameter_23": "1"
+   },
+   "residual_60d": 2.1513063058660898e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000463",
+   "mode": "steady",
+   "direction": {
+    "species_3": "1",
+    "species_2": "1",
+    "species_5": "1",
+    "parameter_23": "-1",
+    "s_0": "1",
+    "s_1": "1",
+    "s_2": "1",
+    "s_3": "1",
+    "s_4": "1",
+    "s_5": "1"
+   },
+   "residual_60d": 2.201376442857859e-61,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000863",
+   "mode": "dynamic",
+   "direction": {
+    "alpha": "-2",
+    "U": "1"
+   },
+   "residual_60d": 8.013563273319305e-62,
+   "holds": true
+  },
+  {
+   "model": "BIOMD0000000863",
+   "mode": "steady",
+   "direction": {
+    "alpha": "1",
+    "tau": "1",
+    "s_1": "1"
+   },
+   "residual_60d": 6.454017506723089e-62,
+   "holds": true
+  }
+ ],
+ "reaction_wise_algebra_certified_where_numeric_check_failed": {
+  "BIOMD0000000385": {
+   "dynamic": {
+    "dim": 4,
+    "max_residual_60d": 3.7065054642656734e-60
+   },
+   "steady": {
+    "dim": 6,
+    "max_residual_60d": 3.7065054642656734e-60
+   }
+  },
+  "BIOMD0000000246": {
+   "dynamic": {
+    "dim": 17,
+    "max_residual_60d": 5.550019385273053e-60
+   },
+   "steady": {
+    "dim": 25,
+    "max_residual_60d": 7.395281007920822e-60
+   }
+  }
+ }
+}

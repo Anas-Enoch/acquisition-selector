@@ -1,0 +1,22 @@
+ode = @ODEmodel(
+    x_TV'(t) = -p_alpha*x_TV(t)*(x_U(t))^(2)/(5*(p_delta)^(2)*p_tau) + p_r*x_TV(t)*(1 - x_TV(t)/p_TVmax) - x_TV(t)*(p_d0 + p_n_e*x_dTeff(t)),
+    x_U'(t) = -p_tau*x_U(t),
+    x_nTeff'(t) = p_kLN*(x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/(((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2))*(p_S_L + (x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)))) - p_k_el*x_nTeff(t) + x_nTeff(t)*(1 - (x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/(((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2))*(p_S_R + (x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)))))*(-p_kdif + p_kpro)*(-x_PDL1(t)/(1 + p_mAb/p_K_D) + 1),
+    x_dTeff'(t) = -p_kapo*x_dTeff(t) + p_kdif*x_nTeff(t)*(1 - (x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/(((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2))*(p_S_R + (x_TV(t) + x_TVd(t))*(p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)/((p_Ktcd)^(2) + (p_d0 + p_mu*x_TVd(t)/(x_TV(t) + x_TVd(t)) + p_n_e*x_dTeff(t))^(2)))))*(-x_PDL1(t)/(1 + p_mAb/p_K_D) + 1),
+    x_PDL1'(t) = -p_kpdl*x_PDL1(t) + p_kpdl*x_dTeff(t)/(p_Kpdl + x_dTeff(t)),
+    x_TVd'(t) = p_alpha*x_TV(t)*(x_U(t))^(2)/(5*(p_delta)^(2)*p_tau) - p_mu*x_TVd(t),
+    y1(t) = x_TV(t),
+    y2(t) = x_U(t),
+    y3(t) = x_nTeff(t),
+    y4(t) = x_dTeff(t),
+    y5(t) = x_PDL1(t),
+    y6(t) = x_TVd(t)
+)
+t0 = time()
+res = assess_identifiability(ode)
+open(OUTFILE, "a") do io
+    for (k, v) in res
+        println(io, "BIOMD0000000863	S_abs\t", k, "\t", v)
+    end
+    println(io, "BIOMD0000000863	S_abs\t__seconds__\t", round(time() - t0, digits=1))
+end

@@ -1,0 +1,1101 @@
+{
+ "numeric_dimension_exceptions": {
+  "BIOMD0000001022": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 0,
+    "dim_g_sum": 0,
+    "dim_g_ode": 0,
+    "dim_numeric": 1,
+    "engine_dim_g": 0,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 0.0,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     2.1738471299255192e-08
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 4,
+    "dim_g_sum": 4,
+    "dim_g_ode": 4,
+    "dim_numeric": 5,
+    "engine_dim_g": 4,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 5.1145144087444124e-61,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     2.351083608238659e-08
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     1.702597793488399e-61,
+     null,
+     4.858170243525633e-60,
+     6.091068151113623e-61,
+     5.393054925479666e-62
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   }
+  },
+  "BIOMD0000001042": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 5,
+    "dim_g_sum": 5,
+    "dim_g_ode": 5,
+    "dim_numeric": 6,
+    "engine_dim_g": 5,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 2.455540832396308e-59,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     1.5079310934117621e-12
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null,
+     4.257314242460429e-61,
+     8.115491635684109e-61,
+     1.0703000897263743e-61,
+     1.5261044402643412e-61,
+     7.149705014473758e-62
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "undecided"
+    ],
+    "label": "UNRESOLVED",
+    "note": "best rational candidate for the extra direction (small rational weights incl. 209/100 from the fixed exponent l=2.09) fails the 60-digit identity at 8.9e-12; the float direction is itself determined only to 2.6e-10; consistent with a near-symmetry, not certified"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 11,
+    "dim_g_sum": 11,
+    "dim_g_ode": 11,
+    "dim_numeric": 12,
+    "engine_dim_g": 11,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 8.115491635684109e-61,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     9.437335382656765e-13
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     3.029589243624972e-61,
+     null,
+     4.2839799738034996e-61,
+     1.4061575712031931e-61,
+     1.3441240210813001e-61,
+     8.691854445733039e-61,
+     2.6897214576334494e-61,
+     1.2626412169940032e-61,
+     3.9277515430540135e-61,
+     7.144331020539215e-61,
+     1.0522835244024954e-61,
+     1.133861979159074e-61
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "undecided"
+    ],
+    "label": "UNRESOLVED"
+   }
+  },
+  "BIOMD0000000217": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 21,
+    "dim_g_sum": 21,
+    "dim_g_ode": 21,
+    "dim_numeric": 22,
+    "engine_dim_g": 21,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 3.4261134430588376e-60,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     4.030459460054063e-09
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 30,
+    "dim_g_sum": 30,
+    "dim_g_ode": 30,
+    "dim_numeric": 31,
+    "engine_dim_g": 30,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 4.5053626429798367e-60,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     2.5681864904153263e-08
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   }
+  },
+  "BIOMD0000000293": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 4,
+    "dim_g_sum": 4,
+    "dim_g_ode": 4,
+    "dim_numeric": 5,
+    "engine_dim_g": 4,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.3535759247788273e-61,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     8.806716957221526e-10
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     4.9134172856192653e-20
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     1.6180007903274843e-60,
+     4.871880797041489e-59,
+     7.528339269086482e-23,
+     2.042446071868027e-61,
+     9.177013855480956e-62
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 39,
+    "dim_g_sum": 39,
+    "dim_g_ode": 39,
+    "dim_numeric": 40,
+    "engine_dim_g": 39,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 3.1763973888980204e-59,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     1.3986063137560616e-09
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     1.0962084841062714e-19,
+     5.447702910362947e-20,
+     3.5231063299969934e-59,
+     2.3133204628466182e-60,
+     8.334020484125874e-61,
+     3.65784262288857e-21,
+     1.0513551857475795e-60,
+     4.618700573273741e-61,
+     8.03174879493265e-62,
+     5.689995566013107e-60,
+     0.0,
+     5.171228944202865e-62,
+     7.1619784280871185e-62,
+     1.9382801499022607e-60,
+     8.302722093995534e-61,
+     4.5154542832922036e-61,
+     2.122176605166919e-60,
+     2.4158033598517576e-60,
+     1.0707014225166394e-61,
+     3.816695065254486e-61,
+     0.0,
+     4.250109178516587e-61,
+     1.8909491796588886e-61,
+     5.167846727191386e-62,
+     1.4678995296081746e-61,
+     1.576343225963367e-61,
+     2.435298835138769e-61,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   }
+  },
+  "BIOMD0000000320": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 3,
+    "dim_g_sum": 6,
+    "dim_g_ode": 6,
+    "dim_numeric": 6,
+    "engine_dim_g": 3,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 3.401343689748404e-61,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "A_dopa": "-1",
+       "F_G": "1"
+      },
+      "residual_60d": 1.1081211637278714e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "A_B": "-1",
+       "F_B": "1"
+      },
+      "residual_60d": 1.0100424614764807e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "A_dopa": "1",
+       "f_COMT": "-1",
+       "C_dopa": "1"
+      },
+      "residual_60d": 4.446394191383496e-61,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     2.328806337452218e-61,
+     0.0,
+     2.130907409179488e-61,
+     1.2669257522984833e-60,
+     3.526841940594963e-61,
+     1.4008462661613813e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 10,
+    "dim_g_sum": 13,
+    "dim_g_ode": 13,
+    "dim_numeric": 13,
+    "engine_dim_g": 10,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 4.034938905018834e-60,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "ka_c": "1",
+       "F_G": "-1",
+       "s_0": "1"
+      },
+      "residual_60d": 4.666494564449522e-62,
+      "holds": true
+     },
+     {
+      "direction": {
+       "ka_B": "1",
+       "F_B": "-1",
+       "s_1": "1"
+      },
+      "residual_60d": 1.4008462661613813e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "f_H": "-1",
+       "CL_dopa0": "1",
+       "f_COMT": "-1",
+       "F_G": "1",
+       "s_3": "1"
+      },
+      "residual_60d": 9.369395914952184e-61,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     1.2902409994562828e-61,
+     2.0559036541057682e-61,
+     5.310541344694804e-61,
+     1.4423526882645177e-61,
+     1.1451039134019378e-59,
+     8.841269155304139e-60,
+     1.1584602097641117e-61,
+     7.906192729696035e-61,
+     7.646643662636619e-61,
+     5.201879303126536e-62,
+     6.661237075608307e-62,
+     7.137469397589678e-62,
+     4.370648615482266e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   }
+  },
+  "BIOMD0000000321": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 2,
+    "dim_g_sum": 5,
+    "dim_g_ode": 5,
+    "dim_numeric": 5,
+    "engine_dim_g": 2,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.6182708227478774e-61,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "f_AADC": "1"
+      },
+      "residual_60d": 1.332057839646829e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "A_dopa": "-1",
+       "F_G": "1"
+      },
+      "residual_60d": 5.081672488177253e-62,
+      "holds": true
+     },
+     {
+      "direction": {
+       "A_dopa": "1",
+       "f_COMT": "-1",
+       "C_dopa": "1"
+      },
+      "residual_60d": 1.1919687214911242e-60,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     1.189465972267925e-60,
+     1.3404718122951893e-61,
+     1.1636120788647949e-60,
+     1.75103506927165e-61,
+     7.532364925125562e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 5,
+    "dim_g_sum": 8,
+    "dim_g_ode": 8,
+    "dim_numeric": 8,
+    "engine_dim_g": 5,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.573398712368284e-60,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "f_AADC": "1"
+      },
+      "residual_60d": 4.654243570838397e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "ka_b": "1",
+       "F_G": "-1",
+       "s_0": "1"
+      },
+      "residual_60d": 1.3404718122951893e-61,
+      "holds": true
+     },
+     {
+      "direction": {
+       "f_H": "-1",
+       "CL_dopa0": "1",
+       "f_COMT": "-1",
+       "F_G": "1",
+       "s_1": "1"
+      },
+      "residual_60d": 3.775776686130573e-60,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     1.75103506927165e-61,
+     2.6949968349707884e-61,
+     0.0,
+     3.2085319450672846e-61,
+     4.230512479713412e-61,
+     2.3265008615432198e-61,
+     2.2515254936676717e-61,
+     3.886090577420372e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   }
+  },
+  "BIOMD0000000385": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 4,
+    "dim_numeric": 2,
+    "g_rxn_max_residual_60d": 3.7065054642656734e-60,
+    "numeric_H_contains_g_rxn": false,
+    "method": "light (exact g_rxn certification only; full ODE-level pass timed out)",
+    "label": "NUMERICAL_ARTIFACT"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 6,
+    "dim_numeric": 5,
+    "g_rxn_max_residual_60d": 3.7065054642656734e-60,
+    "numeric_H_contains_g_rxn": false,
+    "method": "light (exact g_rxn certification only; full ODE-level pass timed out)",
+    "label": "NUMERICAL_ARTIFACT"
+   }
+  },
+  "BIOMD0000000426": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 9,
+    "dim_g_sum": 9,
+    "dim_g_ode": 9,
+    "dim_numeric": 10,
+    "engine_dim_g": 9,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 2.536667160386387e-61,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     4.145443085692953e-08
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 27,
+    "dim_numeric": 28,
+    "g_rxn_max_residual_60d": 3.0211818186517798e-58,
+    "numeric_H_contains_g_rxn": true,
+    "numeric_outside_g_ode_residuals_60d": [
+     3.529940470166752e-09
+    ],
+    "method": "light (full ODE-level pass timed out)",
+    "label": "NEAR_SYMMETRY"
+   }
+  },
+  "BIOMD0000000463": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 5,
+    "dim_g_sum": 6,
+    "dim_g_ode": 6,
+    "dim_numeric": 6,
+    "engine_dim_g": 5,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.974305339046456e-59,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "parameter_1": "1",
+       "species_3": "-1",
+       "species_1": "-1",
+       "parameter_47": "1",
+       "species_2": "-1",
+       "parameter_2": "1",
+       "species_4": "-1",
+       "parameter_48": "1",
+       "species_5": "-1",
+       "parameter_6": "1",
+       "species_6": "-1",
+       "parameter_23": "1"
+      },
+      "residual_60d": 2.1513063058660898e-61,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     8.636503618196193e-61,
+     7.576477451059238e-60,
+     2.4395794416678252e-61,
+     1.3103354520511422e-59,
+     9.280463129554267e-62,
+     2.745335246847761e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 27,
+    "dim_g_sum": 28,
+    "dim_g_ode": 28,
+    "dim_numeric": 28,
+    "engine_dim_g": 27,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 4.3898882549775985e-59,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "species_3": "1",
+       "species_2": "1",
+       "species_5": "1",
+       "parameter_23": "-1",
+       "s_0": "1",
+       "s_1": "1",
+       "s_2": "1",
+       "s_3": "1",
+       "s_4": "1",
+       "s_5": "1"
+      },
+      "residual_60d": 2.201376442857859e-61,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     3.183477820910071e-60,
+     4.8138591018828e-61,
+     3.473056207120298e-61,
+     5.321079379237325e-61,
+     7.446958720100033e-62,
+     5.080782600460892e-61,
+     9.274424891943505e-61,
+     3.360378647526645e-61,
+     2.65696672255199e-61,
+     3.51989299110872e-61,
+     3.545685005624022e-60,
+     1.5986874429159058e-61,
+     1.1948234715083389e-60,
+     2.6377708131375127e-60,
+     6.548334018497093e-60,
+     9.47873460561135e-62,
+     9.573404362310269e-62,
+     5.794139669818581e-62,
+     1.752217239493291e-61,
+     4.911910212702928e-61,
+     4.310367803684063e-61,
+     0.0,
+     0.0,
+     2.2117187333067862e-60,
+     2.6954151147074925e-61,
+     2.3002559512977085e-61,
+     0.0,
+     0.0
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   }
+  },
+  "BIOMD0000000608": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 11,
+    "dim_g_sum": 11,
+    "dim_g_ode": 11,
+    "dim_numeric": 11,
+    "engine_dim_g": 11,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 3.096100554348886e-58,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     1.072374147423838e-60,
+     6.376283864374816e-61,
+     1.6632828515452748e-61,
+     1.7052176276637324e-61,
+     4.5421785568777676e-61,
+     2.545412705159836e-61,
+     1.6440604993934857e-61,
+     1.614185183313863e-61,
+     6.595466689413661e-60,
+     1.3583151670569016e-61,
+     8.465918442012781e-61
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "CONSISTENT"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 40,
+    "dim_g_sum": 40,
+    "dim_g_ode": 40,
+    "dim_numeric": 42,
+    "engine_dim_g": 40,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.9151256658468372e-59,
+    "extra_exact_directions": [],
+    "numeric_outside_g_ode_residuals_60d": [
+     9.391038520134562e-10,
+     6.728373897751961e-10
+    ],
+    "numeric_outside_g_ode_rational_residuals_60d": [
+     null,
+     null
+    ],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": false,
+    "numeric_H_rref_residuals_60d": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "numeric_H_equals_g_ode": false,
+    "numeric_outside_classes": [
+     "near",
+     "near"
+    ],
+    "label": "NEAR_SYMMETRY"
+   }
+  },
+  "BIOMD0000000863": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 4,
+    "dim_g_sum": 5,
+    "dim_g_ode": 5,
+    "dim_numeric": 5,
+    "engine_dim_g": 4,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 2.6509186042757118e-61,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "alpha": "-2",
+       "U": "1"
+      },
+      "residual_60d": 8.013563273319305e-62,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     2.3265326675239287e-61,
+     1.4375383689923596e-61,
+     8.88708700725715e-61,
+     4.6597068405957526e-60,
+     0.0
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 9,
+    "dim_g_sum": 10,
+    "dim_g_ode": 10,
+    "dim_numeric": 10,
+    "engine_dim_g": 9,
+    "g_rxn_inside_g_ode": true,
+    "zero_rhs_species": {},
+    "g_rxn_max_residual_60d": 1.8279893118071723e-60,
+    "extra_exact_directions": [
+     {
+      "direction": {
+       "alpha": "1",
+       "tau": "1",
+       "s_1": "1"
+      },
+      "residual_60d": 6.454017506723089e-62,
+      "holds": true
+     }
+    ],
+    "numeric_outside_g_ode_residuals_60d": [],
+    "numeric_outside_g_ode_rational_residuals_60d": [],
+    "numeric_H_contains_g_rxn": true,
+    "numeric_H_rref_certified": true,
+    "numeric_H_rref_residuals_60d": [
+     2.0785030798984963e-61,
+     3.9501349392662804e-60,
+     8.166314668940892e-62,
+     6.344170047118726e-62,
+     9.873506094646356e-62,
+     8.666017862073039e-62,
+     1.946868045383773e-61,
+     0.0,
+     3.67798559920626e-61,
+     8.540070059254619e-62
+    ],
+    "numeric_H_equals_g_ode": true,
+    "numeric_outside_classes": [],
+    "label": "EXACT_MISSED_SYMMETRY"
+   }
+  },
+  "BIOMD0000000246": {
+   "dynamic": {
+    "mode": "dynamic",
+    "dim_g_rxn": 17,
+    "dim_numeric": 17,
+    "g_rxn_max_residual_60d": 5.550019385273053e-60,
+    "numeric_H_contains_g_rxn": false,
+    "method": "light (exact g_rxn certification only; full ODE-level pass timed out)",
+    "label": "NUMERICAL_ARTIFACT"
+   },
+   "steady": {
+    "mode": "steady",
+    "dim_g_rxn": 25,
+    "dim_numeric": 25,
+    "g_rxn_max_residual_60d": 7.395281007920822e-60,
+    "numeric_H_contains_g_rxn": false,
+    "method": "light (exact g_rxn certification only; full ODE-level pass timed out)",
+    "label": "NUMERICAL_ARTIFACT"
+   }
+  }
+ },
+ "trajectory_exceptions": {
+  "BIOMD0000000182.xml": {
+   "mirror_linux": {
+    "status": "ok",
+    "max_rel_err": 8.345945184537688e-05,
+    "passed": false,
+    "control_err": 0.6156122213409757,
+    "control_ok": true,
+    "integrator": "Radau"
+   },
+   "ebi_mac": {
+    "status": "ok",
+    "max_rel_err": 1.235628972483066e-05,
+    "passed": false,
+    "control_err": 0.6156122213408857,
+    "control_ok": true,
+    "integrator": "Radau"
+   },
+   "disposition": "INTEGRATOR_PRECISION: identity error 1e-6..1e-4 in a sensitive model, not monotone in solver tolerance (BM1 diagnosis); control error >= 0.08; not a symmetry failure"
+  },
+  "BIOMD0000000704.xml": {
+   "mirror_linux": {
+    "status": "ok",
+    "max_rel_err": 1.4765824737158987e-05,
+    "passed": false,
+    "control_err": 0.8289160618115491,
+    "control_ok": true,
+    "integrator": "Radau"
+   },
+   "ebi_mac": {
+    "status": "ok",
+    "max_rel_err": 1.197736672475845e-08,
+    "passed": true,
+    "control_err": 0.8289160618115893,
+    "control_ok": true,
+    "integrator": "Radau"
+   },
+   "disposition": "INTEGRATOR_PRECISION: identity error 1e-6..1e-4 in a sensitive model, not monotone in solver tolerance (BM1 diagnosis); control error >= 0.08; not a symmetry failure"
+  },
+  "BIOMD0000000985.xml": {
+   "mirror_linux": {
+    "status": "ok",
+    "max_rel_err": 1.7595230923521726e-05,
+    "passed": false,
+    "control_err": 0.08508786246677323,
+    "control_ok": true,
+    "integrator": "Radau"
+   },
+   "ebi_mac": null,
+   "disposition": "INTEGRATOR_PRECISION: identity error 1e-6..1e-4 in a sensitive model, not monotone in solver tolerance (BM1 diagnosis); control error >= 0.08; not a symmetry failure"
+  }
+ },
+ "control_exceptions": {
+  "BIOMD0000000072.xml": {
+   "mirror_linux": {
+    "status": "ok",
+    "max_rel_err": 3.0650342359465114e-09,
+    "passed": true,
+    "control_err": 0.00010091121069890144,
+    "control_ok": false,
+    "integrator": "LSODA"
+   },
+   "ebi_mac": {
+    "status": "ok",
+    "max_rel_err": 1.9568838592459583e-10,
+    "passed": true,
+    "control_err": 0.00010091112066943721,
+    "control_ok": false,
+    "integrator": "LSODA"
+   },
+   "disposition": "WEAK_CONTROL: control 1.0e-4 vs identity error <= 3e-9 on both platforms"
+  },
+  "vacuous": {
+   "models": [
+    "BIOMD0000000306.xml",
+    "BIOMD0000000307.xml",
+    "BIOMD0000000308.xml",
+    "BIOMD0000000310.xml",
+    "BIOMD0000000311.xml",
+    "BIOMD0000000486.xml",
+    "BIOMD0000000487.xml"
+   ],
+   "disposition": "VACUOUS: trajectories identically zero at the model's initial values; the trajectory check carries no information"
+  }
+ },
+ "processing_exceptions": {
+  "LinAlgError_mac": {
+   "models": {
+    "BIOMD0000000177.xml": [
+     "ok",
+     "error"
+    ],
+    "BIOMD0000000579.xml": [
+     "timeout",
+     "error"
+    ]
+   },
+   "disposition": "PLATFORM_LAPACK: numpy gesdd did not converge under macOS Accelerate; BIOMD177 analyses normally on Linux and with v4.3 (gesvd fallback); results identical to v4.2 where both run"
+  },
+  "timeouts_ebi_mac": [
+   "BIOMD0000000205.xml",
+   "BIOMD0000000469.xml",
+   "BIOMD0000000470.xml",
+   "BIOMD0000000471.xml",
+   "BIOMD0000000472.xml",
+   "BIOMD0000000473.xml"
+  ],
+  "timeouts_mirror_linux": [
+   "BIOMD0000000205.xml",
+   "BIOMD0000000469.xml",
+   "BIOMD0000000470.xml",
+   "BIOMD0000000471.xml",
+   "BIOMD0000000472.xml",
+   "BIOMD0000000473.xml",
+   "BIOMD0000000579.xml",
+   "BIOMD0000000723.xml",
+   "BIOMD0000000907.xml"
+  ],
+  "crashes": {
+   "models": [
+    "BIOMD0000000429.xml",
+    "BIOMD0000000499.xml"
+   ],
+   "disposition": "LIBSBML_SEGFAULT in SBML conversion (expandFunctionDefinitions/InitialAssignments); isolated by the per-model worker"
+  }
+ },
+ "coverage_exception": {
+  "ebi_models_downloaded": 697,
+  "last_id": "BIOMD0000000706.xml",
+  "cause": "downloader (v4.2) requested only '{ID}_url.xml' from EBI; models whose main file has another name (7 IDs <= 706 and all later curated models) were not retrieved",
+  "fix": "v4.3 asks the EBI files API for the main SBML file name (untested from the analysis sandbox, which cannot reach EBI)"
+ }
+}
