@@ -1,0 +1,1070 @@
+{
+ "BIOMD0000000008.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000015.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000013.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000017.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000018.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000023.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000027.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000022.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000029.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000031.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000033.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000037.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000038.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000044.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000045.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000046.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000043.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000053.xml": {
+  "after_boundary": 17,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000054.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000057.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000058.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000060.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000061.xml": {
+  "after_boundary": 7,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000065.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000063.xml": {
+  "after_boundary": 2,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000066.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000068.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000067.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000069.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000049.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000076.xml": {
+  "after_boundary": 6,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000070.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000084.xml": {
+  "after_boundary": 1,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000093.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000094.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000098.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000100.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000105.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000108.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000116.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000106.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000146.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000156.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000157.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000159.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000160.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000151.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000166.xml": {
+  "after_boundary": 1,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000172.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000176.xml": {
+  "after_boundary": 12,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000177.xml": {
+  "after_boundary": 4,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000185.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000192.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000203.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000204.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000201.xml": {
+  "after_boundary": 3,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000206.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000209.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000211.xml": {
+  "after_boundary": 5,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000212.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000213.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000217.xml": {
+  "after_boundary": 8,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000218.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000219.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000220.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000221.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000222.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000225.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000230.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000233.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000236.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000240.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000242.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000246.xml": {
+  "after_boundary": 7,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000247.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000239.xml": {
+  "after_boundary": 47,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000253.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000251.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000257.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000269.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000282.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000293.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000305.xml": {
+  "after_boundary": 3,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000306.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000307.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000308.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000309.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000310.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000311.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000314.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000250.xml": {
+  "after_boundary": 3,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000313.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000320.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000321.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000325.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000333.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000332.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000334.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000347.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000383.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000384.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000386.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000380.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000387.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000388.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000385.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000391.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000392.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000389.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000393.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000398.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000406.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000409.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000410.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000417.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000411.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000425.xml": {
+  "after_boundary": 1,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000423.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000426.xml": {
+  "after_boundary": 3,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000435.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000434.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000448.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000455.xml": {
+  "after_boundary": 1,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000456.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000449.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000458.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000459.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000460.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000461.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000462.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000463.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000464.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000465.xml": {
+  "after_boundary": 1,
+  "category": "within one reaction"
+ },
+ "BIOMD0000000451.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000467.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000466.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000457.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000478.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000482.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000485.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000489.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000468.xml": {
+  "after_boundary": 6,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000495.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000498.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000503.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000505.xml": {
+  "after_boundary": 10,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000506.xml": {
+  "after_boundary": 10,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000510.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000511.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000504.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000513.xml": {
+  "after_boundary": 1,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000514.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000512.xml": {
+  "after_boundary": 24,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000515.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000516.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000528.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000529.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000544.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000559.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000565.xml": {
+  "after_boundary": 10,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000543.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000576.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000574.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000581.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000583.xml": {
+  "after_boundary": 6,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000584.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000560.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000590.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000599.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000600.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000602.xml": {
+  "after_boundary": 21,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000588.xml": {
+  "after_boundary": 5,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000614.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000615.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000617.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000619.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000622.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000608.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000625.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000630.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000623.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000637.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000638.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000639.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000648.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000635.xml": {
+  "after_boundary": 3,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000652.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000653.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000654.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000655.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000662.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000656.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000676.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000689.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000690.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000666.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000703.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000714.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000720.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000721.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000725.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000732.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000741.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000730.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000760.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000764.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000772.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000807.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000812.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000811.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000830.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000826.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000832.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000835.xml": {
+  "after_boundary": 13,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000843.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000842.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000844.xml": {
+  "after_boundary": 4,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000833.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000849.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000857.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000855.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000863.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000865.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000866.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000868.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000869.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000870.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000871.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000861.xml": {
+  "after_boundary": 5,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000867.xml": {
+  "after_boundary": 7,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000872.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000873.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000878.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000881.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000897.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000889.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000902.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000908.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000912.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000917.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000922.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000924.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000929.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000932.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000941.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000942.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000951.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000952.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000953.xml": {
+  "after_boundary": 0,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000954.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000958.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000939.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000962.xml": {
+  "after_boundary": 8,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000966.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000970.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ },
+ "BIOMD0000000984.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000997.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000000999.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001000.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001001.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001002.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001003.xml": {
+  "after_boundary": 2,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001026.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001034.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001048.xml": {
+  "after_boundary": 3,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001053.xml": {
+  "after_boundary": 1,
+  "category": "spans several reactions"
+ },
+ "BIOMD0000001065.xml": {
+  "after_boundary": 2,
+  "category": "involves boundary input"
+ }
+}

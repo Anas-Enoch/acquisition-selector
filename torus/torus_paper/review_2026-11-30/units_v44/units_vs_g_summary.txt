@@ -1,0 +1,16 @@
+models in results file with status ok: 626; SBML read: 626; not found/ambiguous/unreadable: 0
+[complete] 127 models | d_u distribution {0: 9, 1: 115, 2: 3} | free dimensions {'substance': 118, 'mass': 2, 'current': 1}
+    dynamic: dim g > d_u in 94 of 127 (of the 121 with dim g > 0)
+    steady: dim g > d_u in 124 of 127 (of the 126 with dim g > 0)
+[partial] 498 models | d_u distribution {0: 12, 1: 481, 2: 4, 4: 1} | free dimensions {'substance': 486, 'current': 1, 'mass': 5, 'temperature': 1}
+    dynamic: dim g > d_u in 353 of 498 (of the 477 with dim g > 0)
+    steady: dim g > d_u in 490 of 498 (of the 495 with dim g > 0)
+[none] 1 models | d_u distribution {0: 1} | free dimensions {}
+    dynamic: dim g > d_u in 1 of 1 (of the 1 with dim g > 0)
+    steady: dim g > d_u in 1 of 1 (of the 1 with dim g > 0)
+[all] 626 models | d_u distribution {0: 22, 1: 596, 2: 7, 4: 1} | free dimensions {'substance': 604, 'mass': 7, 'current': 2, 'temperature': 1}
+    dynamic: dim g > d_u in 448 of 626 (of the 599 with dim g > 0)
+    steady: dim g > d_u in 615 of 626 (of the 622 with dim g > 0)
+[species test] species units defined in 625 of 626 models | d_s distribution {0: 22, 1: 603}
+    dynamic: rank on species > d_s (g has directions no unit change produces) in 329 of 625 (of the 576 with rank > 0)
+    steady: rank on species > d_s (g has directions no unit change produces) in 566 of 625 (of the 612 with rank > 0)

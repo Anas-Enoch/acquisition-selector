@@ -1,0 +1,28 @@
+(a) row-space check
+  BIOMD0000000023.xml | dynamic: rank A 58/58, stacked 58, flux rows differing 1, differences in row space of A: True, concentration rows equal: True | steady: rank A 58/58, stacked 58, flux rows differing 1, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000068.xml | dynamic: rank A 8/8, stacked 8, flux rows differing 0, differences in row space of A: True, concentration rows equal: True | steady: rank A 8/8, stacked 8, flux rows differing 0, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000182.xml | dynamic: rank A 85/85, stacked 85, flux rows differing 15, differences in row space of A: True, concentration rows equal: True | steady: rank A 89/89, stacked 89, flux rows differing 15, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000211.xml | dynamic: rank A 100/100, stacked 100, flux rows differing 0, differences in row space of A: True, concentration rows equal: True | steady: rank A 107/107, stacked 107, flux rows differing 0, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000385.xml | dynamic: rank A 14/14, stacked 14, flux rows differing 0, differences in row space of A: True, concentration rows equal: True | steady: rank A 14/14, stacked 14, flux rows differing 0, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000393.xml | dynamic: rank A 209/209, stacked 209, flux rows differing 1, differences in row space of A: True, concentration rows equal: True | steady: rank A 227/227, stacked 227, flux rows differing 1, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000426.xml | dynamic: rank A 175/175, stacked 175, flux rows differing 1, differences in row space of A: True, concentration rows equal: True | steady: rank A 178/178, stacked 178, flux rows differing 1, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000506.xml | dynamic: rank A 260/260, stacked 260, flux rows differing 0, differences in row space of A: True, concentration rows equal: True | steady: rank A 301/301, stacked 301, flux rows differing 0, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000637.xml | dynamic: rank A 28/28, stacked 28, flux rows differing 1, differences in row space of A: True, concentration rows equal: True | steady: rank A 35/35, stacked 35, flux rows differing 1, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000638.xml | dynamic: rank A 40/40, stacked 40, flux rows differing 1, differences in row space of A: True, concentration rows equal: True | steady: rank A 57/57, stacked 57, flux rows differing 1, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000827.xml | dynamic: rank A 22/22, stacked 22, flux rows differing 3, differences in row space of A: True, concentration rows equal: True | steady: rank A 22/22, stacked 22, flux rows differing 3, differences in row space of A: True, concentration rows equal: True
+  BIOMD0000000844.xml | dynamic: rank A 56/56, stacked 56, flux rows differing 0, differences in row space of A: True, concentration rows equal: True | steady: rank A 58/58, stacked 58, flux rows differing 0, differences in row space of A: True, concentration rows equal: True
+(b) literals kept and Floats left in the declared reading
+  BIOMD0000000889.xml {'rewritten': 25, 'kept_overflow': 1, 'kept_unparsed': 0, 'kept_other_type': 0} kept literal(s): ['<cn type="e-notation">6.023 <sep/> 23 </cn>']
+    reaction IFNBenv_Translation_Secretion Floats ['1.20139465382700e-10'] in exponents: 0 in function arguments: 0
+    reaction IFNaenv_Translation_Secretion Floats ['1.20139465382700e-10'] in exponents: 0 in function arguments: 0
+    reaction TNFa_Translation_Secretion Floats ['2.74946040179313e-10'] in exponents: 0 in function arguments: 0
+(c) exponent parameters not read from the XML
+  BIOMD0000000225.xml FBP: value attribute set None, initial assignment None, engine value 0.00063612, engine exponent 15903/25000000
+  BIOMD0000000236.xml FBP: value attribute set None, initial assignment None, engine value 0.00063612, engine exponent 15903/25000000
+  BIOMD0000000507.xml ModelValue_5: value attribute set True, initial assignment 'parameter_6', engine value 2.0015, engine exponent 4003/2000
+  BIOMD0000000779.xml ModelValue_35_0: value attribute set True, initial assignment 'l', engine value 0.0, engine exponent 0
+  BIOMD0000000784.xml ModelValue_2: value attribute set True, initial assignment 'lambda', engine value 0.21, engine exponent 21/100
+  BIOMD0000000843.xml ModelValue_27: value attribute set True, initial assignment 'n_V', engine value 6.522, engine exponent 3261/500
+  BIOMD0000000913.xml ModelValue_2: value attribute set True, initial assignment 'l', engine value 2.0, engine exponent 2
+  BIOMD0000001047.xml ModelValue_3: value attribute set True, initial assignment 'h', engine value 2.0, engine exponent 2
+  BIOMD0000001047.xml ModelValue_4: value attribute set True, initial assignment 'k', engine value 2.0, engine exponent 2

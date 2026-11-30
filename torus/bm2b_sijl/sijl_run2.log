@@ -1,0 +1,17 @@
+42 files, 27 already recorded, 15 to run
+BIOMD0000000321_S_rel.jl: ok (26 s)
+BIOMD0000000321_S_abs.jl: ok (35 s)
+BIOMD0000000863_S_rel.jl: timeout (900 s)
+BIOMD0000000863_S_abs.jl: timeout (900 s)
+BIOMD0000000079_S_rel.jl: ok (40 s)
+BIOMD0000000079_S_abs.jl: ok (35 s)
+BIOMD0000000084_S_rel.jl: ok (23 s)
+BIOMD0000000084_S_abs.jl: ok (41 s)
+BIOMD0000000092_S_rel.jl: ok (25 s)
+BIOMD0000000092_S_abs.jl: ok (37 s)
+BIOMD0000000098_S_rel.jl: ok (26 s)
+BIOMD0000000098_S_abs.jl: ok (35 s)
+BIOMD0000000099_S_rel.jl: ok (26 s)
+BIOMD0000000099_S_abs.jl: ok (37 s)
+BIOMD0000000076_S_abs.jl: timeout (900 s)
+ALL DONE

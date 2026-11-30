@@ -1,0 +1,137 @@
+{
+  "models": 100,
+  "analysed": 72,
+  "not_analysed": {
+    "MathML construct ceiling": 3,
+    "MathML construct delay": 1,
+    "MathML construct piecewise": 2,
+    "assignment rule on a dynamic species": 6,
+    "events": 10,
+    "rate/algebraic rules": 5,
+    "variable stoichiometry": 1
+  },
+  "dynamic": {
+    "median_dim_g": 3.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 0.986,
+      "n": 72
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.5,
+      "n": 72
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.5,
+      "n": 72
+    },
+    "flux_needed": {
+      "share": 0.0,
+      "n": 72
+    },
+    "median_abs_conc_needed": 1.0,
+    "median_species": 10.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 70
+    },
+    "has_synergy_pair": {
+      "share": 0.0,
+      "n": 61
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.0,
+      "n": 69
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 64
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 61
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 72
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 72
+    },
+    "g_finite_max_residual": 6.207054951580616e-10,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "steady": {
+    "median_dim_g": 12.5,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 72
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.986,
+      "n": 72
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.514,
+      "n": 72
+    },
+    "flux_needed": {
+      "share": 0.986,
+      "n": 72
+    },
+    "median_abs_conc_needed": 9.0,
+    "median_species": 10.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 71
+    },
+    "has_synergy_pair": {
+      "share": 0.339,
+      "n": 62
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.306,
+      "n": 72
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 50
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 26
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 72
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 72
+    },
+    "g_finite_max_residual": 7.583048736903277e-13,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "trajectory": {
+    "n": 71,
+    "statuses": {
+      "no symmetry": 1,
+      "ok": 71
+    },
+    "pass_rate": 1.0,
+    "max_rel_err": 9.02199734553838e-07,
+    "control_ok_rate": 0.986,
+    "failures": []
+  },
+  "parse_check": {
+    "n": 72,
+    "max_rel_err": 5.309092787244254e-15,
+    "over_1e_6": []
+  },
+  "code_sha256": "420fd40b7b20491cb5db354f436842d5980abce723c72fffa99e2a8791853cad",
+  "seed": 20261011
+}

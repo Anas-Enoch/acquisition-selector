@@ -1,0 +1,30 @@
+{
+ "dynamic": {
+  "rel": "584/628",
+  "med_dimg": 3.0,
+  "med_abs": 2.0,
+  "med_species": 7.0,
+  "abs": "266/628",
+  "absflux": "266/628",
+  "fluxhelps": "0/628",
+  "gb": "579/579",
+  "syn": "5/481",
+  "stall": "5/557",
+  "subopt": "0/495",
+  "subopt_cf": "0/428"
+ },
+ "steady": {
+  "rel": "624/628",
+  "med_dimg": 8.0,
+  "med_abs": 5.0,
+  "med_species": 7.0,
+  "abs": "610/628",
+  "absflux": "266/628",
+  "fluxhelps": "602/628",
+  "gb": "615/615",
+  "syn": "104/517",
+  "stall": "120/607",
+  "subopt": "2/443",
+  "subopt_cf": "1/279"
+ }
+}

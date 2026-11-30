@@ -1,0 +1,1615 @@
+{
+ "BIOMD0000000003|S_rel": {
+  "pred_params": [
+   "c_C",
+   "p_Kc",
+   "p_reaction1__vi",
+   "p_reaction3__Kd",
+   "p_reaction3__vd"
+  ],
+  "pred_states": [
+   "x_C"
+  ],
+  "all_params": [
+   "p_reaction1__vi",
+   "p_reaction2__kd",
+   "p_reaction3__vd",
+   "p_reaction3__Kd",
+   "p_VM1",
+   "p_Kc",
+   "p_reaction4__K1",
+   "p_reaction5__V2",
+   "p_reaction5__K2",
+   "p_VM3",
+   "p_reaction6__K3",
+   "p_reaction7__V4",
+   "p_reaction7__K4",
+   "c_C",
+   "c_M",
+   "c_X"
+  ],
+  "all_states": [
+   "x_C",
+   "x_M",
+   "x_X"
+  ]
+ },
+ "BIOMD0000000003|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_reaction1__vi",
+   "p_reaction2__kd",
+   "p_reaction3__vd",
+   "p_reaction3__Kd",
+   "p_VM1",
+   "p_Kc",
+   "p_reaction4__K1",
+   "p_reaction5__V2",
+   "p_reaction5__K2",
+   "p_VM3",
+   "p_reaction6__K3",
+   "p_reaction7__V4",
+   "p_reaction7__K4"
+  ],
+  "all_states": [
+   "x_C",
+   "x_M",
+   "x_X"
+  ]
+ },
+ "BIOMD0000000004|S_rel": {
+  "pred_params": [
+   "c_C",
+   "c_M",
+   "c_MI",
+   "c_X",
+   "c_XI",
+   "p_Kc",
+   "p_VM1",
+   "p_VM3",
+   "p_reaction1__vi",
+   "p_reaction3__Kd",
+   "p_reaction3__vd",
+   "p_reaction4__K1",
+   "p_reaction5__K2",
+   "p_reaction5__V2",
+   "p_reaction6__K3",
+   "p_reaction7__K4",
+   "p_reaction7__V4"
+  ],
+  "pred_states": [
+   "x_C",
+   "x_M",
+   "x_MI",
+   "x_X",
+   "x_XI"
+  ],
+  "all_params": [
+   "p_reaction1__vi",
+   "p_reaction2__kd",
+   "p_reaction3__vd",
+   "p_reaction3__Kd",
+   "p_VM1",
+   "p_Kc",
+   "p_reaction4__K1",
+   "p_reaction5__V2",
+   "p_reaction5__K2",
+   "p_VM3",
+   "p_reaction6__K3",
+   "p_reaction7__V4",
+   "p_reaction7__K4",
+   "c_C",
+   "c_M",
+   "c_X",
+   "c_MI",
+   "c_XI"
+  ],
+  "all_states": [
+   "x_C",
+   "x_M",
+   "x_X",
+   "x_MI",
+   "x_XI"
+  ]
+ },
+ "BIOMD0000000004|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_reaction1__vi",
+   "p_reaction2__kd",
+   "p_reaction3__vd",
+   "p_reaction3__Kd",
+   "p_VM1",
+   "p_Kc",
+   "p_reaction4__K1",
+   "p_reaction5__V2",
+   "p_reaction5__K2",
+   "p_VM3",
+   "p_reaction6__K3",
+   "p_reaction7__V4",
+   "p_reaction7__K4"
+  ],
+  "all_states": [
+   "x_C",
+   "x_M",
+   "x_X",
+   "x_MI",
+   "x_XI"
+  ]
+ },
+ "BIOMD0000000005|S_rel": {
+  "pred_params": [
+   "c_C2",
+   "c_CP",
+   "c_M",
+   "c_Y",
+   "c_YP",
+   "c_pM",
+   "p_Reaction4__k3",
+   "p_Reaction6__k1aa"
+  ],
+  "pred_states": [
+   "x_C2",
+   "x_CP",
+   "x_M",
+   "x_Y",
+   "x_YP",
+   "x_pM"
+  ],
+  "all_params": [
+   "p_Reaction1__k6",
+   "p_Reaction2__k8notP",
+   "p_Reaction3__k9",
+   "p_Reaction4__k3",
+   "p_Reaction5__k5notP",
+   "p_Reaction6__k1aa",
+   "p_Reaction7__k2",
+   "p_Reaction8__k7",
+   "p_Reaction9__k4prime",
+   "p_Reaction9__k4",
+   "c_C2",
+   "c_CP",
+   "c_M",
+   "c_pM",
+   "c_Y",
+   "c_YP"
+  ],
+  "all_states": [
+   "x_C2",
+   "x_CP",
+   "x_M",
+   "x_pM",
+   "x_Y",
+   "x_YP"
+  ]
+ },
+ "BIOMD0000000005|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_Reaction1__k6",
+   "p_Reaction2__k8notP",
+   "p_Reaction3__k9",
+   "p_Reaction4__k3",
+   "p_Reaction5__k5notP",
+   "p_Reaction6__k1aa",
+   "p_Reaction7__k2",
+   "p_Reaction8__k7",
+   "p_Reaction9__k4prime",
+   "p_Reaction9__k4"
+  ],
+  "all_states": [
+   "x_C2",
+   "x_CP",
+   "x_M",
+   "x_pM",
+   "x_Y",
+   "x_YP"
+  ]
+ },
+ "BIOMD0000000012|S_rel": {
+  "pred_params": [
+   "c_PX",
+   "c_PY",
+   "c_PZ",
+   "c_X",
+   "c_Y",
+   "c_Z",
+   "p_KM",
+   "p_eff",
+   "p_ps_0",
+   "p_ps_a"
+  ],
+  "pred_states": [
+   "x_PX",
+   "x_PY",
+   "x_PZ",
+   "x_X",
+   "x_Y",
+   "x_Z"
+  ],
+  "all_params": [
+   "p_tau_mRNA",
+   "p_eff",
+   "p_tau_prot",
+   "p_ps_0",
+   "p_ps_a",
+   "p_KM",
+   "c_PX",
+   "c_PY",
+   "c_PZ",
+   "c_X",
+   "c_Y",
+   "c_Z"
+  ],
+  "all_states": [
+   "x_PX",
+   "x_PY",
+   "x_PZ",
+   "x_X",
+   "x_Y",
+   "x_Z"
+  ]
+ },
+ "BIOMD0000000012|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_tau_mRNA",
+   "p_eff",
+   "p_tau_prot",
+   "p_ps_0",
+   "p_ps_a",
+   "p_KM"
+  ],
+  "all_states": [
+   "x_PX",
+   "x_PY",
+   "x_PZ",
+   "x_X",
+   "x_Y",
+   "x_Z"
+  ]
+ },
+ "BIOMD0000000027|S_rel": {
+  "pred_params": [
+   "c_M",
+   "c_Mp",
+   "c_Mpp",
+   "p_Km1",
+   "p_Km2",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_MAPKK",
+   "p_MKP3",
+   "p_k1cat",
+   "p_k2cat",
+   "p_k3cat",
+   "p_k4cat"
+  ],
+  "pred_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ],
+  "all_params": [
+   "p_k1cat",
+   "p_MAPKK",
+   "p_Km1",
+   "p_Km2",
+   "p_k2cat",
+   "p_k3cat",
+   "p_MKP3",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_k4cat",
+   "c_M",
+   "c_Mp",
+   "c_Mpp"
+  ],
+  "all_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000027|S_abs": {
+  "pred_params": [
+   "p_MAPKK",
+   "p_MKP3",
+   "p_k1cat",
+   "p_k2cat",
+   "p_k3cat",
+   "p_k4cat"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_k1cat",
+   "p_MAPKK",
+   "p_Km1",
+   "p_Km2",
+   "p_k2cat",
+   "p_k3cat",
+   "p_MKP3",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_k4cat"
+  ],
+  "all_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000029|S_rel": {
+  "pred_params": [
+   "c_M",
+   "c_MpT",
+   "c_MpY",
+   "c_Mpp",
+   "p_Km1",
+   "p_Km2",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_Km6",
+   "p_Km7",
+   "p_Km8",
+   "p_MEK",
+   "p_MKP3",
+   "p_kcat1",
+   "p_kcat2",
+   "p_kcat3",
+   "p_kcat4",
+   "p_kcat5",
+   "p_kcat6",
+   "p_kcat7"
+  ],
+  "pred_states": [
+   "x_M",
+   "x_MpT",
+   "x_MpY",
+   "x_Mpp"
+  ],
+  "all_params": [
+   "p_kcat1",
+   "p_MEK",
+   "p_Km1",
+   "p_Km3",
+   "p_Km2",
+   "p_Km4",
+   "p_kcat2",
+   "p_kcat3",
+   "p_kcat4",
+   "p_kcat5",
+   "p_MKP3",
+   "p_Km5",
+   "p_Km6",
+   "p_Km7",
+   "p_Km8",
+   "p_kcat6",
+   "p_kcat7",
+   "c_M",
+   "c_MpY",
+   "c_MpT",
+   "c_Mpp"
+  ],
+  "all_states": [
+   "x_M",
+   "x_MpY",
+   "x_MpT",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000029|S_abs": {
+  "pred_params": [
+   "p_MEK",
+   "p_MKP3",
+   "p_kcat1",
+   "p_kcat2",
+   "p_kcat3",
+   "p_kcat4",
+   "p_kcat5",
+   "p_kcat6",
+   "p_kcat7"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_kcat1",
+   "p_MEK",
+   "p_Km1",
+   "p_Km3",
+   "p_Km2",
+   "p_Km4",
+   "p_kcat2",
+   "p_kcat3",
+   "p_kcat4",
+   "p_kcat5",
+   "p_MKP3",
+   "p_Km5",
+   "p_Km6",
+   "p_Km7",
+   "p_Km8",
+   "p_kcat6",
+   "p_kcat7"
+  ],
+  "all_states": [
+   "x_M",
+   "x_MpY",
+   "x_MpT",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000031|S_rel": {
+  "pred_params": [
+   "c_M",
+   "c_Mp",
+   "c_Mpp",
+   "p_Km1",
+   "p_Km2",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_MAPKK1",
+   "p_MAPKK2",
+   "p_MKP3",
+   "p_k1cat",
+   "p_k2cat",
+   "p_k3cat",
+   "p_k4cat"
+  ],
+  "pred_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ],
+  "all_params": [
+   "p_k1cat",
+   "p_MAPKK1",
+   "p_Km1",
+   "p_k2cat",
+   "p_MAPKK2",
+   "p_Km2",
+   "p_k3cat",
+   "p_MKP3",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_k4cat",
+   "c_M",
+   "c_Mp",
+   "c_Mpp"
+  ],
+  "all_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000031|S_abs": {
+  "pred_params": [
+   "p_MAPKK1",
+   "p_MAPKK2",
+   "p_MKP3",
+   "p_k1cat",
+   "p_k2cat",
+   "p_k3cat",
+   "p_k4cat"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_k1cat",
+   "p_MAPKK1",
+   "p_Km1",
+   "p_k2cat",
+   "p_MAPKK2",
+   "p_Km2",
+   "p_k3cat",
+   "p_MKP3",
+   "p_Km3",
+   "p_Km4",
+   "p_Km5",
+   "p_k4cat"
+  ],
+  "all_states": [
+   "x_M",
+   "x_Mp",
+   "x_Mpp"
+  ]
+ },
+ "BIOMD0000000036": {
+  "excluded": "non-rational right-hand side"
+ },
+ "BIOMD0000000039|S_rel": {
+  "pred_params": [
+   "c_CaER",
+   "c_CaM",
+   "c_CaPr",
+   "c_Ca_cyt",
+   "c_Pr",
+   "p_v12__Kplus",
+   "p_v1__K1",
+   "p_v7__K3",
+   "p_v9__K2",
+   "p_v9__Kin"
+  ],
+  "pred_states": [
+   "x_CaER",
+   "x_CaM",
+   "x_CaPr",
+   "x_Ca_cyt",
+   "x_Pr"
+  ],
+  "all_params": [
+   "p_v1__Kch",
+   "p_v1__K1",
+   "p_v3__Kleak",
+   "p_v5__Kpump",
+   "p_v7__Kout",
+   "p_v7__K3",
+   "p_v7__Km",
+   "p_v9__Kin",
+   "p_v9__K2",
+   "p_v11__Kminus",
+   "p_v12__Kplus",
+   "c_Ca_cyt",
+   "c_CaER",
+   "c_CaM",
+   "c_CaPr",
+   "c_Pr"
+  ],
+  "all_states": [
+   "x_Ca_cyt",
+   "x_CaER",
+   "x_CaM",
+   "x_CaPr",
+   "x_Pr"
+  ]
+ },
+ "BIOMD0000000039|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_v1__Kch",
+   "p_v1__K1",
+   "p_v3__Kleak",
+   "p_v5__Kpump",
+   "p_v7__Kout",
+   "p_v7__K3",
+   "p_v7__Km",
+   "p_v9__Kin",
+   "p_v9__K2",
+   "p_v11__Kminus",
+   "p_v12__Kplus"
+  ],
+  "all_states": [
+   "x_Ca_cyt",
+   "x_CaER",
+   "x_CaM",
+   "x_CaPr",
+   "x_Pr"
+  ]
+ },
+ "BIOMD0000000043|S_rel": {
+  "pred_params": [
+   "c_EC",
+   "c_Y",
+   "c_Z",
+   "p_a",
+   "p_beta",
+   "p_d",
+   "p_v2__K2",
+   "p_v2__Vm2",
+   "p_v3__Ky",
+   "p_v3__Vm3",
+   "p_v6__Kd",
+   "p_vin__v0",
+   "p_vin__v1"
+  ],
+  "pred_states": [
+   "x_EC",
+   "x_Y",
+   "x_Z"
+  ],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2__Vm2",
+   "p_v2__K2",
+   "p_a",
+   "p_d",
+   "p_v3__Vm3",
+   "p_v3__Ky",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Kd",
+   "p_v7__Kr",
+   "c_EC",
+   "c_Z",
+   "c_Rho",
+   "c_Y",
+   "c_Fraction_Inactive_Channels"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_Rho",
+   "x_Y",
+   "x_Fraction_Inactive_Channels"
+  ]
+ },
+ "BIOMD0000000043|S_abs": {
+  "pred_params": [
+   "p_a",
+   "p_beta",
+   "p_d",
+   "p_v3__Vm3",
+   "p_vin__v1"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2__Vm2",
+   "p_v2__K2",
+   "p_a",
+   "p_d",
+   "p_v3__Vm3",
+   "p_v3__Ky",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Kd",
+   "p_v7__Kr"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_Rho",
+   "x_Y",
+   "x_Fraction_Inactive_Channels"
+  ]
+ },
+ "BIOMD0000000044|S_rel": {
+  "pred_params": [
+   "c_A",
+   "c_EC",
+   "c_Y",
+   "c_Z",
+   "p_beta",
+   "p_v2__K2",
+   "p_v2__Vm2",
+   "p_v3__Ka",
+   "p_v3__Ky",
+   "p_v3__Kz",
+   "p_v3__Vm3",
+   "p_v6__Vp",
+   "p_v7__Kd",
+   "p_v7__Kp",
+   "p_v7__Vd",
+   "p_vin__v0",
+   "p_vin__v1"
+  ],
+  "pred_states": [
+   "x_A",
+   "x_EC",
+   "x_Y",
+   "x_Z"
+  ],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2__Vm2",
+   "p_v2__K2",
+   "p_v3__Vm3",
+   "p_v3__Ka",
+   "p_v3__Ky",
+   "p_v3__Kz",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Vp",
+   "p_v7__Vd",
+   "p_v7__Kp",
+   "p_v7__Kd",
+   "p_v8__epsilon",
+   "c_EC",
+   "c_Z",
+   "c_A",
+   "c_Y"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_A",
+   "x_Y"
+  ]
+ },
+ "BIOMD0000000044|S_abs": {
+  "pred_params": [
+   "p_beta",
+   "p_v6__Vp",
+   "p_vin__v1"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2__Vm2",
+   "p_v2__K2",
+   "p_v3__Vm3",
+   "p_v3__Ka",
+   "p_v3__Ky",
+   "p_v3__Kz",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Vp",
+   "p_v7__Vd",
+   "p_v7__Kp",
+   "p_v7__Kd",
+   "p_v8__epsilon"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_A",
+   "x_Y"
+  ]
+ },
+ "BIOMD0000000045|S_rel": {
+  "pred_params": [
+   "c_EC",
+   "c_X",
+   "c_Y",
+   "c_Z",
+   "p_beta",
+   "p_v2i__K2i",
+   "p_v2i__Vm2i",
+   "p_v2s__K2s",
+   "p_v2s__Vm2s",
+   "p_v3i__K3y",
+   "p_v3i__K3z",
+   "p_v3i__Vm3i",
+   "p_v3s__K3s",
+   "p_v3s__Vm3s",
+   "p_vin__v0",
+   "p_vin__v1"
+  ],
+  "pred_states": [
+   "x_EC",
+   "x_X",
+   "x_Y",
+   "x_Z"
+  ],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2i__Vm2i",
+   "p_v2i__K2i",
+   "p_v3i__Vm3i",
+   "p_v3i__K3y",
+   "p_v3i__K3z",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Kf",
+   "p_v2s__Vm2s",
+   "p_v2s__K2s",
+   "p_v3s__Vm3s",
+   "p_v3s__K3s",
+   "c_EC",
+   "c_Z",
+   "c_Y",
+   "c_X"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_Y",
+   "x_X"
+  ]
+ },
+ "BIOMD0000000045|S_abs": {
+  "pred_params": [
+   "p_beta",
+   "p_v3s__Vm3s",
+   "p_vin__v1"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_vin__v0",
+   "p_vin__v1",
+   "p_beta",
+   "p_v2i__Vm2i",
+   "p_v2i__K2i",
+   "p_v3i__Vm3i",
+   "p_v3i__K3y",
+   "p_v3i__K3z",
+   "p_v4__Kf",
+   "p_v5__K",
+   "p_v6__Kf",
+   "p_v2s__Vm2s",
+   "p_v2s__K2s",
+   "p_v3s__Vm3s",
+   "p_v3s__K3s"
+  ],
+  "all_states": [
+   "x_EC",
+   "x_Z",
+   "x_Y",
+   "x_X"
+  ]
+ },
+ "BIOMD0000000054": {
+  "excluded": "non-rational right-hand side"
+ },
+ "BIOMD0000000060|S_rel": {
+  "pred_params": [
+   "c_Pc1",
+   "c_Pc2",
+   "c_Po1",
+   "c_Po2",
+   "p_Closed_state_1__Ca",
+   "p_Closed_state_1__ka_plus",
+   "p_Open_state_2__Ca",
+   "p_Open_state_2__kb_plus"
+  ],
+  "pred_states": [
+   "x_Pc1",
+   "x_Pc2",
+   "x_Po1",
+   "x_Po2"
+  ],
+  "all_params": [
+   "p_Closed_state_1__ka_minus",
+   "p_Closed_state_1__ka_plus",
+   "p_Closed_state_1__Ca",
+   "p_Open_state_2__kb_plus",
+   "p_Open_state_2__Ca",
+   "p_Open_state_2__kb_minus",
+   "p_Closed_State_2__kc_plus",
+   "p_Closed_State_2__kc_minus",
+   "c_Pc1",
+   "c_Po2",
+   "c_Po1",
+   "c_Pc2"
+  ],
+  "all_states": [
+   "x_Pc1",
+   "x_Po2",
+   "x_Po1",
+   "x_Pc2"
+  ]
+ },
+ "BIOMD0000000060|S_abs": {
+  "pred_params": [
+   "p_Closed_state_1__Ca",
+   "p_Closed_state_1__ka_plus",
+   "p_Open_state_2__Ca",
+   "p_Open_state_2__kb_plus"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_Closed_state_1__ka_minus",
+   "p_Closed_state_1__ka_plus",
+   "p_Closed_state_1__Ca",
+   "p_Open_state_2__kb_plus",
+   "p_Open_state_2__Ca",
+   "p_Open_state_2__kb_minus",
+   "p_Closed_State_2__kc_plus",
+   "p_Closed_State_2__kc_minus"
+  ],
+  "all_states": [
+   "x_Pc1",
+   "x_Po2",
+   "x_Po1",
+   "x_Pc2"
+  ]
+ },
+ "BIOMD0000000068": {
+  "excluded": "non-rational right-hand side"
+ },
+ "BIOMD0000000072|S_rel": {
+  "pred_params": [
+   "c_G",
+   "c_Ga",
+   "c_Gbg",
+   "c_Gd",
+   "c_L",
+   "c_R",
+   "c_RL",
+   "p_reaction_0__k1",
+   "p_reaction_1__v",
+   "p_reaction_3__k1",
+   "p_reaction_4__k1"
+  ],
+  "pred_states": [
+   "x_G",
+   "x_Ga",
+   "x_Gbg",
+   "x_Gd",
+   "x_L",
+   "x_R",
+   "x_RL"
+  ],
+  "all_params": [
+   "p_reaction_0__k1",
+   "p_reaction_0__k2",
+   "p_reaction_1__v",
+   "p_reaction_2__k1",
+   "p_reaction_3__k1",
+   "p_reaction_4__k1",
+   "p_reaction_5__k1",
+   "p_reaction_6__k1",
+   "c_L",
+   "c_R",
+   "c_G",
+   "c_Gbg",
+   "c_Gd",
+   "c_Ga",
+   "c_RL"
+  ],
+  "all_states": [
+   "x_L",
+   "x_R",
+   "x_G",
+   "x_Gbg",
+   "x_Gd",
+   "x_Ga",
+   "x_RL"
+  ]
+ },
+ "BIOMD0000000072|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_reaction_0__k1",
+   "p_reaction_0__k2",
+   "p_reaction_1__v",
+   "p_reaction_2__k1",
+   "p_reaction_3__k1",
+   "p_reaction_4__k1",
+   "p_reaction_5__k1",
+   "p_reaction_6__k1"
+  ],
+  "all_states": [
+   "x_L",
+   "x_R",
+   "x_G",
+   "x_Gbg",
+   "x_Gd",
+   "x_Ga",
+   "x_RL"
+  ]
+ },
+ "BIOMD0000000076|S_rel": {
+  "pred_params": [
+   "c_G3P",
+   "p_DHAP",
+   "p_Gpd_p__ADP",
+   "p_Gpd_p__ATP",
+   "p_Gpd_p__F16BP",
+   "p_Gpd_p__K1adp",
+   "p_Gpd_p__K1atp",
+   "p_Gpd_p__K1dhap",
+   "p_Gpd_p__K1f16bp",
+   "p_Gpd_p__K1g3p",
+   "p_Gpd_p__K1nad",
+   "p_Gpd_p__K1nadh",
+   "p_Gpd_p__Keq1",
+   "p_Gpd_p__NAD",
+   "p_Gpd_p__NADH",
+   "p_Gpd_p__Vf1",
+   "p_Gpp_p__K2g3p",
+   "p_Gpp_p__K2phi",
+   "p_Gpp_p__Phi",
+   "p_Gpp_p__V2"
+  ],
+  "pred_states": [
+   "x_G3P"
+  ],
+  "all_params": [
+   "p_Gpd_p__Vf1",
+   "p_Gpd_p__K1nadh",
+   "p_Gpd_p__K1dhap",
+   "p_Gpd_p__NADH",
+   "p_DHAP",
+   "p_Gpd_p__NAD",
+   "p_Gpd_p__Keq1",
+   "p_Gpd_p__F16BP",
+   "p_Gpd_p__K1f16bp",
+   "p_Gpd_p__ATP",
+   "p_Gpd_p__K1atp",
+   "p_Gpd_p__ADP",
+   "p_Gpd_p__K1adp",
+   "p_Gpd_p__K1nad",
+   "p_Gpd_p__K1g3p",
+   "p_Gpp_p__V2",
+   "p_Gpp_p__K2g3p",
+   "p_Gpp_p__Phi",
+   "p_Gpp_p__K2phi",
+   "c_G3P"
+  ],
+  "all_states": [
+   "x_G3P"
+  ]
+ },
+ "BIOMD0000000076|S_abs": {
+  "pred_params": [
+   "p_DHAP",
+   "p_Gpd_p__ADP",
+   "p_Gpd_p__ATP",
+   "p_Gpd_p__F16BP",
+   "p_Gpd_p__K1adp",
+   "p_Gpd_p__K1atp",
+   "p_Gpd_p__K1dhap",
+   "p_Gpd_p__K1f16bp",
+   "p_Gpd_p__K1nad",
+   "p_Gpd_p__K1nadh",
+   "p_Gpd_p__Keq1",
+   "p_Gpd_p__NAD",
+   "p_Gpd_p__NADH",
+   "p_Gpp_p__K2phi",
+   "p_Gpp_p__Phi"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_Gpd_p__Vf1",
+   "p_Gpd_p__K1nadh",
+   "p_Gpd_p__K1dhap",
+   "p_Gpd_p__NADH",
+   "p_DHAP",
+   "p_Gpd_p__NAD",
+   "p_Gpd_p__Keq1",
+   "p_Gpd_p__F16BP",
+   "p_Gpd_p__K1f16bp",
+   "p_Gpd_p__ATP",
+   "p_Gpd_p__K1atp",
+   "p_Gpd_p__ADP",
+   "p_Gpd_p__K1adp",
+   "p_Gpd_p__K1nad",
+   "p_Gpd_p__K1g3p",
+   "p_Gpp_p__V2",
+   "p_Gpp_p__K2g3p",
+   "p_Gpp_p__Phi",
+   "p_Gpp_p__K2phi"
+  ],
+  "all_states": [
+   "x_G3P"
+  ]
+ },
+ "BIOMD0000000079|S_rel": {
+  "pred_params": [
+   "c_P",
+   "p_reaction_0__a",
+   "p_reaction_1__Km",
+   "p_reaction_1__V",
+   "p_reaction_4__V3"
+  ],
+  "pred_states": [
+   "x_P"
+  ],
+  "all_params": [
+   "p_reaction_0__a",
+   "p_reaction_1__V",
+   "p_reaction_1__Km",
+   "p_reaction_2__V1",
+   "p_reaction_2__K1",
+   "p_reaction_3__V2",
+   "p_reaction_3__K2",
+   "p_reaction_4__V3",
+   "p_reaction_4__k3",
+   "p_reaction_5__V",
+   "p_reaction_5__Km",
+   "c_P",
+   "c_Q",
+   "c_R"
+  ],
+  "all_states": [
+   "x_P",
+   "x_Q",
+   "x_R"
+  ]
+ },
+ "BIOMD0000000079|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_reaction_0__a",
+   "p_reaction_1__V",
+   "p_reaction_1__Km",
+   "p_reaction_2__V1",
+   "p_reaction_2__K1",
+   "p_reaction_3__V2",
+   "p_reaction_3__K2",
+   "p_reaction_4__V3",
+   "p_reaction_4__k3",
+   "p_reaction_5__V",
+   "p_reaction_5__Km"
+  ],
+  "all_states": [
+   "x_P",
+   "x_Q",
+   "x_R"
+  ]
+ },
+ "BIOMD0000000084|S_rel": {
+  "pred_params": [
+   "c_R",
+   "c_Rin",
+   "c_x1",
+   "c_x1p",
+   "c_x2",
+   "c_x2p",
+   "c_x3",
+   "c_x3p",
+   "p_v1__Km1",
+   "p_v1__Vm1",
+   "p_v2__Km2",
+   "p_v2__Vm2",
+   "p_v3__Km3",
+   "p_v3__k3",
+   "p_v4__Km4",
+   "p_v4__Vm4",
+   "p_v5__Km5",
+   "p_v5__k5",
+   "p_v6__Km6",
+   "p_v6__Vm6",
+   "p_v7__Km7",
+   "p_v7__k7",
+   "p_v8__Inh",
+   "p_v8__Ki8",
+   "p_v8__Km8",
+   "p_v8__Vm8"
+  ],
+  "pred_states": [
+   "x_R",
+   "x_Rin",
+   "x_x1",
+   "x_x1p",
+   "x_x2",
+   "x_x2p",
+   "x_x3",
+   "x_x3p"
+  ],
+  "all_params": [
+   "p_v1__Vm1",
+   "p_v1__Km1",
+   "p_v2__Vm2",
+   "p_v2__Km2",
+   "p_v3__k3",
+   "p_v3__Km3",
+   "p_v4__Vm4",
+   "p_v4__Km4",
+   "p_v5__k5",
+   "p_v5__Km5",
+   "p_v6__Vm6",
+   "p_v6__Km6",
+   "p_v7__k7",
+   "p_v7__Km7",
+   "p_v8__Vm8",
+   "p_v8__Km8",
+   "p_v8__Inh",
+   "p_v8__Ki8",
+   "c_R",
+   "c_Rin",
+   "c_x1",
+   "c_x1p",
+   "c_x2",
+   "c_x2p",
+   "c_x3",
+   "c_x3p"
+  ],
+  "all_states": [
+   "x_R",
+   "x_Rin",
+   "x_x1",
+   "x_x1p",
+   "x_x2",
+   "x_x2p",
+   "x_x3",
+   "x_x3p"
+  ]
+ },
+ "BIOMD0000000084|S_abs": {
+  "pred_params": [
+   "p_v8__Inh",
+   "p_v8__Ki8"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_v1__Vm1",
+   "p_v1__Km1",
+   "p_v2__Vm2",
+   "p_v2__Km2",
+   "p_v3__k3",
+   "p_v3__Km3",
+   "p_v4__Vm4",
+   "p_v4__Km4",
+   "p_v5__k5",
+   "p_v5__Km5",
+   "p_v6__Vm6",
+   "p_v6__Km6",
+   "p_v7__k7",
+   "p_v7__Km7",
+   "p_v8__Vm8",
+   "p_v8__Km8",
+   "p_v8__Inh",
+   "p_v8__Ki8"
+  ],
+  "all_states": [
+   "x_R",
+   "x_Rin",
+   "x_x1",
+   "x_x1p",
+   "x_x2",
+   "x_x2p",
+   "x_x3",
+   "x_x3p"
+  ]
+ },
+ "BIOMD0000000092|S_rel": {
+  "pred_params": [
+   "c_e",
+   "c_ez",
+   "c_w",
+   "c_z",
+   "p_v2__k21"
+  ],
+  "pred_states": [
+   "x_e",
+   "x_ez",
+   "x_w",
+   "x_z"
+  ],
+  "all_params": [
+   "p_v1__k1",
+   "p_v2__k21",
+   "p_v2__k22",
+   "p_v3__k3",
+   "c_z",
+   "c_e",
+   "c_w",
+   "c_ez"
+  ],
+  "all_states": [
+   "x_z",
+   "x_e",
+   "x_w",
+   "x_ez"
+  ]
+ },
+ "BIOMD0000000092|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_v1__k1",
+   "p_v2__k21",
+   "p_v2__k22",
+   "p_v3__k3"
+  ],
+  "all_states": [
+   "x_z",
+   "x_e",
+   "x_w",
+   "x_ez"
+  ]
+ },
+ "BIOMD0000000098|S_rel": {
+  "pred_params": [
+   "c_Y",
+   "c_Z",
+   "p_K2",
+   "p_Ka",
+   "p_Kr",
+   "p_Vm2",
+   "p_Vm3",
+   "p_beta",
+   "p_v0",
+   "p_v1"
+  ],
+  "pred_states": [
+   "x_Y",
+   "x_Z"
+  ],
+  "all_params": [
+   "p_v0",
+   "p_v1",
+   "p_beta",
+   "p_Vm2",
+   "p_K2",
+   "p_Vm3",
+   "p_Kr",
+   "p_Ka",
+   "p_kf",
+   "p_k",
+   "c_Z",
+   "c_Y"
+  ],
+  "all_states": [
+   "x_Z",
+   "x_Y"
+  ]
+ },
+ "BIOMD0000000098|S_abs": {
+  "pred_params": [
+   "p_beta",
+   "p_v1"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_v0",
+   "p_v1",
+   "p_beta",
+   "p_Vm2",
+   "p_K2",
+   "p_Vm3",
+   "p_Kr",
+   "p_Ka",
+   "p_kf",
+   "p_k"
+  ],
+  "all_states": [
+   "x_Z",
+   "x_Y"
+  ]
+ },
+ "BIOMD0000000099|S_rel": {
+  "pred_params": [
+   "c_species_0",
+   "c_species_1",
+   "c_species_2",
+   "c_species_3",
+   "c_species_4",
+   "c_species_5",
+   "c_species_6",
+   "p_parameter_0",
+   "p_parameter_10",
+   "p_parameter_12",
+   "p_parameter_13",
+   "p_parameter_2",
+   "p_parameter_4",
+   "p_parameter_5",
+   "p_parameter_6",
+   "p_parameter_7",
+   "p_parameter_8",
+   "p_parameter_9"
+  ],
+  "pred_states": [
+   "x_species_0",
+   "x_species_1",
+   "x_species_2",
+   "x_species_3",
+   "x_species_4",
+   "x_species_5",
+   "x_species_6"
+  ],
+  "all_params": [
+   "p_parameter_0",
+   "p_parameter_1",
+   "p_parameter_2",
+   "p_parameter_3",
+   "p_parameter_4",
+   "p_parameter_5",
+   "p_parameter_6",
+   "p_parameter_7",
+   "p_parameter_8",
+   "p_parameter_9",
+   "p_parameter_10",
+   "p_parameter_11",
+   "p_parameter_12",
+   "p_parameter_13",
+   "c_species_0",
+   "c_species_1",
+   "c_species_2",
+   "c_species_3",
+   "c_species_4",
+   "c_species_5",
+   "c_species_6"
+  ],
+  "all_states": [
+   "x_species_0",
+   "x_species_1",
+   "x_species_2",
+   "x_species_3",
+   "x_species_4",
+   "x_species_5",
+   "x_species_6"
+  ]
+ },
+ "BIOMD0000000099|S_abs": {
+  "pred_params": [],
+  "pred_states": [],
+  "all_params": [
+   "p_parameter_0",
+   "p_parameter_1",
+   "p_parameter_2",
+   "p_parameter_3",
+   "p_parameter_4",
+   "p_parameter_5",
+   "p_parameter_6",
+   "p_parameter_7",
+   "p_parameter_8",
+   "p_parameter_9",
+   "p_parameter_10",
+   "p_parameter_11",
+   "p_parameter_12",
+   "p_parameter_13"
+  ],
+  "all_states": [
+   "x_species_0",
+   "x_species_1",
+   "x_species_2",
+   "x_species_3",
+   "x_species_4",
+   "x_species_5",
+   "x_species_6"
+  ]
+ },
+ "BIOMD0000000321|S_rel": {
+  "pred_params": [
+   "c_A_dopa",
+   "c_C_OMD",
+   "c_C_dopa",
+   "p_Q",
+   "p_f_H"
+  ],
+  "pred_states": [
+   "x_A_dopa",
+   "x_C_OMD",
+   "x_C_dopa"
+  ],
+  "all_params": [
+   "p_ka_b",
+   "p_f_H",
+   "p_CL_dopa0",
+   "p_f_AADC",
+   "p_f_COMT",
+   "p_Q",
+   "p_F_G",
+   "p_CL_OMD",
+   "c_A_dopa",
+   "c_C_dopa",
+   "c_C_OMD"
+  ],
+  "all_states": [
+   "x_A_dopa",
+   "x_C_dopa",
+   "x_C_OMD"
+  ]
+ },
+ "BIOMD0000000321|S_abs": {
+  "pred_params": [
+   "p_Q",
+   "p_f_H"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_ka_b",
+   "p_f_H",
+   "p_CL_dopa0",
+   "p_f_AADC",
+   "p_f_COMT",
+   "p_Q",
+   "p_F_G",
+   "p_CL_OMD"
+  ],
+  "all_states": [
+   "x_A_dopa",
+   "x_C_dopa",
+   "x_C_OMD"
+  ]
+ },
+ "BIOMD0000000863|S_rel": {
+  "pred_params": [
+   "c_TV",
+   "c_TVd",
+   "c_dTeff",
+   "c_nTeff",
+   "p_K_D",
+   "p_Kpdl",
+   "p_S_L",
+   "p_S_R",
+   "p_TVmax",
+   "p_alpha",
+   "p_delta",
+   "p_kLN",
+   "p_mAb",
+   "p_n_e"
+  ],
+  "pred_states": [
+   "x_TV",
+   "x_TVd",
+   "x_dTeff",
+   "x_nTeff"
+  ],
+  "all_params": [
+   "p_r",
+   "p_TVmax",
+   "p_alpha",
+   "p_tau",
+   "p_delta",
+   "p_mu",
+   "p_n_e",
+   "p_d0",
+   "p_kLN",
+   "p_Ktcd",
+   "p_S_L",
+   "p_mAb",
+   "p_K_D",
+   "p_S_R",
+   "p_kpro",
+   "p_kdif",
+   "p_k_el",
+   "p_kapo",
+   "p_kpdl",
+   "p_Kpdl",
+   "c_TV",
+   "c_U",
+   "c_nTeff",
+   "c_dTeff",
+   "c_PDL1",
+   "c_TVd"
+  ],
+  "all_states": [
+   "x_TV",
+   "x_U",
+   "x_nTeff",
+   "x_dTeff",
+   "x_PDL1",
+   "x_TVd"
+  ]
+ },
+ "BIOMD0000000863|S_abs": {
+  "pred_params": [
+   "p_K_D",
+   "p_alpha",
+   "p_delta",
+   "p_mAb"
+  ],
+  "pred_states": [],
+  "all_params": [
+   "p_r",
+   "p_TVmax",
+   "p_alpha",
+   "p_tau",
+   "p_delta",
+   "p_mu",
+   "p_n_e",
+   "p_d0",
+   "p_kLN",
+   "p_Ktcd",
+   "p_S_L",
+   "p_mAb",
+   "p_K_D",
+   "p_S_R",
+   "p_kpro",
+   "p_kdif",
+   "p_k_el",
+   "p_kapo",
+   "p_kpdl",
+   "p_Kpdl"
+  ],
+  "all_states": [
+   "x_TV",
+   "x_U",
+   "x_nTeff",
+   "x_dTeff",
+   "x_PDL1",
+   "x_TVd"
+  ]
+ },
+ "BIOMD0000000385": {
+  "excluded": "non-rational right-hand side"
+ },
+ "BIOMD0000001022": {
+  "excluded": "non-rational right-hand side"
+ }
+}
