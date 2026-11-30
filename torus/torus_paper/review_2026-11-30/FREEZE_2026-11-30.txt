@@ -1,0 +1,9 @@
+TORUS exact census v0.1 freeze, 2026-11-30T00:50:16Z. Written before any run of exact_census.py.
+The spec text was revised once before this freeze (first draft sha256 5e09dfad..., never frozen).
+
+799148f62281d58ce8c3fc9240b5feda0c6e98de1e7aef28805027ac332bd3df  torus_paper/review_2026-11-30/EXACT_CENSUS_SPEC_v0.1.md
+857983e2a783af9d1a21395d263496a04200d05a44ae7850b167072621a8e470  torus_paper/review_2026-11-30/exact_census.py
+f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35  biomodels_torus.py
+2069cf2e9ed43e40fa7efc74f09eee63ddf40265249a32481cc7be891c1973e7  lie/runs/ebi_user_full_v43/torus_results.jsonl
+
+python 3.10.12 | libsbml 5.21.2 | sympy 1.14.0 | python-flint 0.9.0

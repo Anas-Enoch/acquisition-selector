@@ -1,0 +1,174 @@
+{
+  "models": 1058,
+  "analysed": 628,
+  "not_analysed": {
+    "MathML construct ceiling": 6,
+    "MathML construct delay": 3,
+    "MathML construct floor": 7,
+    "MathML construct piecewise": 67,
+    "MathML construct rateOf": 1,
+    "assignment rule on a dynamic species": 25,
+    "events": 165,
+    "no active reactions": 11,
+    "non-linear weight constraint": 1,
+    "rate/algebraic rules": 115,
+    "reaction without kinetic law": 10,
+    "symbolic exponent": 1,
+    "timeout 240s": 7,
+    "unknown function LOWER_BOUND": 2,
+    "variable compartment": 6,
+    "variable stoichiometry": 1,
+    "worker died (exit code -11)": 2
+  },
+  "dynamic": {
+    "median_dim_g": 3.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 0.93,
+      "n": 628
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.424,
+      "n": 628
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.424,
+      "n": 628
+    },
+    "flux_needed": {
+      "share": 0.0,
+      "n": 628
+    },
+    "median_abs_conc_needed": 2.0,
+    "median_species": 7.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 579
+    },
+    "has_synergy_pair": {
+      "share": 0.01,
+      "n": 481
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.009,
+      "n": 557
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 495
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 428
+    },
+    "numeric_check_match": {
+      "share": 0.982,
+      "n": 628
+    },
+    "numeric_check_validated": {
+      "share": 0.987,
+      "n": 628
+    },
+    "g_finite_max_residual": 4.856082725782172e-08,
+    "numeric_extra_dirs_not_symmetries": 5,
+    "numeric_extra_dirs_exact_missed": 10,
+    "numeric_dims_differ": [
+      "BIOMD0000000217.xml",
+      "BIOMD0000000246.xml",
+      "BIOMD0000000293.xml",
+      "BIOMD0000000320.xml",
+      "BIOMD0000000321.xml",
+      "BIOMD0000000385.xml",
+      "BIOMD0000000426.xml",
+      "BIOMD0000000463.xml",
+      "BIOMD0000000863.xml",
+      "BIOMD0000001022.xml",
+      "BIOMD0000001042.xml"
+    ]
+  },
+  "steady": {
+    "median_dim_g": 8.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 0.994,
+      "n": 628
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.971,
+      "n": 628
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.424,
+      "n": 628
+    },
+    "flux_needed": {
+      "share": 0.959,
+      "n": 628
+    },
+    "median_abs_conc_needed": 5.0,
+    "median_species": 7.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 615
+    },
+    "has_synergy_pair": {
+      "share": 0.201,
+      "n": 517
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.198,
+      "n": 607
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.005,
+      "n": 443
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.004,
+      "n": 279
+    },
+    "numeric_check_match": {
+      "share": 0.981,
+      "n": 628
+    },
+    "numeric_check_validated": {
+      "share": 0.986,
+      "n": 628
+    },
+    "g_finite_max_residual": 7.596287175280608e-10,
+    "numeric_extra_dirs_not_symmetries": 9,
+    "numeric_extra_dirs_exact_missed": 12,
+    "numeric_dims_differ": [
+      "BIOMD0000000217.xml",
+      "BIOMD0000000246.xml",
+      "BIOMD0000000293.xml",
+      "BIOMD0000000320.xml",
+      "BIOMD0000000321.xml",
+      "BIOMD0000000385.xml",
+      "BIOMD0000000426.xml",
+      "BIOMD0000000463.xml",
+      "BIOMD0000000608.xml",
+      "BIOMD0000000863.xml",
+      "BIOMD0000001022.xml",
+      "BIOMD0000001042.xml"
+    ]
+  },
+  "trajectory": {
+    "n": 601,
+    "statuses": {
+      "no symmetry": 27,
+      "ok": 601
+    },
+    "pass_rate": 0.998,
+    "max_rel_err": 1.235628972483066e-05,
+    "control_ok_rate": 0.987,
+    "failures": [
+      "BIOMD0000000182.xml"
+    ]
+  },
+  "parse_check": {
+    "n": 628,
+    "max_rel_err": 2.1225867650461116e-08,
+    "over_1e_6": []
+  },
+  "code_sha256": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35",
+  "seed": 20261011
+}

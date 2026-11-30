@@ -1,0 +1,127 @@
+path,bytes,sha256,role,licence
+README.md,14702,9e828a69487f911b7976df778ff9ac7c5bdbe1af961d0abe22d14fe8d0101653,package description,CC BY 4.0
+biomodels_cache_ebi_full.tar.xz,10363360,f683b13728bd941d9391ca0985e2ec826457bc076fc3511a31e8d70c8ede1c98,"SBML cohort (1058 curated BioModels files, EBI, October 2026) and downloader provenance",CC0 1.0 (BioModels)
+biomodels_torus.py,49402,21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170,engine v4.4 (v4.3 plus the dynamic-species-in-exponent guard),MIT
+bm2b_sijl/BIOMD0000000003_S_abs.jl,709,e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000003_S_rel.jl,727,cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000004_S_abs.jl,989,0919c06398368851cfc659bb08959da1c6687bd72bedb92db249bc17440f86e2,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000004_S_rel.jl,1021,802e6281a19ed8d480b84d06650cc9fa75311fbed5011950d98b8b609b50b7f4,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000005_S_abs.jl,1105,f08b7ab0c074fbdc7fa2e9b5743fe32d29399d6ee2d3036898fa9f96062a8718,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000005_S_rel.jl,1145,38a2208a2e8bfbe24c296ce3d56f145fe8142cf026a2bbfb6385884557924d2e,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000012_S_abs.jl,973,f1bf19f310fe2ca0cf78a69afa1eb315ff064f1d2ac400b8a79b2d91ee066a70,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000012_S_rel.jl,1012,6d9361c69d77cd39e230a075f05416e69e453e52df44a26cf682e1d49c7797f3,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000027_S_abs.jl,991,e4f84e8ea452f9ac9bde026e43694896aa3abdb42f41c552e2d1eb73fb3737c9,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000027_S_rel.jl,1012,cb94364f467c52c4b0ba304f486f6f40a2067ae4207a5c1ab5bd25cf86675a84,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000029_S_abs.jl,1911,55e4cebe3c5459663b1f2c7f7d194cae8f2fffc7bcc5a1e7e91a089279cb012a,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000029_S_rel.jl,1941,7f17ef6a49bfcb90919121ec1525125acf426d18063c184a72130e90bc3d9970,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000031_S_abs.jl,933,9cdfe5387e77a0aa10e427606bf62c80b8973b17ca83dbe8a3dada0634c3fd3e,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000031_S_rel.jl,954,be98189f565d00f1aec7ce551bebae19cda457051811dc2c97da14ef7ddf2a6d,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000039_S_abs.jl,1292,72398d231e32742e0af0d0b9302a6ce04edec27f2a89c3547443237dd4d0a8d7,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000039_S_rel.jl,1336,c744f0c3ea077bbf279ba4537989f532536c22501f2b9d87970eb4dbf7cfad25,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000043_S_abs.jl,1102,cc72f0d746718815c0ba40bd49eb407f042affe12aca32f7920cb8873b440362,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000043_S_rel.jl,1160,63afce6716590ce4cb6108643503c15b1356ea67d1ddd73f5f33369ccbd863b4,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000044_S_abs.jl,1091,ec183ffcafbe602fa5ee2eddf00e1873ff715286e97661a0386516e3e5fb3b21,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000044_S_rel.jl,1116,a5f5241eecb316cc8dcab96817a5683148339534e20291a519cdda43c965ad69,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000045_S_abs.jl,1172,8c65516c5b047f51911a1fb2de8cc3d12c4d4da7f999b6762353d60575d5f423,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000045_S_rel.jl,1197,489fd2c40c8270cce95c4514b9caf2ab2b1c56dcd4b6b23bfc9e1fd88d3624bb,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000060_S_abs.jl,964,d08f558ad870a33c1543b5b5f1b01d29f37f5cfd009c43d994458dee492a22d0,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000060_S_rel.jl,996,200fa7b1cf938b9dab5bf218da2797d55f0658351409d437e2ac79fd63c0f7ea,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000072_S_abs.jl,1028,11012f9aa6f30ed529a70f32e36c7853571b754abe56fa376b5189202289de13,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000072_S_rel.jl,1075,03c62e14381b8c4d4f75de26e79ed6c4b66323e832aea01233ccf95b8fc29017,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000076_S_abs.jl,739,fb885bef5fc0051d30cfd69094acd550e9a94be5be73449e5b53b364cc51fe85,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000076_S_rel.jl,747,38d3b00739e7baf14d13ebe007fd86a998cafa8a6c3d8d6a386895c00d1f2d21,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000079_S_abs.jl,694,e2e45a67271b3d462c6fc11a117f60c4b5bb17bd560a152612f96853e96ad8ee,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000079_S_rel.jl,712,4baadfbace4c03c49ae9f9cd7813a03a04804666d5de4c008558b10e9be83409,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000084_S_abs.jl,1358,b874a0e87e0f685e2bdc2cbf324fa7c60af27989cde0f2c09e25044ccf24ece2,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000084_S_rel.jl,1417,77cc45e60203b75d1daa2f3895d853724d10fab6fb3915c4cca266585abfa4ba,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000092_S_abs.jl,654,92609a7614d645329b6a99dd8fd45ce5892f515b6df102b80967aaa2d33f68d9,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000092_S_rel.jl,679,78e09218f4799a4f5374e7e6423730d9bcd6b77a0f753aa6fbca5d40021c171c,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000098_S_abs.jl,679,2e9dbcc9ea6bdc754311bb596fc2df0b6ef6018135abca0716ad81e0ef81e1c8,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000098_S_rel.jl,691,9c8b9e7dce8fcfb9103e3bebabb0f23891d7595c8fc243b82f22b6ed00b5976f,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000099_S_abs.jl,1094,d1b32e1a404078d327d120a1245cc5ae2e357b4c7b061045368ae24d957e41bd,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000099_S_rel.jl,1192,3c640819d637d6ce8ab050ac70268f09584ba60e1b7ce3162075c34c8d4600ff,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000321_S_abs.jl,1004,c4e6646bd3835a70b41ae00d603ea2cc5d8fa905c47dc34b31aafcac1b7c1e60,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000321_S_rel.jl,1036,1042f702f583a722c8e8835d707c37b611d4fa988f7a53e95928d7061fc9eeac,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000863_S_abs.jl,2022,e163f51e94fb0a4d0ec13a6467999c3fd8df19ec5a769544d04a6b860c0b1bf7,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/BIOMD0000000863_S_rel.jl,2072,70451972ccfce3c4eac06d41c73daedb27e7583a5c695e61a509f03f5c52c187,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/bm2b_comparison.json,21436,2a16bf84f2452f42e5dcfd824d18494d07412ddf7bd4ebc4ef3ddc441acf418c,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl,2552,e7297766342dc56b30f6964f9fe812b6bc5c91fd2227dfccbeec413aec21133a,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl,2602,d4734301e23be48dc8646368d204651cede4d14019bcbac978cdec7ae7d4bf25,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/local863/local_S_abs.log,323,579d1e2325499e2e7c518738ca45c20fd105f6db13a1f7ce53e8107277f67852,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/local863/local_S_rel.log,367,a9e4975be4ed173ae741bc7001a1096dc916381fc9f3629d1fa98775e9622c7b,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/logs/BIOMD0000000863_S_rel.jl.log,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/manifest.txt,1050,c47c7d531b46bbd12b0f9be318358530cd8ba1670306b7145e25fd8df8ed041c,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/predictions.json,23420,171247be2cba8be8d30394f5cc2fe35bff85a089c0b9493d69ddf432ce25c3e6,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/run_bm2b.jl,382,3eb45d830d218f6c12ce3e1744972f6bf5b8659fc35c5cb212eed7dabd123bc3,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/run_bm2b_resume.py,2974,662c1ba0abdabe431a6d1dfa18247a61d8974aee4090353c21a5e54a77e15896,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",MIT
+bm2b_sijl/sijl_results.tsv,33229,ef99603695a66c8338c971fdc9f90de3c48564180304954adaa1a519c9b98703,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/sijl_results_run2_backup.tsv,33227,c1725a3255c24ee9cfb096cbbb84e78bdf8fbcb2b6443f6564ddf7eaa5b22de4,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/sijl_run2.log,608,07ada558e0f4e9571e27b9ea7e865a1f2938cf02b72b0d70f25e0f3caf9e40ab,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+bm2b_sijl/sijl_run3.log,93,79a62159cfaa97596ca616afb36f855d91f929c1a2041e181dc76b25df08ebf4,"BM2-B StructuralIdentifiability.jl model files, runners, results and comparison",CC BY 4.0
+lie/TORUS_BM1_RESULTS.md,12014,e05e881b52b4f980730f96c16c35e54920fec5cf7bb39355ed08cc21050d9223,report of the mirror-cohort census,CC BY 4.0
+lie/TORUS_FREEZE.sha256,165,0e159364aabd9a9b97996e872765669377d8b08528d7fa51f7782df60f907967,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v2.sha256,165,7659f60507ffa3f0025fc3d96e80b36a67da9faef4c89663861b2c371290b8d5,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v3.sha256,165,470f858c27c717e1762dd0c5540dd9d920e06887feb31bffec60b2e2502c7609,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v3_1.sha256,165,d51369ac772b2ed207cacf27dec462603a04c1112365eb420ebde3844d740f0e,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v3_2.sha256,165,de27533308bdf74e4bcb2215a61ed3fdc6c8b3d04835c6235de0e06a6e100e00,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v4.sha256,165,11e8e099b19f25697c565e5d4a0eb02d4bd6a8ae9ab1e661a91be817492cd215,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v4_1.sha256,165,aa4e2c2fb018b7395cffa0aa79f5ee45ae6f6caf02324cff8f2e01774c530855,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v4_2.sha256,165,9d681fcc5745795c9e031b0c3831af4da4644f609ace467652a902fd44c93998,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_FREEZE_v4_3.sha256,250,220dfb39eac476dbdc87fcbde29dd997783ad20db7920e6d882f4f0cd82dab99,frozen hashes of an engine version,CC BY 4.0
+lie/TORUS_SPEC.md,12887,164c3a48a9939fe32043e37f654a7cad38fd6d94aa76197684ff8bb56d3cda10,specification and amendment log,CC BY 4.0
+lie/biomodels_torus.py,48931,f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35,"engine v4.3, with which the census was run",MIT
+lie/bm2/BM2A_REPORT.md,6316,b62c26dbdd5eb812e57ad124da74b6a56a984fa2203672d170abcce358a4d760,BM2-A report,CC BY 4.0
+lie/bm2/BM2B_FREEZE.sha256,361,16e426bc760685248723daf8485b3ca6d19265062fecf1012daa4038f07e8643,BM2-B frozen hashes,CC BY 4.0
+lie/bm2/BM2B_FREEZE_amend1.sha256,523,d7094ad1226eb64b4b645a5ef041e8536a39d8444681f0ca1c0cbd266ac63d29,BM2-B frozen hashes,CC BY 4.0
+lie/bm2/BM2B_FREEZE_amend2.sha256,174,c42f1a4f6b935fc725da61ef6ca8e5029bd7386b3df37c2bd5a139218d5e5bf9,BM2-B frozen hashes,CC BY 4.0
+lie/bm2/BM2B_SPEC.md,7378,79326730e4f88c296585c3e369e17b9850afbd9beeeaec5388ecf09a07b03d29,BM2-B frozen specification,CC BY 4.0
+lie/bm2/BM2B_STATUS.md,3066,740d7292c5de43f1d85af20f1737b784965359834e2639520d6e2d8ae3a75ff7,BM2-B status and amendments,CC BY 4.0
+lie/bm2/EXCEPTION_REGISTER.json,27208,06bd3cab0c6e4cba82c5b05ef6dd0c6e94f011a019b626d3940f4828c3b035f0,BM2-A register,CC BY 4.0
+lie/bm2/SYMMETRY_CERTIFICATES.json,4213,86977ef3f60a20a52667524afec73747c4b59c8badf9af69f4f6614ab2cfdaab,BM2-A certificates,CC BY 4.0
+lie/bm2/bm2b_sijl.py,7182,611330e0ed9b2a611c4dc9bdb9baaca889b7f8300c303326669efc46fc9d0cee,BM2-B script or raw output,MIT
+lie/bm2/bm2b_strikepy.py,9282,4d29ffd464be878c554ce858ab028b1f080e2cdf5ca23302031a66be0f50e8d1,BM2-B script or raw output,MIT
+lie/bm2/bm2b_strikepy_runs/bm2b_results.jsonl,19146,21439b41d66bc118be0759d4c9b8615499b5e92e583b46c27fd48784924c61a6,BM2-B script or raw output,CC BY 4.0
+lie/bm2/light385.py,1547,0cf203b51de28bedcf367ee30812e880b758b2e88c30fe65f7d746e9c1ffffde,BM2-A targeted follow-up,MIT
+lie/bm2/light426.py,1402,1960ed0812d4453efd1ecbab77b11dde287c8d60d328574929b475f8fc6b2aab,BM2-A targeted follow-up,MIT
+lie/bm2/sijl_user_run1/sijl_results.tsv,23038,25f4f34d43b727b4504e872ba14b100c54feebc5733029fbe4562b033b8605ed,BM2-B StructuralIdentifiability.jl raw output,CC BY 4.0
+lie/bm2/sijl_user_run1/sijl_run.log,225993,11a2ad8623f4e36057789144f5f4a2d43c236872c07dadfaa3a8c4fe502f1e3a,BM2-B StructuralIdentifiability.jl raw output,CC BY 4.0
+lie/bm2/sijl_user_run1/sijl_version.txt,7788,53c01d438cb24044be44d04e5017122ec54765eed5291b549dc2b698a102027a,BM2-B StructuralIdentifiability.jl raw output,CC BY 4.0
+lie/bm2/sijl_user_run2/sijl_results.tsv,33227,c1725a3255c24ee9cfb096cbbb84e78bdf8fbcb2b6443f6564ddf7eaa5b22de4,BM2-B StructuralIdentifiability.jl raw output,CC BY 4.0
+lie/bm2/sijl_user_run2/sijl_run2.log,608,07ada558e0f4e9571e27b9ea7e865a1f2938cf02b72b0d70f25e0f3caf9e40ab,BM2-B StructuralIdentifiability.jl raw output,CC BY 4.0
+lie/bm2a_exceptions.py,14217,764e6a96d1ea6a7d35663ca94463c4c734dc4725879b1702fb5a315dab0a6c8f,BM2-A exception audit script,MIT
+lie/ebi_source_audit.py,9670,e6180f63d41671307cd265c530240407af7aaaf5e4d88ecdb4fc91c66b6927a9,EBI versus mirror source audit,MIT
+lie/runs/ebi_user_full_v43/counts.json,539,da41528ea9ad5029e03d709e96219a0f6044487c1ec119a05462eab407277122,"census results, EBI cohort, v4.3",CC BY 4.0
+lie/runs/ebi_user_full_v43/source_audit.json,451664,8d7548daaa46bb13e4d93a29e5720230d6e3f84b8fd3443d1847c0455dfa8abc,"census results, EBI cohort, v4.3",CC BY 4.0
+lie/runs/ebi_user_full_v43/torus_results.jsonl,2063691,2069cf2e9ed43e40fa7efc74f09eee63ddf40265249a32481cc7be891c1973e7,"census results, EBI cohort, v4.3",CC BY 4.0
+lie/runs/ebi_user_full_v43/torus_summary.json,4047,fb04967e72328c1b965cf2deab38785b3821370915fe0f99e7a96d1debd24aa5,"census results, EBI cohort, v4.3",CC BY 4.0
+lie/runs/ebi_user_full_v44_derived/torus_results.jsonl,2058697,7a3cfdfc9ad429751a0eac4af4ab6edba2fb45d67eff5733f962a9be6745cb29,census results with the v4.4 exclusion (source of every census figure),CC BY 4.0
+lie/runs/v41_all/counts_v41.json,1497,0bc06f40ddbe4e51d0d51e99bdfd10390b719144ada16cf459257b5e1dc21549,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/mirror_provenance.json,246481,2fbc9275f4c399b3ca83d7ddbf12b1d0e3810d7fa0480c590fda1d3a1d934311,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/posthoc_v41.json,23151,65f6e042dded2a078e5a317bbc3d9c59e167b22632acf4781acad6fc4f47057a,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/run.log,137999,a373afca82fd9cbfc6cc8d570854ded8c84d7b18d958d0b6492f2ef161ff2215,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/summary_all_curated.json,4071,7012ae24aed0f10f067180981a478a6b17eba1380712c2126dae36bb6b551914,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/summary_primary_1_100.json,2947,0196164bb69b4778cee40ea1a033214d914de717766556ea3a81f09b4d9e4a2c,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/torus_results.jsonl,1995203,17a71587229e2442d2f03fb894629b4ab3a1a036120fa4cc2fc568e19e80f21d,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v41_all/torus_summary.json,4071,7012ae24aed0f10f067180981a478a6b17eba1380712c2126dae36bb6b551914,"mirror-cohort results, v4.1",CC BY 4.0
+lie/runs/v42_subst/counts_v42.json,1396,3298d17e23be3940a9684728311123f731b0035ccb0009b631d16e58bdfd51ec,"mirror-cohort results, v4.2 recomputation",CC BY 4.0
+lie/runs/v42_subst/posthoc_v42.json,24818,0c87dda826a1531585d6abd03f4624e86a98e892a7c0da3538cb77d8dafc2282,"mirror-cohort results, v4.2 recomputation",CC BY 4.0
+lie/runs/v42_subst/torus_results.jsonl,1444757,ee2106d5886a48929102545670329fa3166a859983157f62d0e08847acc29e6f,"mirror-cohort results, v4.2 recomputation",CC BY 4.0
+requirements.txt,98,e0ae6eccff7d2dd4e7d8e571551db759292145e4e3e1ee39e96471c0dc325498,Python package versions,CC BY 4.0
+torus_paper/analysis/census_numbers.py,5812,827b061f6baeb40d5bd2daca3a4b7d4f6b36f6d1fb3e1ba7fe2a1a2b79cbf063,recomputes every census figure,MIT
+torus_paper/review_2026-11-29/units_vs_g.py,9582,7085b666a0c2e331b9c44768dfdc480ab1e98bfd94c52073fa2b1dea6d6c7e7f,comparison with dimensional analysis,MIT
+torus_paper/review_2026-11-30/EXACT_CENSUS_RESULT_v0.1.md,4856,72238265fa0df9713ebcb35c9bc7d215c9243a12ef4e4382bb608323a1d5afb3,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/EXACT_CENSUS_SPEC_v0.1.md,5050,799148f62281d58ce8c3fc9240b5feda0c6e98de1e7aef28805027ac332bd3df,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/FREEZE_2026-11-30.txt,697,891c88da3750f37bccd637b7c8da6aedbcf2631f32eb8b36e7e52618a6a65bf8,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/HASHES_2026-11-30.txt,1081,d73172beacfd9d5062e593a4af79ce2f542458cdcc3006a8941f5b6927795fa9,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/apply_engine_v44.py,4923,b5f502f5b90861ae276dbf39de77ff307c0b4cef4e3fe8a7052960299ed486d5,v4.3 to v4.4 engine change,MIT
+torus_paper/review_2026-11-30/derive_v44_results.py,1490,396aece239a12b66944ebbb7c4a89185e2bfc27dd02d95731830e83c80cbc922,derivation of the v4.4 results,MIT
+torus_paper/review_2026-11-30/exact_census.py,19188,857983e2a783af9d1a21395d263496a04200d05a44ae7850b167072621a8e470,exact rational recomputation,MIT
+torus_paper/review_2026-11-30/exact_census_posthoc.py,4416,7bd11cb9fea4170f6bad790d9297a74f55f53f578b1c928346145b2ab5599d77,exact rational recomputation,MIT
+torus_paper/review_2026-11-30/exact_census_posthoc.txt,5149,4df34d1711c8650c6f97fa1b65725602df13631827c33a866803ba09f121d278,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/exact_census_results.jsonl,2189113,bd6726fb4ca3639a7001771dc2b306186e42a40285c5e1f5bff9529002377400,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/exact_census_summary.txt,6346,b2739d5b92de89afec3f461d14cbe21da7d44dd7bb99e52db1944f1b80868ec3,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/exact_census_test.jsonl,10519,c7b44a2aef99d4ff6b31d835274e193ac32af574db40ccd0235de23cf4d32a0d,exact rational recomputation,CC BY 4.0
+torus_paper/review_2026-11-30/units_v44/units_vs_g.csv,127164,1eb746ea3170b6b54bd959d5910d9a3e97609fe9fd82fb20ea850bb43ccf944b,dimensional-analysis comparison on the 626 models,CC BY 4.0
+torus_paper/review_2026-11-30/units_v44/units_vs_g_summary.txt,1422,1045d8b409ff75790e53c78322ebec3b90f2d2d60db37ac52f27f2fc5593b6d6,dimensional-analysis comparison on the 626 models,CC BY 4.0
+torus_paper/review_2026-11-30/v44_guard_scan.jsonl,163696,028ad6eec285c8a38054b8df569bf9d025451bdd56ec2d1d634110e62cc99913,v4.4 guard scan,CC BY 4.0
+torus_paper/review_2026-11-30/v44_guard_scan.py,2561,e968ce48e733ec6adb1a67dd83b44c7c194127b984100bbf7406baf1aeaef4a0,v4.4 guard scan,MIT
