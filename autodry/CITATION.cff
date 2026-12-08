@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Reproduction package: Sensitivity of discovery calls to kinetic fit choice in the AutoDRY yeast screen"
+type: software
+version: "1.0.0-rc1"
+authors:
+  - family-names: Enoch
+    given-names: Anas
+    affiliation: "Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco"
+    orcid: "https://orcid.org/0009-0000-2920-622X"
+repository-code: "https://github.com/Anas-Enoch/acquisition-selector"
+date-released: "2026-12-08"
+references:
+  - type: data
+    title: "Dataset for genome-wide profiling of autophagy dynamics under nutrient availability in Saccharomyces cerevisiae"
+    doi: "10.5061/dryad.cfxpnvxdh"
+    year: 2025

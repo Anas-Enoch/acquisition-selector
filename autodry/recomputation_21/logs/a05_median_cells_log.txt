@@ -1,0 +1,99 @@
+          cells  reproduced  n_wells  n_wells_min       maxdiff
+plate                                                          
+DAmP 1       15           0       56           56  4.185262e-01
+DAmP 10      15          15       76           76  2.842171e-14
+DAmP 12      15          15       32           32  2.842171e-14
+DAmP 2       15          15       83           83  4.263256e-14
+DAmP 3       15          15       85           85  2.131628e-14
+DAmP 8       15          15       72           72  2.131628e-14
+DAmP 9       15          15       68           68  2.131628e-14
+KO 16        15          15       89           89  4.263256e-14
+KO 20        15          15       88           88  4.973799e-14
+KO 25        15          15       86           86  2.842171e-14
+KO 26        15          15       90           90  2.131628e-14
+KO 36        15          15       86           86  1.421085e-14
+KO 37        15          15       86           86  2.842171e-14
+KO 50        15           0       88           88  1.156928e-01
+KO 70        15           0       85           85  2.390937e-01
+KO 72        15           0       78           78  3.662215e-01
+KO Mix 1     15          15       85           85  2.842171e-14
+      plate        Parameter  n_wells  n_na  dep_median  my_median      diff  reproduced
+0    DAmP 1          A_final       56     0    0.742124   0.759252  0.017128       False
+1    DAmP 1            A_max       56     0   92.288008  92.311369  0.023361       False
+2    DAmP 1          A_start       56     0    2.079637   2.055879  0.023759       False
+3    DAmP 1  Dynamic_range_1       56     0    2.881702   2.870343  0.011359       False
+4    DAmP 1  Dynamic_range_2       56     0    1.857548   1.866560  0.009012       False
+5    DAmP 1            T50_1       56     0    2.829099   2.818941  0.010158       False
+6    DAmP 1            T50_2       56     0    1.603347   1.601440  0.001907       False
+7    DAmP 1        T_final_1       56     0    4.264593   4.242017  0.022575       False
+8    DAmP 1        T_final_2       56     0    2.574486   2.577219  0.002733       False
+9    DAmP 1          T_lag_1       56     0    1.325493   1.335447  0.009954       False
+10   DAmP 1          T_lag_2       56     0    0.665037   0.658987  0.006050       False
+11   DAmP 1           slope1       56     0   32.117220  32.535746  0.418526       False
+12   DAmP 1      slope1Param       56     0    1.387852   1.393357  0.005506       False
+13   DAmP 1           slope2       56     0  -47.067218 -46.943518  0.123700       False
+14   DAmP 1      slope2Param       56     0    2.153182   2.142632  0.010551       False
+195   KO 50          A_final       88     0    0.902580   0.896890  0.005690       False
+196   KO 50            A_max       88     0   96.618454  96.648416  0.029962       False
+197   KO 50          A_start       88     0    0.665274   0.657452  0.007822       False
+198   KO 50  Dynamic_range_1       88     0    2.680733   2.683993  0.003261       False
+199   KO 50  Dynamic_range_2       88     0    1.453890   1.452712  0.001178       False
+200   KO 50            T50_1       88     0    3.343938   3.360729  0.016791       False
+201   KO 50            T50_2       88     0    1.304601   1.302415  0.002186       False
+202   KO 50        T_final_1       88     0    4.762228   4.765648  0.003420       False
+203   KO 50        T_final_2       88     0    2.032254   2.026508  0.005746       False
+204   KO 50          T_lag_1       88     0    2.018575   2.024433  0.005858       False
+205   KO 50          T_lag_2       88     0    0.578996   0.575341  0.003654       False
+206   KO 50           slope1       88     0   36.334473  36.218780  0.115693       False
+207   KO 50      slope1Param       88     0    1.491928   1.490143  0.001785       False
+208   KO 50           slope2       88     0  -65.975642 -65.978388  0.002746       False
+209   KO 50      slope2Param       88     0    2.740906   2.745986  0.005079       False
+210   KO 70          A_final       85     0    1.335922   1.335654  0.000268       False
+211   KO 70            A_max       85     0   94.749213  94.730163  0.019050       False
+212   KO 70          A_start       85     0    0.983957   0.976767  0.007190       False
+213   KO 70  Dynamic_range_1       85     0    2.971782   2.965736  0.006047       False
+214   KO 70  Dynamic_range_2       85     0    1.473566   1.479187  0.005621       False
+215   KO 70            T50_1       85     0    3.319810   3.322147  0.002338       False
+216   KO 70            T50_2       85     0    1.313122   1.314204  0.001082       False
+217   KO 70        T_final_1       85     0    4.838382   4.842755  0.004373       False
+218   KO 70        T_final_2       85     0    2.051690   2.053906  0.002216       False
+219   KO 70          T_lag_1       85     0    1.883339   1.887623  0.004284       False
+220   KO 70          T_lag_2       85     0    0.554058   0.555678  0.001620       False
+221   KO 70           slope1       85     0   31.712137  31.763444  0.051307       False
+222   KO 70      slope1Param       85     0    1.345735   1.348338  0.002603       False
+223   KO 70           slope2       85     0  -61.577326 -61.338232  0.239094       False
+224   KO 70      slope2Param       85     0    2.714299   2.703869  0.010430       False
+225   KO 72          A_final       78     0    1.351658   1.342133  0.009525       False
+226   KO 72            A_max       78     0   92.773828  92.747446  0.026381       False
+227   KO 72          A_start       78     0    1.328869   1.328105  0.000764       False
+228   KO 72  Dynamic_range_1       78     0    2.750450   2.764769  0.014319       False
+229   KO 72  Dynamic_range_2       78     0    1.404496   1.405695  0.001200       False
+230   KO 72            T50_1       78     0    2.916468   2.925862  0.009394       False
+231   KO 72            T50_2       78     0    1.066333   1.070175  0.003841       False
+232   KO 72        T_final_1       78     0    4.259121   4.274552  0.015431       False
+233   KO 72        T_final_2       78     0    1.833290   1.833942  0.000652       False
+234   KO 72          T_lag_1       78     0    1.584509   1.588306  0.003797       False
+235   KO 72          T_lag_2       78     0    0.434829   0.431688  0.003141       False
+236   KO 72           slope1       78     0   33.092361  32.726139  0.366222       False
+237   KO 72      slope1Param       78     0    1.454175   1.446645  0.007529       False
+238   KO 72           slope2       78     0  -64.918640 -64.782455  0.136184       False
+239   KO 72      slope2Param       78     0    2.847963   2.844785  0.003179       False
+
+three perturbation means, per plate (all deposited wells with a curve):
+  DAmP 1    wells  56, 25-point wells  0 | starv max 9.50e-02 (n 56) | reple max 6.22e-03 (n 56) | overa max 5.82e-02 (n 56)
+  DAmP 10   wells  76, 25-point wells  0 | starv max 3.73e-14 (n 76) | reple max 6.39e-14 (n 76) | overa max 2.84e-14 (n 76)
+  DAmP 12   wells  32, 25-point wells  0 | starv max 5.68e-14 (n 32) | reple max 4.26e-14 (n 32) | overa max 5.33e-14 (n 32)
+  DAmP 2    wells  83, 25-point wells  0 | starv max 5.68e-14 (n 83) | reple max 4.62e-14 (n 83) | overa max 4.80e-14 (n 83)
+  DAmP 3    wells  85, 25-point wells  0 | starv max 5.68e-14 (n 85) | reple max 4.97e-14 (n 85) | overa max 4.80e-14 (n 85)
+  DAmP 8    wells  72, 25-point wells  0 | starv max 4.97e-14 (n 72) | reple max 4.62e-14 (n 72) | overa max 4.26e-14 (n 72)
+  DAmP 9    wells  68, 25-point wells  0 | starv max 4.97e-14 (n 68) | reple max 3.73e-14 (n 68) | overa max 3.55e-14 (n 68)
+  KO 16     wells  89, 25-point wells  0 | starv max 5.68e-14 (n 89) | reple max 3.73e-14 (n 89) | overa max 2.84e-14 (n 89)
+  KO 20     wells  88, 25-point wells  0 | starv max 4.97e-14 (n 88) | reple max 4.80e-14 (n 88) | overa max 4.26e-14 (n 88)
+  KO 25     wells  86, 25-point wells  0 | starv max 4.26e-14 (n 86) | reple max 5.33e-14 (n 86) | overa max 4.26e-14 (n 86)
+  KO 26     wells  90, 25-point wells  0 | starv max 5.68e-14 (n 90) | reple max 4.62e-14 (n 90) | overa max 4.80e-14 (n 90)
+  KO 36     wells  86, 25-point wells  0 | starv max 5.15e-14 (n 86) | reple max 4.26e-14 (n 86) | overa max 4.97e-14 (n 86)
+  KO 37     wells  86, 25-point wells  0 | starv max 4.62e-14 (n 86) | reple max 4.26e-14 (n 86) | overa max 4.62e-14 (n 86)
+  KO 50     wells  88, 25-point wells  0 | starv max 3.90e-02 (n 88) | reple max 3.32e-02 (n 88) | overa max 3.66e-02 (n 88)
+  KO 70     wells  85, 25-point wells  0 | starv max 5.96e-02 (n 85) | reple max 2.46e-02 (n 85) | overa max 2.47e-02 (n 85)
+  KO 72     wells  78, 25-point wells  0 | starv max 8.82e-02 (n 78) | reple max 3.58e-02 (n 78) | overa max 3.68e-02 (n 78)
+  KO Mix 1  wells  85, 25-point wells  0 | starv max 4.62e-14 (n 85) | reple max 3.55e-14 (n 85) | overa max 4.97e-14 (n 85)

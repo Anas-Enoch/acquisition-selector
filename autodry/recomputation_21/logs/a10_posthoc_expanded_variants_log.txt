@@ -1,0 +1,38 @@
+column lib+ctrl tie strict    nth 1 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie strict    nth 1 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie strict    nth 1 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie strict    nth 2 own deposited: both ends match in 11/21, lower end in 13/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib+ctrl tie strict    nth 2 own refit    : both ends match in  7/21, lower end in  9/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib+ctrl tie strict    nth 2 own exclude  : both ends match in  7/21, lower end in  9/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib+ctrl tie strict    nth 3 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02643 VPS21 0.01287-0.02203
+column lib+ctrl tie strict    nth 3 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02643 VPS21 0.01287-0.02203
+column lib+ctrl tie strict    nth 3 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02643 VPS21 0.01287-0.02203
+column lib+ctrl tie nonstrict nth 1 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.01581-0.01738 VPS21 0.01459-0.01720
+column lib+ctrl tie nonstrict nth 1 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.01581-0.01738 VPS21 0.01459-0.01720
+column lib+ctrl tie nonstrict nth 1 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.01581-0.01738 VPS21 0.01459-0.01720
+column lib+ctrl tie nonstrict nth 2 own deposited: both ends match in 11/21, lower end in 11/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie nonstrict nth 2 own refit    : both ends match in  7/21, lower end in  7/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie nonstrict nth 2 own exclude  : both ends match in  7/21, lower end in  7/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib+ctrl tie nonstrict nth 3 own deposited: both ends match in  0/21, lower end in  2/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib+ctrl tie nonstrict nth 3 own refit    : both ends match in  0/21, lower end in  2/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib+ctrl tie nonstrict nth 3 own exclude  : both ends match in  0/21, lower end in  2/21 | PRP43 0.00961-0.02289 VPS21 0.01292-0.02021
+column lib      tie strict    nth 1 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib      tie strict    nth 1 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib      tie strict    nth 1 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.01144-0.02247 VPS21 0.01428-0.01899
+column lib      tie strict    nth 2 own deposited: both ends match in  4/21, lower end in  7/21 | PRP43 0.00961-0.02314 VPS21 0.01292-0.02025
+column lib      tie strict    nth 2 own refit    : both ends match in  4/21, lower end in  7/21 | PRP43 0.00961-0.02314 VPS21 0.01292-0.02025
+column lib      tie strict    nth 2 own exclude  : both ends match in  4/21, lower end in  7/21 | PRP43 0.00961-0.02314 VPS21 0.01292-0.02025
+column lib      tie strict    nth 3 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02676 VPS21 0.01286-0.02204
+column lib      tie strict    nth 3 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02676 VPS21 0.01286-0.02204
+column lib      tie strict    nth 3 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.00899-0.02676 VPS21 0.01286-0.02204
+column lib      tie nonstrict nth 1 own deposited: both ends match in  0/21, lower end in  0/21 | PRP43 0.01152-0.02227 VPS21 0.01459-0.01720
+column lib      tie nonstrict nth 1 own refit    : both ends match in  0/21, lower end in  0/21 | PRP43 0.01152-0.02227 VPS21 0.01459-0.01720
+column lib      tie nonstrict nth 1 own exclude  : both ends match in  0/21, lower end in  0/21 | PRP43 0.01152-0.02227 VPS21 0.01459-0.01720
+column lib      tie nonstrict nth 2 own deposited: both ends match in  4/21, lower end in  5/21 | PRP43 0.00967-0.02258 VPS21 0.01428-0.01899
+column lib      tie nonstrict nth 2 own refit    : both ends match in  4/21, lower end in  5/21 | PRP43 0.00967-0.02258 VPS21 0.01428-0.01899
+column lib      tie nonstrict nth 2 own exclude  : both ends match in  4/21, lower end in  5/21 | PRP43 0.00967-0.02258 VPS21 0.01428-0.01899
+column lib      tie nonstrict nth 3 own deposited: both ends match in  0/21, lower end in  2/21 | PRP43 0.00903-0.02631 VPS21 0.01292-0.02025
+column lib      tie nonstrict nth 3 own refit    : both ends match in  0/21, lower end in  2/21 | PRP43 0.00903-0.02631 VPS21 0.01292-0.02025
+column lib      tie nonstrict nth 3 own exclude  : both ends match in  0/21, lower end in  2/21 | PRP43 0.00903-0.02631 VPS21 0.01292-0.02025
+
+best variant: ('lib+ctrl', 'strict', 1, 'deposited') matches 11 | unmatched: {'PRP43': (np.float64(0.00961), np.float64(0.02289), (0.01131, 0.02276)), 'VPS21': (np.float64(0.01292), np.float64(0.02021), (0.01292, 0.019)), 'CIT2': (np.float64(0.02122), np.float64(0.03157), (0.0213, 0.02975)), 'PGK1': (np.float64(0.02722), np.float64(0.06717), (0.02852, 0.06687)), 'PRE8': (np.float64(0.02833), np.float64(0.0649), (0.03205, 0.06255)), 'POL5': (np.float64(0.03701), np.float64(0.07617), (0.03857, 0.07361)), 'YJR151W-A': (np.float64(0.05551), np.float64(0.10228), (0.05639, 0.0865)), 'HSF1': (np.float64(0.05939), np.float64(0.1279), (0.06671, 0.12658)), 'RPL31A': (np.float64(0.47365), np.float64(0.60832), (0.50864, 0.60554)), 'ALG1': (np.float64(0.00674), np.float64(0.02054), (0.00675, 0.02052))}

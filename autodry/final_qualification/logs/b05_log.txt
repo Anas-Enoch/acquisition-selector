@@ -1,0 +1,2 @@
+b0 = 70.77: all 52 constrained fits, Paper III rule: {'non-hit': 52} | primary rule: {'non-hit': 52} | plates with reproducible medians: 47
+b0 = 82.1: all 52 constrained fits, Paper III rule: {'non-hit': 45, 'borderline': 5, 'hit': 2} | primary rule: {'non-hit': 45, 'borderline': 5, 'hit': 2} | plates with reproducible medians: 47
