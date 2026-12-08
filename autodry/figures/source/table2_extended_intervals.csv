@@ -1,0 +1,22 @@
+mutant,extended_lo,extended_hi,decision
+GCN2,0.01051,0.02649,Robust loss
+PRP43,0.00903,0.02339,Borderline
+VPS21,0.00955,0.01586,Borderline
+ACS1,0.01795,0.02403,Robust loss
+CIT2,0.01996,0.04130,Robust loss
+TRZ1,0.02146,0.04743,Robust loss
+HSP60,0.02554,0.06831,Robust loss
+PGK1,0.02740,0.06997,Robust loss
+PRE8,0.02833,0.06517,Robust loss
+POL5,0.04656,0.09431,Robust loss
+RRT13,0.04732,0.07591,Robust loss
+YJR151W-A,0.06062,0.10561,Robust loss
+HSF1,0.05814,0.13835,Robust loss
+ISM1,0.07042,0.15365,Robust loss
+ENB1,0.17607,0.27501,Robust loss
+YRR1,0.44015,0.52370,Robust loss
+YCR101C,0.26506,0.32450,Robust loss
+MET5,0.33819,0.55903,Robust loss
+RPL31A,0.51823,0.65268,Robust loss
+ALG1,0.00674,0.02371,Borderline
+CSL4,0.00956,0.02867,Borderline

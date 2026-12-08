@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this package, please cite it as below."
 title: "Reproduction package: Sensitivity of discovery calls to kinetic fit choice in the AutoDRY yeast screen"
 type: software
+version: "1.0.0-rc1"
 authors:
   - family-names: Enoch
     given-names: Anas

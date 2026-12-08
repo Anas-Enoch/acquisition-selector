@@ -1,0 +1,9 @@
+reference_or_scenario,universe,terms,PC1_share,PC2_share,max_principal_angle_deg,max_abs_loading_change,term_shift_median,term_shift_max,term_max_shift,DK_bound_deg,terms_common
+S0_seed2,fixed,362,0.52,0.225,0.948,0.0086,0.03,0.372,GO:0016197,4.97,
+S0_seed2,own selection,371,0.517,0.226,1.009,0.0091,,,,,359.0
+S2,fixed,362,0.517,0.226,1.034,0.0072,0.092,1.337,GO:0000011,7.59,
+S2,own selection,366,0.514,0.227,0.931,0.0087,,,,,356.0
+S3,fixed,362,0.521,0.226,1.215,0.0152,0.11,1.215,GO:0070941,11.01,
+S3,own selection,357,0.517,0.227,2.477,0.0289,,,,,348.0
+S4,fixed,362,0.52,0.227,1.179,0.0174,0.105,1.275,GO:0070941,11.07,
+S4,own selection,360,0.518,0.227,1.825,0.0253,,,,,351.0
