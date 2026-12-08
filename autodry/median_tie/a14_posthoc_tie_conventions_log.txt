@@ -1,0 +1,52 @@
+ties_excluded : {'robust': 18, 'borderline': 3} | borderline: ['PRP43', 'ALG1', 'CSL4'] | PRP43 0.0096070063-0.0228852196
+ties_included : {'robust': 19, 'borderline': 2} | borderline: ['ALG1', 'CSL4'] | PRP43 0.0114431948-0.0224713031
+abs0          : {'robust': 19, 'borderline': 2} | borderline: ['ALG1', 'CSL4'] | PRP43 0.0113473372-0.0228769694
+abs1e-14      : {'robust': 18, 'borderline': 3} | borderline: ['PRP43', 'ALG1', 'CSL4'] | PRP43 0.0096073361-0.0228852196
+abs1e-12      : {'robust': 18, 'borderline': 3} | borderline: ['PRP43', 'ALG1', 'CSL4'] | PRP43 0.0096070063-0.0228852196
+abs1e-10      : {'robust': 18, 'borderline': 3} | borderline: ['PRP43', 'ALG1', 'CSL4'] | PRP43 0.0096070063-0.0228852196
+
+wells whose printed expanded endpoints differ between the two deterministic conventions: 10
+     name   T2_lo   T2_hi  ties_excluded_lo  ties_excluded_hi  ties_included_lo  ties_included_hi
+     GCN2 0.01077 0.02293           0.01077           0.02293           0.01077           0.02293
+    PRP43 0.01131 0.02276           0.00961           0.02289           0.01144           0.02247
+    VPS21 0.01292   0.019           0.01292           0.02021           0.01428           0.01899
+     ACS1 0.01795 0.02366           0.01795           0.02366           0.01795           0.02366
+     CIT2  0.0213 0.02975           0.02122           0.03157             0.023           0.02938
+     TRZ1 0.02158 0.04593           0.02158           0.04593           0.02158           0.04593
+    HSP60 0.02645 0.06652           0.02645           0.06652           0.02645           0.06652
+     PGK1 0.02852 0.06687           0.02722           0.06717           0.03081           0.05332
+     PRE8 0.03205 0.06255           0.02833            0.0649           0.03303           0.04956
+     POL5 0.03857 0.07361           0.03701           0.07617           0.03896           0.07273
+    RRT13 0.04722 0.07529           0.04722           0.07529           0.04722           0.07529
+YJR151W-A 0.05639  0.0865           0.05551           0.10228           0.06783           0.08175
+     HSF1 0.06671 0.12658           0.05939            0.1279           0.06977           0.12413
+     ISM1 0.06928 0.13905           0.06928           0.13905           0.06928           0.13905
+     ENB1 0.17463 0.24992           0.17463           0.24992           0.17463           0.24992
+     YRR1 0.17951  0.2181           0.17951            0.2181           0.17951            0.2181
+  YCR101C 0.25031 0.29275           0.25031           0.29275           0.25031           0.29275
+     MET5 0.31781 0.44687           0.31781           0.44687           0.31781           0.44687
+   RPL31A 0.50864 0.60554           0.47365           0.60832            0.5164           0.59866
+     ALG1 0.00675 0.02052           0.00674           0.02054           0.00773           0.01643
+     CSL4 0.00965  0.0285           0.00965            0.0285           0.00965            0.0285
+Table 2 expanded endpoints reproduced by: ties excluded 11 | ties included 11 | by neither ['PRP43', 'VPS21', 'CIT2', 'PGK1', 'PRE8', 'POL5', 'YJR151W-A', 'HSF1', 'RPL31A', 'ALG1']
+
+PRP43, plate values nearest the median reconstructed from PRP43's own row (signed difference, in units of the spacing of doubles at the median):
+  slope1Param      median     1.387852  nearest diff -3.997e-15  = -18.0 ulp
+  slope2Param      median     2.153182  nearest diff +1.776e-15  = +4.0 ulp
+  slope1           median    32.117220  nearest diff +0.000e+00  = +0.0 ulp
+  slope2           median   -47.067218  nearest diff -2.132e-14  = -3.0 ulp
+  A_start          median     2.079637  nearest diff -3.109e-15  = -7.0 ulp
+  A_max            median    92.288008  nearest diff -1.421e-14  = -1.0 ulp
+  A_final          median     0.742124  nearest diff +3.997e-15  = +36.0 ulp
+  T50_1            median     2.829099  nearest diff +3.109e-15  = +7.0 ulp
+  T50_2            median     1.603347  nearest diff +1.998e-15  = +9.0 ulp
+  T_lag_1          median     1.325493  nearest diff +1.998e-15  = +9.0 ulp
+  T_lag_2          median     0.665037  nearest diff -1.110e-15  = -10.0 ulp
+  T_final_1        median     4.264593  nearest diff +8.882e-16  = +1.0 ulp
+  T_final_2        median     2.574486  nearest diff -3.553e-15  = -8.0 ulp
+  Dynamic_range_1  median     2.881702  nearest diff +2.665e-15  = +6.0 ulp
+  Dynamic_range_2  median     1.857548  nearest diff -1.776e-15  = -8.0 ulp
+
+median reconstructed from each of the 56 wells of DAmP 1: distinct float values per descriptor: {'slope1Param': 28, 'slope2Param': 22, 'slope1': 15, 'slope2': 14, 'A_start': 20, 'A_max': 8, 'A_final': 22, 'T50_1': 19, 'T50_2': 27, 'T_lag_1': 27, 'T_lag_2': 19, 'T_final_1': 16, 'T_final_2': 19, 'Dynamic_range_1': 24, 'Dynamic_range_2': 26}
+PRP43 exact-float expanded interval by reconstruction row: distinct intervals 55; lower end min 0.009635 max 0.011408; rows giving lower end < 0.01: 5 of 56
+  lower ends (count): {0.009635: 1, 0.009647: 1, 0.00965: 1, 0.009655: 1, 0.0097: 1, 0.011294: 1, 0.011295: 1, 0.011299: 2, 0.011301: 1, 0.011306: 4, 0.011307: 4, 0.011314: 3, 0.011315: 4, 0.011316: 1, 0.011318: 1, 0.011319: 1, 0.01132: 4, 0.011325: 1, 0.011327: 1, 0.011332: 3, 0.011338: 3, 0.01134: 1, 0.011341: 1, 0.011346: 2, 0.011347: 1, 0.011354: 1, 0.011373: 1, 0.011388: 1, 0.011389: 1, 0.01139: 1, 0.011394: 1, 0.011395: 2, 0.011404: 1, 0.011405: 1, 0.011408: 1}

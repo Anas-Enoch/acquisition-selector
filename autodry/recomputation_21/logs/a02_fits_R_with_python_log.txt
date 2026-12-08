@@ -1,0 +1,27 @@
+w00 GCN2      recorded 43.0256 | recovered 43.0256 (curve err 5.7e-14) | from-deposited 43.0256 | authors' call x5: 51.39 51.39 51.39 51.39 51.39
+w01 PRP43     recorded 45.1069 | recovered 45.1069 (curve err 4.3e-14) | from-deposited 47.8961 | authors' call x5: 45.11 45.11 47.90 47.90 47.90
+w02 VPS21     recorded 24.5604 | recovered 24.5604 (curve err 4.3e-14) | from-deposited 24.5604 | authors' call x5: 48.88 48.88 48.88 48.88 48.88
+w03 ACS1      recorded 42.9594 | recovered 42.9594 (curve err 5.7e-14) | from-deposited 42.9594 | authors' call x5: 44.98 44.98 44.98 44.98 44.98
+w04 CIT2      recorded 33.1789 | recovered 33.1789 (curve err 2.9e-13) | from-deposited 33.1789 | authors' call x5: 41.08 41.08 41.08 41.08 41.08
+w05 TRZ1      recorded 52.1228 | recovered 52.1228 (curve err 7.1e-14) | from-deposited 70.6994 | authors' call x5: 70.70 52.12 70.70 70.70 70.70
+w06 HSP60     recorded 44.6089 | recovered 44.6089 (curve err 4.3e-14) | from-deposited 44.6089 | authors' call x5: 59.81 59.81 59.81 59.81 59.81
+w07 PGK1      recorded 40.7031 | recovered 40.7031 (curve err 4.3e-14) | from-deposited 40.7031 | authors' call x5: 54.33 54.33 54.33 54.33 54.33
+w08 PRE8      recorded 37.2190 | recovered 37.2190 (curve err 5.0e-14) | from-deposited 37.2190 | authors' call x5: 48.10 48.10 48.10 48.10 48.10
+w09 POL5      recorded 32.2583 | recovered 32.2583 (curve err 2.6e-13) | from-deposited 32.2583 | authors' call x5: 58.48 58.48 58.48 58.48 58.48
+w10 RRT13     recorded 38.6086 | recovered 38.6086 (curve err 6.2e-14) | from-deposited 38.6086 | authors' call x5: 45.41 45.41 45.41 45.41 45.41
+w11 YJR151W-A recorded 36.5980 | recovered 36.5980 (curve err 6.4e-14) | from-deposited 36.5980 | authors' call x5: 49.97 49.97 49.97 49.97 49.97
+w12 HSF1      recorded 27.4121 | recovered 27.4135 (curve err 1.9e-03) | from-deposited 46.3525 | authors' call x5: 46.88 46.88 46.88 46.88 46.88
+w13 ISM1      recorded 37.4677 | recovered 37.4677 (curve err 4.3e-14) | from-deposited 37.4677 | authors' call x5: 49.88 49.88 49.88 49.88 49.88
+w14 ENB1      recorded 41.7393 | recovered 41.7393 (curve err 4.3e-14) | from-deposited 41.7393 | authors' call x5: 48.33 48.33 48.33 48.33 48.33
+w15 YRR1      recorded 14.5886 | recovered 14.5886 (curve err 7.3e-09) | from-deposited 55.1529 | authors' call x5: 55.15 55.15 55.15 55.15 55.15
+w16 YCR101C   recorded 34.3739 | recovered 34.3739 (curve err 5.7e-14) | from-deposited 34.3739 | authors' call x5: 45.59 45.59 45.59 45.59 45.59
+w17 MET5      recorded 34.2043 | recovered 34.2043 (curve err 3.1e-13) | from-deposited 34.2043 | authors' call x5: 45.66 45.66 45.66 45.66 45.66
+w18 RPL31A    recorded 26.5250 | recovered 26.5250 (curve err 4.3e-14) | from-deposited 26.5250 | authors' call x5: 55.54 55.54 55.54 55.54 55.54
+w19 ALG1      recorded 39.3163 | recovered 39.3163 (curve err 4.3e-14) | from-deposited 47.7478 | authors' call x5: 47.75 47.75 47.75 47.75 47.75
+w20 CSL4      recorded 41.8647 | recovered 41.8647 (curve err 8.5e-14) | from-deposited 41.8647 | authors' call x5: 53.21 53.21 53.21 53.21 53.21
+w21 nonhit1   recorded 36.4527 | recovered 36.4527 (curve err 5.7e-14) | from-deposited 52.9821 | authors' call x5: 53.56 36.46 53.56 36.45 53.56
+w22 nonhit2   recorded 44.2413 | recovered 44.2413 (curve err 4.3e-14) | from-deposited 51.2855 | authors' call x5: 51.29 51.29 51.29 51.29 51.29
+
+real	1m12.164s
+user	1m11.615s
+sys	0m0.084s

@@ -1,0 +1,24 @@
+ll change when a bound-active parameter is moved INWARD by a fraction of its box (others fixed); negative = moving inward is worse = bound genuinely active
+w00 GCN2       slope2Param[hi]: +1.34e-07 +1.33e-05 +6.06e-04
+w01 PRP43      midPointDistanceParam[hi]: +3.20e-04 +3.18e-02 +5.41e-02
+w02 VPS21      slope1Param[hi]: +7.23e-08 +7.22e-06 +6.29e-04
+w03 ACS1       slope2Param[hi]: +5.84e-08 +5.84e-06 +5.78e-04
+w04 CIT2       slope2Param[hi]: +8.00e-08 +7.97e-06 +5.70e-04
+w05 TRZ1       finalAsymptoteIntensityRatio[lo]: -7.64e-05 -7.72e-03 -1.48e+00 | midPointDistanceParam[hi]: +8.81e-04 +8.79e-02 +3.89e+00
+w06 HSP60      slope2Param[hi]: +1.43e-07 +1.43e-05 +1.29e-03
+w07 PGK1       slope2Param[hi]: +1.59e-07 +1.58e-05 +6.77e-04
+w08 PRE8       slope2Param[hi]: +1.00e-07 +9.98e-06 +6.28e-04
+w09 POL5       slope2Param[hi]: +1.42e-07 +1.41e-05 +8.03e-04
+w10 RRT13      slope2Param[hi]: +1.08e-07 +1.07e-05 -5.17e-04
+w11 YJR151W-A  slope2Param[hi]: +9.18e-08 +9.17e-06 +7.94e-04
+w12 HSF1       finalAsymptoteIntensityRatio[lo]: -2.64e-05 -2.64e-03 -3.19e-01
+w13 ISM1       slope2Param[hi]: +2.80e-07 +2.78e-05 +1.35e-03
+w14 ENB1       slope2Param[hi]: +8.77e-08 +8.74e-06 +5.38e-04
+w15 YRR1       finalAsymptoteIntensityRatio[lo]: -2.13e-05 -2.13e-03 -2.23e-01 | midPointDistanceParam[hi]: +1.23e-04 +1.23e-02 +1.20e+00
+w16 YCR101C    slope2Param[hi]: +1.21e-07 +1.21e-05 +1.00e-03
+w17 MET5       slope2Param[hi]: +6.70e-08 +6.67e-06 +3.66e-04
+w18 RPL31A     slope1Param[hi]: +6.49e-08 +6.49e-06 +5.72e-04 | slope2Param[hi]: +2.87e-08 +2.85e-06 +6.12e-05
+w19 ALG1       midPointDistanceParam[hi]: +3.76e-04 +3.75e-02 +2.38e+00
+w20 CSL4       slope2Param[hi]: +1.14e-07 +1.14e-05 +1.02e-03
+w21 nonhit1    finalAsymptoteIntensityRatio[lo]: -2.75e-05 -2.76e-03 -4.24e-01 | midPointDistanceParam[hi]: +3.99e-04 +3.99e-02 +3.13e+00
+w22 nonhit2    midPointDistanceParam[hi]: +4.48e-04 +4.46e-02 +1.83e+00

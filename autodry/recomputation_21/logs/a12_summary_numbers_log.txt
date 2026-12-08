@@ -1,0 +1,29 @@
+wells where sicegar stays at the exact recovered start: 16 ['GCN2', 'VPS21', 'ACS1', 'CIT2', 'HSP60', 'PGK1', 'PRE8', 'POL5', 'RRT13', 'YJR151W-A', 'ISM1', 'ENB1', 'YCR101C', 'MET5', 'RPL31A', 'CSL4']
+  nudge 1e-06: trials 48, improved (>0.01) 18, within 0.01 30, worse 0; wells with >=1 improved trial 13/16
+  nudge 0.0001: trials 48, improved (>0.01) 20, within 0.01 26, worse 2; wells with >=1 improved trial 12/16
+  nudge 0.01: trials 48, improved (>0.01) 27, within 0.01 6, worse 15; wells with >=1 improved trial 16/16
+
+Table 2 agreement (21 hits):
+  wells with any of (l deposit, delta l, HMP deposit, fixed interval lo, hi) off by more than a unit in the last printed digit: none
+  d_ll range 2.0212 40.5643 | deposited HMP range 0.0003655276247465 0.0065971826736797
+  primary lower end: min 0.01256 at VPS21 | three smallest: [['VPS21', 0.01256, 0.0126], ['CSL4', 0.01281, 0.01347], ['ALG1', 0.01305, 0.01308]]
+  secondary lower end three smallest: [['ALG1', 0.0126], ['CSL4', 0.01284], ['VPS21', 0.01608]]
+  |ll_recovered - recorded| max: 0.0013695126717010453 | excluding HSF1: 5.448992368428662e-10
+  ratio primary_lo/secondary_lo: min 0.781 max 2.433
+
+all admissible protocol candidates with gain > 0.01, 21 hits: 149 | calls: {'LOSS': 149}
+Empty DataFrame
+Columns: [name, tag, d_ll, hmp_lo, hmp_hi, call]
+Index: []
+
+HMP lower end across numerically equivalent best candidates (within 1e-3 l-units): max relative spread 4.38878200181847e-06 | min over all 0.0125603542905157
+post hoc nudged-start fits with gain > 0.01: 109 | calls: {'LOSS': 106, 'STILL HIT': 3}
+  name                        tag     d_ll   hmp_lo   hmp_hi      call
+  TRZ1   posthoc_perturbed_0.01_1 0.016748 0.003036 0.003036 STILL HIT
+RPL31A posthoc_perturbed_0.0001_1 1.147291 0.000480 0.000480 STILL HIT
+RPL31A posthoc_perturbed_0.0001_2 1.147291 0.000480 0.000480 STILL HIT
+
+non-hits:
+         well  ll_recorded  ll_improved      d_ll  hmp_deposited  primary_lo  primary_hi  secondary_lo  secondary_hi
+DAmP 12 / B06    36.452727    53.560310 17.107583       0.017177    0.038516    0.038902      0.030141      0.030339
+DAmP 10 / B01    44.241310    51.285543  7.044233       0.092379    0.257854    0.258961      0.245554      0.246506

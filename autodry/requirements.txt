@@ -1,0 +1,8 @@
+# Python 3.13.18; versions used for the separate recomputation of 7-8 December 2026
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+numba==0.68.1
+matplotlib==3.11.2
+pillow==12.3.0
+# R 4.3.3 with sicegar 0.2.4 and minpack.lm 1.2-4 (not installable from this file)
