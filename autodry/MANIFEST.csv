@@ -1,22 +1,36 @@
 path,study,role,sha256,source,license
-CITATION.cff,Package documentation,Record or documentation,0d857d352928e8e4dd358ab610f3abc3c04ba42648abeb01de31ec9dbbae6519,this package,CC-BY-4.0
-EVIDENCE_STATUS.md,Package documentation,Record or documentation,057b281436c8afbcba095982313216b235878a6d1825a13c3eb65120b9e56769,this package,CC-BY-4.0
-FINAL_CLAIM_EVIDENCE_MATRIX.csv,Package documentation,Result table,f9237e32e46750a19a69d76b9962d465aecd42fefade5d9c852cb1d89ecb5aec,this package,CC-BY-4.0
+CITATION.cff,Package documentation,Record or documentation,5466088b5c595bf1f706f857a49d774979d10a804955d2c4ae6dcc7dc0bed490,this package,CC-BY-4.0
+EVIDENCE_STATUS.md,Package documentation,Record or documentation,32d768e1efce60bec2821b95f2d7a13e24c2993cb887c7d106e3b0aa061d938b,this package,CC-BY-4.0
+FINAL_CLAIM_EVIDENCE_MATRIX.csv,Package documentation,Result table,50e02dbe8e738bcc1854bb10b6a131b3c5a460bc5ac3d39b95e2a368ef23ac43,this package,CC-BY-4.0
 LICENSE.md,Package documentation,Record or documentation,8f9a9e38b08b4a57ad5fbd165f45f45dfe4f88f8abe5bf94b03a0b0cb3ec15eb,this package,CC-BY-4.0
-README.md,Package documentation,Record or documentation,2e326529a290a402636f2e1246745990c26ed0cd4aee1e86a42ec3956711645d,this package,CC-BY-4.0
+README.md,Package documentation,Record or documentation,416ecc7224e8f9a4360eecdcbe0a00b6b1da4ab513e39a717380950963c64b9f,this package,CC-BY-4.0
+RELEASE_NOTES.md,Package documentation,Record or documentation,622dbf3a3a03a74d6067ac7eb99cd8f26a46f314fe1160bf4302f868e979b315,this package,CC-BY-4.0
+ZENODO_METADATA_DRAFT.json,Package documentation,Record or documentation,6bf3f6fc1b737d7311cc0ae0996724c9fd9c955a54f9db3f606af4ebb431981f,this package,CC-BY-4.0
+archives/Paper_III_v0.6_review_evidence.zip,Archived primary analysis,Verbatim archive,cfada622de9648e3d1161a245c390a78a249a0715ce63200b9097aaa91604d74,this study,see LICENSE.md
+archives/autodry_kinetic_reproduction_v1.1_2026-12-03.zip,Archived primary analysis,Verbatim archive,1a5008dcda9cb30e87e5838a31b4bc72a6ec0e4a6eed081b2b1e2cfbb08bc013,this study,see LICENSE.md
 archives/final_qualification_code_logs_2026-12-07.zip,Verbatim archives,Archive as delivered; hash cited in the study records,d29df0055d01a5a87569bcc2adec7c4982c9e2fdc622166ef7a87768db675adb,archived package,"mixed, see LICENSE.md"
 archives/independent_21_code_logs_2026-12-07.zip,Verbatim archives,Archive as delivered; hash cited in the study records,5d406d65682f77d3913fc5beef3672c009e96470fe54a45c7e6aa3d4713413db,archived package,"mixed, see LICENSE.md"
 archives/median_tie_addendum_v2_2026-12-07.zip,Verbatim archives,Archive as delivered; hash cited in the study records,0942426c53e3fc90f7f3554fc5846b519b4774a869e84414c213044464d0ecb9,archived package,"mixed, see LICENSE.md"
+archives/paper3_bio_B3_2026-12-04.zip,Archived primary analysis,Verbatim archive,1c17675edb6795d14173098c02398b3eeb5eaf0ac43fb9d54b5e9cf499d8a343,this study,see LICENSE.md
 archives/paper3_downstream_2026-12-06.zip,Verbatim archives,Archive as delivered; hash cited in the study records,8e10eeb01a482556aebd5e18424a1a49f3e5ed96962a96b5e1ad9b7384d5639f,archived package,"mixed, see LICENSE.md"
 archives/paper3_ms_v09_build_2026-12-06.zip,Verbatim archives,Archive as delivered; hash cited in the study records,f6377d5725a010b48cc7443b864af65dcc8d1e3f916432eab515022e8baa6025,archived package,"mixed, see LICENSE.md"
 archives/paper3_strengthening_2026-12-06.zip,Verbatim archives,Archive as delivered; hash cited in the study records,91e5f420908e6b28d6c4cc83c4e3d144308c494f9274504fa0f72c188eab2842,archived package,"mixed, see LICENSE.md"
-figures/Fig1.pdf,Figures,Fig 1 redrawn from manuscript numbers,260c59c3c6a52e6d6a95ba48a1d75756de5dc59e1154140aa416663553c1d7b4,this package,CC-BY-4.0
-figures/Fig1.png,Figures,Fig 1 redrawn from manuscript numbers,8f3fb45245b87d6274b68598cc82df728066416c4a8c7564b790465c77db17c3,this package,CC-BY-4.0
-figures/Fig1.tif,Figures,Fig 1 redrawn from manuscript numbers,ba666869a2a9c82e99b81df41f21ec004f8fa6fae10ed524cfa40d22779a108a,this package,CC-BY-4.0
-figures/Fig2.tif,Figures,Export of the manuscript figure image,1885171f98745b25f43b43c2acf145ff278017b1d23715449bd1b5bae2be5853,manuscript v0.9.5,CC-BY-4.0
-figures/Fig3.tif,Figures,Export of the manuscript figure image,d9408504a27ff17a1ecf53d131b325c1c11c66a97bef312cf8efa4fedaaaf5dd,manuscript v0.9.5,CC-BY-4.0
-figures/Fig4.tif,Figures,Export of the manuscript figure image,8694a5288693d5e1b5ca69da1d3b82c8a617735851a20447defe19843d2ec617,manuscript v0.9.5,CC-BY-4.0
-figures/make_fig1.py,Figures,Script that builds the files in this directory,a42afd32edf1de55c838369b448372a3666330fecc5da0fe9fd4329e57f0ae32,this package,MIT
+figures/Fig1.pdf,Figures,Fig 1 redrawn from manuscript numbers,39abe4c9cf5085ef602f7843f37d8f3aa66c5fec46daf1f615484ea0f10494b4,this package,CC-BY-4.0
+figures/Fig1.tif,Figures,Fig 1 redrawn from manuscript numbers,df69aab05758a71844d228811bcc2ed8104854f10dd67e0307a010da59c52487,this package,CC-BY-4.0
+figures/Fig2.pdf,Figures,Figure file,f9c3bf84646ed933ae20587536f33a6de7b04e183970273b95994f24c96ab397,this package,CC-BY-4.0
+figures/Fig2.tif,Figures,Export of the manuscript figure image,5ce8baf6bf19191342cf91f649909487387fb2abdfb21358f769a2ac63855649,manuscript v0.9.5,CC-BY-4.0
+figures/Fig3.pdf,Figures,Figure file,ed4b0b329bd4826efa1508f4d3c37035bd4c64250aaff89b8843f9888009a9f1,this package,CC-BY-4.0
+figures/Fig3.tif,Figures,Export of the manuscript figure image,7948fb7e3f005660e2dae413f7d29eb3adc80374641b5d43884e7e31cab34a34,manuscript v0.9.5,CC-BY-4.0
+figures/Fig4.pdf,Figures,Figure file,6d517c704664bae0a0cfb921c3771f5ccad62672b14b215c757663f5bdea1d32,this package,CC-BY-4.0
+figures/Fig4.tif,Figures,Export of the manuscript figure image,ad975f0fbfa3c9a1dfdb45c4df8bd0fa4f0d973a7a12447660d989fcc9d7397a,manuscript v0.9.5,CC-BY-4.0
+figures/make_figs.py,Figures,Code,6c4cdab40ba67712a0fc5ffbf95806cc57cdab04ed4d030b1ebb35bb2db9f7a1,this package,MIT
+figures/source/bootstrap_summary.csv,Figures,Source table,4282f75f6e3e0a496f64ed310ac0f35527477537b1dd729e5adf9d410658761f,recorded runs of this study,CC-BY-4.0
+figures/source/new_h0_7077_hmp.csv,Figures,Source table,f16016bf1c0f8a5acb5581824227d93677c6a03e4711411c7238155c74c338bd,recorded runs of this study,CC-BY-4.0
+figures/source/new_h0_821_hmp.csv,Figures,Source table,5ef4ab11ce1d3fb531ff387c7b31f20909bf18b32c49816978c551f202c102fc,recorded runs of this study,CC-BY-4.0
+figures/source/pca_stability_asymptotic_cohorts.csv,Figures,Source table,f5e9ffd363d6e35e4c3e85b0e29ee082c2562313fd21e1829269a674d2214ea4,recorded runs of this study,CC-BY-4.0
+figures/source/pca_stability_bootstrap_cohorts.csv,Figures,Source table,5905993fb1501d276fdc11070c17ad3668ca8779393ce0c5dfd4041922621ef4,recorded runs of this study,CC-BY-4.0
+figures/source/table2_extended_intervals.csv,Figures,Source table,020c2c11f99ce3c55fcb8e99a8d5db88800b692332497b24b19fcdaa57817a00,recorded runs of this study,CC-BY-4.0
+figures/source/torc1_threshold.csv,Figures,Source table,ee6e71723ca85b5181b6117ec9b56e42a88b8112459cb083bd20d05f6d7e2f96,recorded runs of this study,CC-BY-4.0
 final_qualification/MANIFEST.txt,"Extended domain, cohort and second bootstrap (protocol 2)",Record or documentation,7d78439d22506bc2e00b58996c13563aa8c27442dbfdde6c5792eaa8320d73c0,"separate implementation, 7-8 Dec 2026",CC-BY-4.0
 final_qualification/PROTOCOL_FINAL_QUALIFICATION_FROZEN.md,"Extended domain, cohort and second bootstrap (protocol 2)",Protocol frozen before computation,43848657ea45e010d0243c1d64514be68006e7c24bad7a59a8f230c374a01808,"separate implementation, 7-8 Dec 2026",CC-BY-4.0
 final_qualification/code/a06_score.py,"Extended domain, cohort and second bootstrap (protocol 2)","Script, archived as run",7511c77c7f9f0d72aafc5699bf55f39ace93fdc64c31edb660ac3ee639cbe643,"separate implementation, 7-8 Dec 2026",MIT
@@ -79,6 +93,7 @@ median_tie/posthoc_tie_conventions.csv,Median-tie rules,Result table,d4a77e4a40e
 recomputation_21/MANIFEST.txt,Separate recomputation of the 21 affected wells (protocol 1),Record or documentation,cbc1972a8ea1c238e403aad44c2f9cf0ef8eb1a9adb38efe41ec0967646645a9,"separate implementation, 7-8 Dec 2026",CC-BY-4.0
 recomputation_21/PROTOCOL_INDEPENDENT_21_FROZEN.md,Separate recomputation of the 21 affected wells (protocol 1),Protocol frozen before computation,945792566b0f162b6c5d3a5173018e56270a8a3f6e8318863d42e5211538ee99,"separate implementation, 7-8 Dec 2026",CC-BY-4.0
 recomputation_21/S2.sha256,Separate recomputation of the 21 affected wells (protocol 1),Record or documentation,5dbf6d7d79c9cbdca53d78ca1f6c6d581cf6eedc7e82820b93bcf672bf173cb0,"separate implementation, 7-8 Dec 2026",CC-BY-4.0
+recomputation_21/code/__pycache__/model_py.cpython-313.pyc,Package documentation,Record or documentation,50917e2eaecca29dd7d01ddb41e4c697d08486c08e069ffe0a276453e115281c,this package,CC-BY-4.0
 recomputation_21/code/a01_global_checks_and_export.py,Separate recomputation of the 21 affected wells (protocol 1),"Script, archived as run",ea707d0d92b8dd72e405dae07260addc7d24e523cc304b190410026ef9999fa9,"separate implementation, 7-8 Dec 2026",MIT
 recomputation_21/code/a02_fits.R,Separate recomputation of the 21 affected wells (protocol 1),"Script, archived as run",7be8a9204826b01c420b9a1b370be70a6e69914fd08aff5da4c8895d259d8d2b,"separate implementation, 7-8 Dec 2026",MIT
 recomputation_21/code/a02_fits_v1_asrun.R,Separate recomputation of the 21 affected wells (protocol 1),"Script, archived as run",0f03d82ab8ae39577f8a95472d581cb92308a851e07b537e1131c6a1da802ab4,"separate implementation, 7-8 Dec 2026",MIT
@@ -196,6 +211,9 @@ recomputation_21/wells/w21_obs.csv,Separate recomputation of the 21 affected wel
 recomputation_21/wells/w22_curve.csv,Separate recomputation of the 21 affected wells (protocol 1),"Extract of Data File S2 for one well, or well index",9a14f8765bb8694fe68d026b009d83a2866bf7dbc6e6d79c928160378172bbf7,derived from doi:10.5061/dryad.cfxpnvxdh,terms of the AutoDRY Dryad deposit
 recomputation_21/wells/w22_dep.csv,Separate recomputation of the 21 affected wells (protocol 1),"Extract of Data File S2 for one well, or well index",5608b9e27f9b4e2e95c19c0662baff6db1e0fde7d47b6483be88b70424ba6e44,derived from doi:10.5061/dryad.cfxpnvxdh,terms of the AutoDRY Dryad deposit
 recomputation_21/wells/w22_obs.csv,Separate recomputation of the 21 affected wells (protocol 1),"Extract of Data File S2 for one well, or well index",bf96ce1e70a77f5f87c433730b6eb6680c833ef81373d842cad2b5b37e01fc0b,derived from doi:10.5061/dryad.cfxpnvxdh,terms of the AutoDRY Dryad deposit
+release_v0.6_records/HUMAN_VERIFICATION.md,Archived primary analysis,Record or documentation,c2126dde838202ae288fce3b1e81af1a1188ac4d2e5b7870ef8cd9b5f55db3cd,v0.6 compute release,CC-BY-4.0
+release_v0.6_records/RELEASE_v0.6_README.md,Archived primary analysis,Record or documentation,53553711417acefd4fd24e617a221dfd76ea604052180f84eeb09f0a6f71def1,v0.6 compute release,CC-BY-4.0
+release_v0.6_records/RELEASE_v0.6_SHA256SUMS.txt,Archived primary analysis,Record or documentation,52d2a859de8088abafdd5ea0046bc854f06f3266a2ea6ef4390485d29e316213,v0.6 compute release,CC-BY-4.0
 requirements.txt,Package documentation,Record or documentation,1736f7e1e81ec82e8fecd455be9ef5ffb5bdd5e6cc31e91ff056d055c7afe074,this package,CC-BY-4.0
 supporting_information/S1_File.txt,Supporting information,Supporting information file,5c2bdc1ee65bdafa3a93dea963120e307a399a0c5ec195e54402a317788ccdd3,built by make_si.py from the result tables,CC-BY-4.0
 supporting_information/S1_Table.csv,Supporting information,Supporting information file,7989cdaebb911c26c3e8b4b722e5f27a07f94cb00ce24d9ba165d3b73626a9dc,built by make_si.py from the result tables,CC-BY-4.0

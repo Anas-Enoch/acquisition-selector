@@ -1,0 +1,28 @@
+{
+ "title": "Reproduction package: Sensitivity of discovery calls to kinetic fit choice in the AutoDRY yeast screen",
+ "upload_type": "software",
+ "version": "1.0.0-rc1",
+ "creators": [
+  {
+   "name": "Enoch, Anas",
+   "affiliation": "Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco",
+   "orcid": "0009-0000-2920-622X"
+  }
+ ],
+ "description": "Code, frozen protocols, result tables, logs and SHA-256 manifests for a computational reanalysis of the AutoDRY yeast screen. All computation was AI-assisted; see README section 2.",
+ "access_right": "open",
+ "license": "TO BE CONFIRMED BY THE AUTHOR (proposed: MIT for code, CC-BY-4.0 for records and tables)",
+ "related_identifiers": [
+  {
+   "identifier": "10.5061/dryad.cfxpnvxdh",
+   "relation": "isDerivedFrom",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "10.1038/s41556-025-01837-0",
+   "relation": "references",
+   "resource_type": "publication-article"
+  }
+ ],
+ "notes": "DRAFT. Not deposited. This file sits inside autodry/ and is not read by Zenodo; it records proposed metadata only."
+}

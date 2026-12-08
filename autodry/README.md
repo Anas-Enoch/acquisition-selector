@@ -5,9 +5,9 @@ Package prepared 8 December 2026. The manuscript itself is not part of this pack
 
 This directory is self-contained. Nothing outside `autodry/` belongs to it.
 
-> **This package is incomplete.** It holds the separate recomputation of 7–8 December 2026 in full, and three archived
-> packages of the primary analysis as verbatim archives. The archived compute release with the bidirectional audit, the
-> clean-environment replay record and the targeted-check package are not here yet. See [Known gaps](#6-known-gaps).
+> **Release candidate 1.0.0-rc1, not released.** No tag, release or DOI exists. The package holds the separate
+> recomputation of 7–8 December 2026 in full and nine archives of the primary analysis. The archived compute release
+> (180 MB) is not in the repository. Two reported checks cannot be traced from this package. See [Known gaps](#6-known-gaps).
 
 ---
 
@@ -40,6 +40,7 @@ stated in its report: a per-well table of recorded bootstrap p-values was read w
 
 ```
 archives/                  verbatim archives; SHA-256 in SHA256SUMS.txt
+release_v0.6_records/      README, human verification checklist and checksums of the v0.6 compute release
 recomputation_21/          the 21 affected wells and two improved non-hits (protocol 1)
   PROTOCOL_INDEPENDENT_21_FROZEN.md
   code/  logs/  out/  wells/
@@ -48,9 +49,10 @@ final_qualification/       perturbation means, extended domain, cohort, second b
   PROTOCOL_FINAL_QUALIFICATION_FROZEN.md
   code/  logs/  out/  outB/  wellsB/
 supporting_information/    S1–S4 Tables and S1 File, with the script that builds them
-figures/                   Fig 1 (redrawn, with its script); Figs 2–4 as TIFF exports of the manuscript images
+figures/                   Figs 1–4 (TIFF, 300 dpi, and PDF masters), make_figs.py and its small source tables
 EVIDENCE_STATUS.md         status of every reported analysis
 FINAL_CLAIM_EVIDENCE_MATRIX.csv
+RELEASE_NOTES.md  ZENODO_METADATA_DRAFT.json
 MANIFEST.csv  SHA256SUMS.txt  requirements.txt  CITATION.cff  LICENSE.md
 ```
 
@@ -91,25 +93,33 @@ Order of execution, with `S2CSV` the directory written by `s2_map.py`:
 Versions used: Python 3.13.18 with the packages in `requirements.txt`; R 4.3.3 with sicegar 0.2.4 and minpack.lm 1.2-4.
 The bootstrap takes about 35 minutes per threshold on two cores. Everything else takes seconds to minutes.
 
+**Figures.** `python3 figures/make_figs.py <output directory>` rebuilds Figs 1–4 from files inside this package and
+needs no path edits. On 8 December 2026 it reproduced the four TIFF files byte for byte in the originating environment.
+Figure text uses Liberation Sans, which has the metrics of Arial.
+
 **Checked when this package was built.** In the originating environment, `a06_score.py` regenerated
 `evidence_table.csv`, `descriptor_detail.csv` and `all_candidates_scored.csv` byte for byte. The archives match the
 SHA-256 values cited for them. No script was rerun in a fresh environment.
 
 ## 6. Known gaps
 
-Not in this package:
+1. **The archived compute release is not in the repository.** `Paper_III_reproducibility_v0.6.zip` is 179,532,241
+   bytes, SHA-256 `39220eaca6fb2f99019e6c1e1879803cad055d6f9be8d17c222591546ab25156`. GitHub does not accept files
+   above 100 MB, and the archive bundles the two Dryad workbooks and the original R code. Its README, its human
+   verification checklist and its checksum file are in `release_v0.6_records/`. Its evidence-only companion,
+   `Paper_III_v0.6_review_evidence.zip`, is in `archives/`.
+2. **Two checks cannot be traced from this package:** the equal-budget rerun with the tied-candidate check, and the
+   calibration simulations of the conditional test. Their records are in the compute release or in later check
+   records that are not here.
+3. **Three claims are traced in part.** The archived-replay census is in the review evidence archive; the fresh-search
+   counts are not. The annotation audit is here for the map set sizes; the count of 337 of 390 directional terms is
+   not. The TORC1 results and rankings are here; the R script that produced them is in the compute release.
+4. The record of the earlier 199-replicate bootstrap check is not here.
+5. There is no one-command rerun of the analysis. See section 5. The figure script is self-contained.
+6. **Independent human verification has not been done.** `release_v0.6_records/HUMAN_VERIFICATION.md` is the
+   checklist written for it. Every check recorded in this package was run by an AI tool.
 
-1. The archived compute release with the bidirectional audit, the 21-well solver check and the TORC1 rankings
-   (`Paper_III_reproducibility_v0.6.zip`, SHA-256 `39220eaca6fb2f99019e6c1e1879803cad055d6f9be8d17c222591546ab25156`).
-2. The clean-environment replay record and the targeted-check package (equal-budget rerun, calibration simulations).
-3. The earlier audit and enrichment archives that the compute release was built from.
-4. The record of the earlier 199-replicate bootstrap check.
-5. Figure scripts for Fig 2. Figs 2–4 here are exports of the manuscript images.
-6. A one-command rerun. See section 5.
-
-Until items 1 and 2 are added, the manuscript's numbers for the search census, the calibration simulations, the
-enrichment baseline, the TORC1 scenarios and the control reproduction cannot be traced from this package alone.
-`FINAL_CLAIM_EVIDENCE_MATRIX.csv` marks each such claim.
+`FINAL_CLAIM_EVIDENCE_MATRIX.csv` marks each claim with the file that supports it, or with "not in this package".
 
 ## 7. Licences
 
