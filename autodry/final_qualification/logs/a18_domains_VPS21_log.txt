@@ -1,0 +1,5 @@
+w02 VPS21      n=85 k=4 | point 0.01256 | R15+3pt 0.01052 | R18 0.00955-0.01586 | J fixed-w min 0.01044 (S: G12 H01 H06 H11; n lo<0.01: 0, whole interval <0.01: 0) | J box min 0.00973 (S: G01 G12 H01 H11; n<0.01: 272 of 2028355) | nest viol 0 | check 0.01044/0.00973 | borderline | exact (plat | 20s
+
+real	0m25.778s
+user	0m24.769s
+sys	0m0.863s

@@ -1,0 +1,27 @@
+w00 GCN2       recorded  43.0256 | deposited-start end  51.3891 | best  51.3891 | starts within 0.01 of best: 48/61 | starts not above recorded+0.01: 13/61 | distinct end points kept 3
+w01 PRP43      recorded  45.1069 | deposited-start end  47.8961 | best  47.8961 | starts within 0.01 of best: 48/61 | starts not above recorded+0.01: 13/61 | distinct end points kept 3
+w02 VPS21      recorded  24.5604 | deposited-start end  48.8780 | best  48.8780 | starts within 0.01 of best: 46/61 | starts not above recorded+0.01: 15/61 | distinct end points kept 3
+w03 ACS1       recorded  42.9594 | deposited-start end  44.9806 | best  44.9806 | starts within 0.01 of best: 42/61 | starts not above recorded+0.01: 19/61 | distinct end points kept 3
+w04 CIT2       recorded  33.1789 | deposited-start end  41.0753 | best  41.0753 | starts within 0.01 of best: 45/61 | starts not above recorded+0.01: 16/61 | distinct end points kept 3
+w05 TRZ1       recorded  52.1228 | deposited-start end  70.6994 | best  70.6994 | starts within 0.01 of best: 54/61 | starts not above recorded+0.01: 7/61 | distinct end points kept 3
+w06 HSP60      recorded  44.6089 | deposited-start end  59.8105 | best  59.8105 | starts within 0.01 of best: 55/61 | starts not above recorded+0.01: 6/61 | distinct end points kept 3
+w07 PGK1       recorded  40.7031 | deposited-start end  54.3306 | best  54.3306 | starts within 0.01 of best: 45/61 | starts not above recorded+0.01: 16/61 | distinct end points kept 2
+w08 PRE8       recorded  37.2190 | deposited-start end  48.1005 | best  48.1005 | starts within 0.01 of best: 49/61 | starts not above recorded+0.01: 12/61 | distinct end points kept 3
+w09 POL5       recorded  32.2583 | deposited-start end  58.4760 | best  58.4760 | starts within 0.01 of best: 51/61 | starts not above recorded+0.01: 10/61 | distinct end points kept 2
+w10 RRT13      recorded  38.6086 | deposited-start end  45.4120 | best  45.4120 | starts within 0.01 of best: 51/61 | starts not above recorded+0.01: 10/61 | distinct end points kept 3
+w11 YJR151W-A  recorded  36.5980 | deposited-start end  49.9690 | best  49.9690 | starts within 0.01 of best: 46/61 | starts not above recorded+0.01: 15/61 | distinct end points kept 3
+w12 HSF1       recorded  27.4121 | deposited-start end  46.8767 | best  46.8767 | starts within 0.01 of best: 49/61 | starts not above recorded+0.01: 12/61 | distinct end points kept 3
+w13 ISM1       recorded  37.4677 | deposited-start end  49.8841 | best  49.8841 | starts within 0.01 of best: 50/61 | starts not above recorded+0.01: 11/61 | distinct end points kept 3
+w14 ENB1       recorded  41.7393 | deposited-start end  48.3282 | best  48.3282 | starts within 0.01 of best: 49/61 | starts not above recorded+0.01: 12/61 | distinct end points kept 2
+w15 YRR1       recorded  14.5886 | deposited-start end  55.1529 | best  55.1529 | starts within 0.01 of best: 48/61 | starts not above recorded+0.01: 13/61 | distinct end points kept 3
+w16 YCR101C    recorded  34.3739 | deposited-start end  45.5900 | best  45.5900 | starts within 0.01 of best: 42/61 | starts not above recorded+0.01: 19/61 | distinct end points kept 3
+w17 MET5       recorded  34.2043 | deposited-start end  45.6581 | best  45.6581 | starts within 0.01 of best: 49/61 | starts not above recorded+0.01: 12/61 | distinct end points kept 3
+w18 RPL31A     recorded  26.5250 | deposited-start end  55.5351 | best  55.5351 | starts within 0.01 of best: 40/61 | starts not above recorded+0.01: 21/61 | distinct end points kept 3
+w19 ALG1       recorded  39.3163 | deposited-start end  47.7478 | best  47.7478 | starts within 0.01 of best: 46/61 | starts not above recorded+0.01: 15/61 | distinct end points kept 3
+w20 CSL4       recorded  41.8647 | deposited-start end  53.2061 | best  53.2061 | starts within 0.01 of best: 48/61 | starts not above recorded+0.01: 13/61 | distinct end points kept 3
+w21 nonhit1    recorded  36.4527 | deposited-start end  53.5603 | best  53.5603 | starts within 0.01 of best: 46/61 | starts not above recorded+0.01: 15/61 | distinct end points kept 3
+w22 nonhit2    recorded  44.2413 | deposited-start end  51.2855 | best  51.2855 | starts within 0.01 of best: 47/61 | starts not above recorded+0.01: 14/61 | distinct end points kept 3
+
+real	0m33.138s
+user	0m32.528s
+sys	0m0.150s

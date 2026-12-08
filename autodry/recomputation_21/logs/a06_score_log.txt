@@ -1,0 +1,75 @@
+plates: medians reproducible from the deposit -> {'KO 70': (False, '6.0e-02'), 'DAmP 1': (False, '9.5e-02'), 'KO Mix 1': (np.True_, '5.3e-14'), 'KO 37': (np.True_, '5.2e-14'), 'KO 16': (np.True_, '5.7e-14'), 'DAmP 8': (np.True_, '5.0e-14'), 'DAmP 9': (np.True_, '7.1e-14'), 'DAmP 3': (np.True_, '5.7e-14'), 'DAmP 2': (np.True_, '7.1e-14'), 'KO 36': (np.True_, '5.7e-14'), 'KO 72': (False, '8.8e-02'), 'KO 25': (np.True_, '5.0e-14'), 'KO 20': (np.True_, '5.7e-14'), 'KO 26': (np.True_, '5.7e-14'), 'KO 50': (False, '3.9e-02'), 'DAmP 10': (np.True_, '6.8e-14'), 'DAmP 12': (np.True_, '5.7e-14')}
+wid      name  ll_recorded  ll_recovered  ll_improved   d_ll     improved_from    plate_medians
+w00      GCN2       43.026        43.026       51.389 8.3634 python_polished_1 deposited (held)
+w01     PRP43       45.107        45.107       47.896 2.7893 python_polished_1 deposited (held)
+w02     VPS21        24.56         24.56       48.878 24.318 python_polished_1       recomputed
+w03      ACS1       42.959        42.959       44.981 2.0212 python_polished_1       recomputed
+w04      CIT2       33.179        33.179       41.075 7.8965 python_polished_1       recomputed
+w05      TRZ1       52.123        52.123       70.699 18.577 python_polished_1       recomputed
+w06     HSP60       44.609        44.609       59.811 15.202 python_polished_1       recomputed
+w07      PGK1       40.703        40.703       54.331 13.628      python_raw_1       recomputed
+w08      PRE8       37.219        37.219       48.101 10.882 python_polished_1       recomputed
+w09      POL5       32.258        32.258       58.476 26.218      python_raw_1 deposited (held)
+w10     RRT13       38.609        38.609       45.412 6.8034 python_polished_1       recomputed
+w11 YJR151W-A       36.598        36.598       49.969 13.371 python_polished_1 deposited (held)
+w12      HSF1       27.412        27.413       46.877 19.465 python_polished_1 deposited (held)
+w13      ISM1       37.468        37.468       49.884 12.416 python_polished_1       recomputed
+w14      ENB1       41.739        41.739       48.328 6.5889      python_raw_1       recomputed
+w15      YRR1       14.589        14.589       55.153 40.564 python_polished_1       recomputed
+w16   YCR101C       34.374        34.374        45.59 11.216 python_polished_1       recomputed
+w17      MET5       34.204        34.204       45.658 11.454 python_polished_1       recomputed
+w18    RPL31A       26.525        26.525       55.535  29.01 python_polished_1 deposited (held)
+w19      ALG1       39.316        39.316       47.748 8.4315 python_polished_1       recomputed
+w20      CSL4       41.865        41.865       53.206 11.341 python_polished_1       recomputed
+w21   nonhit1       36.453        36.453        53.56 17.108 python_polished_1       recomputed
+w22   nonhit2       44.241        44.241       51.286 7.0442 python_polished_1       recomputed
+wid      name  hmp_deposited  hmp_dep_recomputed_lo  hmp_dep_recomputed_hi  max_err15_rel  max_err3_abs   C1   C2  C3_desc15  C3_three  C3_hmp
+w00      GCN2      0.0013212              0.0013212              0.0013212     1.8601e-11    2.7311e-14 True True       True      True    True
+w01     PRP43       0.003787               0.003787               0.003787     3.6497e-15    2.0428e-14 True True       True      True    True
+w02     VPS21     0.00044952             0.00044952             0.00044952     7.3811e-13    1.0658e-14 True True       True      True    True
+w03      ACS1      0.0010644              0.0010644              0.0010644     1.6185e-11    1.5987e-14 True True       True      True    True
+w04      CIT2     0.00099049             0.00099049             0.00099049     6.3751e-15    1.8652e-14 True True       True      True    True
+w05      TRZ1      0.0030548              0.0030548              0.0030548      1.165e-11    1.3323e-14 True True       True      True    True
+w06     HSP60      0.0013895              0.0013895              0.0013895     1.6362e-11    3.5527e-15 True True       True      True    True
+w07      PGK1     0.00095491             0.00095491             0.00095491              0     2.609e-15 True True       True      True    True
+w08      PRE8       0.001162               0.001162               0.001162     2.0625e-15    6.2172e-15 True True       True      True    True
+w09      POL5      0.0012477              0.0012477              0.0012477     1.4977e-11    2.1538e-14 True True       True      True    True
+w10     RRT13      0.0010669              0.0010669              0.0010669     1.9531e-12    3.1974e-14 True True       True      True    True
+w11 YJR151W-A      0.0015127              0.0015127              0.0015127     1.5837e-11    5.3291e-15 True True       True      True    True
+w12      HSF1      0.0065972              0.0065965              0.0065974     0.00020987    0.00031408 True True       True      True    True
+w13      ISM1      0.0012233              0.0012233              0.0012233     3.2949e-11    8.4377e-15 True True       True      True    True
+w14      ENB1      0.0010989              0.0010989              0.0010989     1.5369e-11    1.6875e-14 True True       True      True    True
+w15      YRR1      0.0022339              0.0022339              0.0022339     7.3486e-09     2.943e-09 True True       True      True    True
+w16   YCR101C      0.0012857              0.0012857              0.0012857     3.9936e-12    1.7764e-15 True True       True      True    True
+w17      MET5      0.0010969              0.0010969              0.0010969     2.9066e-13    3.6415e-14 True True       True      True    True
+w18    RPL31A     0.00036553             0.00036553             0.00036553     2.9727e-25    5.7176e-15 True True       True      True    True
+w19      ALG1     0.00052419             0.00052419             0.00052419      1.177e-11    6.2172e-15 True True       True      True    True
+w20      CSL4      0.0012386              0.0012386              0.0012386      8.794e-12    8.4377e-15 True True       True      True    True
+w21   nonhit1       0.017177               0.017177               0.017177     1.4314e-11    2.0428e-14 True True       True      True   False
+w22   nonhit2       0.092379               0.092379               0.092379     1.2942e-12    6.2172e-15 True True       True      True   False
+wid      name  primary_lo  primary_hi  secondary_lo  secondary_hi  table2like_lo  table2like_hi  joint_lo  joint_hi           scoring_basis   C4                verdict
+w00      GCN2    0.016661     0.01675      0.016668      0.016757       0.016668       0.016757  0.016661   0.01675 primary (18 recomputed) LOSS              CONFIRMED
+w01     PRP43    0.016503    0.017027      0.016475      0.016647       0.016475       0.016647  0.016503  0.017027 primary (18 recomputed) LOSS              CONFIRMED
+w02     VPS21     0.01256    0.012599      0.016082      0.016122       0.015785       0.015833   0.01256  0.012599 primary (18 recomputed) LOSS              CONFIRMED
+w03      ACS1    0.020131    0.020822      0.020021      0.020699        0.02002       0.020697  0.020131  0.020822 primary (18 recomputed) LOSS              CONFIRMED
+w04      CIT2    0.026904    0.028396       0.02528       0.02591       0.025268       0.025898  0.026904  0.028396 primary (18 recomputed) LOSS              CONFIRMED
+w05      TRZ1    0.031695    0.031767      0.031363      0.031431       0.031354       0.031423  0.031695  0.031767 primary (18 recomputed) LOSS              CONFIRMED
+w06     HSP60    0.039873    0.040226      0.040408      0.040684         0.0404       0.040676  0.039873  0.040226 primary (18 recomputed) LOSS              CONFIRMED
+w07      PGK1    0.043282    0.043961      0.042537      0.043182       0.042523       0.043168  0.043282  0.043961 primary (18 recomputed) LOSS              CONFIRMED
+w08      PRE8    0.043534    0.043724      0.043472      0.043661       0.043462       0.043651  0.043534  0.043724 primary (18 recomputed) LOSS              CONFIRMED
+w09      POL5    0.064218     0.06453      0.060075      0.060183       0.060075       0.060183  0.064218   0.06453 primary (18 recomputed) LOSS              CONFIRMED
+w10     RRT13    0.060251    0.062468      0.060115       0.06232       0.059982       0.062177   0.05739  0.059402 primary (18 recomputed) LOSS              CONFIRMED
+w11 YJR151W-A    0.073416    0.073719      0.076612      0.076927       0.076612       0.076927  0.073416  0.073719 primary (18 recomputed) LOSS              CONFIRMED
+w12      HSF1      0.1022     0.10227      0.090809      0.090851       0.090809       0.090851    0.1022   0.10227 primary (18 recomputed) LOSS              CONFIRMED
+w13      ISM1     0.11894     0.11948       0.11179       0.11221        0.11164        0.11206   0.11894   0.11948 primary (18 recomputed) LOSS              CONFIRMED
+w14      ENB1     0.21412     0.21636       0.20364       0.20563        0.20334        0.20532   0.21462   0.21497 primary (18 recomputed) LOSS              CONFIRMED
+w15      YRR1     0.48242     0.48337       0.19826       0.19839        0.19699        0.19717   0.48242   0.48337 primary (18 recomputed) LOSS              CONFIRMED
+w16   YCR101C     0.28602     0.28752       0.27427       0.27561        0.27092        0.27191   0.28602   0.28752 primary (18 recomputed) LOSS              CONFIRMED
+w17      MET5     0.46656     0.46736       0.40286        0.4033        0.38503        0.38634   0.48036   0.48141 primary (18 recomputed) LOSS              CONFIRMED
+w18    RPL31A     0.58445     0.58621       0.55762       0.55913        0.55762        0.55913   0.58445   0.58621 primary (18 recomputed) LOSS              CONFIRMED
+w19      ALG1    0.013046    0.013085      0.012604      0.012606       0.012604       0.012606  0.013051  0.013088 primary (18 recomputed) LOSS              CONFIRMED
+w20      CSL4    0.012814    0.013474      0.012835      0.013495       0.012834       0.013494  0.012814  0.013474 primary (18 recomputed) LOSS              CONFIRMED
+w21   nonhit1    0.038516    0.038902      0.030141      0.030339       0.030141       0.030339  0.038516  0.038902        none (C3 failed) LOSS (non-hit: descriptive)
+w22   nonhit2     0.25785     0.25896       0.24555       0.24651        0.24555        0.24651   0.26158   0.26278        none (C3 failed) LOSS (non-hit: descriptive)
+
+verdicts: {'CONFIRMED': 21, '(non-hit: descriptive)': 2}

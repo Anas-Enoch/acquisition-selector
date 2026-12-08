@@ -1,0 +1,77 @@
+wid      name                                                   active  rel_proj_grad  dll_on_face  dll_best  sicegar_exact
+w00      GCN2                                           slope2Param=hi        0.01336    8.585e-11     8.363              0
+w01     PRP43                                 midPointDistanceParam=hi          32.03    1.905e-11     2.789          2.789
+w02     VPS21                                           slope1Param=hi       0.007227    3.435e-12     24.32              0
+w03      ACS1                                           slope2Param=hi       0.006139    3.063e-09     2.021              0
+w04      CIT2                                           slope2Param=hi       0.008017    1.372e-09     7.896              0
+w05      TRZ1 midPointDistanceParam=hi,finalAsymptoteIntensityRatio=lo          88.86      0.01675     18.58          18.58
+w06     HSP60                                           slope2Param=hi         0.0143    2.646e-10      15.2              0
+w07      PGK1                                           slope2Param=hi        0.01586    6.373e-11     13.63              0
+w08      PRE8                                           slope2Param=hi        0.01004     2.81e-10     10.88              0
+w09      POL5                                           slope2Param=hi        0.01415    3.595e-12     26.22              0
+w10     RRT13                                           slope2Param=hi        0.01085    1.513e-11     6.803              0
+w11 YJR151W-A                                           slope2Param=hi       0.009178     2.94e-11     13.37              0
+w12      HSF1                          finalAsymptoteIntensityRatio=lo          25.23        18.94     19.46          18.94
+w13      ISM1                                           slope2Param=hi        0.02797    1.151e-11     12.42      9.948e-14
+w14      ENB1                                           slope2Param=hi       0.008775    1.845e-11     6.589              0
+w15      YRR1 midPointDistanceParam=hi,finalAsymptoteIntensityRatio=lo          13.15       0.4378     40.56          40.56
+w16   YCR101C                                           slope2Param=hi        0.01215    7.273e-10     11.22              0
+w17      MET5                                           slope2Param=hi       0.006713    1.407e-10     11.45      9.948e-14
+w18    RPL31A                            slope1Param=hi,slope2Param=hi       0.007101            0     29.01              0
+w19      ALG1                                 midPointDistanceParam=hi          37.61     5.89e-12     8.432          8.432
+w20      CSL4                                           slope2Param=hi         0.0115    7.772e-10     11.34              0
+w21   nonhit1 midPointDistanceParam=hi,finalAsymptoteIntensityRatio=lo           40.1      0.01138     17.11          16.53
+w22   nonhit2                                 midPointDistanceParam=hi           44.8    7.023e-11     7.044          7.044
+wid      name           nudged_1e6           nudged_1e4           nudged_1e2
+w00      GCN2    -0.00 -0.00 +8.36    +8.36 -0.02 -0.00    +8.36 +8.36 -0.00
+w01     PRP43    +2.79 +2.79 +2.79    +2.79 +2.79 +2.79    +2.79 -0.00 +2.79
+w02     VPS21  +24.32 +24.32 -0.00   -0.00 +24.32 -0.00  +24.32 -0.00 +24.32
+w03      ACS1    -0.00 -0.00 +2.02    +2.02 +2.02 +2.02   -18.21 +2.02 +0.00
+w04      CIT2    -0.00 -0.00 -0.00    +7.90 -0.00 -0.00    +7.90 +7.90 +7.90
+w05      TRZ1 +18.58 +18.58 +18.58 +18.58 +18.58 +18.58  +0.02 +18.58 +18.58
+w06     HSP60  -0.00 +15.20 +15.20  +15.20 +15.20 -0.00 -20.47 +15.20 -26.88
+w07      PGK1    -0.00 -0.00 -0.00    -0.00 -0.00 +0.00 -16.80 -26.38 +13.63
+w08      PRE8   +10.88 -0.00 -0.00    +0.00 +0.00 +0.00  -2.69 +10.88 -22.42
+w09      POL5   -0.00 +26.22 -0.00  +26.22 -0.00 +26.22 +26.22 -17.34 +26.22
+w10     RRT13    +6.80 -0.00 -0.00    +6.80 +6.80 -0.00   +6.80 +6.80 -26.72
+w11 YJR151W-A   -0.00 +13.37 -0.00  +13.37 +13.37 -0.01  -0.00 +13.37 +13.37
+w12      HSF1 +19.46 +18.94 +19.46 +19.46 +19.46 +19.46 +19.46 +18.94 +18.94
+w13      ISM1   -0.00 +12.42 -0.00    -0.00 -0.01 -0.00  -0.00 +12.42 +12.42
+w14      ENB1    +6.59 +6.59 +0.00    -0.01 -0.00 +6.59   -20.67 +6.59 -0.00
+w15      YRR1 +38.35 +40.56 +40.56 +38.35 +40.56 +38.35 +38.35 +38.35 +40.56
+w16   YCR101C  -0.00 +11.22 +11.22   -0.00 +11.22 -0.00  +11.22 -0.80 +11.22
+w17      MET5  +11.45 -0.00 +11.45  -0.00 +11.45 +11.45 +11.45 -13.79 +11.45
+w18    RPL31A    -0.00 -0.00 -0.00    +1.15 +1.15 +0.00  +29.01 -12.25 -6.35
+w19      ALG1    +8.43 +8.43 +8.43    +8.43 +8.43 +8.43    +8.43 +8.43 +8.43
+w20      CSL4   +11.34 +0.00 -0.00    -0.01 -0.00 +0.00 +11.34 +11.34 -23.14
+w21   nonhit1 +16.53 +17.11 +17.11 +17.11 +17.11 +16.53 +17.11 +17.11 +17.11
+w22   nonhit2    +7.04 +7.04 +7.04    +7.04 +7.04 +7.04    +7.04 +7.04 +7.04
+wid      name                        authors_dll authors_calls  authors_improved  authors_nonhit
+w00      GCN2      +8.36 +8.36 +8.36 +8.36 +8.36     N N N N N                 5               5
+w01     PRP43      -0.00 +0.00 +2.79 +2.79 +2.79     H H N N N                 3               3
+w02     VPS21 +24.32 +24.32 +24.32 +24.32 +24.32     N N N N N                 5               5
+w03      ACS1      +2.02 +2.02 +2.02 +2.02 +2.02     N N N N N                 5               5
+w04      CIT2      +7.90 +7.90 +7.90 +7.90 +7.90     N N N N N                 5               5
+w05      TRZ1  +18.58 -0.00 +18.58 +18.58 +18.58     N H N N N                 4               4
+w06     HSP60 +15.20 +15.20 +15.20 +15.20 +15.20     N N N N N                 5               5
+w07      PGK1 +13.63 +13.63 +13.63 +13.63 +13.63     N N N N N                 5               5
+w08      PRE8 +10.88 +10.88 +10.88 +10.88 +10.88     N N N N N                 5               5
+w09      POL5 +26.22 +26.22 +26.22 +26.22 +26.22     N N N N N                 5               5
+w10     RRT13      +6.80 +6.80 +6.80 +6.80 +6.80     N N N N N                 5               5
+w11 YJR151W-A +13.37 +13.37 +13.37 +13.37 +13.37     N N N N N                 5               5
+w12      HSF1 +19.46 +19.46 +19.46 +19.46 +19.46     N N N N N                 5               5
+w13      ISM1 +12.42 +12.42 +12.42 +12.42 +12.42     N N N N N                 5               5
+w14      ENB1      +6.59 +6.59 +6.59 +6.59 +6.59     N N N N N                 5               5
+w15      YRR1 +40.56 +40.56 +40.56 +40.56 +40.56     N N N N N                 5               5
+w16   YCR101C +11.22 +11.22 +11.22 +11.22 +11.22     N N N N N                 5               5
+w17      MET5 +11.45 +11.45 +11.45 +11.45 +11.45     N N N N N                 5               5
+w18    RPL31A +29.01 +29.01 +29.01 +29.01 +29.01     N N N N N                 5               5
+w19      ALG1      +8.43 +8.43 +8.43 +8.43 +8.43     N N N N N                 5               5
+w20      CSL4 +11.34 +11.34 +11.34 +11.34 +11.34     N N N N N                 5               5
+w21   nonhit1   +17.11 +0.00 +17.11 -0.00 +17.11     N N N N N                 3               5
+w22   nonhit2      +7.04 +7.04 +7.04 +7.04 +7.04     N N N N N                 5               5
+
+hits (21): sicegar from the exact recovered vector stays within 0.01 of the recorded likelihood in 16 wells
+hits (21): deposited vector improvable with active bounds held (gain on the face > 0.01) in 3 wells
+hits (21): authors' call improved in 5/5 reruns: 19 | in 1-4: 2 | in 0: 0
+hits (21): reruns of the authors' call scored non-hit: 102 of 105

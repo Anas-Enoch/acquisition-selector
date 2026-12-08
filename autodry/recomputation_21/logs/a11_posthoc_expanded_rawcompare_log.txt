@@ -1,0 +1,33 @@
+mode strict: both ends match Table 2 to printed precision in 11/21; unmatched: {'PRP43': (np.float64(0.00961), np.float64(0.02289), (0.01131, 0.02276)), 'VPS21': (np.float64(0.01292), np.float64(0.02021), (0.01292, 0.019)), 'CIT2': (np.float64(0.02122), np.float64(0.03157), (0.0213, 0.02975)), 'PGK1': (np.float64(0.02722), np.float64(0.06717), (0.02852, 0.06687)), 'PRE8': (np.float64(0.02833), np.float64(0.0649), (0.03205, 0.06255)), 'POL5': (np.float64(0.03701), np.float64(0.07617), (0.03857, 0.07361)), 'YJR151W-A': (np.float64(0.05551), np.float64(0.10228), (0.05639, 0.0865)), 'HSF1': (np.float64(0.05939), np.float64(0.1279), (0.06671, 0.12658)), 'RPL31A': (np.float64(0.47365), np.float64(0.60832), (0.50864, 0.60554)), 'ALG1': (np.float64(0.00674), np.float64(0.02054), (0.00675, 0.02052))}
+mode raw: both ends match Table 2 to printed precision in 11/21; unmatched: {'PRP43': (np.float64(0.01135), np.float64(0.02288), (0.01131, 0.02276)), 'VPS21': (np.float64(0.01418), np.float64(0.02014), (0.01292, 0.019)), 'CIT2': (np.float64(0.0213), np.float64(0.02987), (0.0213, 0.02975)), 'PGK1': (np.float64(0.02918), np.float64(0.06584), (0.02852, 0.06687)), 'PRE8': (np.float64(0.03276), np.float64(0.06256), (0.03205, 0.06255)), 'POL5': (np.float64(0.03855), np.float64(0.07344), (0.03857, 0.07361)), 'YJR151W-A': (np.float64(0.05557), np.float64(0.08521), (0.05639, 0.0865)), 'HSF1': (np.float64(0.06687), np.float64(0.12664), (0.06671, 0.12658)), 'RPL31A': (np.float64(0.50799), np.float64(0.60667), (0.50864, 0.60554)), 'ALG1': (np.float64(0.00692), np.float64(0.02051), (0.00675, 0.02052))}
+
+per well: plate size, descriptors whose implied median coincides with an observed value (|diff| < 1e-9), and for those, on which side the raw comparison puts it
+  GCN2       KO 70     n= 85 coincide  0: 
+  PRP43      DAmP 1    n= 56 coincide 15: slope1Param:?, slope2Param:?, slope1:neither, slope2:?, A_start:below, A_max:?, A_final:above, T50_1:?, T50_2:?, T_lag_1:above, T_lag_2:below, T_final_1:?, T_final_2:?, Dynamic_range_1:?, Dynamic_range_2:?
+  VPS21      KO Mix 1  n= 85 coincide 15: slope1Param:below, slope2Param:below, slope1:below, slope2:above, A_start:below, A_max:neither, A_final:neither, T50_1:above, T50_2:neither, T_lag_1:neither, T_lag_2:below, T_final_1:below, T_final_2:above, Dynamic_range_1:below, 
+  ACS1       KO 37     n= 86 coincide  0: 
+  CIT2       KO 16     n= 89 coincide 15: slope1Param:above, slope2Param:neither, slope1:above, slope2:above, A_start:below, A_max:above, A_final:above, T50_1:neither, T50_2:below, T_lag_1:above, T_lag_2:above, T_final_1:neither, T_final_2:above, Dynamic_range_1:above, Dy
+  TRZ1       DAmP 8    n= 72 coincide  0: 
+  HSP60      DAmP 9    n= 68 coincide  0: 
+  PGK1       DAmP 3    n= 85 coincide 15: slope1Param:below, slope2Param:below, slope1:below, slope2:below, A_start:below, A_max:above, A_final:below, T50_1:below, T50_2:above, T_lag_1:above, T_lag_2:above, T_final_1:above, T_final_2:below, Dynamic_range_1:above, Dynamic_
+  PRE8       DAmP 2    n= 83 coincide 15: slope1Param:below, slope2Param:below, slope1:below, slope2:above, A_start:below, A_max:above, A_final:below, T50_1:below, T50_2:above, T_lag_1:above, T_lag_2:neither, T_final_1:below, T_final_2:above, Dynamic_range_1:above, Dynami
+  POL5       DAmP 1    n= 56 coincide 15: slope1Param:?, slope2Param:below, slope1:above, slope2:neither, A_start:neither, A_max:above, A_final:?, T50_1:?, T50_2:?, T_lag_1:above, T_lag_2:neither, T_final_1:?, T_final_2:?, Dynamic_range_1:?, Dynamic_range_2:?
+  RRT13      KO 36     n= 86 coincide  0: 
+  YJR151W-A  KO 72     n= 78 coincide 15: slope1Param:below, slope2Param:neither, slope1:below, slope2:above, A_start:?, A_max:neither, A_final:?, T50_1:above, T50_2:above, T_lag_1:?, T_lag_2:below, T_final_1:above, T_final_2:above, Dynamic_range_1:above, Dynamic_range_2:
+  HSF1       DAmP 1    n= 56 coincide 15: slope1Param:?, slope2Param:?, slope1:above, slope2:above, A_start:neither, A_max:?, A_final:neither, T50_1:?, T50_2:?, T_lag_1:above, T_lag_2:neither, T_final_1:?, T_final_2:?, Dynamic_range_1:?, Dynamic_range_2:above
+  ISM1       KO 25     n= 86 coincide  0: 
+  ENB1       KO 36     n= 86 coincide  0: 
+  YRR1       KO 20     n= 88 coincide  0: 
+  YCR101C    KO 26     n= 90 coincide  0: 
+  MET5       KO 36     n= 86 coincide  0: 
+  RPL31A     KO 50     n= 88 coincide 15: slope1Param:below, slope2Param:?, slope1:below, slope2:below, A_start:below, A_max:above, A_final:?, T50_1:above, T50_2:below, T_lag_1:?, T_lag_2:neither, T_final_1:above, T_final_2:below, Dynamic_range_1:?, Dynamic_range_2:below
+  ALG1       DAmP 3    n= 85 coincide 15: slope1Param:neither, slope2Param:above, slope1:below, slope2:below, A_start:neither, A_max:above, A_final:neither, T50_1:neither, T50_2:neither, T_lag_1:above, T_lag_2:neither, T_final_1:above, T_final_2:below, Dynamic_range_1:bel
+  CSL4       DAmP 10   n= 76 coincide  0: 
+  nonhit1    DAmP 12   n= 32 coincide  0: 
+  nonhit2    DAmP 10   n= 76 coincide  0: 
+
+expanded, three means recomputed, mode strict: lower end < 0.01 in ['PRP43', 'ALG1', 'CSL4'] | lowest five [(np.float64(0.00687), 'ALG1'), (np.float64(0.00962), 'PRP43'), (np.float64(0.00964), 'CSL4'), (np.float64(0.01046), 'VPS21'), (np.float64(0.01076), 'GCN2')]
+
+expanded, three means recomputed, mode raw: lower end < 0.01 in ['ALG1', 'CSL4'] | lowest five [(np.float64(0.00705), 'ALG1'), (np.float64(0.00964), 'CSL4'), (np.float64(0.01076), 'GCN2'), (np.float64(0.01127), 'VPS21'), (np.float64(0.01136), 'PRP43')]
+
+expanded, Paper III rule (three held): lower end < 0.01 under tolerance rule: ['PRP43', 'ALG1', 'CSL4'] | under raw rule: ['ALG1', 'CSL4']

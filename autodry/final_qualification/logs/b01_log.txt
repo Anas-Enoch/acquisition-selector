@@ -1,0 +1,22 @@
+B1. eligible hits 1644; flagged (B2n >= 179.82) 127; all flagged are hits: True by construction; flagged among ALL 18-descriptor wells 127
+    crossings after omitting five descriptors 62; of the ten named wells present among crossings 10; cohort 52
+B2. WT wells 185; 97.5th percentile of normalised B2: 70.7734 (linear interpolation); other conventions: {'lower': 70.156, 'higher': 71.7, 'nearest': 70.156, 'median_unbiased': 71.734} | percentile bootstrap 95% interval [66.49, 82.11] | WT max 94.33; WT at the bound (>=179.82): 0
+B3. wells 52; my original-box best vs recorded likelihood: max gain 0.0000, min -0.0000; wells with |diff| <= 0.01: 52
+    b0 = 70.77: rejections p<0.05: 31; p<0.01: 20; p<0.001: 6; in [0.01, 0.05): 11; non-rejected 21; median p among rejections 0.005; zero statistics 0
+    b0 = 82.1: rejections p<0.05: 15; p<0.01: 3; p<0.001: 3; in [0.01, 0.05): 12; non-rejected 37; median p among rejections 0.028; zero statistics 0
+   plate pos      name  n  stat_70.77  p_asym_70.77  stat_82.1  p_asym_82.1
+    KO 3 E11      ERG6 18      1.9742        0.0800     1.0681       0.1507
+    KO 3 H10      EIS1 18      3.2115        0.0366     1.7683       0.0918
+   KO 72 E08 YGL007C-A 20      2.8979        0.0443     1.0907       0.1482
+KO Mix 3 C09      SET5 20      6.7179        0.0048     2.8767       0.0449
+KO Mix 3 D04   YLR152C 20      8.9082        0.0014     3.6718       0.0277
+KO Mix 3 D06      SHH4 20      3.5812        0.0292     1.2796       0.1290
+KO Mix 3 E10      STB6 20      6.5072        0.0054     2.9847       0.0420
+KO Mix 3 F10   YGR035C 20      8.6646        0.0016     3.2391       0.0360
+KO Mix 7 B05      PRM5 20      6.8073        0.0045     2.9470       0.0430
+KO Mix 7 B10      AYR1 20      3.2999        0.0346     1.2058       0.1361
+KO Mix 7 E07      LSP1 20      7.1299        0.0038     2.9851       0.0420
+
+real	0m58.949s
+user	0m57.196s
+sys	0m0.112s

@@ -1,0 +1,19 @@
+controls sheet: wells 720 | ORFs {'YDL077C': 4212, 'YGL180W': 4122, 'YEL074W': 594, 'YDR535C': 270, 'YCR102W-A': 108} | plates 81 | library plates 81
+wells in both sheets: 21
+wells present in both sheets: max disagreement of Value 0.00e+00
+implied median (Value - Perturbation) constant within plate x descriptor: max spread 7.10e-12 over 1187 cells
+  median of Value over library wells only      : cells 1187, exact (<1e-9) 19, max abs diff 3.35
+  median of Value over library + control wells : cells 1187, exact (<1e-9) 1032, max abs diff 0.789
+  median of Value over control wells only      : cells 1187, exact (<1e-9) 0, max abs diff 67.5
+curve sheet: wells 6458 | Types {'KO': 225992, 'DAmP': 34418} | Plate_controls {nan: 231466, '+': 28944}
+typ           DAmP    KO
+inlib inctrl            
+False True     114   585
+True  False    829  4909
+      True       3    18
+grid lengths: {41: 6185, 25: 273}
+  plate-median curve over all wells with a curve      : rows 18828, exact (<1e-8) 16458, <=0.02 16731, max abs diff 0.39, median 5.77e-15
+  plate-median curve over library wells               : rows 18828, exact (<1e-8) 0, <=0.02 1440, max abs diff 4.19, median 0.296
+  plate-median curve over library + control wells     : rows 18828, exact (<1e-8) 16458, <=0.02 16731, max abs diff 0.39, median 5.77e-15
+  plate-median curve over control wells               : rows 18828, exact (<1e-8) 0, <=0.02 0, max abs diff 47.9, median 18.4
+  plate-median curve over Plate_controls == '+'       : rows 18828, exact (<1e-8) 0, <=0.02 0, max abs diff 47.9, median 18.4

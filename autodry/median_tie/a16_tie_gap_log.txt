@@ -1,0 +1,2 @@
+all 81 plates: plate x descriptor cells 1187; cells with a rounding-level tie 616; largest tie 0.00e+00 (abs 0.00e+00); smallest genuine difference 9.59e-07 (abs 1.63e-06); exact zeros 616
+the 17 plates of the 23 wells: plate x descriptor cells 255; cells with a rounding-level tie 105; largest tie 0.00e+00 (abs 0.00e+00); smallest genuine difference 9.59e-07 (abs 8.57e-05); exact zeros 105
