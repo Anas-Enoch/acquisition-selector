@@ -86,12 +86,13 @@ Both runs were made on 9 December 2026.
 | E1 sensitivity | Every value identical; only the recorded SciPy version differs | Every value identical; only the recorded versions differ |
 | G1-R timing check | Byte-identical | Not run |
 
-In both runs every selected candidate, decision, count and interval endpoint was identical to the saved results.
+In both runs, the selected candidates, decisions and counts agreed with the saved results, and the raw G1-R
+interval bounds agreed within the stated floating-point tolerance.
 Floating-point comparisons exclude the fields that measure round-off. They also exclude the population audit's
 covariance hashes, which hash floating-point bytes.
 
-**Platform note.** On Linux x86_64 with NumPy 2.4.4, the frozen G1-R integrity checker, run unmodified, rejects
-3,631 of 360,000 records. There, `np.logspace` computes one ridge-penalty grid value, 10^−0.8, one unit in the last
+**Platform note.** The one-ULP rejection was observed on the tested Linux x86_64 stack with NumPy 2.4.4, where
+the unmodified frozen G1-R integrity checker rejected 3,631 of 360,000 records. There, `np.logspace` computes one ridge-penalty grid value, 10^−0.8, one unit in the last
 place (1 ulp) away from the value stored in the log, and the checker tests exact set membership. On macOS arm64 the
 checker passes unmodified. When the checker fails, `reproduce.py` confirms that this is the only problem, reruns the
 checker with the grid widened by one ulp in memory and says so in its output; no file is changed. The analysis itself
