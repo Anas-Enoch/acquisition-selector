@@ -1,8 +1,8 @@
 # Reproduction package: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-Package version 1.12.0, prepared 19 November 2026 for manuscript version 1.12. The manuscript itself is not part of
-this package.
+Package version 1.12.2 for manuscript version 1.12. The original package was prepared 19 November 2026.
+This revision corrects the replay instructions following a source review. The manuscript is distributed separately.
 
 This package contains every protocol, script, frozen record and saved result that the manuscript's numbers rest on. It
 also includes the scripts needed to recompute those numbers, and nothing else. Every file sits at the same relative path
@@ -43,7 +43,7 @@ SHA-256 and source commit. `SHA256SUMS.txt` verifies the whole package.
 |---|---|---|---|---|
 | **A. Number check** | Recomputes 49 headline numbers and Tables 1, 2 and 4 from the saved outputs | All | Seconds | This package |
 | **B. Re-analysis** | Reruns each study's frozen analysis on its saved replicate log | NOVA-D, G1-R | Minutes | This package |
-| **C. Full rerun** | Regenerates the data and results from code and seeds | NOVA-D, G1-R, population diagnostics, post hoc | Population diagnostics and post hoc: seconds to minutes. G1-R: about 20 minutes of recorded chunk wall time. NOVA-D: about 36 h wall on four partitions (145 CPU-hours). | This package |
+| **C. Full rerun** | Regenerates the data and results from code and seeds | NOVA-D, G1-R, population diagnostics, post hoc | Population diagnostics and post hoc: seconds to minutes. G1-R recorded about 20 minutes of chunk wall time. NOVA-D recorded about 145 CPU-hours across four partitions. | This package. The timing check also needs Git history (§14). |
 | **C. Full rerun** | Regenerates the data and results from code and the public CDC files | NHANES development, stability, development-only, 2013–14 evaluation | Minutes to hours | Public CDC files with the pinned hashes (§2.2) |
 | **D. Saved results only** | Results that need the 186-record development archive | Paper IV, Paper III REML, N2, Gate 3A | n/a | Archive not in this package (§16) |
 
@@ -75,8 +75,10 @@ pandas is needed only to read the CDC XPT files. All scripts use `python3 -I` (i
 
 ### 2.2 Public NHANES files (not redistributed here)
 
-The NHANES scripts open the CDC public-release XPT files and check their SHA-256 before use. Download them from the
-National Center for Health Statistics and put them in one directory, named exactly as shown:
+The NHANES scripts use the CDC public-release XPT files. Put the files required for each replay in a directory named
+`nhanes_data` next to the package folder, using the exact names below. Run the examples from the working copy’s
+package root so that `../nhanes_data` resolves to that directory. The development-only diagnostics in §12 use
+that sibling directory directly.
 
 | File | Content | Pinned SHA-256 | Source page |
 |---|---|---|---|
@@ -85,8 +87,10 @@ National Center for Health Statistics and put them in one directory, named exact
 | `FAS_H.xpt` | 2013–14 serum fatty acids | 2a1ffa185c4276b4b549ff9949bc07c5bdb38e5cf5b06b36edfac35f0ad54d8f | https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/FAS_H.htm |
 | `DEMO_H.xpt` | 2013–14 demographics and design variables | f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7 | https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm |
 
-The 2011–12 and 2013–14 hashes are the files used in November 2026. If CDC later re-releases a file with different
-bytes, the scripts stop rather than run on unrecorded data.
+These SHA-256 values identify the files used in November 2026. The adjacent-cycle and development-only diagnostics
+enforce the file digests. Before using the development or stability runners in §§10–11, compare the two 2011–12
+file hashes against this table. Those runners record the raw input digests, so this comparison establishes that the
+inputs match the recorded run.
 
 Participant-level tables derived from these files, such as joined rows or per-participant losses, are never committed.
 Scripts that write such a file mark it as local.
@@ -115,12 +119,16 @@ Scripts that write such a file mark it as local.
    - `nhanes_fa_run.py dev` refuses if its result exists.
    - The 2013–14 runner writes its attempt record with exclusive create.
    
-   Copy the package (`cp -a`), run in the copy, and compare the new file's SHA-256 with `SHA256SUMS.txt`.
+   Use separate working copies for workflows that regenerate files. In particular, the stability fit rewrites
+   `dev_fit.json`, which the adjacent-cycle and development-only diagnostics require at its original hash. Compare
+   byte-for-byte outputs with `SHA256SUMS.txt`. Compare numerical fields when outputs include new timestamps or
+   environment metadata.
 2. **Check outputs by hash.** The saved outputs are the as-executed record. A rerun reproduces the result if the new
    file's hash, or the numbers the manuscript uses, match.
 3. **Freezes bind files by hash.** The NOVA-D and G1-R runners check the protocol and their own hashes against the
    freeze record before `run` and `analyze`. Editing any bound file, even its whitespace, makes them refuse.
-4. **Nothing here needs the network** except downloading the CDC files.
+4. **Use local inputs for the replays.** The prerequisites are the installed dependencies, the relevant CDC files,
+   and a Git checkout with the historical commit for the timing check in §14.
 
 ---
 
@@ -245,20 +253,29 @@ near-tie screen help?
 ### 5.2 Commands
 
 ```bash
-# Level B: re-analysis of the saved replicate log (in a copy)
-python3 -I nova_d_integrity.py           # rewrites nova_d_out/integrity.json; must report ok
-python3 -I nova_d_run.py analyze         # rewrites nova_d_out/nova_d_result.json
-sha256sum nova_d_out/nova_d_result.json   # compare with SHA256SUMS.txt
-
-# Level C: full rerun (in a copy with nova_d_out/ emptied)
-python3 -I nova_d_run.py selftest
-python3 -I nova_d_run.py freeze           # new freeze record: its time differs, so FREEZE.json's hash will too
-python3 -I nova_d_run.py run --cond 0:18  # resumable; run 0:18, 18:36, 36:54 and 54:72 in parallel
-python3 -I nova_d_run.py analyze
+# Level B: re-analysis of the saved replicate log (in a working copy)
+python3 -I -B nova_d_integrity.py &&
+python3 -I -B nova_d_run.py analyze
 ```
 
-Every (condition, replicate) is seeded deterministically. On the same software stack, a full rerun should reproduce
-`replicates.jsonl` apart from the `sec` timing field. Different NumPy or BLAS builds can change low-order digits in the
+```bash
+# Level C: full rerun (in a separate working copy with an empty nova_d_out/)
+python3 -I -B nova_d_run.py selftest &&
+python3 -I -B nova_d_run.py freeze &&
+python3 -I -B nova_d_run.py run &&
+python3 -I -B nova_d_integrity.py &&
+python3 -I -B nova_d_run.py analyze
+```
+
+Run each level separately. The default `run` covers all 72 conditions and 7,200 replicates. To run in chunks, use
+`python3 -I -B nova_d_run.py run --cond a:b` after a successful self-test and freeze. Use the four half-open ranges
+`0:18`, `18:36`, `36:54`, and `54:72` in sequence, with one process writing the replicate log at a time.
+Run the integrity check and analysis after all chunks finish. With the same freeze and an intact partial log,
+repeating an interrupted run skips previously recorded condition and replicate pairs.
+
+On the same software stack, compare the Level B result hash with `SHA256SUMS.txt`. For Level C, compare the
+replicate records apart from their `sec` field and compare the numerical results. The new freeze timestamp also
+changes the result file, which embeds the freeze. Different NumPy or BLAS builds can affect low-order digits in
 kernel solves and, rarely, a near-tied pick.
 
 ### 5.3 Manuscript numbers
@@ -291,8 +308,9 @@ unregularised Gaussian score?
    `α_n = min(1, max(0.05, 60/(60 + ⌊0.8n⌋)))`, which is 0.370 at n = 128, 0.128 at n = 512 and 0.068 at n = 1024.
 4. Compare the resulting argmax with the Gaussian argmax of `G` and with the nonlinear optimum `j*`.
 
-**Commands.** Run `python3 -I nova_d_exact_ordering.py` or `python3 -I nova_d_exact_ordering_alpha_n.py`. Each rewrites
-its JSON in `nova_d_out/`; it takes seconds and needs no data.
+**Commands.** In a working copy, run `python3 -I -B nova_d_exact_ordering.py` and
+`python3 -I -B nova_d_exact_ordering_alpha_n.py` for the two variants. Each rewrites its own JSON in
+`nova_d_out/` and uses no external data.
 
 **Numbers.**
 - Manuscript: 27 of 72 changes; 24 of 36 at the 2% gap and 3 of 36 at the 20% gap; gaps of 3.2% and 4.1%.
@@ -365,16 +383,34 @@ GCV-tuned ridge reduce decision regret? Does it avoid harm where G1's population
 ### 7.2 Commands
 
 ```bash
-# Level B (in a copy)
-gunzip -k g1r_out/replicates.jsonl.gz     # gives replicates.jsonl, SHA-256 ea33587e… (SHA256SUMS_G1R_v1.0.txt)
-python3 -I g1r_integrity.py               # replaces g1r_out/integrity.json; must PASS
-python3 -I g1r_run.py analyze             # rewrites g1r_out/g1r_result.json
-
-# Level C (in a copy with g1r_out/ emptied)
-python3 -I g1r_run.py selftest; python3 -I g1r_run.py freeze
-python3 -I g1r_run.py run --cond 0:72     # resumable chunks
-python3 -I g1r_integrity.py; python3 -I g1r_run.py analyze
+# Level B (in a working copy without an existing decompressed log)
+gunzip -k g1r_out/replicates.jsonl.gz &&
+python3 -I -B g1r_integrity.py &&
+python3 -I -B g1r_run.py analyze
 ```
+
+```bash
+# Level C (in a working copy with an empty g1r_out/ directory)
+python3 -I -B g1r_run.py selftest &&
+python3 -I -B g1r_run.py freeze &&
+python3 -I -B g1r_run.py run &&
+python3 -I -B g1r_integrity.py &&
+python3 -I -B g1r_run.py analyze
+```
+
+Run each level separately. The decompressed Level B log has SHA-256 `ea33587e…`, listed in
+`g1r_out/SHA256SUMS_G1R_v1.0.txt`. That historical manifest lists an older report outside this package, so use its
+entry for the log. The integrity checker also binds its report to the log, checker and freeze.
+
+By default, `run` covers all 360 conditions (indices 0 through 359), with 1,000 replicates per condition.
+To run in chunks, complete `selftest` and `freeze` first, then call `python3 -I -B g1r_run.py run --cond a:b`
+once per range, in sequence: `0:72`, `72:144`, `144:216`, `216:288`, and `288:360`. The upper endpoint is
+excluded. Run the integrity check and analysis after all five chunks finish. The chunks share one append-only
+log, so run one at a time. To resume with the same freeze and an intact partial log, repeat the interrupted
+`run` command. The runner skips condition and replicate pairs already recorded.
+
+The corrected commands were verified by reading the runner and checker source. No study command was executed
+for this documentation revision.
 
 ### 7.3 Manuscript numbers
 
@@ -459,14 +495,15 @@ The archive runners bind the archive's own loader by hash (`AUDIT_SHA`, `PREDICT
    - The result was NO-GO, with 0 departures, so the planned evaluation by this runner never ran.
    - The G1 gain `delta_g1_base` = 15.77% (SE 1.25 pp) is the reference for the 2013–14 benchmark.
 
-**Command (in a copy without `nhanes_fa_out/FAS_G_development_v04_result.json`).**
+**Command (in a working copy, with a new output directory).** Verify the two 2011–12 inputs against §2.2 first.
 
 ```bash
-python3 -I nhanes_fa_run.py dev --fas DATA/FAS_G.xpt --demo DATA/DEMO_G.xpt \
-    --blocks nhanes_fa_blocks_v0.4.json --out nhanes_fa_out
+python3 -I -B nhanes_fa_run.py dev --fas ../nhanes_data/FAS_G.xpt --demo ../nhanes_data/DEMO_G.xpt \
+    --blocks nhanes_fa_blocks_v0.4.json --out replay_dev_out
 ```
 
-It writes the aggregate result and a per-participant loss table (`*_participants.csv`), which must stay local.
+The runner refuses to overwrite an existing development result in the output directory. It writes the aggregate result
+and a per-participant loss table (`*_participants.csv`) there. Keep the loss table local.
 
 **About the saved result's SEQN hashes.** The saved result contains `seqn_sha256_list`, the unsalted SHA-256 of each
 eligible SEQN, which the runners use to check that the two cycles do not overlap. These hashes can be recovered by
@@ -509,20 +546,35 @@ and is the copy to read. The original is kept because the 2013–14 runner and t
 7. **Margin check.** This is post hoc.
    - (a) It fits a binomial GLM, logit and quadratic in n, to the 1,201 Gaussian counts with `C ≤ 4`, and gives the
      shortfalls and crossing chances quoted in §4.3.
-   - (b) It reproduces the cycles at n = 1,725 and attributes disagreements by block. This needs the runner and the
-     local rows.
+   - (b) It reproduces the cycles at n = 1,725 and attributes disagreements by block. The Gaussian replay needs the
+     runner and the aggregate fit. The empirical replay also needs the local participant rows.
 
-**Commands.**
+**Commands for the saved table and Gaussian attribution.**
 
 ```bash
-python3 -I nhanes_fa_stability_independent_check.py nhanes_fa_prediction_v0.4.json \
+python3 -I -B nhanes_fa_stability_independent_check.py nhanes_fa_prediction_v0.4.json \
     nhanes_fa_stab_out/screen_v0.4.json nhanes_fa_stab_out/dev_fit.json --out NEW_check.json
-python3 -I nhanes_fa_stability_margin_check.py nhanes_fa_prediction_v0.4.json nhanes_fa_stab_out/dev_fit.json --out NEW_margin.json
-# full rerun (hours; needs FAS_G/DEMO_G):
-python3 -I nhanes_fa_stability.py fit --fas DATA/FAS_G.xpt --demo DATA/DEMO_G.xpt
-python3 -I nhanes_fa_stability.py predict --workers 8 && python3 -I nhanes_fa_stability.py assemble \
-    && python3 -I nhanes_fa_stability.py screen
+python3 -I -B nhanes_fa_stability_margin_check.py nhanes_fa_prediction_v0.4.json \
+    nhanes_fa_stab_out/dev_fit.json --runner-dir . --out NEW_margin_MG.json
 ```
+
+The margin checker always runs part (a). The option `--runner-dir .` also runs part (b) for the Gaussian model.
+For empirical attribution, keep that option and add `--rows PATH_TO_DEV_ROWS`, substituting the local
+`dev_rows.npy` from the same development inputs and choosing a different output filename.
+
+**Full rerun.** Use a separate working copy without saved prediction parts at `nhanes_fa_stab_out/parts/`.
+Verify the two 2011–12 inputs against §2.2 first.
+
+```bash
+python3 -I -B nhanes_fa_stability.py fit --fas ../nhanes_data/FAS_G.xpt --demo ../nhanes_data/DEMO_G.xpt &&
+python3 -I -B nhanes_fa_stability.py predict --workers 8 &&
+python3 -I -B nhanes_fa_stability.py assemble &&
+python3 -I -B nhanes_fa_stability.py screen
+```
+
+The default prediction grid covers every size from 1,200 through 2,400 at 2,000 cycles for each model.
+The predictor skips existing parts by filename. Resume only with parts from the same fit and settings.
+The fit writes `dev_rows.npy` and `dev_ids.json` under `nhanes_fa_stab_out/`. Keep both files local.
 
 **Manuscript numbers.**
 - Cycles with any disagreement (272 Gaussian, 746 empirical), cycles matching development on all 25 picks (85.0% and
@@ -537,8 +589,9 @@ python3 -I nhanes_fa_stability.py predict --workers 8 && python3 -I nhanes_fa_st
 
 ## 12. Development-only diagnostics (§4.4)
 
-Two diagnostics ran on 2011–12 data on 10 November 2026, before the evaluation protocol was frozen. Each opens only
-the two pinned 2011–12 files and prints aggregate JSON.
+The development diagnostics ran on 2011–12 data before the evaluation protocol was frozen. For raw data, they
+read the two pinned 2011–12 files in the sibling `nhanes_data` directory. They also check package inputs, including
+the original saved `dev_fit.json`, and print aggregate JSON.
 
 | Script | Output | What it computes |
 |---|---|---|
@@ -546,9 +599,16 @@ the two pinned 2011–12 files and prints aggregate JSON.
 | `Development_only/nhanes_value_transport_affine_rank_interval.py` | `Development_only/NHANES_VALUE_TRANSPORT_AFFINE_RANK_v0.2.json` | Rank-agreement interval for the affine instrument |
 | `Development_only/nhanes_value_transport_dev_gate_v02.py` | `Development_only/NHANES_VALUE_TRANSPORT_DEV_GATE_v0.2.json` | Reproduces the frozen RBF gain of 15.77% (SE 1.25 pp) and estimates the conditional uncertainty of E2 rank agreement |
 
-Run them with `python3 -I -B Development_only/<script>.py PROJECT_ROOT > NEW.json`. Records:
-`NHANES_VALUE_TRANSPORT_DEV_GATE_v0.1.md`, `…_v0.2.md` and `NHANES_VALUE_TRANSPORT_E1_PLANNING_v0.1.md`. The last of
-these is the benchmark and interval-rule addendum.
+Run from the working copy’s package root. The positional argument `.` points to that package and the scripts
+resolve their data directory as its parent’s `nhanes_data`.
+
+```bash
+python3 -I -B Development_only/nhanes_value_transport_dev_gate.py . > replay_affine_gain.json
+python3 -I -B Development_only/nhanes_value_transport_affine_rank_interval.py . > replay_affine_rank.json
+python3 -I -B Development_only/nhanes_value_transport_dev_gate_v02.py . > replay_rbf_gain.json
+```
+
+The planning record `NHANES_VALUE_TRANSPORT_E1_PLANNING_v0.1.md` describes the benchmark and interval rule.
 
 ---
 
@@ -572,8 +632,9 @@ these is the benchmark and interval-rule addendum.
      LBXEPA and LBXDTA.
    - The target scales are the 2011–12 FLOOR scales from the development result.
 3. **Opening guard (`--cycle H` only).**
-   - The authorisation must match the protocol and runner hashes and a public commit.
-   - Its timestamp must precede the authorisation, and both must precede the downloads.
+   - The runner matches the protocol and runner hashes and requires a recorded commit and timestamp receipt digest.
+   - The runner checks the recorded timestamp against the authorisation and download start times. The saved-result
+     checker also checks the full recorded chronology, including authorisation before downloads.
    - The attempt record is then written with exclusive create before either file is hashed.
    - The downloaded files must match the recorded hashes.
 4. **Data.** Load and check the cycle code (`SDDSRVYR = 8`), then apply the development eligibility rule: 2,035
@@ -598,21 +659,28 @@ these is the benchmark and interval-rule addendum.
 
 ### 13.2 Commands
 
+**Check the saved evaluation.**
+
 ```bash
-# check the saved result (seconds)
-python3 -I h_result_check.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json NHANES_FA_ADJACENT_CYCLE_H_AUTHORISATION.json \
-    NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json .
-# replay development (needs FAS_G/DEMO_G)
-python3 -I nhanes_fa_adjacent_cycle.py --cycle G --data-dir DATA --out NEW_G.json
-# replay the evaluation (needs FAS_H/DEMO_H with the recorded hashes)
-python3 -I nhanes_fa_adjacent_cycle.py --cycle H --data-dir DATA --out NEW_H.json \
+python3 -I -B h_result_check.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json \
+    NHANES_FA_ADJACENT_CYCLE_H_AUTHORISATION.json NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json .
+```
+
+Inspect the printed `OK` and `MISMATCH` labels. The checker can print `MISMATCH` and still exit successfully.
+
+**Replay the two cycles.** Use the matching inputs from §2.2 and retain the original pinned development result and
+fit in each working copy. For H, prepare its own working copy with the saved attempt record set aside. The H runner
+must create a new `NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json` there before it hashes either CDC input. Run the H
+command with the recorded authorisation and use new output filenames.
+
+```bash
+python3 -I -B nhanes_fa_adjacent_cycle.py --cycle G --data-dir ../nhanes_data --out NEW_G.json
+python3 -I -B nhanes_fa_adjacent_cycle.py --cycle H --data-dir ../nhanes_data --out NEW_H.json \
     --authorisation NHANES_FA_ADJACENT_CYCLE_H_AUTHORISATION.json
 ```
 
-The one-attempt guard writes `NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json` with exclusive create. An independent replay of
-`--cycle H` therefore runs in a separate copy of the package without the saved attempt record, and its attempt record
-will carry the replay's own time. Compare the new result's numbers, not its hash: the result records the software
-versions used.
+Compare the replayed numerical fields. The new H attempt record has the replay’s own timestamp, and the result
+records the replay’s software versions.
 
 **Numbers.** E1, the design figures, bounded loss, Table 4, E2, the E3 counts and margins, and the zero refit
 disagreements all come from `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json`. `paper_number_check_v0.1.py` recomputes each of
@@ -622,19 +690,26 @@ them.
 
 ## 14. Post hoc analyses (§4.5)
 
-All five scripts are read-only. Each takes a project root, writes a new output with exclusive create, checks its
-input hashes, and opens no participant file.
+The five scripts read existing package inputs and create a new output JSON exclusively. They open no raw participant
+file. Run them from the package root with `python3 -I -B` before the script and arguments in the table.
+The first four take `--project` and `--out`. The E1 sensitivity script takes three positional file paths.
+Use original saved inputs and a distinct, unused output path for each command.
 
 | Script | Output | Computes |
 |---|---|---|
-| `method_enhancement_population_audit_v0.1.py --project . --out NEW.json` | `METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.json` (+ `.md` report) | Exact population covariances of all G1-R and NOVA-D structures; frozen-rule winners at both fold-training sizes; the fixed-population limit of the floor (0.001098 versus saved 0.001451 at n = 3,280, in `g1r.summary_by_training_size["3280"]`). Imports `nova_d_run`, `nova_d_exact_ordering` and `g1r_run` structure code. |
-| `method_enhancement_operative_summary_v0.2.py --project . --out NEW.json` | `METHOD_ENHANCEMENT_OPERATIVE_SUMMARY_v0.2.json` | Recovery grouped by whether the operative population winner was reordered. It is the source of `S6B_POSTHOC_RECOVERY_v0.1.csv`; for example, 0.003123 versus 0.000257 at n = 820. |
-| `nhanes_shrinkage_invariance_check_v0.1.py --project . --out NEW.json` | `NHANES_SHRINKAGE_INVARIANCE_CHECK_v0.1.json` | On the saved 2011–12 covariance, the five winners at the frozen weight, with no floor and with zero joint shrinkage; the top-two gaps. It is the source of `POSTHOC_S7_NHANES_SHRINKAGE_v0.1.csv`. |
-| `g1r_evidence_timing_check_v0.1.py --project . --out NEW.json` | `G1R_EVIDENCE_TIMING_CHECK_v0.1.json` | Confirms the Objective A tables in `g1r_out/selftest.json` match the freeze hash and the bytes committed at `833c072`, before the run. Identifies the protocol section that prespecified the secondary contrasts. Recomputes the SE threshold. This check needs the git history of the research repository and does not run in a package without it. |
+| `method_enhancement_population_audit_v0.1.py --project . --out replay_population_audit.json` | `METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.json` (the saved Markdown report is separate) | Exact population covariances of all G1-R and NOVA-D structures; frozen-rule winners at both fold-training sizes; the fixed-population limit of the floor (0.001098 versus saved 0.001451 at n = 3,280, in `g1r.summary_by_training_size["3280"]`). Imports `nova_d_run`, `nova_d_exact_ordering` and `g1r_run` structure code. |
+| `method_enhancement_operative_summary_v0.2.py --project . --out replay_operative_summary.json` | `METHOD_ENHANCEMENT_OPERATIVE_SUMMARY_v0.2.json` | Recovery grouped by whether the operative population winner was reordered. It is the source of `S6B_POSTHOC_RECOVERY_v0.1.csv`; for example, 0.003123 versus 0.000257 at n = 820. |
+| `nhanes_shrinkage_invariance_check_v0.1.py --project . --out replay_shrinkage_check.json` | `NHANES_SHRINKAGE_INVARIANCE_CHECK_v0.1.json` | On the saved 2011–12 covariance, the five winners at the frozen weight, with no floor and with zero joint shrinkage; the top-two gaps. It is the source of `POSTHOC_S7_NHANES_SHRINKAGE_v0.1.csv`. |
+| `g1r_evidence_timing_check_v0.1.py --project . --out replay_g1r_timing.json` | `G1R_EVIDENCE_TIMING_CHECK_v0.1.json` | Confirms the Objective A tables in `g1r_out/selftest.json` match the freeze hash and the bytes committed at `833c072`, before the run. Identifies the protocol section that prespecified the secondary contrasts. Recomputes the SE threshold. This check needs the git history of the research repository and does not run in a package without it. |
 | `posthoc_e1_sensitivity_v0.1.py H_RESULT DEV_RESULT NEW.json` | `POSTHOC_E1_SENSITIVITY_v0.1.json` | Benchmark-fraction cutoffs: 1.047 with the development estimate fixed; 0.969 with both SEs propagated, `t₁₅`. Loss-excess limits: Bonferroni over the 40 leader-versus-alternative contrasts, one-sided 95%, clipped at 0. |
 
-For the last row, use `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json` as `H_RESULT` and either development-result file as
-`DEV_RESULT`.
+For the timing check, Git must resolve `833c072` from the package root passed as `--project`. A working copy nested
+in a checkout containing that commit can use the command above directly. A standalone copy without the history
+can use the saved timing record.
+
+For the last row, use `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json` as `H_RESULT` and either
+`NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json` or `nhanes_fa_out/FAS_G_development_v04_result.json` as
+`DEV_RESULT`. Supply an unused path for `NEW.json`.
 
 **Hash-only inputs.** The population audit hashes `METHOD_ENHANCEMENT_FROM_REFERENCE_LIBRARY_v0.1.md`,
 `enhance_e1_e2.py`, `enhance_e3.py` and `enhance_e4.py`. The shrinkage check hashes `nhanes_shrinkage_invariance.py`.
@@ -713,5 +788,6 @@ author's records.
    - the stability runner's pins;
    - the G1-R binding of `integrity.json` to the decompressed replicate log.
 
-**Not run.** The Level B and Level C commands in §§5–13 were not executed when the package was built. They are
-documented from the code.
+**Replay review.** The Level B and C commands were documented from the source at package build. For v1.12.2 they
+were checked against the command-line parsers, output paths and required inputs. No study or re-analysis command
+was executed for this documentation revision.

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+type: software
+title: "Reproduction package: From prediction gain to measurement choice in budget-one metabolite reconstruction"
+version: "1.12.2"
+authors:
+  - family-names: Enoch
+    given-names: Anas
+    orcid: "https://orcid.org/0009-0000-2920-622X"
+    affiliation: "Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco"
+repository-code: "https://github.com/Anas-Enoch/acquisition-selector"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - metabolomics
+  - measurement selection
+  - ranking and selection
+  - NHANES
+  - reproducibility
