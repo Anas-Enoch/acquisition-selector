@@ -64,24 +64,38 @@ The section "What is not rerun" below lists what is needed for those.
 
 ## Verification record
 
-Run on 9 December 2026 with `python3 -I -B reproduce.py all --research-repo …` on Linux x86_64, Python 3.13.18,
-NumPy 2.4.4 (scipy-openblas), SciPy 1.17.1 and pandas 3.0.2. All 34 checks passed. Level B took about 8.5 minutes.
+Both runs were made on 9 December 2026.
 
-| Rerun | Compared with the saved output |
-|---|---|
-| NOVA-D integrity check and analysis | Both outputs byte-identical |
-| G1-R integrity check and analysis | Integrity report byte-identical. Result equal except 6 Clopper–Pearson bounds, which differ by at most 3.2 × 10⁻¹⁶ relative. The 49-number check passes on the new outputs. |
-| NOVA-D exact ordering, both shrinkage settings | All winners and changes identical; floats agree within 1.7 × 10⁻¹² relative |
-| Population audit; shrinkage check | All winners, counts and flags identical; floats agree within 1.2 × 10⁻¹² relative, apart from fields that measure round-off. The audit's covariance hashes differ because they hash floating-point bytes. |
-| Operative summary; stability independent check; Gaussian margin check; G1-R timing check | Byte-identical |
-| E1 sensitivity | Every value identical; only the recorded SciPy version differs |
+- **Linux:** `reproduce.py all --research-repo …` on Linux x86_64, with Python 3.13.18, NumPy 2.4.4 (scipy-openblas),
+  SciPy 1.17.1 and pandas 3.0.2, the versions pinned in `requirements.txt`. All 34 checks passed. Level B took about
+  8.5 minutes.
+- **macOS:** `reproduce.py replay`, run by the author on macOS arm64 (Apple silicon), with Python 3.14.7, NumPy
+  2.5.4, SciPy 1.18.1 and pandas 3.1.0. All 26 Level B checks passed in about 5.5 minutes. The timing check was not
+  requested in this run.
 
-**Platform note.** On this platform the frozen G1-R integrity checker, run unmodified, rejects 3,631 of 360,000
-records. One ridge-penalty grid value, 10^−0.8, comes out of `np.logspace` here one unit in the last place (1 ulp)
-away from the value stored in the log, and the checker tests exact set membership. `reproduce.py` confirms that this
-is the only problem. It then reruns the checker with the grid widened by one ulp in memory and says so in its output;
-no file is changed. The analysis itself runs unmodified. The original platform did not record its NumPy build, so this
-check may pass unmodified there.
+| Rerun | Linux x86_64 | macOS arm64 |
+|---|---|---|
+| NOVA-D integrity check and analysis | Both outputs byte-identical | Both outputs byte-identical |
+| G1-R integrity check | Byte-identical report, after the 1-ulp tolerance described below | Byte-identical report; the frozen checker passed unmodified |
+| G1-R analysis | Equal except 6 floats (at most 3.2 × 10⁻¹⁶ relative) | Equal except 2,239 floats (at most 1.4 × 10⁻¹³ relative) |
+| 49-number check on the re-analysed G1-R outputs | 0 mismatches | 0 mismatches |
+| NOVA-D exact ordering, both shrinkage settings | Winners identical; floats within 1.7 × 10⁻¹² | Winners identical; floats within 3.5 × 10⁻¹² |
+| Population audit | Winners, counts and flags identical; floats within 1.2 × 10⁻¹² | Every compared value identical |
+| Shrinkage check | Values identical to within 9.8 × 10⁻¹⁵ | Byte-identical |
+| Operative summary; stability independent check; Gaussian margin check | Byte-identical | Byte-identical |
+| E1 sensitivity | Every value identical; only the recorded SciPy version differs | Every value identical; only the recorded versions differ |
+| G1-R timing check | Byte-identical | Not run |
+
+In both runs every selected candidate, decision, count and interval endpoint was identical to the saved results.
+Floating-point comparisons exclude the fields that measure round-off. They also exclude the population audit's
+covariance hashes, which hash floating-point bytes.
+
+**Platform note.** On Linux x86_64 with NumPy 2.4.4, the frozen G1-R integrity checker, run unmodified, rejects
+3,631 of 360,000 records. There, `np.logspace` computes one ridge-penalty grid value, 10^−0.8, one unit in the last
+place (1 ulp) away from the value stored in the log, and the checker tests exact set membership. On macOS arm64 the
+checker passes unmodified. When the checker fails, `reproduce.py` confirms that this is the only problem, reruns the
+checker with the grid widened by one ulp in memory and says so in its output; no file is changed. The analysis itself
+always runs unmodified.
 
 ## What is not rerun
 

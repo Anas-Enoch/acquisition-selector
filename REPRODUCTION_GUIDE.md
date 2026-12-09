@@ -421,6 +421,7 @@ NumPy 2.4.4, `g1r_integrity.py` rejects 3,631 records because one grid value, 10
 differs by one unit in the last place from the value stored in the log, and the checker tests exact membership.
 `reproduce.py replay` detects this case, reruns the checker with the grid widened by one ulp in memory, and then
 runs the unmodified `g1r_run.py analyze`. The resulting integrity report is byte-identical to the saved one.
+On macOS arm64 with NumPy 2.5.4, the checker passes unmodified.
 
 ### 7.3 Manuscript numbers
 
