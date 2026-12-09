@@ -46,7 +46,7 @@ NOVA_D_RESULT_v1.2.md,NOVA-D,Frozen,60056edc602492945f63c9c04650f2de6f2aec4c8eea
 PAPER3_REML_CORRECTION.md,Paper III,Implementation correction record,b5a9aa29222b6a036a978b02043ced34e3e441df0c2660af4f80f921d4127fb9,git 52e3e9bd3cf45f7d164c8f78289fd0350dece693,CC-BY-4.0
 POSTHOC_E1_SENSITIVITY_v0.1.json,Post hoc (Section 4.5),Post hoc aggregate reproduction output,08f8c70a06ea2fb45f5708a77cbd8a33a04b5e774655eb4c786dfe7a5e0fbdf5,git ab90106221f906557fdc635f3005d5ecb29d515a,CC-BY-4.0
 POSTHOC_S7_NHANES_SHRINKAGE_v0.1.csv,Post hoc (Section 4.5),Post hoc sensitivity export,c1bbd2111f56ae35f1432ea2aab5baacaf20c442dfc116c73608fffcf4f65c1d,git ab90106221f906557fdc635f3005d5ecb29d515a,CC-BY-4.0
-README.md,Package,Step-by-step computation guide,118b09381def5bd0ec61e9d425fd2fa8f5c490205b72969dce16c0e4e7f693ec,revised in package v1.12.2 (replay instructions source review),CC-BY-4.0
+README.md,Package,Step-by-step computation guide,75f1686cccebc45447c1cad8c3e2ff6b974b47dba33a490fce5790c83449eadd,revised in package v1.12.3 (header and citation note; replay instructions as v1.12.2),CC-BY-4.0
 S6A_FROZEN_OBJECTIVE_A_v0.1.csv,G1-R,Frozen pre-run output export,77bf887758a65566e926ddfd8a69bdb11fe3b8f3844e174039d17262568aeed4,git ab90106221f906557fdc635f3005d5ecb29d515a,CC-BY-4.0
 S6B_POSTHOC_RECOVERY_v0.1.csv,Post hoc (Section 4.5),Post hoc cross-tabulation export,6ef858963f242da20e558f3520f55a5410c925c49b212b0b9bd61592299084d7,git ab90106221f906557fdc635f3005d5ecb29d515a,CC-BY-4.0
 S8_PRESPECIFIED_SECONDARY_CONTRASTS_v0.1.csv,G1-R,Prespecified secondary contrast export,a7eec8f5d3391c723548e8af50ed796af7ace75db0ecacd8a4be8f40d8d13af3,git ab90106221f906557fdc635f3005d5ecb29d515a,CC-BY-4.0

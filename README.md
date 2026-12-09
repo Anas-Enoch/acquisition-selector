@@ -1,14 +1,20 @@
 # Reproduction package: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-Package version 1.12.2 for manuscript version 1.12. The original package was prepared 19 November 2026.
-This revision corrects the replay instructions following a source review. The manuscript is distributed separately.
+Package version 1.12.3, tag `v1.12.3`. It supports manuscript versions 1.12 to 1.14, whose reported numbers are
+identical. The original package was prepared 19 November 2026. Version 1.12.2 corrected the replay instructions after a
+source review. Version 1.12.3 changes only this header, the citation file and `.gitignore`. No protocol, script, record
+or result has changed since 1.12.0. The manuscript is distributed separately.
+
+**How to cite.** Cite the manuscript, and cite this package using `CITATION.cff` (GitHub's "Cite this repository"
+button). Refer to the tag `v1.12.3` rather than `main`, which can move.
 
 This package contains every protocol, script, frozen record and saved result that the manuscript's numbers rest on. It
 also includes the scripts needed to recompute those numbers, and nothing else. Every file sits at the same relative path
 it had in the research repository, [Anas-Enoch/Pathway_Identifiability](https://github.com/Anas-Enoch/Pathway_Identifiability),
 because the scripts hard-code those paths and check many inputs by SHA-256. `MANIFEST.csv` gives each file's role,
-SHA-256 and source commit. `SHA256SUMS.txt` verifies the whole package.
+SHA-256 and source commit. `SHA256SUMS.txt` verifies every package file except itself and the two repository
+metadata files, `CITATION.cff` and `.gitignore`.
 
 > **Do not move or rename files.** Several scripts refuse to run when a pinned input has a different hash or path.
 
@@ -791,3 +797,7 @@ author's records.
 **Replay review.** The Level B and C commands were documented from the source at package build. For v1.12.2 they
 were checked against the command-line parsers, output paths and required inputs. No study or re-analysis command
 was executed for this documentation revision.
+
+**Version 1.12.3 (9 December 2026).** Only the header of this README, `CITATION.cff` and `.gitignore` changed. After
+the change, `sha256sum -c SHA256SUMS.txt` passed for every listed file. `paper_number_check_v0.1.py` reported 49 checks
+and 0 mismatches. All 89 file hashes in the manuscript's S1 Table matched the files here.
