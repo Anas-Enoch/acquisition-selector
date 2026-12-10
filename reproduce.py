@@ -13,7 +13,7 @@ Options for replay:
     --keep                 Keep the temporary working copy and print its location.
     --report FILE          Write a JSON summary of every check.
 
-Section labels follow manuscript version 1.18. Checks marked "legacy" cover figures that were printed in manuscript
+Section labels follow manuscript version 1.19, which numbers its sections as version 1.18 did. Checks marked "legacy" cover figures that were printed in manuscript
 versions 1.12 to 1.14 only (results recorded on an earlier study-record archive, removed in version 1.15); their saved
 records are still in the package and are still checked.
 
@@ -40,7 +40,7 @@ import time
 from pathlib import Path
 
 PKG = Path(__file__).resolve().parent
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 RESULTS: list[dict] = []
 
 
@@ -240,11 +240,22 @@ def print_rows(rows: list[tuple[str, str, str]]) -> int:
 
 
 def check_development_agreement() -> bool:
-    """Section 4.2 agreement counts, recomputed from the saved redacted development result."""
-    dev = json.loads((PKG / "NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json").read_text())["inference"]["picks"]
+    """Section 4.2 agreement counts, recomputed from the saved redacted development result.
+
+    The second figure is the 2011-12 half of the statement that G1's pick did not vary across refits within either
+    cycle (abstract, Sections 4.2 and 5). The 2013-14 half, 0 disagreements among 50 within-block refit pairs, is in
+    paper_number_check_v0.1.py. The saved 2013-14 record holds disagreement counts only, so no check here can show
+    which candidates the 2013-14 refits selected."""
+    inf = json.loads((PKG / "NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json").read_text())["inference"]
+    dev = inf["picks"]
     agree = [sum(p[a] == p["G1"] for p in dev) for a in ("NOVA-S", "NOVA-V", "NOVA-U")]
+    fold_picks = [[p["G1"] for p in b["inference"]["picks"]] for b in inf["per_block"]]
     rows = [("4.2 development block-folds matching G1: NOVA-S, NOVA-V, NOVA-U", "25, 24, 24 of 25",
-             f"{agree[0]}, {agree[1]}, {agree[2]} of {len(dev)}")]
+             f"{agree[0]}, {agree[1]}, {agree[2]} of {len(dev)}"),
+            ("4.2 blocks in which G1's fold picks are identical in 2011-12; fold decisions; folds per block",
+             "5 of 5; 25; 5",
+             f"{sum(len(set(g)) == 1 for g in fold_picks)} of {len(fold_picks)}; {sum(len(g) for g in fold_picks)}; "
+             + ", ".join(sorted({str(len(g)) for g in fold_picks})))]
     bad = print_rows(rows)
     return record("A", "Section 4.2 development agreement counts", bad == 0, f"{len(rows) - bad} of {len(rows)} agree")
 

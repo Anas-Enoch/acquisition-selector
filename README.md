@@ -9,8 +9,14 @@ acids, developed on 2011–12 and evaluated once on 2013–14.
 
 This repository holds every protocol, script, frozen record and saved result behind the paper's numbers, at the
 relative paths the scripts expect. It also includes one command, `reproduce.py`, that checks them. Package version
-1.18.0 goes with manuscript version 1.18. No frozen protocol, script, record or result has changed since package
+1.19.0 goes with manuscript version 1.19. No frozen protocol, script, record or result has changed since package
 version 1.12.0.
+
+**Manuscript versions 1.18 and 1.19.** Version 1.19 changes two phrases in the Discussion (Section 5) and nothing
+else: no number, table, citation or section number. The two phrases now say that G1's pick did not vary across
+refits *within either cycle*. Package version 1.19.0 differs from 1.18.0 in this README, `REPRODUCTION_GUIDE.md`,
+`CITATION.cff`, the two hash lists and one added figure in `reproduce.py verify` (the 2011–12 half of that
+statement). Every other file, including every protocol, record, saved result and analysis script, is byte-identical.
 
 **Changes since package version 1.14.0.**
 
@@ -52,7 +58,7 @@ To include the G1-R timing check, which needs the research repository's git hist
 
 | Command | What it does | What a pass shows |
 |---|---|---|
-| `verify` | Checks the SHA-256 of all 116 files listed in `SHA256SUMS.txt`, and the hashes in `MANIFEST.csv`. Recomputes 49 printed numbers, including the reported results in Tables 1, 2 and 4 (`paper_number_check_v0.1.py`; two of the 49 are legacy archive figures). Runs the saved-result checker for the 2013–14 evaluation (`h_result_check.py`). Recomputes 17 further figures from Table 3 and Sections 4.2–4.3. Runs the two review check scripts, compares their outputs with the saved ones and checks 15 figures printed in Sections 2.3, 4.2, 4.5 and 5 and in S1 Appendix against them. Checks 3 legacy archive figures against their saved records. | The numbers printed in the paper follow from the saved outputs, and the saved outputs are the files whose hashes the paper lists in S1 Table. |
+| `verify` | Checks the SHA-256 of all 116 files listed in `SHA256SUMS.txt`, and the hashes in `MANIFEST.csv`. Recomputes 49 printed numbers, including the reported results in Tables 1, 2 and 4 (`paper_number_check_v0.1.py`; two of the 49 are legacy archive figures). Runs the saved-result checker for the 2013–14 evaluation (`h_result_check.py`). Recomputes 18 further figures from Table 3 and Sections 4.2–4.3. Runs the two review check scripts, compares their outputs with the saved ones and checks 15 figures printed in Sections 2.3, 4.2, 4.5 and 5 and in S1 Appendix against them. Checks 3 legacy archive figures against their saved records. | The numbers printed in the paper follow from the saved outputs, and the saved outputs are the files whose hashes the paper lists in S1 Table. |
 | `replay` | Reruns the NOVA-D and G1-R analyses from their saved replicate logs, the NOVA-D population diagnostics, four post hoc scripts and two stability checks, using the frozen code unchanged. It then compares every output with the saved file. | The saved results follow from the saved simulation logs and the code. |
 
 Neither command regenerates the simulations from their seeds or reruns the NHANES analyses.
@@ -60,7 +66,7 @@ The section "What is not rerun" below lists what is needed for those.
 
 ## Where each result in the paper comes from
 
-Section numbers are those of manuscript version 1.18.
+Section numbers are those of manuscript version 1.19, which are the same as in version 1.18.
 
 | Paper | Saved source | Checked by |
 |---|---|---|
@@ -69,6 +75,7 @@ Section numbers are those of manuscript version 1.18.
 | §3.2 G1-R; Table 1, rows 3–4; Table 2 | `g1r_out/g1r_result.json`, `g1r_out/selftest.json` | `verify`, number check. `replay`, G1-R re-analysis, after which the number check is rerun on the new outputs. |
 | §4.1 Objective dependence | None. The section states a mathematical property and reports no numerical result. | — |
 | §4.2 NHANES 2011–12 development | `nhanes_fa_out/FAS_G_development_v04_result.json` and its redacted reading copy | `verify` |
+| Abstract, §4.2, §4.4, §5 G1's pick did not vary across refits within either cycle | 2011–12: `NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json`, five fold picks per block. 2013–14: `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json`, `observed_refit_disagreement`. | `verify`. 2011–12: identical fold picks in 5 of 5 blocks. 2013–14: 0 disagreements among 50 within-block pairs (number check). The 2013–14 record holds counts only, so nothing here shows which candidates those refits selected or whether they matched the 2011–12 choices. |
 | §4.2 Target roles (50 positions over 28 analytes) | `nhanes_fa_blocks_v0.4.json` | `verify`, recomputed by `nhanes_simple_rule_and_residual_checks_v0.1.py` |
 | §4.3 Stability simulations; Table 3 | `nhanes_fa_prediction_v0.4.json`, `nhanes_fa_stab_out/`, `nhanes_fa_stability_*_result*.json` | `verify`, 16 figures. `replay`, independent integer check and Gaussian margin check. |
 | §4.4 NHANES 2013–14 evaluation (E1, E2, E3); Table 4 | `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json`, with its authorisation, attempt and timestamp records | `verify`, number check and `h_result_check.py` |
@@ -92,14 +99,14 @@ pointwise, unadjusted for the number of rules and treat fitted predictions as fi
 
 ## Verification record
 
-- **Linux, package version 1.18.0, 10 December 2026:** `reproduce.py all --research-repo …` on Linux x86_64, with
-  Python 3.13.18, NumPy 2.4.4 (scipy-openblas), SciPy 1.17.1 and pandas 3.0.2, the versions pinned in
-  `requirements.txt`. All 38 checks passed: 10 at Level A, which took about 7 seconds, and 28 at Level B, which took
-  12.5 to 14 minutes in two runs.
+- **Linux, package version 1.19.0, 10 December 2026:** `reproduce.py all --research-repo …` from a fresh clone on
+  Linux x86_64, with Python 3.13.18, NumPy 2.4.4 (scipy-openblas), SciPy 1.17.1 and pandas 3.0.2, the versions pinned
+  in `requirements.txt`. All 38 checks passed: 10 at Level A, which took under 10 seconds, and 28 at Level B. The
+  same 38 passed in two runs of package version 1.18.0, where Level B took 12.5 to 14 minutes.
 - **macOS, package version 1.14.0, 9 December 2026:** `reproduce.py replay`, run by the author on macOS arm64 (Apple
   silicon), with Python 3.14.7, NumPy 2.5.4, SciPy 1.18.1 and pandas 3.1.0. All 26 Level B checks passed in about
-  5.5 minutes. The timing check was not requested in this run. Level B is the same in package version 1.18.0. The
-  two review check scripts, which run at Level A and are new in 1.18.0, have not been run on macOS.
+  5.5 minutes. The timing check was not requested in this run. Level B is the same in package versions 1.18.0 and
+  1.19.0. The two review check scripts, which run at Level A and are new in 1.18.0, have not been run on macOS.
 
 | Rerun | Linux x86_64 | macOS arm64 |
 |---|---|---|
@@ -149,7 +156,7 @@ always runs unmodified.
 
 | Location | Contents |
 |---|---|
-| `reproduce.py` | The entry point described above (script version 1.1.0). It was added in package version 1.14.0 and calls the frozen scripts unchanged. |
+| `reproduce.py` | The entry point described above (script version 1.2.0). It was added in package version 1.14.0 and calls the frozen scripts unchanged. |
 | `REPRODUCTION_GUIDE.md` | The detailed computation guide: algorithms, file roles, Level B and C commands |
 | `reviewer_validity_checks_v0.1.py`, `nhanes_simple_rule_and_residual_checks_v0.1.py` | The two post hoc review check scripts, with their saved outputs `REVIEWER_VALIDITY_CHECKS_v0.1.json` and `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json`. New in package version 1.18.0. |
 | `nhanes_fa/frozen/` | The two frozen selector modules shared by every study |

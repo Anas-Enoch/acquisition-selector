@@ -1,10 +1,11 @@
 # Detailed reproduction guide: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-This guide is part of package version 1.18.0. It documents every study's computation, file roles and replay
+This guide is part of package version 1.19.0. It documents every study's computation, file roles and replay
 commands in detail. Start with `README.md`, which explains what the paper's numbers rest on and runs the checks with
 one command (`reproduce.py`). Section numbers in this guide are its own. Section numbers in parentheses, such as
-(§3.1), refer to manuscript version 1.18.
+(§3.1), refer to manuscript version 1.19. Version 1.19 changes two phrases in the Discussion of version 1.18 and
+no number or section number.
 
 Manuscript version 1.15 stopped reporting the results recorded on an earlier archive of public study records
 (§8 and §9 of this guide). Their saved records stay in the package unchanged and are still checked, as legacy items.
@@ -67,7 +68,7 @@ manuscript no longer prints (the G1 minus RIG contrast and the Gate 3A agreement
 since package version 1.12.0, so it still labels them 4.1 and 4.2.
 
 `reproduce.py verify` runs this check together with the hash checks, the 2013–14 result checker, the two review
-check scripts (§14.1) and 35 further figures. `reproduce.py replay` runs the Level B commands below, plus the population diagnostics and post hoc
+check scripts (§14.1) and 36 further figures. `reproduce.py replay` runs the Level B commands below, plus the population diagnostics and post hoc
 scripts, in a temporary copy (README, "Verification record").
 
 ---
@@ -847,3 +848,10 @@ Package v1.14.0 added `reproduce.py` and executed the replays it runs; see the R
 Package v1.18.0 added the two review check scripts and their saved outputs (§14.1), extended `reproduce.py verify`
 to run them, and relabelled the archive checks as legacy. No protocol, frozen script, record or saved result that
 was in package v1.14.0 has changed; `MANIFEST.csv` carries the same hashes for all of them.
+
+Package v1.19.0 goes with manuscript version 1.19. It changes `README.md`, this guide, `CITATION.cff` and the hash
+lists, and adds one Level A figure to `reproduce.py verify`: in 2011–12, G1's five fold picks are identical in each
+of the five blocks (from `per_block[*].inference.picks` of the saved development result). Together with the 0
+disagreements among 50 within-block refit pairs recorded for 2013–14, this is the evidence for the manuscript's
+statement that G1's pick did not vary across refits within either cycle. The saved 2013–14 record holds counts only;
+it does not show which candidates the 2013–14 refits selected.
