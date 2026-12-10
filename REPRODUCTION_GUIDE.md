@@ -1,10 +1,15 @@
 # Detailed reproduction guide: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-This guide is part of package version 1.14.0. It documents every study's computation, file roles and replay
+This guide is part of package version 1.18.0. It documents every study's computation, file roles and replay
 commands in detail. Start with `README.md`, which explains what the paper's numbers rest on and runs the checks with
 one command (`reproduce.py`). Section numbers in this guide are its own. Section numbers in parentheses, such as
-(§3.1), refer to the manuscript.
+(§3.1), refer to manuscript version 1.18.
+
+Manuscript version 1.15 stopped reporting the results recorded on an earlier archive of public study records
+(§8 and §9 of this guide). Their saved records stay in the package unchanged and are still checked, as legacy items.
+Version 1.18 moved two of the post hoc analyses, and the full benchmark-sensitivity and loss-excess calculations,
+from §4.5 to S1 Appendix S1.5; §14 of this guide says which.
 
 This package contains every protocol, script, frozen record and saved result that the manuscript's numbers rest on. It
 also includes the scripts needed to recompute those numbers, and nothing else. Every file sits at the same relative path
@@ -26,8 +31,8 @@ metadata files, `CITATION.cff` and `.gitignore`.
 5. [NOVA-D: nonlinear acquisition recovery (§3.1)](#5-nova-d-nonlinear-acquisition-recovery-31)
 6. [NOVA-D population diagnostic (§3.1)](#6-nova-d-population-diagnostic-31)
 7. [G1-R: finite-sample decision regret (§3.2)](#7-g1-r-finite-sample-decision-regret-32)
-8. [Paper IV benchmark (§4.1)](#8-paper-iv-benchmark-41)
-9. [Archive context: REML, N2, Gate 3A (§4.2)](#9-archive-context-reml-n2-gate-3a-42)
+8. [Legacy archive result: Paper IV benchmark](#8-legacy-archive-result-paper-iv-benchmark)
+9. [Legacy archive results: REML, N2, Gate 3A](#9-legacy-archive-results-reml-n2-gate-3a)
 10. [NHANES 2011–12 development run (§4.2)](#10-nhanes-201112-development-run-42)
 11. [Whole-cycle stability simulations (§4.3)](#11-whole-cycle-stability-simulations-43)
 12. [Development-only diagnostics (§4.4)](#12-development-only-diagnostics-44)
@@ -48,7 +53,7 @@ metadata files, `CITATION.cff` and `.gitignore`.
 | **B. Re-analysis** | Reruns each study's frozen analysis on its saved replicate log | NOVA-D, G1-R | Minutes | This package |
 | **C. Full rerun** | Regenerates the data and results from code and seeds | NOVA-D, G1-R, population diagnostics, post hoc | Population diagnostics and post hoc: seconds to minutes. G1-R recorded about 20 minutes of chunk wall time. NOVA-D recorded about 145 CPU-hours across four partitions. | This package. The timing check also needs Git history (§14). |
 | **C. Full rerun** | Regenerates the data and results from code and the public CDC files | NHANES development, stability, development-only, 2013–14 evaluation | Minutes to hours | Public CDC files with the pinned hashes (§2.2) |
-| **D. Saved results only** | Results that need the 186-record development archive | Paper IV, Paper III REML, N2, Gate 3A | n/a | Archive not in this package (§16) |
+| **D. Saved results only (legacy)** | Results recorded on the 186-record development archive. Printed in manuscript versions 1.12 to 1.14 only | Paper IV, Paper III REML, N2, Gate 3A | n/a | Archive not in this package (§16) |
 
 Start with Level A:
 
@@ -57,10 +62,12 @@ python3 -I -B paper_number_check_v0.1.py .
 ```
 
 It prints each manuscript value next to the value recomputed from the saved file, with OK or MISMATCH. The script
-exits 0 only if all 49 checks agree. It reads saved results only.
+exits 0 only if all 49 checks agree. It reads saved results only. Two of the 49 concern the archive results that the
+manuscript no longer prints (the G1 minus RIG contrast and the Gate 3A agreement count). The script is unchanged
+since package version 1.12.0, so it still labels them 4.1 and 4.2.
 
-`reproduce.py verify` runs this check together with the hash checks, the 2013–14 result checker and 20 further
-figures. `reproduce.py replay` runs the Level B commands below, plus the population diagnostics and post hoc
+`reproduce.py verify` runs this check together with the hash checks, the 2013–14 result checker, the two review
+check scripts (§14.1) and 35 further figures. `reproduce.py replay` runs the Level B commands below, plus the population diagnostics and post hoc
 scripts, in a temporary copy (README, "Verification record").
 
 ---
@@ -434,7 +441,11 @@ On macOS arm64 with NumPy 2.5.4, the checker passes unmodified.
 
 ---
 
-## 8. Paper IV benchmark (§4.1)
+## 8. Legacy archive result: Paper IV benchmark
+
+> **Not reported since manuscript version 1.15.** Manuscript versions 1.12 to 1.14 printed these figures in §4.1.
+> The archive pipeline is not public, so the figures cannot be regenerated from public inputs, and the manuscript now
+> states only that earlier exploratory archive analyses took place. The records below are unchanged.
 
 **Saved results.**
 - `paper4_heldout_evaluation/p4e_primary_descriptive.json` gives the mean G1 minus RIG contrast, 0.0193, with 51
@@ -448,14 +459,16 @@ On macOS arm64 with NumPy 2.5.4, the checker passes unmodified.
 - Step 2: it applies two exclusion rules that look only at RMSE levels, never at the contrast:
   - A: maximum RMSE above 10⁹;
   - B: maximum RMSE above 10.
-- Output: `p4e_scale_sensitivity.json`. Rule B gives the mean of −0.012 quoted in the manuscript, and the dropped
-  record contributes +5.82.
+- Output: `p4e_scale_sensitivity.json`. Rule B gives the mean of −0.012 quoted in manuscript versions 1.12 to 1.14, and
+  the dropped record contributes +5.82.
 
 ---
 
-## 9. Archive context: REML, N2, Gate 3A (§4.2)
+## 9. Legacy archive results: REML, N2, Gate 3A
 
-These results come from the 186-record development archive and are reported from their saved records.
+> **Not reported since manuscript version 1.15.** Manuscript versions 1.12 to 1.14 printed these figures in §4.2.
+
+These results come from the 186-record development archive. The package holds their saved records.
 
 | Result | Record | Code | Note |
 |---|---|---|---|
@@ -729,6 +742,31 @@ scripts run. These five files are first published in this package.
 
 `CONSOLIDATED_PAPER_POSTHOC_INTEGRATION_v0.2.md` records how these analyses were separated from the frozen results.
 
+**Where these five sit in manuscript version 1.18.** The shrinkage check is in §4.5. The E1 sensitivity results
+(both benchmark cutoffs and the five loss-excess limits) are in §4.5, with their construction in S1 Appendix S1.5.
+The operative summary (recovery by population-ordering status) and the population audit's fixed-population limit are
+in S1 Appendix S1.5. The timing check supports the statement in §3.2 that the Objective A tables predate the run.
+
+### 14.1 Checks added in response to review (manuscript versions 1.16 to 1.18)
+
+Two scripts were written on 10 December 2026, after external review of the manuscript. Both are post hoc and
+descriptive. They read saved aggregate files only, fit no model and use no random numbers. Each checks its inputs
+against pinned SHA-256 values and writes one JSON file. They are new in package version 1.18.0; no frozen file was
+changed to add them.
+
+| Script | Output | Computes |
+|---|---|---|
+| `reviewer_validity_checks_v0.1.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json NEW.json` | `REVIEWER_VALIDITY_CHECKS_v0.1.json` | **Fixed choice versus the average candidate (§4.5; S1 Appendix S1.4).** The mean of a block's nine saved 2013–14 candidate gains is the expected gain of a uniformly random choice. The fixed-minus-average difference is one ninth of the sum of the block's eight saved fixed-choice-versus-alternative contrasts. Its conservative standard error is one ninth of the sum of their saved standard errors, an upper bound for the linearised estimator. Equal-block means: 18.37% against 7.04%, difference 11.33 points, conservative 95% interval 7.51 to 15.15 (`t`, 15 df). **Fixed-pair power bound (§2.3; S1 Appendix S1.3).** Checks the boundary-population algebra and recomputes the Neyman–Pearson power at a 2% gap and ν = 389 by two quadrature routes: 0.0741555. |
+| `nhanes_simple_rule_and_residual_checks_v0.1.py . NEW.json` | `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json` | Reads `nhanes_fa_stab_out/dev_fit.json` (the saved 2011–12 covariance of the 29 analytes and the G1 picks), `nhanes_fa_blocks_v0.4.json` and the 2013–14 result. **Simple selection rules (§4.5; S1 Appendix S1.4).** Six rules each pick one candidate per block from the 2011–12 covariance and are scored with the saved 2013–14 gains. The closest target-blind rule reaches 14.51%, 79% of G1's 18.37%; the difference is 3.86 points, conservative 95% interval 2.70 to 5.02, and arises in blocks 3 and 5 only. **Candidate residual dependence (§5; S1 Appendix S1.4).** Absolute residual correlations among a block's nine candidates after linear adjustment for the ten observed analytes: block medians 0.115 to 0.189, block maxima 0.575 to 0.640. The G1-R populations set these to zero. **Target roles (§4.2; S1 Appendix S1.4).** The 50 target positions cover 28 of the 29 analytes. |
+
+`reproduce.py verify` runs both scripts with the output directed to a temporary directory, compares each new output
+with the saved one and compares 15 printed figures with the new outputs. The saved output of the first script
+records the absolute input path it was given; that field is ignored in the comparison.
+
+These checks do not rerun any NHANES analysis. They cannot show how the rules would have ranked had they been
+prespecified, and the intervals treat fitted predictions as fixed, are pointwise and are unadjusted for the
+comparison of several rules.
+
 ---
 
 ## 15. Supporting Information tables and figure
@@ -749,9 +787,10 @@ scripts run. These five files are first published in this package.
 
 ## 16. Known gaps
 
-- **Archive inputs.** The 186-record development archive and its loader are not included. They are needed to rerun
-  Paper IV, Gate 3A, N2 and the Paper III REML correction. Those results are reported from their saved aggregate
-  records.
+- **Archive inputs.** The 186-record development archive and its loader are not included, and the pipeline that
+  built the archive from public sources is not public. They would be needed to rerun Paper IV, Gate 3A, N2 and the
+  Paper III REML correction. Manuscript version 1.15 removed those results for that reason; the package keeps their
+  saved aggregate records (§8, §9).
 - **SI export scripts.** The scripts that exported S2–S5 Tables, joined S6 Table and drew S1 Fig are not in this
   package. Each item is a transcription of the source named in §15, and `paper_number_check_v0.1.py` recomputes the
   numbers the manuscript quotes from them.
@@ -804,3 +843,7 @@ were checked against the command-line parsers, output paths and required inputs.
 was executed for this documentation revision.
 
 Package v1.14.0 added `reproduce.py` and executed the replays it runs; see the README's "Verification record".
+
+Package v1.18.0 added the two review check scripts and their saved outputs (§14.1), extended `reproduce.py verify`
+to run them, and relabelled the archive checks as legacy. No protocol, frozen script, record or saved result that
+was in package v1.14.0 has changed; `MANIFEST.csv` carries the same hashes for all of them.

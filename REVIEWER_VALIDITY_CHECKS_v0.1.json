@@ -1,0 +1,133 @@
+{
+ "script": "reviewer_validity_checks_v0.1.py",
+ "date": "2026-12-10",
+ "input": "/home/claude/acquisition-selector/NHANES_FA_ADJACENT_CYCLE_H_RESULT.json",
+ "input_sha256": "e850cfbf0b52e1fd0d2cb48295f73b09ad0696bd3733a2f1bc4cfe933b67d4b3",
+ "input_matches_S1_Table": true,
+ "random_choice": {
+  "t_critical_df15": 2.131449545559776,
+  "blocks": [
+   {
+    "block": 1,
+    "choice": "LBXTSA",
+    "candidates": 9,
+    "fixed_gain": 0.24659600746359986,
+    "random_choice_expected_gain": 0.09929288200415079,
+    "ratio": 2.4835215021081902,
+    "fixed_minus_random": 0.14730312545944912,
+    "conservative_se": 0.016859044408859155,
+    "conservative_ci95": [
+     0.1113689229156142,
+     0.18323732800328404
+    ],
+    "fixed_choice_has_largest_gain": true,
+    "candidates_with_positive_gain": 9
+   },
+   {
+    "block": 2,
+    "choice": "LBXEPA",
+    "candidates": 9,
+    "fixed_gain": 0.1534751169575635,
+    "random_choice_expected_gain": 0.05322035159832045,
+    "ratio": 2.883767437613226,
+    "fixed_minus_random": 0.10025476535924303,
+    "conservative_se": 0.02505458422801482,
+    "conservative_ci95": [
+     0.04685218319225171,
+     0.15365734752623436
+    ],
+    "fixed_choice_has_largest_gain": true,
+    "candidates_with_positive_gain": 9
+   },
+   {
+    "block": 3,
+    "choice": "LBXDTA",
+    "candidates": 9,
+    "fixed_gain": 0.18085064689848057,
+    "random_choice_expected_gain": 0.07970219358104651,
+    "ratio": 2.2690799182908257,
+    "fixed_minus_random": 0.10114845331743409,
+    "conservative_se": 0.015472660458249719,
+    "conservative_ci95": [
+     0.068169258215097,
+     0.13412764841977118
+    ],
+    "fixed_choice_has_largest_gain": true,
+    "candidates_with_positive_gain": 9
+   },
+   {
+    "block": 4,
+    "choice": "LBXEPA",
+    "candidates": 9,
+    "fixed_gain": 0.1794042163486291,
+    "random_choice_expected_gain": 0.05865807967177626,
+    "ratio": 3.0584740815330624,
+    "fixed_minus_random": 0.12074613667685287,
+    "conservative_se": 0.02298041983487543,
+    "conservative_ci95": [
+     0.07176453126303477,
+     0.16972774209067099
+    ],
+    "fixed_choice_has_largest_gain": true,
+    "candidates_with_positive_gain": 9
+   },
+   {
+    "block": 5,
+    "choice": "LBXDTA",
+    "candidates": 9,
+    "fixed_gain": 0.15826940637567752,
+    "random_choice_expected_gain": 0.06104087054846934,
+    "ratio": 2.592843204128357,
+    "fixed_minus_random": 0.0972285358272082,
+    "conservative_se": 0.00925902444505234,
+    "conservative_ci95": [
+     0.07749339238147453,
+     0.11696367927294186
+    ],
+    "fixed_choice_has_largest_gain": true,
+    "candidates_with_positive_gain": 9
+   }
+  ],
+  "equal_block_mean": {
+   "fixed_gain": 0.1837190788087901,
+   "random_choice_expected_gain": 0.07038287548075267,
+   "ratio": 2.6102809462371432,
+   "fixed_minus_random": 0.11333620332803747,
+   "conservative_se": 0.017925146675010294,
+   "conservative_ci95": [
+    0.07512965759349445,
+    0.15154274906258047
+   ]
+  },
+  "pooled_E1_for_reference": 0.18640343155997008
+ },
+ "power_bound": {
+  "gap": 0.02,
+  "nu": 389,
+  "level": 0.05,
+  "boundary_variances": [
+   0.99,
+   1.010204081632653
+  ],
+  "boundary_gains": [
+   0.99,
+   0.9899999999999999
+  ],
+  "risk_sum_boundary_and_alternative": [
+   1.98,
+   1.98
+  ],
+  "likelihood_ratio_weights_a_b": [
+   0.010101010101010166,
+   0.010101010101010055
+  ],
+  "weights_equal_so_ratio_is_monotone_in_U_minus_V": true,
+  "cutoff": 56.98716536800999,
+  "size_at_boundary_quad": 0.05000000000000001,
+  "power_quad": 0.07415551183254399,
+  "size_at_boundary_grid": 0.05000000000000094,
+  "power_grid": 0.074155511832545,
+  "power_normal_approximation": 0.07410795610991962,
+  "printed_in_S1_Appendix": 0.0741555
+ }
+}

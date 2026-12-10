@@ -13,6 +13,10 @@ Options for replay:
     --keep                 Keep the temporary working copy and print its location.
     --report FILE          Write a JSON summary of every check.
 
+Section labels follow manuscript version 1.18. Checks marked "legacy" cover figures that were printed in manuscript
+versions 1.12 to 1.14 only (results recorded on an earlier study-record archive, removed in version 1.15); their saved
+records are still in the package and are still checked.
+
 No step reads participant-level data, downloads anything or modifies this package. Replay copies only the files
 listed in SHA256SUMS.txt and MANIFEST.csv into a temporary directory and runs there. The exit status is 0 only if every
 check passes. This script is not part of the frozen analyses; it calls them unchanged.
@@ -36,7 +40,7 @@ import time
 from pathlib import Path
 
 PKG = Path(__file__).resolve().parent
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 RESULTS: list[dict] = []
 
 
@@ -113,12 +117,18 @@ def check_hashes() -> bool:
     return ok1 and ok2
 
 
+# Lines of paper_number_check_v0.1.py that concern the earlier archive. Manuscript v1.15 removed those results.
+LEGACY_NUMBER_CHECKS = ("G1 minus RIG mean", "Gate 3A refit agreement")
+
+
 def check_paper_numbers() -> bool:
     code, out = run(["paper_number_check_v0.1.py", "."], PKG)
     last = [l for l in out.splitlines() if l.strip()][-1:] or [""]
     mism = sum(1 for l in out.splitlines() if l.startswith("MISMATCH"))
+    legacy = sum(1 for l in out.splitlines() if any(tag in l for tag in LEGACY_NUMBER_CHECKS))
     return record("A", "paper_number_check_v0.1.py (Sections 3.1-4.5, Tables 1, 2, 4)",
-                  code == 0 and mism == 0 and "0 mismatches" in last[0], last[0].strip())
+                  code == 0 and mism == 0 and "0 mismatches" in last[0] and legacy == len(LEGACY_NUMBER_CHECKS),
+                  f"{last[0].strip()}; {legacy} of them legacy (archive figures printed in manuscript v1.12-v1.14 only)")
 
 
 def check_h_result() -> bool:
@@ -220,43 +230,147 @@ def check_stability_numbers() -> bool:
                   f"{len(rows) - bad} of {len(rows)} agree")
 
 
-def check_archive_and_development_numbers() -> bool:
-    """Sections 4.1 and 4.2 figures not covered by paper_number_check.
-
-    The Paper IV sensitivity and the development agreement counts are recomputed from saved JSON. The REML and N2
-    figures come from the 186-record archive, which is not in this package; for those the check confirms only that
-    the printed values are the ones in the saved records (transcription)."""
-    rows: list[tuple[str, str, str]] = []
-    p4 = json.loads((PKG / "p4e_scale_sensitivity.json").read_text())
-    prim = p4["reproduced_primary"]
-    total = prim["mean"] * prim["n_records"]
-    dropped = p4["rules"]["B_plausibility_gt_10"]["excluded_nonzero_contrasts"]["ST002027_AN003297"]
-    rows.append(("4.1 full contrast sum; one record's contribution; mean without it", "+3.59; +5.82; -0.012",
-                 f"{total:+.2f}; {dropped:+.2f}; {(total - dropped) / (prim['n_records'] - 1):.3f}"))
-    dev = json.loads((PKG / "NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json").read_text())["inference"]["picks"]
-    agree = [sum(p[a] == p["G1"] for p in dev) for a in ("NOVA-S", "NOVA-V", "NOVA-U")]
-    rows.append(("4.2 development block-folds matching G1: NOVA-S, NOVA-V, NOVA-U", "25, 24, 24 of 25",
-                 f"{agree[0]}, {agree[1]}, {agree[2]} of {len(dev)}"))
-    reml = (PKG / "PAPER3_REML_CORRECTION.md").read_text()
-    n2 = (PKG / "N2_RESULT_RECORD.md").read_text()
-    reml_ok = "**0.00867**" in reml and "**[0.00659, 0.01075]**" in reml
-    n2_ok = "+0.112%" in n2 and "[+0.029%, +0.221%]" in n2 and "0.29%" in n2
-    rows.append(("4.2 REML estimate and interval (transcribed from PAPER3_REML_CORRECTION.md)", "+0.00867 [0.00659, 0.01075]",
-                 "+0.00867 [0.00659, 0.01075]" if reml_ok else "not found in record"))
-    rows.append(("4.2 N2 NOVA-S contrast and threshold (transcribed from N2_RESULT_RECORD.md)", "+0.112% [0.029%, 0.221%]; 0.29%",
-                 "+0.112% [0.029%, 0.221%]; 0.29%" if n2_ok else "not found in record"))
+def print_rows(rows: list[tuple[str, str, str]]) -> int:
     bad = 0
     for label, printed, got in rows:
         same = printed == got
         bad += not same
         print(f"      {'OK      ' if same else 'MISMATCH'} {label}: printed {printed} | found {got}")
-    return record("A", "Sections 4.1 and 4.2 figures outside the number check", bad == 0, f"{len(rows) - bad} of {len(rows)} agree")
+    return bad
+
+
+def check_development_agreement() -> bool:
+    """Section 4.2 agreement counts, recomputed from the saved redacted development result."""
+    dev = json.loads((PKG / "NHANES_FA_DEVELOPMENT_RESULT_REDACTED_v1.0.json").read_text())["inference"]["picks"]
+    agree = [sum(p[a] == p["G1"] for p in dev) for a in ("NOVA-S", "NOVA-V", "NOVA-U")]
+    rows = [("4.2 development block-folds matching G1: NOVA-S, NOVA-V, NOVA-U", "25, 24, 24 of 25",
+             f"{agree[0]}, {agree[1]}, {agree[2]} of {len(dev)}")]
+    bad = print_rows(rows)
+    return record("A", "Section 4.2 development agreement counts", bad == 0, f"{len(rows) - bad} of {len(rows)} agree")
+
+
+def check_legacy_archive_numbers() -> bool:
+    """Figures printed in manuscript versions 1.12 to 1.14 only.
+
+    They come from an earlier archive of study records that is not in this package and that manuscript version 1.15
+    stopped reporting. The Paper IV sensitivity is recomputed from saved JSON. For the REML and N2 figures the check
+    confirms only that the values once printed are the ones in the saved records (transcription)."""
+    rows: list[tuple[str, str, str]] = []
+    p4 = json.loads((PKG / "p4e_scale_sensitivity.json").read_text())
+    prim = p4["reproduced_primary"]
+    total = prim["mean"] * prim["n_records"]
+    dropped = p4["rules"]["B_plausibility_gt_10"]["excluded_nonzero_contrasts"]["ST002027_AN003297"]
+    rows.append(("full contrast sum; one record's contribution; mean without it", "+3.59; +5.82; -0.012",
+                 f"{total:+.2f}; {dropped:+.2f}; {(total - dropped) / (prim['n_records'] - 1):.3f}"))
+    reml = (PKG / "PAPER3_REML_CORRECTION.md").read_text()
+    n2 = (PKG / "N2_RESULT_RECORD.md").read_text()
+    reml_ok = "**0.00867**" in reml and "**[0.00659, 0.01075]**" in reml
+    n2_ok = "+0.112%" in n2 and "[+0.029%, +0.221%]" in n2 and "0.29%" in n2
+    rows.append(("REML estimate and interval (transcribed from PAPER3_REML_CORRECTION.md)", "+0.00867 [0.00659, 0.01075]",
+                 "+0.00867 [0.00659, 0.01075]" if reml_ok else "not found in record"))
+    rows.append(("N2 NOVA-S contrast and threshold (transcribed from N2_RESULT_RECORD.md)", "+0.112% [0.029%, 0.221%]; 0.29%",
+                 "+0.112% [0.029%, 0.221%]; 0.29%" if n2_ok else "not found in record"))
+    bad = print_rows(rows)
+    return record("A", "Legacy archive figures (manuscript v1.12-v1.14 only)", bad == 0,
+                  f"{len(rows) - bad} of {len(rows)} agree with the saved records")
+
+
+def pct(x: float, nd: int = 2) -> str:
+    return f"{100 * x:.{nd}f}"
+
+
+def check_review_response_numbers() -> bool:
+    """Section 2.3, Section 4.5 and S1 Appendix figures added in manuscript versions 1.16 and 1.17.
+
+    Runs the two check scripts written in response to external review. Each reads saved aggregate files only (the
+    2013-14 result record, the 2011-12 development covariance and the block definitions), uses no random numbers and
+    writes one JSON file, here to a temporary directory. The new output is compared with the saved one, and the
+    figures printed in the manuscript are compared with the new output."""
+    tmp = Path(tempfile.mkdtemp(prefix="reproduce_review_"))
+    try:
+        jobs = [("reviewer_validity_checks_v0.1.py", ["NHANES_FA_ADJACENT_CYCLE_H_RESULT.json"],
+                 "REVIEWER_VALIDITY_CHECKS_v0.1.json"),
+                ("nhanes_simple_rule_and_residual_checks_v0.1.py", ["."], "NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json")]
+        ok, new = True, {}
+        for script, args, saved in jobs:
+            out = tmp / saved
+            code, log = run([script, *args, str(out)], PKG)
+            if code != 0 or not out.is_file():
+                print(log[-600:])
+                ok &= record("A", script, False, "did not run")
+                continue
+            # "input" holds the absolute path the script was given, which differs between machines.
+            same, msg = compare_json(PKG / saved, out, extra_ignored=frozenset({"input"}))
+            ok &= record("A", f"{script} -> {saved}", same, msg)
+            new[saved] = json.loads(out.read_text())
+        if len(new) < len(jobs):
+            return False
+        v, s = new["REVIEWER_VALIDITY_CHECKS_v0.1.json"], new["NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json"]
+        rc, pb = v["random_choice"], v["power_bound"]
+        eb, blocks = rc["equal_block_mean"], rc["blocks"]
+        diffs = [b["fixed_minus_random"] for b in blocks]
+        rules = {r["rule"]: r for r in s["simple_rules"]}
+        tb = s["G1_minus_target_blind_rule"]
+        differing = [b for b in tb["blocks"] if b["difference"] != 0.0]
+        dep, roles = s["candidate_residual_dependence"], s["target_roles"]
+        med = [d["median_abs_residual_correlation"] for d in dep]
+        mx = [d["max_abs_residual_correlation"] for d in dep]
+        rule_order = ["sum_sq_marginal_target_corr", "max_abs_marginal_target_corr", "max_raw_marginal_variance",
+                      "max_std_conditional_variance", "max_residual_cross_cov_norm", "unregularised_gaussian", "frozen_G1"]
+        rows = [
+            ("2.3 / S1.3 power bound at gap 0.02, nu 389 (two quadrature routes)", "0.0741555; 7.42%",
+             f"{pb['power_quad']:.7f}; {pct(pb['power_quad'])}%" if f"{pb['power_quad']:.7f}" == f"{pb['power_grid']:.7f}"
+             else "the two routes disagree"),
+            ("4.5 fixed choice vs average candidate: mean gains; difference [conservative 95% interval]",
+             "18.37%; 7.04%; 11.33 [7.51, 15.15]",
+             f"{pct(eb['fixed_gain'])}%; {pct(eb['random_choice_expected_gain'])}%; {pct(eb['fixed_minus_random'])} "
+             f"[{pct(eb['conservative_ci95'][0])}, {pct(eb['conservative_ci95'][1])}]"),
+            ("4.5 range of the five block differences; blocks whose interval lies above zero", "9.72 to 14.73; 5 of 5",
+             f"{pct(min(diffs))} to {pct(max(diffs))}; {sum(b['conservative_ci95'][0] > 0 for b in blocks)} of {len(blocks)}"),
+            ("4.5 candidate additions with positive 2013-14 gain; blocks where the fixed choice had the largest gain",
+             "45 of 45; 5 of 5",
+             f"{sum(b['candidates_with_positive_gain'] for b in blocks)} of {sum(b['candidates'] for b in blocks)}; "
+             f"{sum(b['fixed_choice_has_largest_gain'] for b in blocks)} of {len(blocks)}"),
+            ("S1.4 block differences (pp)", "14.73, 10.03, 10.11, 12.07, 9.72", ", ".join(pct(d) for d in diffs)),
+            ("S1.4 conservative block standard errors; equal-block SE; t quantile", "1.69, 2.51, 1.55, 2.30, 0.93; 1.79; 2.131",
+             ", ".join(pct(b["conservative_se"]) for b in blocks) + f"; {pct(eb['conservative_se'])}; {rc['t_critical_df15']:.3f}"),
+            ("4.5 closest target-blind rule: mean gain; share of G1; blocks with the G1 pick", "14.51%; 79%; 3",
+             f"{pct(rules['max_std_conditional_variance']['equal_block_mean_gain'])}%; {100 * tb['share_of_G1_gain']:.0f}%; "
+             f"{rules['max_std_conditional_variance']['same_pick_as_G1_blocks']}"),
+            ("4.5 G1 minus target-blind rule [conservative 95% interval]; blocks where they differ", "3.86 [2.70, 5.02]; 3, 5",
+             f"{pct(tb['equal_block_mean_difference'])} [{pct(tb['conservative_ci95'][0])}, {pct(tb['conservative_ci95'][1])}]; "
+             + ", ".join(str(b["block"]) for b in differing)),
+            ("S1.4 rule table: equal-block mean gains (%)", "6.50, 7.90, 8.71, 14.51, 15.64, 18.37, 18.37; average 7.04",
+             ", ".join(pct(rules[r]["equal_block_mean_gain"]) for r in rule_order)
+             + f"; average {pct(s['uniform_random_equal_block_mean_gain'])}"),
+            ("S1.4 rule table: blocks with the G1 pick", "0, 0, 0, 3, 3, 5, 5",
+             ", ".join(str(rules[r]["same_pick_as_G1_blocks"]) for r in rule_order)),
+            ("S1.4 differing-block contrasts (standard errors); equal-block conservative SE", "11.87 (1.94), 7.43 (0.79); 0.545",
+             ", ".join(f"{pct(b['difference'])} ({pct(b['se'])})" for b in differing) + f"; {100 * tb['conservative_se']:.3f}"),
+            ("S1.4 median absolute candidate residual correlation by block", "0.171, 0.142, 0.189, 0.115, 0.169",
+             ", ".join(f"{m:.3f}" for m in med)),
+            ("S1.4 largest absolute candidate residual correlation by block", "0.638, 0.575, 0.624, 0.613, 0.640",
+             ", ".join(f"{m:.3f}" for m in mx)),
+            ("5 ranges of those medians and maxima; value set in the G1-R populations", "0.115 to 0.189; 0.575 to 0.640; 0",
+             f"{min(med):.3f} to {max(med):.3f}; {min(mx):.3f} to {max(mx):.3f}; "
+             f"{s['g1r_simulation_candidate_residual_correlation']:g}"),
+            ("4.2 target positions; analytes that are a target at least once; most frequent; never a target",
+             "50; 28; LBXET1 x4; LBXDP3",
+             f"{roles['target_positions']}; {roles['distinct_target_analytes']}; {roles['most_frequent_target']} "
+             f"x{max(int(k) for k in roles['times_as_target_distribution'])}; {', '.join(roles['never_a_target'])}"),
+        ]
+        bad = print_rows(rows)
+        ok &= record("A", "Sections 2.3, 4.2, 4.5, 5 and S1 Appendix figures from the review checks", bad == 0,
+                     f"{len(rows) - bad} of {len(rows)} agree")
+        return ok
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def verify() -> bool:
     print("Level A: saved outputs only")
     results = [check_hashes(), check_paper_numbers(), check_h_result(), check_stability_numbers(),
-               check_archive_and_development_numbers()]
+               check_development_agreement(), check_review_response_numbers(), check_legacy_archive_numbers()]
     return all(results)
 
 
@@ -268,9 +382,10 @@ IGNORED_KEYS = {"sec", "elapsed_s", "runtime", "software", "population_covarianc
 RESIDUAL = re.compile(r"(relative_error|relative_difference|max_score_difference|marginal_var_check)")
 
 
-def compare_json(saved: Path, new: Path) -> tuple[bool, str]:
+def compare_json(saved: Path, new: Path, extra_ignored: frozenset = frozenset()) -> tuple[bool, str]:
     if sha(saved) == sha(new):
         return True, "identical bytes"
+    ignored = IGNORED_KEYS | extra_ignored
     a, b = json.loads(saved.read_text()), json.loads(new.read_text())
     problems: list[str] = []
     stats = {"floats_differing": 0, "max_rel": 0.0, "residual_fields": 0}
@@ -279,11 +394,11 @@ def compare_json(saved: Path, new: Path) -> tuple[bool, str]:
         if len(problems) > 5:
             return
         if isinstance(x, dict) and isinstance(y, dict):
-            if set(x) - IGNORED_KEYS != set(y) - IGNORED_KEYS:
+            if set(x) - ignored != set(y) - ignored:
                 problems.append(f"{path}: keys differ")
                 return
             for k in x:
-                if k not in IGNORED_KEYS:
+                if k not in ignored:
                     walk(x[k], y[k], f"{path}.{k}")
         elif isinstance(x, list) and isinstance(y, list):
             if len(x) != len(y):
@@ -311,7 +426,7 @@ def compare_json(saved: Path, new: Path) -> tuple[bool, str]:
     if problems:
         return False, "; ".join(problems[:5])
     if stats["floats_differing"] == 0:
-        return True, "every compared value identical; bytes differ only in recorded metadata (software versions, timings)"
+        return True, "every compared value identical; bytes differ only in recorded metadata (software versions, timings, paths)"
     return True, (f"equal apart from {stats['floats_differing']} floats within rounding "
                   f"(largest relative difference {stats['max_rel']:.1e}; {stats['residual_fields']} residual-diagnostic fields)")
 
@@ -474,11 +589,11 @@ def replay(research: Path | None, keep: bool) -> bool:
         for title, fn in (("NOVA-D re-analysis (Section 3.1, Table 1)", step_nova_d),
                           ("G1-R re-analysis (Section 3.2, Tables 1 and 2)", step_g1r),
                           ("NOVA-D population diagnostics (Section 3.1)", step_population),
-                          ("Post hoc and stability checks (Sections 4.3 and 4.5)", step_posthoc)):
+                          ("Post hoc and stability checks (Sections 4.3 and 4.5, S1 Appendix S1.5)", step_posthoc)):
             print(f" {title}")
             results.append(fn(base))
         if research is not None:
-            print(" G1-R timing check (Section 4.5)")
+            print(" G1-R timing check (Section 3.2, pre-run Objective A tables)")
             results.append(step_timing(base, research.resolve()))
         else:
             print(" G1-R timing check skipped: needs --research-repo (a clone of Pathway_Identifiability with commit 833c072)")

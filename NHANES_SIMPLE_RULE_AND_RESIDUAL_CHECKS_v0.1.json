@@ -1,0 +1,203 @@
+{
+ "script": "nhanes_simple_rule_and_residual_checks_v0.1.py",
+ "date": "2026-12-10",
+ "input_sha256": {
+  "nhanes_fa_stab_out/dev_fit.json": "e9d894aa2e0b549ce4c02712cbbbcb2fd679ffddbac85ce9539420125dc46669",
+  "nhanes_fa_blocks_v0.4.json": "e3e1d8ac636afd9690e4b5b00b884e21ccf79dad77993e4a75d8776ef3a14338",
+  "NHANES_FA_ADJACENT_CYCLE_H_RESULT.json": "e850cfbf0b52e1fd0d2cb48295f73b09ad0696bd3733a2f1bc4cfe933b67d4b3"
+ },
+ "inputs_match_pinned": true,
+ "candidate_residual_dependence": [
+  {
+   "block": 1,
+   "pairs": 36,
+   "median_abs_residual_correlation": 0.17061495361498769,
+   "max_abs_residual_correlation": 0.6376107868029582
+  },
+  {
+   "block": 2,
+   "pairs": 36,
+   "median_abs_residual_correlation": 0.14167431694849153,
+   "max_abs_residual_correlation": 0.5754975243871
+  },
+  {
+   "block": 3,
+   "pairs": 36,
+   "median_abs_residual_correlation": 0.1887764769911126,
+   "max_abs_residual_correlation": 0.624229427989999
+  },
+  {
+   "block": 4,
+   "pairs": 36,
+   "median_abs_residual_correlation": 0.11499564672596643,
+   "max_abs_residual_correlation": 0.6129755426551586
+  },
+  {
+   "block": 5,
+   "pairs": 36,
+   "median_abs_residual_correlation": 0.16905775403983936,
+   "max_abs_residual_correlation": 0.640385348396733
+  }
+ ],
+ "g1r_simulation_candidate_residual_correlation": 0.0,
+ "simple_rules": [
+  {
+   "rule": "sum_sq_marginal_target_corr",
+   "definition": "largest sum of squared marginal correlations with the targets",
+   "picks": [
+    "LBXST1",
+    "LBXOL1",
+    "LBXMR1",
+    "LBXST1",
+    "LBXPM1"
+   ],
+   "equal_block_mean_gain": 0.06504072128869216,
+   "same_pick_as_G1_blocks": 0
+  },
+  {
+   "rule": "max_abs_marginal_target_corr",
+   "definition": "largest absolute marginal correlation with any target",
+   "picks": [
+    "LBXST1",
+    "LBXOL1",
+    "LBXMR1",
+    "LBXPL1",
+    "LBXDA1"
+   ],
+   "equal_block_mean_gain": 0.07895349885516573,
+   "same_pick_as_G1_blocks": 0
+  },
+  {
+   "rule": "max_raw_marginal_variance",
+   "definition": "largest marginal variance on the released concentration scale",
+   "picks": [
+    "LBXLNA",
+    "LBXOL1",
+    "LBXARA",
+    "LBXARA",
+    "LBXPM1"
+   ],
+   "equal_block_mean_gain": 0.08711557033873187,
+   "same_pick_as_G1_blocks": 0
+  },
+  {
+   "rule": "max_std_conditional_variance",
+   "definition": "largest conditional variance given the observed panel, standardised scale (target-blind)",
+   "picks": [
+    "LBXTSA",
+    "LBXEPA",
+    "LBXLAR",
+    "LBXEPA",
+    "LBXARA"
+   ],
+   "equal_block_mean_gain": 0.14511842238274575,
+   "same_pick_as_G1_blocks": 3
+  },
+  {
+   "rule": "max_residual_cross_cov_norm",
+   "definition": "largest squared norm of residual covariance with the targets (G1 numerator)",
+   "picks": [
+    "LBXTSA",
+    "LBXEPA",
+    "LBXARA",
+    "LBXEPA",
+    "LBXARA"
+   ],
+   "equal_block_mean_gain": 0.15635584605076333,
+   "same_pick_as_G1_blocks": 3
+  },
+  {
+   "rule": "unregularised_gaussian",
+   "definition": "G1 score with no shrinkage and no ridge",
+   "picks": [
+    "LBXTSA",
+    "LBXEPA",
+    "LBXDTA",
+    "LBXEPA",
+    "LBXDTA"
+   ],
+   "equal_block_mean_gain": 0.18371907880879013,
+   "same_pick_as_G1_blocks": 5
+  },
+  {
+   "rule": "frozen_G1",
+   "definition": "frozen G1 (saved full-fit picks)",
+   "picks": [
+    "LBXTSA",
+    "LBXEPA",
+    "LBXDTA",
+    "LBXEPA",
+    "LBXDTA"
+   ],
+   "equal_block_mean_gain": 0.18371907880879013,
+   "same_pick_as_G1_blocks": 5
+  }
+ ],
+ "uniform_random_equal_block_mean_gain": 0.07038287548075267,
+ "G1_minus_target_blind_rule": {
+  "blocks": [
+   {
+    "block": 1,
+    "G1": "LBXTSA",
+    "rule": "LBXTSA",
+    "difference": 0.0
+   },
+   {
+    "block": 2,
+    "G1": "LBXEPA",
+    "rule": "LBXEPA",
+    "difference": 0.0
+   },
+   {
+    "block": 3,
+    "G1": "LBXDTA",
+    "rule": "LBXLAR",
+    "difference": 0.11866597795738008,
+    "se": 0.019392092691437553,
+    "ci95": [
+     0.07733271080276247,
+     0.1599992451119977
+    ]
+   },
+   {
+    "block": 4,
+    "G1": "LBXEPA",
+    "rule": "LBXEPA",
+    "difference": 0.0
+   },
+   {
+    "block": 5,
+    "G1": "LBXDTA",
+    "rule": "LBXARA",
+    "difference": 0.07433730417284182,
+    "se": 0.007867876702587658,
+    "ci95": [
+     0.057567321950591006,
+     0.09110728639509263
+    ]
+   }
+  ],
+  "equal_block_mean_difference": 0.03860065642604438,
+  "conservative_se": 0.005451993878805042,
+  "conservative_ci95": [
+   0.02698000655067069,
+   0.050221306301418064
+  ],
+  "share_of_G1_gain": 0.7898930438998178,
+  "note": "pointwise; unadjusted for the comparison of several rules; fitted predictions treated as fixed"
+ },
+ "target_roles": {
+  "target_positions": 50,
+  "distinct_target_analytes": 28,
+  "times_as_target_distribution": {
+   "1": 12,
+   "2": 11,
+   "3": 4,
+   "4": 1
+  },
+  "most_frequent_target": "LBXET1",
+  "never_a_target": [
+   "LBXDP3"
+  ]
+ }
+}

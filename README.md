@@ -4,13 +4,26 @@ Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, M
 ([ORCID 0009-0000-2920-622X](https://orcid.org/0009-0000-2920-622X)).
 
 The paper asks when a better rule for choosing one additional metabolite measurement actually lowers reconstruction
-loss. It reports two frozen synthetic studies (NOVA-D and G1-R), results recorded on an earlier 186-record archive,
-and a fixed-choice evaluation in NHANES serum fatty acids, developed on 2011–12 and evaluated once on 2013–14.
+loss. It reports two frozen synthetic studies (NOVA-D and G1-R) and a fixed-choice evaluation in NHANES serum fatty
+acids, developed on 2011–12 and evaluated once on 2013–14.
 
 This repository holds every protocol, script, frozen record and saved result behind the paper's numbers, at the
 relative paths the scripts expect. It also includes one command, `reproduce.py`, that checks them. Package version
-1.14.0 goes with manuscript version 1.14. The reported numbers are identical in manuscript versions 1.12 to 1.14. No
-frozen protocol, script, record or result has changed since package version 1.12.0.
+1.18.0 goes with manuscript version 1.18. No frozen protocol, script, record or result has changed since package
+version 1.12.0.
+
+**Changes since package version 1.14.0.**
+
+- *Added.* Two check scripts written after external review, with their saved outputs:
+  `reviewer_validity_checks_v0.1.py` and `nhanes_simple_rule_and_residual_checks_v0.1.py`. They produce the
+  post hoc figures added to the manuscript in versions 1.16 and 1.17 and recompute the power bound of §2.3.
+  `reproduce.py verify` now runs them.
+- *Relabelled, not removed.* Manuscript versions 1.12 to 1.14 printed results recorded on an earlier 186-record
+  archive of public study records. Version 1.15 removed them, because the pipeline that built the archive is not
+  public and the results cannot be regenerated from public inputs. Their saved records stay here unchanged, and
+  `reproduce.py` still checks them, marked "legacy".
+- *Unchanged.* Every file that was in package version 1.14.0, apart from `README.md`, `REPRODUCTION_GUIDE.md`,
+  `reproduce.py`, `CITATION.cff` and the two hash lists.
 
 > **Do not move or rename files.** Many scripts check their inputs by path and SHA-256 and refuse to run otherwise.
 
@@ -23,7 +36,7 @@ python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt          # numpy 2.4.4, scipy 1.17.1, pandas 3.0.2
 
 python3 -I -B reproduce.py verify        # about 10 seconds: saved outputs only
-python3 -I -B reproduce.py replay        # about 10 minutes: reruns analyses in a temporary copy
+python3 -I -B reproduce.py replay        # 5 to 14 minutes: reruns analyses in a temporary copy
 ```
 
 Every line ends PASS or FAIL, and the exit status is 0 only if all checks pass. `--report FILE` writes a JSON summary.
@@ -39,42 +52,58 @@ To include the G1-R timing check, which needs the research repository's git hist
 
 | Command | What it does | What a pass shows |
 |---|---|---|
-| `verify` | Checks the SHA-256 of all 112 files listed in `SHA256SUMS.txt`, and the hashes in `MANIFEST.csv`. Recomputes 49 printed numbers, including the reported results in Tables 1, 2 and 4 (`paper_number_check_v0.1.py`). Runs the saved-result checker for the 2013–14 evaluation (`h_result_check.py`). Recomputes 20 further figures from Table 3 and Sections 4.1–4.3. | The numbers printed in the paper follow from the saved outputs, and the saved outputs are the files whose hashes the paper lists in S1 Table. |
+| `verify` | Checks the SHA-256 of all 116 files listed in `SHA256SUMS.txt`, and the hashes in `MANIFEST.csv`. Recomputes 49 printed numbers, including the reported results in Tables 1, 2 and 4 (`paper_number_check_v0.1.py`; two of the 49 are legacy archive figures). Runs the saved-result checker for the 2013–14 evaluation (`h_result_check.py`). Recomputes 17 further figures from Table 3 and Sections 4.2–4.3. Runs the two review check scripts, compares their outputs with the saved ones and checks 15 figures printed in Sections 2.3, 4.2, 4.5 and 5 and in S1 Appendix against them. Checks 3 legacy archive figures against their saved records. | The numbers printed in the paper follow from the saved outputs, and the saved outputs are the files whose hashes the paper lists in S1 Table. |
 | `replay` | Reruns the NOVA-D and G1-R analyses from their saved replicate logs, the NOVA-D population diagnostics, four post hoc scripts and two stability checks, using the frozen code unchanged. It then compares every output with the saved file. | The saved results follow from the saved simulation logs and the code. |
 
-Neither command regenerates the simulations from their seeds, reruns the NHANES analyses or reruns the archive studies.
+Neither command regenerates the simulations from their seeds or reruns the NHANES analyses.
 The section "What is not rerun" below lists what is needed for those.
 
 ## Where each result in the paper comes from
 
+Section numbers are those of manuscript version 1.18.
+
 | Paper | Saved source | Checked by |
 |---|---|---|
+| §2.3 Fixed-pair power bound (7.42%); S1 Appendix S1.3 | `REVIEWER_VALIDITY_CHECKS_v0.1.json` | `verify`, recomputed by `reviewer_validity_checks_v0.1.py` with two quadrature routes |
 | §3.1 NOVA-D; Table 1, rows 1–2 | `nova_d_out/nova_d_result.json`, `nova_d_out/replicates.jsonl`, `nova_d_out/exact_ordering_alpha_n.json` | `verify`, number check. `replay`, NOVA-D re-analysis and population diagnostics. |
 | §3.2 G1-R; Table 1, rows 3–4; Table 2 | `g1r_out/g1r_result.json`, `g1r_out/selftest.json` | `verify`, number check. `replay`, G1-R re-analysis, after which the number check is rerun on the new outputs. |
-| §4.1 Paper IV benchmark | `paper4_heldout_evaluation/`, `paper4_primary_inference/`, `p4e_scale_sensitivity.json` | `verify`. These are saved records; the archive is not included. |
-| §4.2 Archive context (REML, N2, Gate 3A) | `PAPER3_REML_CORRECTION.md`, `N2_RESULT_RECORD.md`, `gate3a_out/gate3a_summary.json` | `verify`. Gate 3A is recomputed from its saved summary. The REML and N2 figures are checked as transcriptions of their records. |
+| §4.1 Objective dependence | None. The section states a mathematical property and reports no numerical result. | — |
 | §4.2 NHANES 2011–12 development | `nhanes_fa_out/FAS_G_development_v04_result.json` and its redacted reading copy | `verify` |
+| §4.2 Target roles (50 positions over 28 analytes) | `nhanes_fa_blocks_v0.4.json` | `verify`, recomputed by `nhanes_simple_rule_and_residual_checks_v0.1.py` |
 | §4.3 Stability simulations; Table 3 | `nhanes_fa_prediction_v0.4.json`, `nhanes_fa_stab_out/`, `nhanes_fa_stability_*_result*.json` | `verify`, 16 figures. `replay`, independent integer check and Gaussian margin check. |
 | §4.4 NHANES 2013–14 evaluation (E1, E2, E3); Table 4 | `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json`, with its authorisation, attempt and timestamp records | `verify`, number check and `h_result_check.py` |
-| §4.5 Post hoc analyses | `METHOD_ENHANCEMENT_*`, `NHANES_SHRINKAGE_INVARIANCE_CHECK_v0.1.json`, `POSTHOC_E1_SENSITIVITY_v0.1.json`, `G1R_EVIDENCE_TIMING_CHECK_v0.1.json` | `verify`, number check. `replay`, every script; the timing check needs `--research-repo`. |
-| S1 Table (file identities) | `MANIFEST.csv`, `SHA256SUMS.txt` | `verify`, hashes. All 89 S1 Table hashes match the files here. |
+| §4.5 Fixed choice versus the average candidate; S1 Appendix S1.4 | `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json` → `REVIEWER_VALIDITY_CHECKS_v0.1.json` | `verify`, recomputed by `reviewer_validity_checks_v0.1.py` |
+| §4.5 Simple selection rules; §5 candidate residual correlations; S1 Appendix S1.4 | `nhanes_fa_stab_out/dev_fit.json`, `nhanes_fa_blocks_v0.4.json`, `NHANES_FA_ADJACENT_CYCLE_H_RESULT.json` → `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json` | `verify`, recomputed by `nhanes_simple_rule_and_residual_checks_v0.1.py` |
+| §4.5 Dependence of the NHANES choices on shrinkage; S7 Table | `NHANES_SHRINKAGE_INVARIANCE_CHECK_v0.1.json` | `replay` |
+| §4.5 Benchmark sensitivity and loss excess; S1 Appendix S1.5 | `POSTHOC_E1_SENSITIVITY_v0.1.json` | `verify`, number check. `replay`. |
+| S1 Appendix S1.5 Recovery by population-ordering status; fixed-population limit of the floor | `METHOD_ENHANCEMENT_OPERATIVE_SUMMARY_v0.2.json`, `METHOD_ENHANCEMENT_POPULATION_AUDIT_v0.1.json` | `replay` |
+| §3.2 Timing of the Objective A tables | `G1R_EVIDENCE_TIMING_CHECK_v0.1.json` | `replay` with `--research-repo` |
+| S1 Table (file identities) | `MANIFEST.csv`, `SHA256SUMS.txt` | `verify`, hashes. All 89 S1 Table hashes match the files here. The four files added in package version 1.18.0 are not in S1 Table; `MANIFEST.csv` lists them. |
 | S2–S8 Tables, S1 Fig | The sources listed in `REPRODUCTION_GUIDE.md` §15 | The numbers the paper quotes from them are in the number check. The export scripts are not included. |
+| *Legacy, manuscript v1.12–v1.14 only:* Paper IV benchmark | `paper4_heldout_evaluation/`, `paper4_primary_inference/`, `p4e_scale_sensitivity.json` | `verify`, marked legacy. These are saved records; the archive is not included. |
+| *Legacy, manuscript v1.12–v1.14 only:* REML, N2, Gate 3A | `PAPER3_REML_CORRECTION.md`, `N2_RESULT_RECORD.md`, `gate3a_out/gate3a_summary.json` | `verify`, marked legacy. Gate 3A is recomputed from its saved summary. The REML and N2 figures are checked as transcriptions of their records. |
 
 `REPRODUCTION_GUIDE.md` describes each study's computation step by step, with file roles and the commands for full reruns.
 
+**What the review checks do not show.** Both scripts are post hoc. They read the saved 2011–12 covariance and the
+saved 2013–14 gains and contrasts; they refit nothing. The six simple rules were not prespecified, the fixed choice
+had the largest saved gain in every block so no rule could score above it, and the intervals are conservative,
+pointwise, unadjusted for the number of rules and treat fitted predictions as fixed.
+
 ## Verification record
 
-Both runs were made on 9 December 2026.
-
-- **Linux:** `reproduce.py all --research-repo …` on Linux x86_64, with Python 3.13.18, NumPy 2.4.4 (scipy-openblas),
-  SciPy 1.17.1 and pandas 3.0.2, the versions pinned in `requirements.txt`. All 34 checks passed. Level B took about
-  8.5 minutes.
-- **macOS:** `reproduce.py replay`, run by the author on macOS arm64 (Apple silicon), with Python 3.14.7, NumPy
-  2.5.4, SciPy 1.18.1 and pandas 3.1.0. All 26 Level B checks passed in about 5.5 minutes. The timing check was not
-  requested in this run.
+- **Linux, package version 1.18.0, 10 December 2026:** `reproduce.py all --research-repo …` on Linux x86_64, with
+  Python 3.13.18, NumPy 2.4.4 (scipy-openblas), SciPy 1.17.1 and pandas 3.0.2, the versions pinned in
+  `requirements.txt`. All 38 checks passed: 10 at Level A, which took about 7 seconds, and 28 at Level B, which took
+  12.5 to 14 minutes in two runs.
+- **macOS, package version 1.14.0, 9 December 2026:** `reproduce.py replay`, run by the author on macOS arm64 (Apple
+  silicon), with Python 3.14.7, NumPy 2.5.4, SciPy 1.18.1 and pandas 3.1.0. All 26 Level B checks passed in about
+  5.5 minutes. The timing check was not requested in this run. Level B is the same in package version 1.18.0. The
+  two review check scripts, which run at Level A and are new in 1.18.0, have not been run on macOS.
 
 | Rerun | Linux x86_64 | macOS arm64 |
 |---|---|---|
+| Review check scripts (Level A, new in 1.18.0) | First output: every value identical; only the recorded input path differs. Second output byte-identical. All 15 printed figures agree. | Not run |
 | NOVA-D integrity check and analysis | Both outputs byte-identical | Both outputs byte-identical |
 | G1-R integrity check | Byte-identical report, after the 1-ulp tolerance described below | Byte-identical report; the frozen checker passed unmodified |
 | G1-R analysis | Equal except 6 floats (at most 3.2 × 10⁻¹⁶ relative) | Equal except 2,239 floats (at most 1.4 × 10⁻¹³ relative) |
@@ -105,10 +134,13 @@ always runs unmodified.
 - **NHANES analyses.** These need the CDC public-release files `FAS_G`, `DEMO_G`, `FAS_H` and `DEMO_H`, which are not
   redistributed here. Their pinned hashes and the replay commands are in `REPRODUCTION_GUIDE.md` §2.2 and §10–§13.
   Participant-level outputs must stay local; `.gitignore` blocks the known ones.
-- **Archive studies.** Paper IV, the REML correction, N2 and Gate 3A need the 186-record development archive and its
-  loader, which are not included. These results are reported from their saved records.
+- **Legacy archive studies.** Paper IV, the REML correction, N2 and Gate 3A need the 186-record development archive
+  and its loader, which are not included; the pipeline that built the archive from public sources is not public.
+  The manuscript has not reported these results since version 1.15. Their saved records are kept and checked.
+- **Review checks beyond the saved aggregates.** The simple-rule comparison and the residual correlations use the
+  saved 2011–12 covariance and the saved 2013–14 gains. Nothing was refitted, and no survey-weighted or
+  participant-level recomputation was made for them.
 - **Other figures.**
-  - The power figure in §2.3 (7.42% at ν = 389) is derived in S1 Appendix (0.0741555), not by a package script.
   - The detection-limit counts in §4.2 (1,862 of 3,873 and 1,531 of 3,931) come from the CDC codebooks. They are
     recorded in `NHANES_FA_PROTOCOL_v0.4.md`.
 - **Software versions.** These were recorded only for the 2013–14 evaluation and the E1 sensitivity script.
@@ -117,12 +149,13 @@ always runs unmodified.
 
 | Location | Contents |
 |---|---|
-| `reproduce.py` | The entry point described above. It is new in package version 1.14.0 and calls the frozen scripts unchanged. |
+| `reproduce.py` | The entry point described above (script version 1.1.0). It was added in package version 1.14.0 and calls the frozen scripts unchanged. |
 | `REPRODUCTION_GUIDE.md` | The detailed computation guide: algorithms, file roles, Level B and C commands |
+| `reviewer_validity_checks_v0.1.py`, `nhanes_simple_rule_and_residual_checks_v0.1.py` | The two post hoc review check scripts, with their saved outputs `REVIEWER_VALIDITY_CHECKS_v0.1.json` and `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json`. New in package version 1.18.0. |
 | `nhanes_fa/frozen/` | The two frozen selector modules shared by every study |
 | `nova_d_out/`, `g1r_out/` | Freeze records, replicate logs and results of the synthetic studies |
 | `nhanes_fa_out/`, `nhanes_fa_stab_out/` | Aggregate outputs of the NHANES development and stability runs |
-| `gate3a_out/`, `paper4_*` | Aggregate outputs of the archive studies |
+| `gate3a_out/`, `paper4_*` | Aggregate outputs of the legacy archive studies (not reported since manuscript version 1.15) |
 | `Development_only/` | Two 2011–12 diagnostics run before the evaluation protocol was frozen |
 | Top level | Protocols, result records, runners, checks and post hoc scripts |
 | `MANIFEST.csv`, `SHA256SUMS.txt` | Role, SHA-256, source commit and licence of every file |

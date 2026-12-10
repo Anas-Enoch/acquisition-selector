@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this package, please cite it as below."
 type: software
 title: "Reproduction package: From prediction gain to measurement choice in budget-one metabolite reconstruction"
-version: "1.14.0"
-date-released: "2026-12-09"
+version: "1.18.0"
+date-released: "2026-12-10"
 authors:
   - family-names: Enoch
     given-names: Anas
