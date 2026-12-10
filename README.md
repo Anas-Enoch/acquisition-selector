@@ -9,7 +9,7 @@ acids, developed on 2011–12 and evaluated once on 2013–14.
 
 This repository holds every protocol, script, frozen record and saved result behind the paper's numbers, at the
 relative paths the scripts expect. It also includes one command, `reproduce.py`, that checks them. Package version
-1.19.0 goes with manuscript version 1.19. No frozen protocol, script, record or result has changed since package
+1.19.1 goes with manuscript version 1.19. No frozen protocol, script, record or result has changed since package
 version 1.12.0.
 
 **Manuscript versions 1.18 and 1.19.** Version 1.19 changes two phrases in the Discussion (Section 5) and nothing
@@ -17,6 +17,11 @@ else: no number, table, citation or section number. The two phrases now say that
 refits *within either cycle*. Package version 1.19.0 differs from 1.18.0 in this README, `REPRODUCTION_GUIDE.md`,
 `CITATION.cff`, the two hash lists and one added figure in `reproduce.py verify` (the 2011–12 half of that
 statement). Every other file, including every protocol, record, saved result and analysis script, is byte-identical.
+
+**Package version 1.19.1** adds `.gitattributes`, which stops Git from converting line endings. Before it, a clone
+made with `core.autocrlf=true`, the default of Git for Windows, rewrote 106 of the 116 hashed files on checkout and
+`reproduce.py verify` failed. Nothing else changed apart from this README, the guide's header and closing note,
+`CITATION.cff` and the two hash lists. If an older clone fails the hash check, clone the repository again.
 
 **Changes since package version 1.14.0.**
 
@@ -102,7 +107,11 @@ pointwise, unadjusted for the number of rules and treat fitted predictions as fi
 - **Linux, package version 1.19.0, 10 December 2026:** `reproduce.py all --research-repo …` from a fresh clone on
   Linux x86_64, with Python 3.13.18, NumPy 2.4.4 (scipy-openblas), SciPy 1.17.1 and pandas 3.0.2, the versions pinned
   in `requirements.txt`. All 38 checks passed: 10 at Level A, which took under 10 seconds, and 28 at Level B. The
-  same 38 passed in two runs of package version 1.18.0, where Level B took 12.5 to 14 minutes.
+  same 38 passed in two runs of package version 1.18.0, where Level B took 12.5 to 14 minutes. Version 1.19.1
+  changes no script, record or saved result; `verify` was rerun on it and passed 10 of 10.
+- **Line-ending test, package version 1.19.1, 10 December 2026:** a clone made with `core.autocrlf=true` passes the
+  hash list (116 of 116) and `verify` (10 of 10). The same clone of version 1.19.0 failed 106 hashes. The test ran
+  on Linux with the Windows setting. The package has not been run on a Windows machine.
 - **macOS, package version 1.14.0, 9 December 2026:** `reproduce.py replay`, run by the author on macOS arm64 (Apple
   silicon), with Python 3.14.7, NumPy 2.5.4, SciPy 1.18.1 and pandas 3.1.0. All 26 Level B checks passed in about
   5.5 minutes. The timing check was not requested in this run. Level B is the same in package versions 1.18.0 and
@@ -158,6 +167,7 @@ always runs unmodified.
 |---|---|
 | `reproduce.py` | The entry point described above (script version 1.2.0). It was added in package version 1.14.0 and calls the frozen scripts unchanged. |
 | `REPRODUCTION_GUIDE.md` | The detailed computation guide: algorithms, file roles, Level B and C commands |
+| `.gitattributes` | Turns off line-ending conversion, so that every file is byte-identical on every platform |
 | `reviewer_validity_checks_v0.1.py`, `nhanes_simple_rule_and_residual_checks_v0.1.py` | The two post hoc review check scripts, with their saved outputs `REVIEWER_VALIDITY_CHECKS_v0.1.json` and `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json`. New in package version 1.18.0. |
 | `nhanes_fa/frozen/` | The two frozen selector modules shared by every study |
 | `nova_d_out/`, `g1r_out/` | Freeze records, replicate logs and results of the synthetic studies |

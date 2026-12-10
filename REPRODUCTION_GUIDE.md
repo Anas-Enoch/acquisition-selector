@@ -1,7 +1,7 @@
 # Detailed reproduction guide: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-This guide is part of package version 1.19.0. It documents every study's computation, file roles and replay
+This guide is part of package version 1.19.1. It documents every study's computation, file roles and replay
 commands in detail. Start with `README.md`, which explains what the paper's numbers rest on and runs the checks with
 one command (`reproduce.py`). Section numbers in this guide are its own. Section numbers in parentheses, such as
 (§3.1), refer to manuscript version 1.19. Version 1.19 changes two phrases in the Discussion of version 1.18 and
@@ -855,3 +855,6 @@ of the five blocks (from `per_block[*].inference.picks` of the saved development
 disagreements among 50 within-block refit pairs recorded for 2013–14, this is the evidence for the manuscript's
 statement that G1's pick did not vary across refits within either cycle. The saved 2013–14 record holds counts only;
 it does not show which candidates the 2013–14 refits selected.
+
+Package v1.19.1 adds `.gitattributes` (`* -text`), so that Git never converts line endings. A checkout with
+`core.autocrlf=true` previously changed 106 of the 116 hashed files. No script, record or saved result changed.
