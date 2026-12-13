@@ -1,0 +1,41 @@
+{
+ "label": "Record-level reading of Layer 3 block verdicts in RUN/records/C.jsonl. NOT part of the frozen aggregation: aggregation v1+C1 reports R5 (binding, equations, observation, call) and the domain flag, and carries no L3-D (interpreter consistency) or L3-F (numerical agreement with the reference simulators) field. No verdict here was recomputed; each is copied from the records.",
+ "source_sha256": "3ba06a1aa57c4f72cc1fb13fdf1cfdff992c097ed5a309be49aa5edd1b866186",
+ "completed_comparator_records": 486,
+ "non_pass_blocks": {
+  "L3-D FAIL": {
+   "instances": 9,
+   "models": [
+    "BIOMD0000000296",
+    "BIOMD0000000716",
+    "BIOMD0000000717"
+   ]
+  },
+  "L3-E FAIL": {
+   "instances": 6,
+   "models": [
+    "BIOMD0000000716",
+    "BIOMD0000000717"
+   ]
+  },
+  "L3-F FAIL": {
+   "instances": 44,
+   "models": [
+    "BIOMD0000000098",
+    "BIOMD0000000113",
+    "BIOMD0000000114",
+    "BIOMD0000000115",
+    "BIOMD0000000216",
+    "BIOMD0000000630",
+    "BIOMD0000000657",
+    "BIOMD0000000721",
+    "BIOMD0000000773",
+    "BIOMD0000000774",
+    "BIOMD0000000802",
+    "BIOMD0000000890",
+    "BIOMD0000000935",
+    "BIOMD0000000966"
+   ]
+  }
+ }
+}

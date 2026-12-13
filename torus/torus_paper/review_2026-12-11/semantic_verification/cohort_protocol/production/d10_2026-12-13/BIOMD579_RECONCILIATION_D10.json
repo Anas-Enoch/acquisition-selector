@@ -1,0 +1,263 @@
+{
+ "label": "BIOMD 579 and engine-comparison reconciliation (owner decision D10 C). Read-only: frozen inventory and plans from driver v1.1 with the pinned bindings, production records, frozen aggregation output. No rerun.",
+ "frozen_membership": {
+  "inventory_entry": {
+   "sha256": "8a5a587671cc202b84e1313cf10a815eb45b76e64d37a8dc7e560d59e50440ba",
+   "snapshot": true,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": false
+   },
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "timeout: timeout 240s"
+   },
+   "ia_elements": 0,
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": null
+   },
+   "e3_applicable": false
+  },
+  "v43_population": 626,
+  "v45_population": 625,
+  "only_in_v43": [
+   "BIOMD0000000579.xml"
+  ]
+ },
+ "plan_versus_execution": {
+  "A": {
+   "planned": 3756,
+   "records": 3756,
+   "distinct_record_keys": 3756,
+   "planned_not_executed": 0,
+   "executed_not_planned": 0,
+   "record_order_equals_plan_order": true
+  },
+  "B": {
+   "planned": 626,
+   "records": 626,
+   "distinct_record_keys": 626,
+   "planned_not_executed": 0,
+   "executed_not_planned": 0,
+   "record_order_equals_plan_order": true
+  },
+  "C": {
+   "planned": 1553,
+   "records": 1553,
+   "distinct_record_keys": 1553,
+   "planned_not_executed": 0,
+   "executed_not_planned": 0,
+   "record_order_equals_plan_order": true
+  },
+  "D": {
+   "planned": 4375,
+   "records": 4375,
+   "distinct_record_keys": 4375,
+   "planned_not_executed": 0,
+   "executed_not_planned": 0,
+   "record_order_equals_plan_order": true
+  }
+ },
+ "records_579": [
+  {
+   "pass_": "A",
+   "key": [
+    "reconstruction",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    null
+   ],
+   "status": "time limit",
+   "seconds": 241.5,
+   "record_id": "9a2e2fceb07c03edf47ce1236f1d1bc8c75eb5cf34e3276780a0e1629c361385"
+  },
+  {
+   "pass_": "A",
+   "key": [
+    "manifest",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    null
+   ],
+   "status": "completed",
+   "seconds": 0.4,
+   "record_id": "7fcd4f5e4a6edb168e37a82cdabf2ec0115f3b3ce9b5d1bef69872b76897819d"
+  },
+  {
+   "pass_": "A",
+   "key": [
+    "endpoint",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    "a"
+   ],
+   "status": "completed",
+   "seconds": 1.5,
+   "record_id": "c271f182fde762a8eca86a2ef9440aeb62564fc57e290abcbf6e6ff2a37e4d23"
+  },
+  {
+   "pass_": "A",
+   "key": [
+    "endpoint",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    "b"
+   ],
+   "status": "completed",
+   "seconds": 1.5,
+   "record_id": "ff9d5e799f49531b2b3022c1d22ec8ba85af8fb926489184c2e3ecf64d24d26a"
+  },
+  {
+   "pass_": "A",
+   "key": [
+    "steady",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    "a"
+   ],
+   "status": "completed",
+   "seconds": 3.0,
+   "record_id": "e7a25184d48e9338be32175d618bd6a9b41a3887194a0b6411c70e5148457a89"
+  },
+  {
+   "pass_": "A",
+   "key": [
+    "steady",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    "b"
+   ],
+   "status": "completed",
+   "seconds": 3.1,
+   "record_id": "c255bafac082fbc87437073b4bedb1a38e17c464b39a1db57f187d36e122a27b"
+  },
+  {
+   "pass_": "B",
+   "key": [
+    "layer1",
+    "v4.3",
+    "BIOMD0000000579.xml",
+    null
+   ],
+   "status": "completed",
+   "seconds": 2.2,
+   "record_id": "1988697bb5ac339ec633371e59ec82249ede85e65b30a2796e1a992129bc0ae1"
+  },
+  {
+   "pass_": "C",
+   "key": [
+    "l1g",
+    null,
+    "BIOMD0000000579.xml",
+    null
+   ],
+   "status": "completed",
+   "seconds": 0.2,
+   "record_id": "aa01789dadb93da0dd5b4ecd4fc4168dc07dfb91ff304ded0e2c237cef19fff0"
+  }
+ ],
+ "v43_per_model_579": {
+  "P3": {
+   "O-abs": {
+    "d": 0,
+    "member": "no",
+    "source": "reconstruction"
+   },
+   "O-alg/O-rel": {
+    "d": 1,
+    "member": "yes",
+    "source": "reconstruction"
+   }
+  },
+  "P4": {
+   "a": {
+    "O-abs": "no",
+    "O-alg/O-rel": "no"
+   },
+   "b": {
+    "O-abs": "no",
+    "O-alg/O-rel": "no"
+   }
+  },
+  "R_class": {
+   "a": {
+    "O-abs": "R undefined (projected dimension 0)",
+    "O-alg/O-rel": "R = 1 certain"
+   },
+   "b": {
+    "O-abs": "R undefined (projected dimension 0)",
+    "O-alg/O-rel": "R = 1 certain"
+   }
+  },
+  "column_A": "not completed",
+  "endpoint": {
+   "a": {
+    "execution": "completed",
+    "scope_class": "no initial assignment",
+    "status": "certified compatible"
+   },
+   "b": {
+    "execution": "completed",
+    "scope_class": "no initial assignment",
+    "status": "certified compatible"
+   }
+  },
+  "evidence_available": {
+   "E1": "PASS",
+   "E3": "NOT APPLICABLE"
+  },
+  "evidence_level": "not computed",
+  "incomplete": [
+   "reconstruction: time limit"
+  ],
+  "summary_row": 1
+ },
+ "engine_comparison": {
+  "definition": "aggregate.py lines 481-491: common = v4.3 population \u2229 v4.5 population; for each initial-assignment contract c in (a, b), jointly completed = common models whose endpoint status under c is not 'missing or not computed' in both engines; jointly interval-evaluable = jointly completed minus 'no admissible configuration'; jointly ratio-evaluable per observation regime = jointly interval-evaluable with R defined in both engines.",
+  "common": 625,
+  "per_contract": {
+   "a": {
+    "jointly_completed": 624,
+    "excluded": {
+     "BIOMD0000000784.xml": [
+      "missing or not computed",
+      "missing or not computed"
+     ]
+    },
+    "jointly_interval_evaluable": 624,
+    "jointly_ratio_evaluable": {
+     "O-abs": 264,
+     "O-alg/O-rel": 580
+    },
+    "status_crosstab": {
+     "certified compatible | certified compatible": 591,
+     "demonstrated reduction | demonstrated reduction": 15,
+     "unresolved | unresolved": 18
+    }
+   },
+   "b": {
+    "jointly_completed": 624,
+    "excluded": {
+     "BIOMD0000000784.xml": [
+      "missing or not computed",
+      "missing or not computed"
+     ]
+    },
+    "jointly_interval_evaluable": 624,
+    "jointly_ratio_evaluable": {
+     "O-abs": 264,
+     "O-alg/O-rel": 580
+    },
+    "status_crosstab": {
+     "certified compatible | certified compatible": 590,
+     "demonstrated reduction | demonstrated reduction": 15,
+     "unresolved | unresolved": 19
+    }
+   }
+  },
+  "note": "624 is endpoint-specific: BIOMD 784 is the one common model excluded, because its endpoint crashed under both contracts in both engines. BIOMD 723 is included: its endpoint completed although its reconstruction reached the 240 s limit in both engines. 'Jointly completed' does not mean that every task of the model completed."
+ },
+ "conclusion": "Execution membership equals the frozen plan exactly, in membership and in order, in all four passes. BIOMD 579 is in the frozen v4.3 population (626) and not in the frozen v4.5 population (625; inventory status for v4.5: 'timeout: timeout 240s', from the saved v4.5 run). No pass D task exists for it, so no v4.5 record of 579 exists. The production report's statement that the v4.5 reconstruction of 579 completed is a reporting error, corrected by erratum E1."
+}

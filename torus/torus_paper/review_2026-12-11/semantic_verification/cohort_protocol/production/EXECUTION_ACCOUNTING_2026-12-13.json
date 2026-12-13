@@ -1,0 +1,190 @@
+{
+ "note": "Execution accounting of the frozen production audit (D9 v1 + A1), driver v1.1, bindings pin 11e9abfb...b2f2. Charges are the conservative rule of the operational supplement; every execution ended with an exact end line, so conservative = supervisor for all nine.",
+ "budget": {
+  "executions": [
+   {
+    "exec_id": "761cb7b7e17b4865921ba79a86fa83be",
+    "pas": "A",
+    "start": "2026-12-13T01:30:55Z",
+    "conservative_s": 2430.256,
+    "supervisor_s": 2430.256,
+    "charged_s": 2430.256,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "749ec42e65e643d8956bd0842aa352e9",
+    "pas": "A",
+    "start": "2026-12-13T02:17:28Z",
+    "conservative_s": 2035.783,
+    "supervisor_s": 2035.783,
+    "charged_s": 2035.783,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "6a20e4ab81824ef78f7d909c6d11d08c",
+    "pas": "B",
+    "start": "2026-12-13T02:58:04Z",
+    "conservative_s": 233.242,
+    "supervisor_s": 233.242,
+    "charged_s": 233.242,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "40fa90deb8c84cee973d720ef4cba88d",
+    "pas": "C",
+    "start": "2026-12-13T03:08:39Z",
+    "conservative_s": 2836.764,
+    "supervisor_s": 2836.764,
+    "charged_s": 2836.764,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "df7f745811574f1dbe390f63d7e027d6",
+    "pas": "C",
+    "start": "2026-12-13T03:59:14Z",
+    "conservative_s": 2997.493,
+    "supervisor_s": 2997.493,
+    "charged_s": 2997.493,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "15156371a91746ffad52db018a97e495",
+    "pas": "C",
+    "start": "2026-12-13T04:55:05Z",
+    "conservative_s": 941.027,
+    "supervisor_s": 941.027,
+    "charged_s": 941.027,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "621e82458b0b4cc88f986158b0e7b180",
+    "pas": "D",
+    "start": "2026-12-13T05:15:29Z",
+    "conservative_s": 2405.113,
+    "supervisor_s": 2405.113,
+    "charged_s": 2405.113,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "a001b2ada4304e81b34dbd1789cb88c7",
+    "pas": "D",
+    "start": "2026-12-13T06:00:23Z",
+    "conservative_s": 2400.948,
+    "supervisor_s": 2400.948,
+    "charged_s": 2400.948,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "5bdc9411201e49319a2887b67724665f",
+    "pas": "D",
+    "start": "2026-12-13T06:47:23Z",
+    "conservative_s": 215.599,
+    "supervisor_s": 215.599,
+    "charged_s": 215.599,
+    "kind": "exact"
+   }
+  ],
+  "used_conservative_s": 16496.225,
+  "used_supervisor_s": 16496.225,
+  "budget_s": 86400.0,
+  "remaining_s": 69903.775,
+  "problems": []
+ },
+ "ledger": {
+  "executions": 9,
+  "closed": 9,
+  "launches": 9,
+  "unended_launches": 0
+ },
+ "final_clearance": {
+  "file": "ops/clearance_post_20261213T065101Z.json",
+  "clear": true,
+  "stop": [],
+  "inactivity": {
+   "boot_id": "0259426d-44c1-4f59-8031-f27c6bdeca9f",
+   "btime": 1797125133,
+   "live_sessions": {},
+   "unidentified": []
+  },
+  "checkpoint": {
+   "state": "matches last checkpoint",
+   "last_checkpoint": "2026-12-13T06:50:59Z",
+   "changed": [],
+   "n_changed": 0,
+   "problems": []
+  },
+  "code_and_pin": {
+   "bindings_sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+   "verify_rc": 0,
+   "problems": []
+  }
+ },
+ "claims_per_pass": {
+  "A": 3756,
+  "B": 626,
+  "C": 1553,
+  "D": 4375
+ },
+ "records_per_pass": {
+  "A": 3756,
+  "B": 626,
+  "C": 1553,
+  "D": 4375
+ },
+ "retries": "none: one claim per task in every pass (claims = records), so the one-retry rule was never invoked",
+ "outcomes_by_pass": {
+  "A": {
+   "completed": 3748,
+   "time_limit": {
+    "engine analysis limit": 2
+   },
+   "crash_lost_process": 0,
+   "crash_component": 6,
+   "other": {}
+  },
+  "B": {
+   "completed": 624,
+   "time_limit": {},
+   "crash_lost_process": 0,
+   "crash_component": 2,
+   "other": {}
+  },
+  "C": {
+   "completed": 1544,
+   "time_limit": {
+    "limit": 7
+   },
+   "crash_lost_process": 0,
+   "crash_component": 2,
+   "other": {}
+  },
+  "D": {
+   "completed": 4366,
+   "time_limit": {
+    "engine analysis limit": 1
+   },
+   "crash_lost_process": 0,
+   "crash_component": 8,
+   "other": {}
+  }
+ },
+ "guard_CA1": {
+  "pass_": "D (v4.5 reconstruction only)",
+  "preflights": 625,
+  "status": {
+   "completed": 625
+  },
+  "exact_zero_float_nonzero": 0,
+  "float_zero_exact_nonzero": 0,
+  "uncomparable": 0,
+  "acks": 625,
+  "acks_ordered": 625,
+  "guard_preflight_failures": 0,
+  "analysis_timeouts_v45": 1,
+  "note": "The one v4.5 reconstruction time limit (BIOMD0000000723) is an engine analysis limit after a completed guard preflight, not a guard failure."
+ },
+ "lost_processes": 0,
+ "unidentified_processes": 0,
+ "quarantined": 0,
+ "open_claims": 0
+}

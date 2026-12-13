@@ -1,0 +1,5891 @@
+{
+ "label": "D11 D1: static inspection of the frozen SBML files and the frozen engine and harness source; supplementary derivation, not a frozen production result. No TORUS function was executed.",
+ "reader": "d11/static_exponent_reader.py",
+ "reader_sha256": "bd6554293fc190f9e890e2b1e70af0be99f7ffbe764f09fad2aa99c6fbd05af3",
+ "contract_text": {
+  "K1": "Function definitions are expanded, assignment rules are substituted, and local parameters are kept distinct from global ones. (Sect. 2.1)",
+  "K4": "Exponent parameters, such as Hill coefficients, are fixed at their model values before the analysis. (Sect. 2.1)"
+ },
+ "summary": {
+  "rows_inconsistent": 346,
+  "rows_by_role": {
+   "local parameter": 200,
+   "parameter": 146
+  },
+  "rows_static_exponent": 346,
+  "mechanism_counts": {
+   "local parameter: bare name in the harness's exponent set; scoped name never matches": 153,
+   "exponent visible only after function-definition expansion": 132,
+   "exponent reached through an assignment rule": 61
+  },
+  "conforming_sanity": {
+   "rows": 61,
+   "static_exponent": 61
+  },
+  "models_with_inconsistent": 110,
+  "models_only_local": 47,
+  "models_only_local_in_row4_without_layer1_fail": 46,
+  "models_in_row4": 110,
+  "row4_models_with_manifest_rows": 108,
+  "row4_models_resting_only_on_manifest_rows": 107,
+  "row4_models_with_layer1_fail": [
+   "BIOMD0000000393.xml",
+   "BIOMD0000000584.xml",
+   "BIOMD0000000608.xml"
+  ],
+  "manifest_models_in_row1": [
+   "BIOMD0000000498.xml",
+   "BIOMD0000000784.xml"
+  ],
+  "classification": {
+   "demonstrated_checker_defect": 346,
+   "demonstrated_contract_violation": 0,
+   "unresolved": 0
+  }
+ },
+ "examples": [
+  {
+   "mechanism": "local parameter: bare name in the harness's exponent set; scoped name never matches",
+   "file": "BIOMD0000000010.xml",
+   "name": "J0::n",
+   "kinetic_law": "uVol * V1 * MKKK / ((1 + (MAPK_PP / Ki)^n) * (K1 + MKKK))",
+   "evidence": [
+    "reaction J0: uVol * V1 * MKKK / ((1 + (MAPK_PP / Ki)^n) * (K1 + MKKK))"
+   ]
+  },
+  {
+   "mechanism": "exponent visible only after function-definition expansion",
+   "file": "BIOMD0000000073.xml",
+   "name": "reaction_0::m",
+   "kinetic_law": "cell * function_0(vsb, K, m, species_3)",
+   "evidence": [
+    "function function_3: lambda(Vs, B, n, K, Vs * B^n / (K^n + B^n))",
+    "function function_0: lambda(vsb, K, m, Bn, vsb * K^m / (K^m + Bn^m))",
+    "reaction reaction_0: cell * function_0(vsb, K, m, species_3)"
+   ]
+  },
+  {
+   "mechanism": "exponent reached through an assignment rule",
+   "file": "BIOMD0000000113.xml",
+   "name": "q",
+   "evidence": [
+    "assignment rule vk := vMK * Z^q / (Ka^q + Z^q)"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "file": "BIOMD0000000010.xml",
+   "name": "J0::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000012.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ada::fada4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ade::fade6",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "adna::fdnap10",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "adna::fdnap9",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "adrnr::fadrnr10",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "adrnr::fadrnr4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "adrnr::fadrnr9",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ampd::fampd18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ampd::fampd4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ampd::fampd8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "aprt::faprt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "aprt::faprt4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "aprt::faprt6",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "arna::frnap4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "arna::frnap8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asli::fasli3",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asli::fasli4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asuc::fasuc18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asuc::fasuc2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asuc::fasuc4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "asuc::fasuc8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "dada::fdada9",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "den::fden1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "den::fden18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "den::fden2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "den::fden4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "den::fden8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "dgnuc::fdgnuc10",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "dnaa::fdnan12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "dnag::fdnan12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gdna::fdnap10",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gdna::fdnap9",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gdrnr::fgdrnr10",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gdrnr::fgdrnr8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gdrnr::fgdrnr9",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmpr::fgmpr2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmpr::fgmpr4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmpr::fgmpr7",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmpr::fgmpr8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmps::fgmps4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gmps::fgmps7",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gnuc::fgnuc18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gnuc::fgnuc8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gprt::fgprt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gprt::fgprt15",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gprt::fgprt8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "grna::frnap4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "grna::frnap8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "gua::fgua15",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "hprt::fhprt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "hprt::fhprt13",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "hprt::fhprt2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "hx::fhx13",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "hxd::fhxd13",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "impd::fimpd2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "impd::fimpd7",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "impd::fimpd8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "inuc::finuc18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "inuc::finuc2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "mat::fmat4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "mat::fmat5",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "polyam::fpolyam5",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "prpps::fprpps1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "prpps::fprpps17",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "prpps::fprpps18",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "prpps::fprpps4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "prpps::fprpps8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "pyr::fpyr1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "rnaa::frnan11",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "rnag::frnan11",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "trans::ftrans5",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "ua::fua16",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "x::fx14",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000015.xml",
+   "name": "xd::fxd14",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000017.xml",
+   "name": "R12::n_12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000017.xml",
+   "name": "R8::n_8",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000021.xml",
+   "name": "Mp_production::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000021.xml",
+   "name": "Mt_production::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction1::a",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction1::r",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction3::a",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction3::r",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction5::a",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000022.xml",
+   "name": "Reaction5::r",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000044.xml",
+   "name": "v7::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vDAHPS::nDAHPSe4p",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vDAHPS::nDAHPSpep",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vG1PAT::nG1PATfdp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vPDH::nPDH",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vPFK::nPFK",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vPK::nPK",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vPTS::nPTSg6p",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000051.xml",
+   "name": "vpepCxylase::npepCxylasefdp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000054.xml",
+   "name": "k",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000054.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000060.xml",
+   "name": "Closed_state_1::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000060.xml",
+   "name": "Open_state_2::m",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000063.xml",
+   "name": "Vpol::n3",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000066.xml",
+   "name": "vak::nak1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000066.xml",
+   "name": "vak::nak3",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000066.xml",
+   "name": "vhdh::nhdh1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000067.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000073.xml",
+   "name": "reaction_0::m",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000073.xml",
+   "name": "reaction_20::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000073.xml",
+   "name": "reaction_9::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000074.xml",
+   "name": "reaction_0::m",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000074.xml",
+   "name": "reaction_20::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000074.xml",
+   "name": "reaction_48::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000074.xml",
+   "name": "reaction_9::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "a",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "alpha",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "b",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "c",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "d",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "e",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "f",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000089.xml",
+   "name": "g",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000090.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000090.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000098.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000098.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000098.xml",
+   "name": "p",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000100.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000100.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000100.xml",
+   "name": "p",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000113.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000113.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000113.xml",
+   "name": "p",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000113.xml",
+   "name": "q",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000114.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000115.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000160.xml",
+   "name": "npdp",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000160.xml",
+   "name": "npt",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000160.xml",
+   "name": "nvri",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000166.xml",
+   "name": "Calcium_into_cytoplasm::m",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000166.xml",
+   "name": "Calcium_into_cytoplasm::p",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000166.xml",
+   "name": "Calcium_into_store::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000170.xml",
+   "name": "hill_coeff",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000170.xml",
+   "name": "q",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000170.xml",
+   "name": "r",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000172.xml",
+   "name": "PDC::nH_12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000174.xml",
+   "name": "reaction_4::h",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000176.xml",
+   "name": "PDC::nH_12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000177.xml",
+   "name": "PDC::nH_12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000181.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000184.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000184.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000185.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "j",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "p",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "q",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000201.xml",
+   "name": "r",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000206.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000211.xml",
+   "name": "vPK::PK_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vak1::AK1_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vak2::AK2_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "VakI::AKI_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "VakII::AKII_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vdhdps1::DHDPS1_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vdhdps2::DHDPS2_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vtd::TD_nH_app_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000212.xml",
+   "name": "Vts1::TS1_nH_exp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000216.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000217.xml",
+   "name": "n1amp",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000217.xml",
+   "name": "n2amp",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "m_BN",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_BN",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_Ca",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_Cl",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_KCa",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_M2",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_M3",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_PK",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_VIP",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_dVIP",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_ex1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_ex2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_kCa",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_kk",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "n_vo",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000246.xml",
+   "name": "p_A",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000247.xml",
+   "name": "vPDC::nPDC",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000250.xml",
+   "name": "n10",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 56,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000250.xml",
+   "name": "n31",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 56,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000250.xml",
+   "name": "n57",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 56,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000250.xml",
+   "name": "nF31",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 56,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000251.xml",
+   "name": "reaction_6::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000322.xml",
+   "name": "parameter_4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000322.xml",
+   "name": "parameter_5",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000323.xml",
+   "name": "parameter_3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000380.xml",
+   "name": "heat",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000406.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000411.xml",
+   "name": "re13::h",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000411.xml",
+   "name": "reaction_2::a",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000417.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000418.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000419.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000420.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000421.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000426.xml",
+   "name": "reaction_18::nH",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 28,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000426.xml",
+   "name": "reaction_28::y",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 28,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Akt_activationBy_PI3KCA::n_AKT_PI3K",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "ERK_deactivationBy_PP2A::n_ERKactive_PP2A",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Mek_activationBy_Raf::n_Mek_PP2A",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Mek_deactivation::n_MekActivePP2A",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "PI3KCA_activationBy_EGF::n_PI3K_E",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "PI3KCA_activationBy_IGF1R::n_PI3K_I",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "PI3KCA_activationBy_kRas::n_PI3K_Ras",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Raf_activationBy_kRas::n_Raf_RasActive",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Raf_deactivation::n_RasActive_RafPP",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Raf_deactivationBy_Akt::n_Raf_AKT",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "Ras_deactivation::n_RasActiveRasGap",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "SOS_activationBy_IGF::n_A_SOS_I",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "SOS_conformational_activation::n_SOS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "SOS_deactivationBy_P90::n_D_SOS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000427.xml",
+   "name": "kRas_Activation::n_Ras_SOS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000428.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000434.xml",
+   "name": "reaction_10::BS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 23,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000434.xml",
+   "name": "reaction_11::HS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 23,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000434.xml",
+   "name": "reaction_2::IS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 23,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000434.xml",
+   "name": "reaction_32::PCSS",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 23,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000435.xml",
+   "name": "reaction_1::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000435.xml",
+   "name": "reaction_3::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000435.xml",
+   "name": "reaction_5::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000435.xml",
+   "name": "reaction_7::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000438.xml",
+   "name": "re14::n1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000438.xml",
+   "name": "re14::n2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000443.xml",
+   "name": "reaction_11::n12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 15,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000444.xml",
+   "name": "reaction_11::n12",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 15,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000448.xml",
+   "name": "n6",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000448.xml",
+   "name": "n9",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000449.xml",
+   "name": "n6",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000449.xml",
+   "name": "n9",
+   "sbml_role": "parameter",
+   "verdict": "CONFORMING",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent in a raw kinetic law of an active reaction (no scope, function or rule step)"
+   ],
+   "tags": [],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000451.xml",
+   "name": "parameter_1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 16,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000451.xml",
+   "name": "re24::n1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 16,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000477.xml",
+   "name": "mwe820c3d2_bbc1_4211_9818_1e515a583b8a::mw4d5fd70d_8603_4056_adfa_5af26d657455",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_11::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_15::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_17::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_1::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_2::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_49::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_4::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000498.xml",
+   "name": "reaction_8::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000503.xml",
+   "name": "PGK::nHadp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000505.xml",
+   "name": "vcpt1C16::ncpt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000506.xml",
+   "name": "vcpt1C16::ncpt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000507.xml",
+   "name": "ModelValue_5",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000507.xml",
+   "name": "parameter_3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000507.xml",
+   "name": "parameter_4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000510.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000511.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000513.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000514.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000515.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000516.xml",
+   "name": "PYK_c::PYK_c_n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000528.xml",
+   "name": "n1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000528.xml",
+   "name": "n3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000529.xml",
+   "name": "n1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000529.xml",
+   "name": "n2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000529.xml",
+   "name": "n3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "DCS::n_DCS_fercoa",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vDAHPS::nDAHPSe4p",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vDAHPS::nDAHPSpep",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vG1PAT::nG1PATfdp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vPDH::nPDH",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vPFK::nPFK",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vPK::nPK",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vPTS::nPTSg6p",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000565.xml",
+   "name": "vpepCxylase::npepCxylasefdp",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000572.xml",
+   "name": "re13::nATPase",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 21,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000572.xml",
+   "name": "re21::nPYK",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 21,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000584.xml",
+   "name": "tr1_h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000584.xml",
+   "name": "tr2_h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000584.xml",
+   "name": "tr3_h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000584.xml",
+   "name": "tr4_h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000584.xml",
+   "name": "tr5_h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000596.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000600.xml",
+   "name": "h",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000602.xml",
+   "name": "R02670::e1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000602.xml",
+   "name": "R02670::e2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "local parameter: bare name in the harness's exponent set; scoped name never matches"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 0,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000617.xml",
+   "name": "H1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000617.xml",
+   "name": "H2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000617.xml",
+   "name": "Hx1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000617.xml",
+   "name": "Hx2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000617.xml",
+   "name": "Hxx",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000630.xml",
+   "name": "parameter_13",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000657.xml",
+   "name": "n_K",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000657.xml",
+   "name": "n_P",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000657.xml",
+   "name": "n_apc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000657.xml",
+   "name": "n_cdc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000657.xml",
+   "name": "n_wee",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000691.xml",
+   "name": "q",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000703.xml",
+   "name": "U_syn::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 14,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000703.xml",
+   "name": "b_syn::nA",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 14,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000703.xml",
+   "name": "b_syn::nA4",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 14,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000703.xml",
+   "name": "b_syn::nA6",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 14,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000703.xml",
+   "name": "c_syn::n",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 14,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000719.xml",
+   "name": "n_apc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000719.xml",
+   "name": "n_cdc25",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000719.xml",
+   "name": "n_plx",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000719.xml",
+   "name": "n_wee1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "f_12",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "f_14",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "f_23",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "f_34",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_21",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_31",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_32",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_41",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_42",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_43",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000721.xml",
+   "name": "g_44",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000731.xml",
+   "name": "P",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000731.xml",
+   "name": "m",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000731.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000749.xml",
+   "name": "B",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000771.xml",
+   "name": "epsilon",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000773.xml",
+   "name": "k1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000773.xml",
+   "name": "k2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000773.xml",
+   "name": "k3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000773.xml",
+   "name": "k4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000773.xml",
+   "name": "k5",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000774.xml",
+   "name": "k1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000774.xml",
+   "name": "k2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000774.xml",
+   "name": "k3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000779.xml",
+   "name": "ModelValue_35_0",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 19,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000784.xml",
+   "name": "ModelValue_2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000802.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gbb",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gbc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gcb",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gcc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gtc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000804.xml",
+   "name": "gtt",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000819.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 27,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000833.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 83,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000833.xml",
+   "name": "n_p70",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 83,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000835.xml",
+   "name": "vcpt1C16::ncpt1",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 48,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000843.xml",
+   "name": "ModelValue_27",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000867.xml",
+   "name": "n2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 8,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000873.xml",
+   "name": "mw0de495aa_28d6_4ae7_8c1a_247b3546ed40::mw2db26dbd_dda3_4770_b923_d2725a80ccba",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 38,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000873.xml",
+   "name": "mw4764870e_b030_4ffe_861a_1660a6d08340::mw4c1174b0_1cba_4d7c_bedb_c29d9f65c10c",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 38,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000873.xml",
+   "name": "mwbda33f89_b1c8_45c9_ad37_ec7130e4ba12::mwcffa9e49_67c6_4908_9314_6c16030c8989",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 38,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000873.xml",
+   "name": "mwc2dc1496_a57b_4ea5_ba81_838f3344915c::mwf9b630f8_c8a5_4fd0_bef1_92819b1257d2",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 38,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000873.xml",
+   "name": "mwe737aa62_097e_474c_87d5_7b7eeaadd087::mw340bc412_34ab_498a_bd42_47dd6cf025bd",
+   "sbml_role": "local parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [
+    "local"
+   ],
+   "function_definitions": 38,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000889.xml",
+   "name": "n_1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 20,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000889.xml",
+   "name": "n_2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 20,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000889.xml",
+   "name": "n_3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 20,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000890.xml",
+   "name": "x",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000890.xml",
+   "name": "y",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000895.xml",
+   "name": "mMi",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000895.xml",
+   "name": "ncompCD4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000895.xml",
+   "name": "ndCD4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000895.xml",
+   "name": "ngbCD4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 17,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000898.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000904.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 7,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000913.xml",
+   "name": "ModelValue_2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000913.xml",
+   "name": "eta",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 12,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000914.xml",
+   "name": "gamma",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 9,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000919.xml",
+   "name": "v",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 5,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000924.xml",
+   "name": "x",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 11,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000931.xml",
+   "name": "n_1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000931.xml",
+   "name": "n_2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000931.xml",
+   "name": "n_3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000931.xml",
+   "name": "n_4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 1,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000935.xml",
+   "name": "n1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000935.xml",
+   "name": "n2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000936.xml",
+   "name": "n1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 2,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000952.xml",
+   "name": "n_apc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000952.xml",
+   "name": "n_cdc25",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000952.xml",
+   "name": "n_plx",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000952.xml",
+   "name": "n_wee1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 13,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000989.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000990.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000997.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000998.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000000999.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001000.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001001.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001002.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001003.xml",
+   "name": "hill_fact1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 34,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001042.xml",
+   "name": "l",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 10,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001047.xml",
+   "name": "ModelValue_3",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001047.xml",
+   "name": "ModelValue_4",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001057.xml",
+   "name": "g",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 3,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001058.xml",
+   "name": "n",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 15,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001060.xml",
+   "name": "l1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001060.xml",
+   "name": "l2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001060.xml",
+   "name": "n1",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001060.xml",
+   "name": "n2",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent reached through an assignment rule"
+   ],
+   "tags": [
+    "rule"
+   ],
+   "function_definitions": 4,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_Bci",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CIptc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CIwg",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CNen",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CNhh",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CNptc",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_CNwg",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_ENci",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_ENhh",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_PTCCI",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_WGen",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  },
+  {
+   "file": "BIOMD0000001065.xml",
+   "name": "nu_WGwg",
+   "sbml_role": "parameter",
+   "verdict": "INCONSISTENT",
+   "static_exponent": true,
+   "mechanism": [
+    "exponent visible only after function-definition expansion"
+   ],
+   "tags": [],
+   "function_definitions": 6,
+   "expand_rc": 0
+  }
+ ]
+}

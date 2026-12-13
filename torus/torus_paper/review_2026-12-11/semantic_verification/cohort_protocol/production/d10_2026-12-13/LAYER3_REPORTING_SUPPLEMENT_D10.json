@@ -1,0 +1,2667 @@
+{
+ "accounting": {
+  "inventory": {
+   "historical": 492,
+   "local_copy": 2,
+   "runner": 1,
+   "total": 495
+  },
+  "by_family": {
+   "BM2-B": 42,
+   "BM3": 450
+  },
+  "records_present": 495,
+  "execution_by_role": {
+   "historical": {
+    "completed": 485,
+    "crash": 2,
+    "time limit": 5
+   },
+   "local_copy": {
+    "time limit": 2
+   },
+   "runner": {
+    "completed": 1
+   }
+  },
+  "completed_records": {
+   "total": 486,
+   "historical": 485,
+   "local_copy": 0,
+   "runner": 1
+  },
+  "runner_payload": {
+   "L3": null,
+   "domain_flag": false,
+   "extraction": null,
+   "role": "runner"
+  },
+  "historical_construction_today": {
+   "constructed": 485
+  },
+  "historical_record_status": {
+   "result": 484,
+   "error": 8
+  },
+  "historical_record_by_family_x_execution": {
+   "BM2-B | result | completed": 37,
+   "BM2-B | error | crash": 2,
+   "BM2-B | error | completed": 1,
+   "BM2-B | error | time limit": 2,
+   "BM3 | result | completed": 447,
+   "BM3 | error | time limit": 3
+  },
+  "historical_error_instances": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl",
+   "bm2b_sijl/BIOMD0000000076_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "bm3_sijl/BIOMD0000000863_S_abs.jl",
+   "bm3_sijl/BIOMD0000000863_S_panel.jl",
+   "bm3_sijl/BIOMD0000000863_S_rel.jl"
+  ],
+  "unsuccessful_execution": {
+   "bm3_sijl/BIOMD0000000863_S_abs.jl": {
+    "status": "time limit",
+    "role": "historical",
+    "seconds": 900.0,
+    "error": "limit 900 s"
+   },
+   "bm3_sijl/BIOMD0000000863_S_panel.jl": {
+    "status": "time limit",
+    "role": "historical",
+    "seconds": 900.1,
+    "error": "limit 900 s"
+   },
+   "bm3_sijl/BIOMD0000000863_S_rel.jl": {
+    "status": "time limit",
+    "role": "historical",
+    "seconds": 900.0,
+    "error": "limit 900 s"
+   },
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl": {
+    "status": "crash",
+    "role": "historical",
+    "seconds": 0.1,
+    "error": "TypeError: 'Symbol' object is not callable"
+   },
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl": {
+    "status": "crash",
+    "role": "historical",
+    "seconds": 0.1,
+    "error": "TypeError: 'Symbol' object is not callable"
+   },
+   "bm2b_sijl/BIOMD0000000863_S_abs.jl": {
+    "status": "time limit",
+    "role": "historical",
+    "seconds": 900.0,
+    "error": "limit 900 s"
+   },
+   "bm2b_sijl/BIOMD0000000863_S_rel.jl": {
+    "status": "time limit",
+    "role": "historical",
+    "seconds": 900.0,
+    "error": "limit 900 s"
+   },
+   "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl": {
+    "status": "time limit",
+    "role": "local_copy",
+    "seconds": 900.1,
+    "error": "limit 900 s"
+   },
+   "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl": {
+    "status": "time limit",
+    "role": "local_copy",
+    "seconds": 900.1,
+    "error": "limit 900 s"
+   }
+  }
+ },
+ "verdict_distributions_historical_completed": {
+  "L3-A": {
+   "PASS": 485
+  },
+  "L3-B": {
+   "PASS": 485
+  },
+  "L3-C": {
+   "PASS": 485
+  },
+  "L3-D": {
+   "PASS": 476,
+   "FAIL": 9
+  },
+  "L3-E": {
+   "PASS": 479,
+   "FAIL": 6
+  },
+  "L3-F": {
+   "PASS": 441,
+   "FAIL": 44
+  },
+  "L3-G": {
+   "PASS": 485
+  },
+  "L3-H": {
+   "PASS": 485
+  }
+ },
+ "denominators_per_block": {
+  "L3-A": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 485,
+   "FAIL": 0,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-B": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 485,
+   "FAIL": 0,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-C": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 485,
+   "FAIL": 0,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-D": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 476,
+   "FAIL": 9,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-E": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 479,
+   "FAIL": 6,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-F": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 441,
+   "FAIL": 44,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-G": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 485,
+   "FAIL": 0,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  },
+  "L3-H": {
+   "inventory": 492,
+   "unsuccessful_execution": 7,
+   "missing_record": 0,
+   "completed": 485,
+   "applicable": 485,
+   "evaluable_PASS_or_FAIL": 485,
+   "PASS": 485,
+   "FAIL": 0,
+   "PARTIAL": 0,
+   "UNRESOLVED": 0,
+   "NOT_APPLICABLE": 0,
+   "other": 0
+  }
+ },
+ "failed_block_intersections_per_instance": {
+  "no FAIL block": 432,
+  "L3-F": 44,
+  "L3-D": 3,
+  "L3-D + L3-E": 6
+ },
+ "failing_models": {
+  "BIOMD0000000098.xml": {
+   "L3-F": [
+    "bm2b_sijl:abs",
+    "bm2b_sijl:rel",
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000113.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000114.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000115.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000216.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000296.xml": {
+   "L3-D": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000630.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000657.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000716.xml": {
+   "L3-D": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ],
+   "L3-E": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000717.xml": {
+   "L3-D": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ],
+   "L3-E": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000721.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000773.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000774.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000802.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000890.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000935.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  },
+  "BIOMD0000000966.xml": {
+   "L3-F": [
+    "bm3_sijl:abs",
+    "bm3_sijl:panel",
+    "bm3_sijl:rel"
+   ]
+  }
+ },
+ "discrepancy_evidence": {
+  "bm2b_sijl/BIOMD0000000098_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm2b_sijl/BIOMD0000000098_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000098_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000098_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000098_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000113_S_abs.jl": {
+   "L3-D flags": {
+    "x_W_star": "-p_vp"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_W_star": "p_vp"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "q": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000113_S_panel.jl": {
+   "L3-D flags": {
+    "x_W_star": "-p_vp"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_W_star": "p_vp"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "q": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000113_S_rel.jl": {
+   "L3-D flags": {
+    "x_W_star": "-p_vp"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_W_star": "p_vp"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "q": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000114_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000114_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000114_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000115_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000115_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000115_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000216_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000216_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000216_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 96
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000296_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000296_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000296_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000630_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "parameter_13": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000630_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "parameter_13": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000630_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "parameter_13": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000657_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n_K": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_P": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_apc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_cdc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_wee": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000657_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n_K": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_P": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_apc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_cdc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_wee": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000657_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 70,
+    "ok": 2
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n_K": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_P": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_apc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_cdc": "fixed, but it occurs in no exponent (K4, K6)",
+    "n_wee": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000716_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000716_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000716_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000717_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000717_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000717_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 0,
+    "ok": 96
+   },
+   "E-parser": "FAIL",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 72
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000721_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "f_12": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_14": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_23": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_34": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_21": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_31": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_32": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_41": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_42": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_43": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_44": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000721_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "f_12": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_14": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_23": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_34": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_21": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_31": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_32": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_41": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_42": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_43": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_44": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000721_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 96,
+    "ok": 24
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "f_12": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_14": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_23": "fixed, but it occurs in no exponent (K4, K6)",
+    "f_34": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_21": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_31": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_32": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_41": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_42": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_43": "fixed, but it occurs in no exponent (K4, K6)",
+    "g_44": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000773_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)",
+    "k4": "fixed, but it occurs in no exponent (K4, K6)",
+    "k5": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000773_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)",
+    "k4": "fixed, but it occurs in no exponent (K4, K6)",
+    "k5": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000773_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 72,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)",
+    "k4": "fixed, but it occurs in no exponent (K4, K6)",
+    "k5": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000774_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000774_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000774_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "k1": "fixed, but it occurs in no exponent (K4, K6)",
+    "k2": "fixed, but it occurs in no exponent (K4, K6)",
+    "k3": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000802_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000802_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000802_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 48
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000890_S_abs.jl": {
+   "L3-D flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 22,
+    "ok": 50
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "x": "fixed, but it occurs in no exponent (K4, K6)",
+    "y": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000890_S_panel.jl": {
+   "L3-D flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 22,
+    "ok": 50
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 22,
+    "ok": 50
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "x": "fixed, but it occurs in no exponent (K4, K6)",
+    "y": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000890_S_rel.jl": {
+   "L3-D flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 48
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {
+    "x_m": "p_kappa_c**(-8)"
+   },
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 22,
+    "ok": 50
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "x": "fixed, but it occurs in no exponent (K4, K6)",
+    "y": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000935_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n1": "fixed, but it occurs in no exponent (K4, K6)",
+    "n2": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000935_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 46,
+    "ok": 2
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n1": "fixed, but it occurs in no exponent (K4, K6)",
+    "n2": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000935_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 46,
+    "ok": 2
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 48,
+    "ok": 0
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {
+    "n1": "fixed, but it occurs in no exponent (K4, K6)",
+    "n2": "fixed, but it occurs in no exponent (K4, K6)"
+   },
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000966_S_abs.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000966_S_panel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "bm3_sijl/BIOMD0000000966_S_rel.jl": {
+   "L3-D flags": {},
+   "L3-E flags": {},
+   "L3-F counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "E-parser": "PASS",
+   "E-parser flags": {},
+   "F-parser": "FAIL",
+   "F-parser counts": {
+    "bad": 24,
+    "ok": 144
+   },
+   "binding_issues": [],
+   "notes": [],
+   "output_problems": [],
+   "unmapped": [],
+   "outputs_from": "julia",
+   "manifest_inconsistent": {},
+   "failing_blocks": [
+    "L3-F"
+   ]
+  }
+ },
+ "domain_flags": {
+  "instances_with_domain_flag": 0,
+  "instances_with_nonempty_L3E_flags": 0,
+  "instances_with_nonempty_L3D_flags": 44
+ },
+ "reference_comparison": {
+  "note": "L3-F: the Julia-constructed right-hand side evaluated at sampled configurations against d/dt from two reference simulators (libRoadRunner, COPASI); counts are comparisons, two references per configuration. F-parser: the same test on the harness's own parse of the .jl text; labelled, never counts.",
+  "L3F_comparisons_ok": 49156,
+  "L3F_comparisons_bad": 2252,
+  "L3F_failing_instances_bad_counts": {
+   "48 bad / 0 ok": 16,
+   "72 bad / 24 ok": 3,
+   "24 bad / 96 ok": 3,
+   "48 bad / 48 ok": 6,
+   "72 bad / 0 ok": 6,
+   "96 bad / 24 ok": 3,
+   "24 bad / 48 ok": 2,
+   "22 bad / 50 ok": 1,
+   "46 bad / 2 ok": 1,
+   "24 bad / 144 ok": 3
+  },
+  "F_parser_verdicts": {
+   "PASS": 432,
+   "FAIL": 53
+  },
+  "E_parser_verdicts": {
+   "PASS": 476,
+   "FAIL": 9
+  },
+  "instances_L3F_FAIL_and_FParser_FAIL": 44,
+  "instances_L3F_PASS_but_FParser_FAIL": 9
+ },
+ "L3D_flags_note": "L3-D flags are the domain flags of the comparison between the harness's parse of the .jl text and the Julia construction (sv_export.compare); the record's domain_flag is defined from L3-E flags only (Julia construction against TORUS side T).",
+ "cross_reference_layer1": {
+  "BIOMD0000000098.xml": {
+   "in_census": true,
+   "summary_row_v43": 8,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "value_scaled": 144
+    },
+    "L1-D": {
+     "value_scaled": 48
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000113.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 24
+    },
+    "L1-C": {
+     "value_scaled": 168
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000114.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 24
+    },
+    "L1-C": {
+     "value_scaled": 96
+    },
+    "L1-D": {
+     "value_scaled": 48
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000115.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 24
+    },
+    "L1-C": {
+     "value_scaled": 120
+    },
+    "L1-D": {
+     "value_scaled": 48
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000216.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 24
+    },
+    "L1-C": {
+     "value_scaled": 408
+    },
+    "L1-D": {
+     "value_scaled": 120
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000296.xml": {
+   "in_census": true,
+   "summary_row_v43": 7,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 48
+    },
+    "L1-C": {
+     "value_scaled": 192
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-D"
+   ]
+  },
+  "BIOMD0000000630.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "value_scaled": 264
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000657.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "value_scaled": 72
+    },
+    "L1-D": {
+     "value_scaled": 72
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000716.xml": {
+   "in_census": true,
+   "summary_row_v43": 6,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "PARTIAL"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 264
+    },
+    "L1-C": {
+     "value_scaled": 240
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "BIOMD0000000717.xml": {
+   "in_census": true,
+   "summary_row_v43": 6,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "PARTIAL"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 264
+    },
+    "L1-C": {
+     "value_scaled": 240
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-D",
+    "L3-E"
+   ]
+  },
+  "BIOMD0000000721.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "PARTIAL"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "value_scaled": 240
+    },
+    "L1-D": {
+     "value_scaled": 120
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000773.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 120
+    },
+    "L1-C": {
+     "value_scaled": 144
+    },
+    "L1-D": {
+     "value_scaled": 72
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000774.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 72
+    },
+    "L1-C": {
+     "value_scaled": 96
+    },
+    "L1-D": {
+     "value_scaled": 48
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000802.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 72
+    },
+    "L1-C": {
+     "value_scaled": 192
+    },
+    "L1-D": {
+     "value_scaled": 96
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000890.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {
+     "value_scaled": 48
+    },
+    "L1-C": {
+     "value_scaled": 144
+    },
+    "L1-D": {
+     "value_scaled": 72
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000935.xml": {
+   "in_census": true,
+   "summary_row_v43": 4,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "value_scaled": 96
+    },
+    "L1-D": {
+     "value_scaled": 48
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  },
+  "BIOMD0000000966.xml": {
+   "in_census": true,
+   "summary_row_v43": 5,
+   "layer1_verdicts": {
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "UNRESOLVED",
+    "L1-D": "UNRESOLVED",
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-H": "NOT APPLICABLE"
+   },
+   "layer1_nonzero_outcomes": {
+    "L1-A": {},
+    "L1-B": {},
+    "L1-C": {
+     "discrepancy": 12,
+     "reference_disagreement": 12,
+     "value_scaled": 132
+    },
+    "L1-D": {
+     "discrepancy": 24,
+     "reference_disagreement": 24,
+     "value_scaled": 144
+    },
+    "L1-E": {},
+    "L1-F": {},
+    "L1-H": {}
+   },
+   "layer3_failing_blocks": [
+    "L3-F"
+   ]
+  }
+ },
+ "observation_L3F_models_vs_manifest_inconsistent": {
+  "L3F_fail_models": 14,
+  "of_which_manifest_INCONSISTENT": [
+   "BIOMD0000000113.xml",
+   "BIOMD0000000114.xml",
+   "BIOMD0000000115.xml",
+   "BIOMD0000000216.xml",
+   "BIOMD0000000630.xml",
+   "BIOMD0000000657.xml",
+   "BIOMD0000000721.xml",
+   "BIOMD0000000773.xml",
+   "BIOMD0000000774.xml",
+   "BIOMD0000000802.xml",
+   "BIOMD0000000890.xml",
+   "BIOMD0000000935.xml"
+  ],
+  "not_manifest_INCONSISTENT": [
+   "BIOMD0000000098.xml",
+   "BIOMD0000000966.xml"
+  ],
+  "label": "association read from records; no mechanism is established by it"
+ },
+ "distinct_contents": {
+  "count": 460,
+  "multi_instance_contents": 32,
+  "instances_in_multi_instance_contents": 64,
+  "per_block_conflicts": []
+ },
+ "label": "Layer 3 reporting supplement (owner decision D10 B). Append-only. Read from the production records RUN/records/C.jsonl, the frozen inventory built by driver v1.1 from the pinned bindings, and RUN/records/A.jsonl and B.jsonl for cross-reference. Not part of the frozen aggregation v1+C1, which is unchanged. No verdict was recomputed; every verdict is copied from the records. No non-FAIL verdict is read as PASS: every value is counted as recorded.",
+ "sources": {
+  "records_sha256": {
+   "A": "1ee69f0ae3f4de97f8f9867e1edb18c084c589553eec10470609920757bfa8a9",
+   "B": "e70827b33672b95484cb328a6befedec43e9e0d53e910dbf297ab6757f372814",
+   "C": "3ba06a1aa57c4f72cc1fb13fdf1cfdff992c097ed5a309be49aa5edd1b866186",
+   "D": "3981186cbfde60a4ecbdf95e6f911862febfb7733bcf7328966e4ce77510b417"
+  },
+  "bindings_sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+  "aggregation_output_sha256": "9d8c584c35b5e9a475cc206ed430c5429e943037b6eb6cd215b320437b09c28d"
+ },
+ "block_definitions_from_frozen_harness": {
+  "L3-A": "source provenance: sha256 of the .jl file equals the frozen digest",
+  "L3-B": "symbol binding of the parsed file against TORUS symbols through the declared map",
+  "L3-C": "Julia construction of the model today (extraction record ok)",
+  "L3-D": "interpreter consistency: the harness's parse of the .jl text equals the Julia construction (same symbol sets, right-hand sides equal as rational functions, outputs equal)",
+  "L3-E": "the Julia construction equals TORUS side T (exact right-hand sides mapped to Julia names) as rational functions",
+  "L3-F": "the Julia construction evaluated at sampled configurations agrees with d/dt from libRoadRunner and COPASI; does not involve TORUS",
+  "L3-G": "observation model: one output per state, absolute or relative with distinct gains, as the scenario requires",
+  "L3-H": "call contract: the only call is assess_identifiability(ode)"
+ },
+ "reconciliation_486": {
+  "completed_comparator_records": 486,
+  "historical_completed_and_constructed": 485,
+  "runner_completed_hash_only": 1,
+  "local_copies_completed": 0,
+  "statement": "486 = 485 historical instances (all constructed today; every one carries L3-A..H) + 1 runner record (hash-only: L3 null, extraction null). Both local copies of BIOMD 863 reached the 900 s limit. The 7 historical instances not completed are 5 BIOMD 863 time limits and 2 BIOMD 12 crashes."
+ },
+ "by_family": {
+  "BM2-B": {
+   "instances": 42,
+   "completed": 38,
+   "not_completed": {
+    "BIOMD0000000012_S_abs.jl": "crash",
+    "BIOMD0000000012_S_rel.jl": "crash",
+    "BIOMD0000000863_S_abs.jl": "time limit",
+    "BIOMD0000000863_S_rel.jl": "time limit"
+   },
+   "models": 21,
+   "models_completed": 19,
+   "no_FAIL_block": 36,
+   "by_block": {
+    "L3-A": {
+     "PASS": 38
+    },
+    "L3-B": {
+     "PASS": 38
+    },
+    "L3-C": {
+     "PASS": 38
+    },
+    "L3-D": {
+     "PASS": 38
+    },
+    "L3-E": {
+     "PASS": 38
+    },
+    "L3-F": {
+     "PASS": 36,
+     "FAIL": 2
+    },
+    "L3-G": {
+     "PASS": 38
+    },
+    "L3-H": {
+     "PASS": 38
+    }
+   },
+   "models_with_FAIL": {
+    "BIOMD0000000098.xml": [
+     "L3-F"
+    ]
+   }
+  },
+  "BM3": {
+   "instances": 450,
+   "completed": 447,
+   "not_completed": {
+    "BIOMD0000000863_S_abs.jl": "time limit",
+    "BIOMD0000000863_S_panel.jl": "time limit",
+    "BIOMD0000000863_S_rel.jl": "time limit"
+   },
+   "models": 150,
+   "models_completed": 149,
+   "no_FAIL_block": 396,
+   "by_block": {
+    "L3-A": {
+     "PASS": 447
+    },
+    "L3-B": {
+     "PASS": 447
+    },
+    "L3-C": {
+     "PASS": 447
+    },
+    "L3-D": {
+     "PASS": 438,
+     "FAIL": 9
+    },
+    "L3-E": {
+     "PASS": 441,
+     "FAIL": 6
+    },
+    "L3-F": {
+     "PASS": 405,
+     "FAIL": 42
+    },
+    "L3-G": {
+     "PASS": 447
+    },
+    "L3-H": {
+     "PASS": 447
+    }
+   },
+   "models_with_FAIL": {
+    "BIOMD0000000098.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000113.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000114.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000115.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000216.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000296.xml": [
+     "L3-D"
+    ],
+    "BIOMD0000000630.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000657.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000716.xml": [
+     "L3-D",
+     "L3-E"
+    ],
+    "BIOMD0000000717.xml": [
+     "L3-D",
+     "L3-E"
+    ],
+    "BIOMD0000000721.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000773.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000774.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000802.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000890.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000935.xml": [
+     "L3-F"
+    ],
+    "BIOMD0000000966.xml": [
+     "L3-F"
+    ]
+   }
+  }
+ },
+ "manifest_scope_note": {
+  "inconsistent_rows": 346,
+  "reason": {
+   "fixed, but it occurs in no exponent (K4, K6)": 346
+  },
+  "by_sbml_role": {
+   "local parameter": 200,
+   "parameter": 146
+  },
+  "models": 110,
+  "models_only_local_parameter_rows": 47,
+  "models_with_global_parameter_row": 63,
+  "row4_models_resting_only_on_local_parameter_rows": [
+   "BIOMD0000000010.xml",
+   "BIOMD0000000015.xml",
+   "BIOMD0000000017.xml",
+   "BIOMD0000000021.xml",
+   "BIOMD0000000022.xml",
+   "BIOMD0000000044.xml",
+   "BIOMD0000000051.xml",
+   "BIOMD0000000060.xml",
+   "BIOMD0000000063.xml",
+   "BIOMD0000000066.xml",
+   "BIOMD0000000073.xml",
+   "BIOMD0000000074.xml",
+   "BIOMD0000000166.xml",
+   "BIOMD0000000172.xml",
+   "BIOMD0000000174.xml",
+   "BIOMD0000000176.xml",
+   "BIOMD0000000177.xml",
+   "BIOMD0000000211.xml",
+   "BIOMD0000000212.xml",
+   "BIOMD0000000247.xml",
+   "BIOMD0000000251.xml",
+   "BIOMD0000000411.xml",
+   "BIOMD0000000426.xml",
+   "BIOMD0000000427.xml",
+   "BIOMD0000000428.xml",
+   "BIOMD0000000434.xml",
+   "BIOMD0000000435.xml",
+   "BIOMD0000000438.xml",
+   "BIOMD0000000443.xml",
+   "BIOMD0000000444.xml",
+   "BIOMD0000000477.xml",
+   "BIOMD0000000503.xml",
+   "BIOMD0000000505.xml",
+   "BIOMD0000000506.xml",
+   "BIOMD0000000510.xml",
+   "BIOMD0000000511.xml",
+   "BIOMD0000000513.xml",
+   "BIOMD0000000514.xml",
+   "BIOMD0000000515.xml",
+   "BIOMD0000000516.xml",
+   "BIOMD0000000565.xml",
+   "BIOMD0000000572.xml",
+   "BIOMD0000000602.xml",
+   "BIOMD0000000703.xml",
+   "BIOMD0000000835.xml",
+   "BIOMD0000000873.xml"
+  ],
+  "local_parameters_fixed_and_CONFORMING": 0,
+  "global_parameters_fixed_by_verdict": {
+   "CONFORMING": 61,
+   "INCONSISTENT": 146
+  },
+  "code_reading": "Frozen harness sv_contract.manifest: a symbol fixed by TORUS is CONFORMING only if its name is in exponent_names. exponent_names (sv_core._exponent_names) collects bare MathML names (AST_NAME.getName(), e.g. 'n'), while local parameters are named 'reactionId::localId' (e.g. 'J0::n') in the manifest's symbol list, so for a local parameter the test cannot succeed. Consistent with this, 0 fixed local parameters are CONFORMING. Function-definition bodies are not expanded by _exponent_names; whether this explains the 146 global-parameter rows is not established."
+ }
+}

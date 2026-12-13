@@ -1,0 +1,90 @@
+{
+ "phase": "post",
+ "clear": true,
+ "stop": [],
+ "ledger": {
+  "executions": 3,
+  "closed": 3,
+  "launches": 3,
+  "unended_launches": 0
+ },
+ "inactivity": {
+  "boot_id": "0259426d-44c1-4f59-8031-f27c6bdeca9f",
+  "btime": 1797125133,
+  "live_sessions": {},
+  "unidentified": []
+ },
+ "budget": {
+  "executions": [
+   {
+    "exec_id": "761cb7b7e17b4865921ba79a86fa83be",
+    "pas": "A",
+    "start": "2026-12-13T01:30:55Z",
+    "conservative_s": 2430.256,
+    "supervisor_s": 2430.256,
+    "charged_s": 2430.256,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "749ec42e65e643d8956bd0842aa352e9",
+    "pas": "A",
+    "start": "2026-12-13T02:17:28Z",
+    "conservative_s": 2035.783,
+    "supervisor_s": 2035.783,
+    "charged_s": 2035.783,
+    "kind": "exact"
+   },
+   {
+    "exec_id": "6a20e4ab81824ef78f7d909c6d11d08c",
+    "pas": "B",
+    "start": "2026-12-13T02:58:04Z",
+    "conservative_s": 233.242,
+    "supervisor_s": 233.242,
+    "charged_s": 233.242,
+    "kind": "exact"
+   }
+  ],
+  "used_conservative_s": 4699.281,
+  "used_supervisor_s": 4699.281,
+  "budget_s": 86400.0,
+  "remaining_s": 81700.719,
+  "problems": []
+ },
+ "checkpoint": {
+  "state": "matches last checkpoint",
+  "last_checkpoint": "2026-12-13T03:01:57Z",
+  "changed": [],
+  "n_changed": 0,
+  "problems": []
+ },
+ "code_and_pin": {
+  "bindings_sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+  "verify_rc": 0,
+  "problems": []
+ },
+ "store": {
+  "A": {
+   "terminal": 3756,
+   "by_kind_status": {
+    "reconstruction | completed": 624,
+    "manifest | completed": 626,
+    "endpoint | completed": 1250,
+    "steady | completed": 1248,
+    "steady | crash": 4,
+    "reconstruction | time limit": 2,
+    "endpoint | crash": 2
+   },
+   "open_claims": 0,
+   "quarantined": 0
+  },
+  "B": {
+   "terminal": 626,
+   "by_kind_status": {
+    "layer1 | completed": 624,
+    "layer1 | crash": 2
+   },
+   "open_claims": 0,
+   "quarantined": 0
+  }
+ }
+}

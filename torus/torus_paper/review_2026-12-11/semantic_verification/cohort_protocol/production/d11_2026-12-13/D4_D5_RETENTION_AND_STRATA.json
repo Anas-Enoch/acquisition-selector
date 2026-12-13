@@ -1,0 +1,204 @@
+{
+ "label": "D11 D4 and D5: new supplementary derivations from existing production records (endpoint payload intervals pi_common.h = [lower, upper] and pi_common.g, the frozen per-model P4 membership, Layer 1 and manifest records). Not frozen production results. No evaluation was run.",
+ "definitions": {
+  "certain nonzero retention": "lower end of dim pi(h) > 0: at least one parameter-acting direction survives the contract for certain",
+  "certain zero retention": "upper end of dim pi(h) = 0 with dim pi(g) > 0: every parameter-acting direction is lost for certain",
+  "undecided survival": "lower end 0, upper end > 0",
+  "undefined baseline": "dim pi(g) = 0 in the observation regime: R undefined",
+  "missing evidence": "endpoint status 'missing or not computed' (BIOMD 784)",
+  "full retention certain": "lower end = dim pi(g) (R = 1 certain)"
+ },
+ "D4": {
+  "a|O-alg/O-rel": {
+   "P1_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 562,
+    "undefined baseline (projected dim g = 0)": 44,
+    "undecided survival (lower 0, upper > 0)": 16,
+    "missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P1_full_retention": {
+    "full retention certain (R = 1)": 549,
+    "undefined baseline (projected dim g = 0)": 44,
+    "undecided R": 17,
+    "partial retention certain (0 < R < 1 certain)": 12,
+    "missing evidence (endpoint not computed)": 1,
+    "zero retention certain": 3
+   },
+   "P4_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 50,
+    "undecided survival (lower 0, upper > 0)": 16,
+    "P4 membership not established: missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P4_full_retention": {
+    "full retention certain (R = 1)": 37,
+    "undecided R": 17,
+    "partial retention certain (0 < R < 1 certain)": 12,
+    "zero retention certain": 3
+   }
+  },
+  "a|O-abs": {
+   "P1_survival": {
+    "undefined baseline (projected dim g = 0)": 361,
+    "certain nonzero retention (some parameter-acting direction survives)": 254,
+    "undecided survival (lower 0, upper > 0)": 7,
+    "missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P1_full_retention": {
+    "undefined baseline (projected dim g = 0)": 361,
+    "full retention certain (R = 1)": 245,
+    "undecided R": 8,
+    "partial retention certain (0 < R < 1 certain)": 8,
+    "missing evidence (endpoint not computed)": 1,
+    "zero retention certain": 3
+   },
+   "P4_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 27,
+    "undecided survival (lower 0, upper > 0)": 7,
+    "P4 membership not established: missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P4_full_retention": {
+    "full retention certain (R = 1)": 18,
+    "undecided R": 8,
+    "partial retention certain (0 < R < 1 certain)": 8,
+    "zero retention certain": 3
+   }
+  },
+  "b|O-alg/O-rel": {
+   "P1_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 561,
+    "undefined baseline (projected dim g = 0)": 44,
+    "undecided survival (lower 0, upper > 0)": 17,
+    "missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P1_full_retention": {
+    "full retention certain (R = 1)": 548,
+    "undefined baseline (projected dim g = 0)": 44,
+    "undecided R": 18,
+    "partial retention certain (0 < R < 1 certain)": 12,
+    "missing evidence (endpoint not computed)": 1,
+    "zero retention certain": 3
+   },
+   "P4_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 50,
+    "undecided survival (lower 0, upper > 0)": 17,
+    "missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P4_full_retention": {
+    "full retention certain (R = 1)": 37,
+    "undecided R": 18,
+    "partial retention certain (0 < R < 1 certain)": 12,
+    "missing evidence (endpoint not computed)": 1,
+    "zero retention certain": 3
+   }
+  },
+  "b|O-abs": {
+   "P1_survival": {
+    "undefined baseline (projected dim g = 0)": 361,
+    "certain nonzero retention (some parameter-acting direction survives)": 254,
+    "undecided survival (lower 0, upper > 0)": 7,
+    "missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P1_full_retention": {
+    "undefined baseline (projected dim g = 0)": 361,
+    "full retention certain (R = 1)": 245,
+    "undecided R": 8,
+    "partial retention certain (0 < R < 1 certain)": 8,
+    "missing evidence (endpoint not computed)": 1,
+    "zero retention certain": 3
+   },
+   "P4_survival": {
+    "certain nonzero retention (some parameter-acting direction survives)": 28,
+    "undecided survival (lower 0, upper > 0)": 7,
+    "P4 membership not established: missing evidence (endpoint not computed)": 1,
+    "certain zero retention (every parameter-acting direction lost)": 3
+   },
+   "P4_full_retention": {
+    "full retention certain (R = 1)": 19,
+    "undecided R": 8,
+    "partial retention certain (0 < R < 1 certain)": 8,
+    "zero retention certain": 3
+   }
+  }
+ },
+ "D5": {
+  "a|O-alg/O-rel": {
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 12,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 28,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 2,
+   "missing evidence (endpoint not computed) || execution failure (column A) ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 2,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 7,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 3,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E3": 1
+  },
+  "a|O-abs": {
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 5,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 12,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 2,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 1,
+   "missing evidence (endpoint not computed) || execution failure (column A) ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 3,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 2,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E3": 1
+  },
+  "b|O-alg/O-rel": {
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 11,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 28,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 FAIL ; no manifest INCONSISTENT row ; evidence level E3": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 2,
+   "missing evidence (endpoint not computed) || execution failure (column A) ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 3,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 7,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 3,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E3": 1
+  },
+  "b|O-abs": {
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 5,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E3": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E2": 4,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 12,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 FAIL ; no manifest INCONSISTENT row ; evidence level E3": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "certain nonzero retention (some parameter-acting direction survives) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 1,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 2,
+   "certain zero retention (every parameter-acting direction lost) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 1,
+   "missing evidence (endpoint not computed) || execution failure (column A) ; Layer 1 A\u2013F agreement ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 A\u2013F agreement ; no manifest INCONSISTENT row ; evidence level E3": 3,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; manifest INCONSISTENT rows (all checker defects by D1) ; evidence level E2": 1,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E2": 2,
+   "undecided survival (lower 0, upper > 0) || column A completed ; Layer 1 PARTIAL (A\u2013F) ; no manifest INCONSISTENT row ; evidence level E3": 1
+  }
+ },
+ "layer1_fail_in_P4_contract_b": [
+  "BIOMD0000000608.xml"
+ ],
+ "L1H_note": "no frozen component forms L1-H for a cohort model: the harness specification v0.3 \u00a73.4 requires a libSBML-only evaluation of the assignment formula, and the frozen harness formed it only against hand-typed fixture formulas"
+}

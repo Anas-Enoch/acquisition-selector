@@ -1,0 +1,79 @@
+{
+ "label": "D11 D2: comparison of the Layer 1 and L3-F test conventions, from the frozen code (SOURCE_EXCERPTS_D11.md, section C) and the production records. No new numerical evaluation.",
+ "correspondence": {
+  "configuration seed (tag)": [
+   "Layer 1: model file name (default tag; drv_components.layer1)",
+   "L3-F: comparator file name + '|julia' (run_qualification_v3.py line 343)",
+   "different: the sampled configurations are not the same"
+  ],
+  "sampled symbols": [
+   "Layer 1: species and global parameters, minus rule targets and minus TORUS's fixed exponent parameters (sv_core lines 542-543)",
+   "L3-F: species and global parameters, minus rule targets only (fixed = [], line 286)",
+   "different: L3-F perturbs global exponent parameters that TORUS and the Julia source hold at model values"
+  ],
+  "local parameters": [
+   "not sampled (with_locals False)",
+   "not sampled",
+   "same"
+  ],
+  "points": [
+   "12 (unit, model, wide x 4), t = 0, no targeted points",
+   "12, t = 0",
+   "same generator, different draws"
+  ],
+  "symbol mapping": [
+   "TORUS engine's own symbols (side T)",
+   "declared map Julia symbol <-> SBML id; an unmapped symbol makes L3-F PARTIAL",
+   "different by design"
+  ],
+  "units": [
+   "model_value: concentration, or amount for hasOnlySubstanceUnits; RoadRunner '[s]' keys",
+   "the same functions",
+   "same"
+  ],
+  "reference evaluation": [
+   "libRoadRunner and COPASI; set values read back and checked (L1-A)",
+   "the same two classes; no read-back check",
+   "partly different"
+  ],
+  "derivative scale": [
+   "deriv_scales from R1's rates (or R2, H, T in that order)",
+   "deriv_scales from each reference's own rates",
+   "slightly different"
+  ],
+  "tolerance": [
+   "pass <= 1e-9 s; band <= 1e-6 s re-evaluated at 50 digits on side T",
+   "pass <= 1e-9 s; band counted as bad, no re-evaluation",
+   "L3-F stricter"
+  ],
+  "verdict rule": [
+   "FAIL only when T disagrees with both references and the references agree; UNRESOLVED when the references disagree",
+   "FAIL on any bad comparison; no reference-agreement condition",
+   "different"
+  ],
+  "recorded evidence": [
+   "counts per block and pair, up to 12 examples, worst relative difference",
+   "ok and bad counts only; no configuration, value or example",
+   "L3-F evidence insufficient to reconstruct any failing point"
+  ]
+ },
+ "cross_tab": null,
+ "cross_tab_L3F": {
+  "PASS | no such parameter": {
+   "instances": 441,
+   "models": 139
+  },
+  "FAIL | model has a global exponent parameter that L3-F samples and the comparator holds fixed": {
+   "instances": 41,
+   "models": 13
+  },
+  "FAIL | no such parameter": {
+   "instances": 3,
+   "models": 1
+  }
+ },
+ "unexplained_L3F_failures": [
+  "BIOMD0000000966"
+ ],
+ "status": "Candidate mechanism, not numerically confirmed: L3-F perturbs global exponent parameters that the comparator source and TORUS hold fixed (K4, K8). Every L3-F failure outside BIOMD 966 (41 instances, 13 models) has such a parameter; no L3-F pass (441 instances, 139 models) has one. Confirmation would need the failing points re-evaluated, which D11 does not authorise. BIOMD 966 stays unresolved: its references disagree in Layer 1."
+}
