@@ -1,0 +1,203 @@
+{
+ "label": "EXPLORATORY, cloud machine, one job, limit 1800 s",
+ "status": [
+  "ok",
+  "ok"
+ ],
+ "seconds_cloud_v44": 432.3,
+ "seconds_cloud_v45": 589.5,
+ "ratio": 1.364,
+ "seconds_mac_v44_record": 189.2,
+ "comparisons": {
+  "cloud v4.4 -> cloud v4.5": {
+   "substantive_differences": 0,
+   "substantive": [],
+   "gate_output_differences": 0,
+   "gate": []
+  },
+  "Mac v4.4 record -> cloud v4.5": {
+   "substantive_differences": 0,
+   "substantive": [],
+   "gate_output_differences": 12,
+   "gate": [
+    [
+     "dynamic.gap.smallest_kept",
+     [
+      "0.01645742605311107",
+      "0.01645742605311104"
+     ]
+    ],
+    [
+     "dynamic.gap.largest_dropped",
+     [
+      "1.370138556784844e-16",
+      "8.092714041479664e-17"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.g_finite_max_residual",
+     [
+      "2.7471308258733597e-15",
+      "1.8635012067853052e-15"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.gap.smallest_kept",
+     [
+      "0.008468677910945731",
+      "0.008468677910945743"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.gap.largest_dropped",
+     [
+      "5.345840257266473e-16",
+      "8.287157090792639e-17"
+     ]
+    ],
+    [
+     "dynamic.trajectory_check.max_rel_err",
+     [
+      "1.589305032087226e-10",
+      "5.599687530059822e-10"
+     ]
+    ],
+    [
+     "dynamic.trajectory_check.control_err",
+     [
+      "79.63806125678435",
+      "79.63806121291407"
+     ]
+    ],
+    [
+     "steady.gap.smallest_kept",
+     [
+      "0.017290407069685175",
+      "0.01729040706968513"
+     ]
+    ],
+    [
+     "steady.gap.largest_dropped",
+     [
+      "5.986726744610556e-16",
+      "7.957143442551546e-16"
+     ]
+    ],
+    [
+     "steady.numeric_check.g_finite_max_residual",
+     [
+      "2.121985200627474e-15",
+      "3.5933896722858356e-15"
+     ]
+    ]
+   ]
+  },
+  "Mac v4.4 record -> cloud v4.4": {
+   "substantive_differences": 0,
+   "substantive": [],
+   "gate_output_differences": 12,
+   "gate": [
+    [
+     "dynamic.gap.smallest_kept",
+     [
+      "0.01645742605311107",
+      "0.01645742605311104"
+     ]
+    ],
+    [
+     "dynamic.gap.largest_dropped",
+     [
+      "1.370138556784844e-16",
+      "8.092714041479664e-17"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.g_finite_max_residual",
+     [
+      "2.7471308258733597e-15",
+      "1.8635012067853052e-15"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.gap.smallest_kept",
+     [
+      "0.008468677910945731",
+      "0.008468677910945743"
+     ]
+    ],
+    [
+     "dynamic.numeric_check.gap.largest_dropped",
+     [
+      "5.345840257266473e-16",
+      "8.287157090792639e-17"
+     ]
+    ],
+    [
+     "dynamic.trajectory_check.max_rel_err",
+     [
+      "1.589305032087226e-10",
+      "5.599687530059822e-10"
+     ]
+    ],
+    [
+     "dynamic.trajectory_check.control_err",
+     [
+      "79.63806125678435",
+      "79.63806121291407"
+     ]
+    ],
+    [
+     "steady.gap.smallest_kept",
+     [
+      "0.017290407069685175",
+      "0.01729040706968513"
+     ]
+    ],
+    [
+     "steady.gap.largest_dropped",
+     [
+      "5.986726744610556e-16",
+      "7.957143442551546e-16"
+     ]
+    ],
+    [
+     "steady.numeric_check.g_finite_max_residual",
+     [
+      "2.121985200627474e-15",
+      "3.5933896722858356e-15"
+     ]
+    ]
+   ]
+  }
+ },
+ "v45_new_fields": {
+  "guard_status": "completed",
+  "guard_pairs": 554,
+  "unsupported": false,
+  "blocked": 97,
+  "n_reactions": 167,
+  "param_acting_dim": 130,
+  "param_dim_after_all_abs_conc": 1,
+  "rank_conc_and_flux": 182,
+  "rank_conc_and_flux_excl_blocked": 182,
+  "param_dim_after_all_conc_and_flux": 0,
+  "param_dim_after_all_conc_and_flux_excl_blocked": 0,
+  "selection_all": {
+   "greedy_size": 172,
+   "greedy_set": "list of 172",
+   "greedy_stalled": true,
+   "min_size": null,
+   "min_set": null
+  },
+  "selection_reduced": {
+   "greedy_size": 172,
+   "greedy_set": "list of 172",
+   "greedy_stalled": true,
+   "min_size": null,
+   "min_set": null
+  },
+  "synergy_all": null,
+  "synergy_reduced": null,
+  "guard_interval_s": 0.200843208
+ }
+}

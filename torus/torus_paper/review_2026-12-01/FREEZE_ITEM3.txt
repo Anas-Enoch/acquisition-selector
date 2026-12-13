@@ -1,0 +1,11 @@
+TORUS item 3 freeze, 2026-12-01T20:57:03Z, before any run of ode_scaling.py or desr_check.py.
+desr source: github.com/tanbur/desr commit cbebb5db36f4d112ebf6e09ace2bbf9c5cf0c2fb, ported to Python 3 with syntax-only edits (xrange, iteritems, zip/map lists, fractions.gcd, Matrix.is_zero_matrix, exact // in gcd reductions).
+a37d65db8e5f3dc91ff004bc9cb75f5bfe5d927f90878cc70e4f1d2f9c752d2b  ODE_SCALING_SPEC_v0.1.md
+2439269a9cf4f995ba0d247639ece0215ac1cd3978214d7a0899a3ad0eb8eb8e  ode_scaling.py
+c561d0aea20ccd8992d32308ce6e8437215bd9ca68206c08f58b8b662bd9a8ea  desr_check.py
+3d52246634f5478716fd99774ffee0be621a281587711511068a2230ae4932c3  desr_py3/diophantine.py
+5934ca2a4406175933726617a52ce173a6af4f040432faa9eb9dec2932d39db1  desr_py3/matrix_normal_forms.py
+d40de0d36144206dd35651dd6dcc47bdceb803572b73b087ffd709824a55c88d  desr_py3/ode_system.py
+4815bc80e6d518584df54b1daed24608f5a3f7d18fc987f52247e5ab67af472a  desr_py3/sympy_helper.py
+0ced97ffa0e2247328a76aa6624c9e8204ecb2b050cf1996dd9f177d670b4dcc  desr_py3/tex_tools.py
+python 3.13.18 sympy 1.14.0 python-flint 0.9.0 FLINT 3.6.0 libsbml 5.21.2

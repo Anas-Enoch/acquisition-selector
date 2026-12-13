@@ -1,0 +1,71 @@
+{
+ "mode": "test before the freeze (models with no blocked reaction; must reproduce bm3_A.jsonl)",
+ "all_equal": true,
+ "models": {
+  "BIOMD0000000003.xml": {
+   "equal": true,
+   "n_blocked": 0,
+   "equal_to_formal_panel": true,
+   "differences": {},
+   "fields_compared": [
+    "panel",
+    "size",
+    "d_pi",
+    "d_pi_panel",
+    "floor",
+    "A1_pass",
+    "moved_by_residual",
+    "A2",
+    "ode_dim_residual",
+    "ode_d_pi_panel",
+    "A2_equal",
+    "ode_moved_params",
+    "item3_equal"
+   ]
+  },
+  "BIOMD0000000004.xml": {
+   "equal": true,
+   "n_blocked": 0,
+   "equal_to_formal_panel": true,
+   "differences": {},
+   "fields_compared": [
+    "panel",
+    "size",
+    "d_pi",
+    "d_pi_panel",
+    "floor",
+    "A1_pass",
+    "moved_by_residual",
+    "A2",
+    "ode_dim_residual",
+    "ode_d_pi_panel",
+    "A2_equal",
+    "ode_moved_params",
+    "item3_equal"
+   ]
+  },
+  "BIOMD0000000005.xml": {
+   "equal": true,
+   "n_blocked": 0,
+   "equal_to_formal_panel": true,
+   "differences": {},
+   "fields_compared": [
+    "panel",
+    "size",
+    "d_pi",
+    "d_pi_panel",
+    "floor",
+    "A1_pass",
+    "moved_by_residual",
+    "A2",
+    "ode_dim_residual",
+    "ode_d_pi_panel",
+    "A2_equal",
+    "ode_moved_params",
+    "item3_equal"
+   ]
+  }
+ },
+ "script_sha256": "1dcda770c3fc9a8fb69daa158f200f4a82ed55fd05d577819ce48334deb242b8",
+ "spec_sha256": "766cb490a04758f7ed2db514b3642e6b2e19a39f07ec03f1884cc44b2f9f7cf5"
+}

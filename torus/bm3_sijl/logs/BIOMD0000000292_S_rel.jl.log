@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_NADPH, x_ATP, x_X
+[ Info: Parameters: c_ATP, c_NADPH, c_X, p_A0, p_N0, p_k1, p_k2, p_k3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.215430417 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.786622875 seconds
+[ Info: Dimensions of the Wronskians [4, 6, 3]
+[ Info: Ranks of the Wronskians computed in 0.007312125 seconds
+[ Info: Global identifiability assessed in 7.5960185 seconds

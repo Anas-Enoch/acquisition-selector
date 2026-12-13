@@ -1,0 +1,87 @@
+{
+ "files": 1058,
+ "guard_completed": 1054,
+ "guard_incomplete": 2,
+ "guard_error": 0,
+ "no_guard_result": [
+  "BIOMD0000000429.xml",
+  "BIOMD0000000499.xml"
+ ],
+ "with_entries": [],
+ "incomplete_files": [
+  [
+   "BIOMD0000000040.xml",
+   "skipped: variable stoichiometry",
+   [
+    "stoichiometryMath"
+   ]
+  ],
+  [
+   "BIOMD0000000437.xml",
+   "skipped: events",
+   [
+    "stoichiometryMath"
+   ]
+  ]
+ ],
+ "uncomparable_reasons": {
+  "stoichiometryMath": 25
+ },
+ "loader_ok": 634,
+ "loader_ok_but_v44_not_ok": [
+  [
+   "BIOMD0000000205.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000469.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000470.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000471.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000472.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000473.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000907.xml",
+   "timeout"
+  ],
+  [
+   "BIOMD0000000982.xml",
+   "skipped"
+  ]
+ ],
+ "v44_ok_but_loader_not": [],
+ "blocked_compared": 626,
+ "blocked_equal": 626,
+ "blocked_differ": [],
+ "models_with_blocked": 226,
+ "blocked_total": 1489,
+ "blocked_not_active": [],
+ "max_t_guard": 11.02,
+ "max_t_blocked": 0.937,
+ "slow_blocked": [],
+ "died": [
+  [
+   "BIOMD0000000429.xml",
+   -11
+  ],
+  [
+   "BIOMD0000000499.xml",
+   -11
+  ]
+ ],
+ "killed": [],
+ "pairs": 162799
+}

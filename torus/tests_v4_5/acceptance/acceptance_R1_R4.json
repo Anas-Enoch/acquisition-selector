@@ -1,0 +1,757 @@
+{
+ "inputs": {
+  "n_v45": 1058,
+  "n_v44": 1058,
+  "n_guard_lines": 1056
+ },
+ "R1": {
+  "status_v44": {
+   "skipped": 423,
+   "ok": 626,
+   "timeout": 7,
+   "crash": 2
+  },
+  "status_v45": {
+   "skipped": 423,
+   "ok": 625,
+   "crash": 2,
+   "timeout": 8
+  },
+  "status_or_reason_changed": [
+   {
+    "file": "BIOMD0000000579.xml",
+    "v44": [
+     "ok",
+     null
+    ],
+    "v45": [
+     "timeout",
+     "timeout 240s"
+    ],
+    "v44_seconds": 189.2,
+    "v45_seconds": 240.3,
+    "timeout_phase": "analysis",
+    "guard_status": "completed"
+   }
+  ],
+  "substantive_differences": 0,
+  "substantive_files": [],
+  "substantive_first": [],
+  "gate_differences": 792,
+  "gate_files": 212,
+  "gate_file_list": [
+   "BIOMD0000000003.xml",
+   "BIOMD0000000008.xml",
+   "BIOMD0000000013.xml",
+   "BIOMD0000000017.xml",
+   "BIOMD0000000018.xml",
+   "BIOMD0000000023.xml",
+   "BIOMD0000000029.xml",
+   "BIOMD0000000041.xml",
+   "BIOMD0000000042.xml",
+   "BIOMD0000000043.xml",
+   "BIOMD0000000044.xml",
+   "BIOMD0000000045.xml",
+   "BIOMD0000000049.xml",
+   "BIOMD0000000051.xml",
+   "BIOMD0000000057.xml",
+   "BIOMD0000000058.xml",
+   "BIOMD0000000061.xml",
+   "BIOMD0000000063.xml",
+   "BIOMD0000000065.xml",
+   "BIOMD0000000066.xml",
+   "BIOMD0000000068.xml",
+   "BIOMD0000000070.xml",
+   "BIOMD0000000076.xml",
+   "BIOMD0000000089.xml",
+   "BIOMD0000000090.xml",
+   "BIOMD0000000098.xml",
+   "BIOMD0000000107.xml",
+   "BIOMD0000000143.xml",
+   "BIOMD0000000166.xml",
+   "BIOMD0000000172.xml",
+   "BIOMD0000000175.xml",
+   "BIOMD0000000176.xml",
+   "BIOMD0000000177.xml",
+   "BIOMD0000000181.xml",
+   "BIOMD0000000184.xml",
+   "BIOMD0000000185.xml",
+   "BIOMD0000000191.xml",
+   "BIOMD0000000201.xml",
+   "BIOMD0000000206.xml",
+   "BIOMD0000000209.xml",
+   "BIOMD0000000210.xml",
+   "BIOMD0000000211.xml",
+   "BIOMD0000000212.xml",
+   "BIOMD0000000213.xml",
+   "BIOMD0000000216.xml",
+   "BIOMD0000000217.xml",
+   "BIOMD0000000218.xml",
+   "BIOMD0000000219.xml",
+   "BIOMD0000000221.xml",
+   "BIOMD0000000222.xml",
+   "BIOMD0000000224.xml",
+   "BIOMD0000000228.xml",
+   "BIOMD0000000239.xml",
+   "BIOMD0000000240.xml",
+   "BIOMD0000000242.xml",
+   "BIOMD0000000246.xml",
+   "BIOMD0000000247.xml",
+   "BIOMD0000000249.xml",
+   "BIOMD0000000253.xml",
+   "BIOMD0000000294.xml",
+   "BIOMD0000000296.xml",
+   "BIOMD0000000300.xml",
+   "BIOMD0000000306.xml",
+   "BIOMD0000000308.xml",
+   "BIOMD0000000310.xml",
+   "BIOMD0000000311.xml",
+   "BIOMD0000000319.xml",
+   "BIOMD0000000323.xml",
+   "BIOMD0000000334.xml",
+   "BIOMD0000000380.xml",
+   "BIOMD0000000383.xml",
+   "BIOMD0000000384.xml",
+   "BIOMD0000000385.xml",
+   "BIOMD0000000386.xml",
+   "BIOMD0000000387.xml",
+   "BIOMD0000000388.xml",
+   "BIOMD0000000390.xml",
+   "BIOMD0000000391.xml",
+   "BIOMD0000000392.xml",
+   "BIOMD0000000393.xml",
+   "BIOMD0000000394.xml",
+   "BIOMD0000000396.xml",
+   "BIOMD0000000398.xml",
+   "BIOMD0000000406.xml",
+   "BIOMD0000000409.xml",
+   "BIOMD0000000419.xml",
+   "BIOMD0000000420.xml",
+   "BIOMD0000000421.xml",
+   "BIOMD0000000426.xml",
+   "BIOMD0000000428.xml",
+   "BIOMD0000000440.xml",
+   "BIOMD0000000441.xml",
+   "BIOMD0000000442.xml",
+   "BIOMD0000000443.xml",
+   "BIOMD0000000444.xml",
+   "BIOMD0000000451.xml",
+   "BIOMD0000000454.xml",
+   "BIOMD0000000455.xml",
+   "BIOMD0000000456.xml",
+   "BIOMD0000000463.xml",
+   "BIOMD0000000464.xml",
+   "BIOMD0000000466.xml",
+   "BIOMD0000000468.xml",
+   "BIOMD0000000482.xml",
+   "BIOMD0000000503.xml",
+   "BIOMD0000000505.xml",
+   "BIOMD0000000506.xml",
+   "BIOMD0000000510.xml",
+   "BIOMD0000000511.xml",
+   "BIOMD0000000512.xml",
+   "BIOMD0000000513.xml",
+   "BIOMD0000000514.xml",
+   "BIOMD0000000515.xml",
+   "BIOMD0000000516.xml",
+   "BIOMD0000000520.xml",
+   "BIOMD0000000523.xml",
+   "BIOMD0000000526.xml",
+   "BIOMD0000000528.xml",
+   "BIOMD0000000529.xml",
+   "BIOMD0000000565.xml",
+   "BIOMD0000000572.xml",
+   "BIOMD0000000588.xml",
+   "BIOMD0000000602.xml",
+   "BIOMD0000000608.xml",
+   "BIOMD0000000617.xml",
+   "BIOMD0000000625.xml",
+   "BIOMD0000000662.xml",
+   "BIOMD0000000691.xml",
+   "BIOMD0000000703.xml",
+   "BIOMD0000000709.xml",
+   "BIOMD0000000714.xml",
+   "BIOMD0000000720.xml",
+   "BIOMD0000000723.xml",
+   "BIOMD0000000724.xml",
+   "BIOMD0000000725.xml",
+   "BIOMD0000000729.xml",
+   "BIOMD0000000730.xml",
+   "BIOMD0000000731.xml",
+   "BIOMD0000000732.xml",
+   "BIOMD0000000733.xml",
+   "BIOMD0000000743.xml",
+   "BIOMD0000000745.xml",
+   "BIOMD0000000749.xml",
+   "BIOMD0000000756.xml",
+   "BIOMD0000000757.xml",
+   "BIOMD0000000759.xml",
+   "BIOMD0000000768.xml",
+   "BIOMD0000000770.xml",
+   "BIOMD0000000784.xml",
+   "BIOMD0000000792.xml",
+   "BIOMD0000000800.xml",
+   "BIOMD0000000810.xml",
+   "BIOMD0000000811.xml",
+   "BIOMD0000000812.xml",
+   "BIOMD0000000819.xml",
+   "BIOMD0000000821.xml",
+   "BIOMD0000000823.xml",
+   "BIOMD0000000826.xml",
+   "BIOMD0000000835.xml",
+   "BIOMD0000000844.xml",
+   "BIOMD0000000849.xml",
+   "BIOMD0000000852.xml",
+   "BIOMD0000000855.xml",
+   "BIOMD0000000863.xml",
+   "BIOMD0000000867.xml",
+   "BIOMD0000000873.xml",
+   "BIOMD0000000881.xml",
+   "BIOMD0000000888.xml",
+   "BIOMD0000000889.xml",
+   "BIOMD0000000893.xml",
+   "BIOMD0000000895.xml",
+   "BIOMD0000000897.xml",
+   "BIOMD0000000903.xml",
+   "BIOMD0000000904.xml",
+   "BIOMD0000000912.xml",
+   "BIOMD0000000917.xml",
+   "BIOMD0000000920.xml",
+   "BIOMD0000000921.xml",
+   "BIOMD0000000924.xml",
+   "BIOMD0000000925.xml",
+   "BIOMD0000000926.xml",
+   "BIOMD0000000929.xml",
+   "BIOMD0000000931.xml",
+   "BIOMD0000000933.xml",
+   "BIOMD0000000938.xml",
+   "BIOMD0000000941.xml",
+   "BIOMD0000000942.xml",
+   "BIOMD0000000953.xml",
+   "BIOMD0000000954.xml",
+   "BIOMD0000000958.xml",
+   "BIOMD0000000959.xml",
+   "BIOMD0000000964.xml",
+   "BIOMD0000000989.xml",
+   "BIOMD0000000991.xml",
+   "BIOMD0000000997.xml",
+   "BIOMD0000000998.xml",
+   "BIOMD0000000999.xml",
+   "BIOMD0000001000.xml",
+   "BIOMD0000001001.xml",
+   "BIOMD0000001002.xml",
+   "BIOMD0000001003.xml",
+   "BIOMD0000001014.xml",
+   "BIOMD0000001016.xml",
+   "BIOMD0000001023.xml",
+   "BIOMD0000001033.xml",
+   "BIOMD0000001036.xml",
+   "BIOMD0000001041.xml",
+   "BIOMD0000001042.xml",
+   "BIOMD0000001055.xml",
+   "BIOMD0000001058.xml",
+   "BIOMD0000001060.xml",
+   "BIOMD0000001065.xml"
+  ],
+  "gate_keys": {
+   "steady.numeric_check.gap.largest_dropped": 209,
+   "steady.numeric_check.gap.smallest_kept": 199,
+   "dynamic.numeric_check.gap.smallest_kept": 197,
+   "dynamic.numeric_check.gap.largest_dropped": 184,
+   "dynamic.trajectory_check.max_rel_err": 2,
+   "dynamic.trajectory_check.control_err": 1
+  },
+  "gate_first": [
+   [
+    "BIOMD0000000003.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.07970187037179592",
+    "0.07970187037179598"
+   ],
+   [
+    "BIOMD0000000003.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "1.213369921706358e-16",
+    "1.302550274253863e-16"
+   ],
+   [
+    "BIOMD0000000003.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.07663861398296909",
+    "0.07663861398296899"
+   ],
+   [
+    "BIOMD0000000003.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "2.350885008051846e-16",
+    "2.3977665378995885e-16"
+   ],
+   [
+    "BIOMD0000000008.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.04589836509256652",
+    "0.0458983650925664"
+   ],
+   [
+    "BIOMD0000000008.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "7.816785559079149e-17",
+    "7.740626555848575e-17"
+   ],
+   [
+    "BIOMD0000000008.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.059310954027737596",
+    "0.05931095402773762"
+   ],
+   [
+    "BIOMD0000000008.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "1.3154876003880482e-16",
+    "1.2810510882851372e-16"
+   ],
+   [
+    "BIOMD0000000013.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.0005257019711873966",
+    "0.0005257019711873973"
+   ],
+   [
+    "BIOMD0000000013.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "1.349261944746609e-16",
+    "1.3964028141337268e-16"
+   ],
+   [
+    "BIOMD0000000013.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.00024726365553661664",
+    "0.0002472636555366174"
+   ],
+   [
+    "BIOMD0000000013.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "4.505227416352832e-16",
+    "4.522513255750421e-16"
+   ],
+   [
+    "BIOMD0000000017.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.0085694721829077",
+    "0.008569472182907708"
+   ],
+   [
+    "BIOMD0000000017.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "1.2695122955288404e-16",
+    "1.618936997053353e-16"
+   ],
+   [
+    "BIOMD0000000017.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.008966317660265238",
+    "0.008966317660265233"
+   ],
+   [
+    "BIOMD0000000017.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "4.534120371680387e-16",
+    "4.688927187888194e-16"
+   ],
+   [
+    "BIOMD0000000018.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.0001977949117101867",
+    "0.00019779491171018377"
+   ],
+   [
+    "BIOMD0000000018.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "2.25586665340298e-16",
+    "1.523456394718301e-16"
+   ],
+   [
+    "BIOMD0000000018.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.0002182431412981963",
+    "0.00021824314129820056"
+   ],
+   [
+    "BIOMD0000000018.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "4.539513301276716e-16",
+    "4.65335999377345e-16"
+   ],
+   [
+    "BIOMD0000000023.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.0013752327224408772",
+    "0.0013752327224408722"
+   ],
+   [
+    "BIOMD0000000023.xml.dynamic.numeric_check.gap.largest_dropped",
+    "value",
+    "1.4374457993973535e-16",
+    "1.0251728786844474e-16"
+   ],
+   [
+    "BIOMD0000000023.xml.steady.numeric_check.gap.smallest_kept",
+    "value",
+    "0.00205090517775377",
+    "0.002050905177753776"
+   ],
+   [
+    "BIOMD0000000023.xml.steady.numeric_check.gap.largest_dropped",
+    "value",
+    "1.662139912783943e-16",
+    "1.8748523861918957e-16"
+   ],
+   [
+    "BIOMD0000000029.xml.dynamic.numeric_check.gap.smallest_kept",
+    "value",
+    "0.026772605142566425",
+    "0.02677260514256643"
+   ]
+  ],
+  "runtime_differences": 1055,
+  "bookkeeping": [
+   [
+    "BIOMD0000000225.xml.derived_from_v43_status",
+    "missing in v4.5",
+    "'ok'",
+    null
+   ],
+   [
+    "BIOMD0000000236.xml.derived_from_v43_status",
+    "missing in v4.5",
+    "'ok'",
+    null
+   ],
+   [
+    "BIOMD0000000633.xml.derived_from_v43_status",
+    "missing in v4.5",
+    "'skipped'",
+    null
+   ]
+  ],
+  "keys_added_by_v45": {
+   "guard_status": 1058,
+   "guard_times_ns": 1058,
+   "exact_zero_float_nonzero": 1056,
+   "float_zero_exact_nonzero": 1056,
+   "guard_uncomparable": 1056,
+   "guard_pairs": 1056,
+   "exact_stoichiometry_unsupported": 625,
+   "blocked_reactions": 625,
+   "timeout_phase": 8,
+   "guard_reason": 2,
+   "guard_phase": 2,
+   "reason": 1
+  },
+  "pass": false
+ },
+ "R2": {
+  "analysed": 625,
+  "without_blocked_reaction": 400,
+  "with_blocked_reaction": 225,
+  "blocked_reactions_total": 1392,
+  "analysed_without_blocked_field": [],
+  "reduced_fields_missing": [],
+  "violations": [],
+  "selection_field_present_both": 397,
+  "pass": true
+ },
+ "R3": {
+  "status": "NOT EVALUATED: the exact census v0.2 (attribute decimals summed exactly, FLINT) does not exist yet",
+  "exploratory_probe_11dec": {
+   "compared": 625,
+   "analysed_without_probe_record": [],
+   "blocked_sets_differ": [],
+   "reduced_floor_differs": [],
+   "caveat": "the probe builds N from float sums (limit_denominator), so it is not the R3 comparison"
+  }
+ },
+ "R4": {
+  "records": 1058,
+  "records_without_guard_status": [],
+  "guard_status": {
+   "completed": 1054,
+   "incomplete": 2,
+   "not_completed": 2
+  },
+  "a_entries_in_records": [],
+  "a_entries_in_guard_file": [],
+  "a_pass": true,
+  "b_analysed_not_completed": [],
+  "b_analysed_lists_not_empty_lists": [],
+  "b_analysed_unsupported": [],
+  "b_pass": true,
+  "c_incomplete": [
+   {
+    "file": "BIOMD0000000040.xml",
+    "status": "skipped",
+    "reason": "variable stoichiometry",
+    "uncomparable": [
+     {
+      "reaction": "Reaction5",
+      "species": "Br",
+      "reason": "stoichiometryMath"
+     }
+    ],
+    "pairs_compared": 15
+   },
+   {
+    "file": "BIOMD0000000437.xml",
+    "status": "skipped",
+    "reason": "events",
+    "uncomparable": [
+     {
+      "reaction": "re45",
+      "species": "time",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "frq_transcription",
+      "species": "frq_gene",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc1_transcription",
+      "species": "wc1_gene",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc2_transcription",
+      "species": "wc2_gene",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "vvd_transcription",
+      "species": "vvd_gene",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "frq_translation",
+      "species": "frq_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc1_translation",
+      "species": "wc1_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc2_translation",
+      "species": "wc2_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "vvd_translation",
+      "species": "vvd_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "frq_mRNA_degradation",
+      "species": "degraded_frq_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc1_mRNA_degradation",
+      "species": "degraded_wc1_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "wc2_mRNA_degradation",
+      "species": "degraded_wc2_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "vvd_mRNA_degradation",
+      "species": "degraded_vvd_mRNA",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "hyperFRQc_degradation",
+      "species": "degraded_hyperFRQc",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "hyperFFCn_degradation",
+      "species": "degraded_hyperFFCn",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "WC1c_degradation",
+      "species": "degraded_WC1c",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "WC2c_degradation",
+      "species": "degraded_WC2c",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "hyperWCCc_degradation",
+      "species": "degraded_hyperWCCc",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "hyperWCCn_degradation",
+      "species": "degraded_hyperWCCn",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "active_hypoWCCn_degradation",
+      "species": "degraded_active_hypoWCCn",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "L_WCC_degradation",
+      "species": "degraded_L_WCCCVVDn",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "VVDc_degradation",
+      "species": "degraded_VVDc",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "VVDn_degradation",
+      "species": "degraded_VVDn",
+      "reason": "stoichiometryMath"
+     },
+     {
+      "reaction": "L_WCCVVD_degradation",
+      "species": "degraded_L_WCCCVVDn",
+      "reason": "stoichiometryMath"
+     }
+    ],
+    "pairs_compared": 83
+   }
+  ],
+  "c_pass": true,
+  "d_not_completed": [
+   {
+    "file": "BIOMD0000000429.xml",
+    "status": "crash",
+    "reason": "worker died (exit code -11)",
+    "guard_reason": "worker died (exit code -11)",
+    "guard_phase": "preflight"
+   },
+   {
+    "file": "BIOMD0000000499.xml",
+    "status": "crash",
+    "reason": "worker died (exit code -11)",
+    "guard_reason": "worker died (exit code -11)",
+    "guard_phase": "preflight"
+   }
+  ],
+  "d_timeouts": [
+   {
+    "file": "BIOMD0000000205.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.2
+   },
+   {
+    "file": "BIOMD0000000469.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.1
+   },
+   {
+    "file": "BIOMD0000000470.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.1
+   },
+   {
+    "file": "BIOMD0000000471.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.0
+   },
+   {
+    "file": "BIOMD0000000472.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.0
+   },
+   {
+    "file": "BIOMD0000000473.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.2
+   },
+   {
+    "file": "BIOMD0000000579.xml",
+    "legacy": false,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "ok",
+    "v44_seconds": 189.2
+   },
+   {
+    "file": "BIOMD0000000907.xml",
+    "legacy": true,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "timeout",
+    "v44_seconds": 240.1
+   }
+  ],
+  "d_legacy_timeouts_v44": [
+   "BIOMD0000000205.xml",
+   "BIOMD0000000469.xml",
+   "BIOMD0000000470.xml",
+   "BIOMD0000000471.xml",
+   "BIOMD0000000472.xml",
+   "BIOMD0000000473.xml",
+   "BIOMD0000000907.xml"
+  ],
+  "d_pass": true,
+  "new_timeouts_not_in_v44": [
+   {
+    "file": "BIOMD0000000579.xml",
+    "legacy": false,
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": "timeout 240s",
+    "v44_status": "ok",
+    "v44_seconds": 189.2
+   }
+  ],
+  "clock_not_ordered": [],
+  "guard_file_lines": 1056,
+  "stored_result_missing": [],
+  "stored_result_without_status": [],
+  "guard_pairs_total": 162799,
+  "summary_test_hook": null,
+  "summary_engine_version": "4.5",
+  "summary_code_sha256": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52",
+  "record_test_hooks": [
+   "None"
+  ],
+  "pass": true
+ }
+}

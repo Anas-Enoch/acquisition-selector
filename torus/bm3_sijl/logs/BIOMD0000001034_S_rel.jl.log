@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_BCG, x_Effector_cells, x_Tumor_infected_cells, x_Tumor_uninfected_cells
+[ Info: Parameters: c_BCG, c_Effector_cells, c_Tumor_infected_cells, c_Tumor_uninfected_cells, p_alpha, p_b, p_beta, p_mu1, p_mu2, p_p1, p_p2, p_p3, p_p4, p_p5, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.433504834 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.069810042 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 5, 3]
+[ Info: Ranks of the Wronskians computed in 0.007401166 seconds
+[ Info: Global identifiability assessed in 8.150120417 seconds

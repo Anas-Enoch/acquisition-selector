@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_BMAL1, x_ROR, x_REV, x_DBP, x_E4BP4, x_CRY, x_PER, x_PERCRY
+[ Info: Parameters: c_BMAL1, c_CRY, c_DBP, c_E4BP4, c_PER, c_PERCRY, c_REV, c_ROR, p_ModelValue_0, p_ModelValue_1, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_8, p_gamma_E4, p_gamma_bp, p_gamma_c, p_gamma_cp, p_gamma_db, p_gamma_p, p_gamma_pc, p_gamma_rev, p_gamma_ror, p_k_D
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.260797167 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.196900166 seconds
+[ Info: Dimensions of the Wronskians [4, 30, 50, 7, 26, 9, 9, 53]
+[ Info: Ranks of the Wronskians computed in 0.00752 seconds
+[ Info: Global identifiability assessed in 10.143501417 seconds

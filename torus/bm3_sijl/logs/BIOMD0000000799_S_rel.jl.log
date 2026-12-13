@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Normal_Hematopoietic_Stem_Cell, x_y_Leukemic_Cell
+[ Info: Parameters: c_x_Normal_Hematopoietic_Stem_Cell, c_y_Leukemic_Cell, p_A, p_B, p_C, p_a, p_b, p_c
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.623457292 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.1663575 seconds
+[ Info: Dimensions of the Wronskians [6, 6]
+[ Info: Ranks of the Wronskians computed in 0.00759825 seconds
+[ Info: Global identifiability assessed in 8.786954208 seconds

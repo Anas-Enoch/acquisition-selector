@@ -1,0 +1,183 @@
+[
+ {
+  "file": "BIOMD0000000003.xml",
+  "name": "Goldbeter1991 - Min Mit Oscil",
+  "sbml_level": 2,
+  "n_species": 3,
+  "n_reactions": 7,
+  "n_parameters": 13,
+  "n_boundary": 0,
+  "fixed_exponent_params": [],
+  "n_inactive_reactions": 0,
+  "uses_time": false,
+  "parse_check": {
+   "status": "ok",
+   "compared": 21,
+   "max_rel_err": 2.18311468131183e-16
+  },
+  "dynamic": {
+   "dim_g": 1,
+   "param_acting_dim": 1,
+   "n_constraints": 17,
+   "gap": {
+    "smallest_kept": 0.17579493147865463,
+    "largest_dropped": 1.6066594950404547e-17
+   },
+   "rank_abs_conc": 1,
+   "rank_conc_and_flux": 1,
+   "param_dim_after_all_abs_conc": 0,
+   "param_dim_after_all_conc_and_flux": 0,
+   "abs_panel_theoremA": [
+    "[C]"
+   ],
+   "greedy_eq_bruteforce": true,
+   "greedy_checks": 1,
+   "param_selection_conc": {
+    "greedy_size": 1,
+    "greedy_set": [
+     "[C]"
+    ],
+    "greedy_stalled": false,
+    "min_size": 1,
+    "min_set": [
+     "[C]"
+    ]
+   },
+   "param_selection_conc_flux": {
+    "greedy_size": 1,
+    "greedy_set": [
+     "[C]"
+    ],
+    "greedy_stalled": false,
+    "min_size": 1,
+    "min_set": [
+     "[C]"
+    ]
+   },
+   "synergy_pairs": 0,
+   "numeric_check": {
+    "status": "ok",
+    "numeric_dim": 1,
+    "symbolic_dim": 1,
+    "subspace_match": true,
+    "g_subset_of_numeric": true,
+    "g_finite_max_residual": 9.912712992534608e-15,
+    "g_finite_ok": true,
+    "extra_exact": 0,
+    "extra_not_symmetry": 0,
+    "points": 26,
+    "gap": {
+     "smallest_kept": 0.07970187037179592,
+     "largest_dropped": 1.213369921706358e-16
+    }
+   },
+   "trajectory_check": {
+    "status": "ok",
+    "max_rel_err": 5.483835313181883e-15,
+    "passed": true,
+    "control_err": 0.7618192278045764,
+    "control_ok": true,
+    "integrator": "Radau"
+   }
+  },
+  "steady": {
+   "dim_g": 4,
+   "param_acting_dim": 4,
+   "n_constraints": 17,
+   "gap": {
+    "smallest_kept": 0.2220747824406355,
+    "largest_dropped": 4.303637627580026e-17
+   },
+   "rank_abs_conc": 1,
+   "rank_conc_and_flux": 4,
+   "param_dim_after_all_abs_conc": 3,
+   "param_dim_after_all_conc_and_flux": 0,
+   "abs_panel_theoremA": [
+    "[C]"
+   ],
+   "greedy_eq_bruteforce": true,
+   "greedy_checks": 1,
+   "param_selection_conc": {
+    "greedy_size": 1,
+    "greedy_set": [
+     "[C]"
+    ],
+    "greedy_stalled": false,
+    "min_size": 1,
+    "min_set": [
+     "[C]"
+    ]
+   },
+   "param_selection_conc_flux": {
+    "greedy_size": 4,
+    "greedy_set": [
+     "[C]",
+     "v(reaction1)",
+     "v(reaction4)",
+     "v(reaction6)"
+    ],
+    "greedy_stalled": false,
+    "min_size": 4,
+    "min_set": [
+     "[C]",
+     "v(reaction1)",
+     "v(reaction4)",
+     "v(reaction6)"
+    ]
+   },
+   "synergy_pairs": 0,
+   "rank_conc_and_flux_excl_blocked": 4,
+   "param_dim_after_all_conc_and_flux_excl_blocked": 0,
+   "param_selection_conc_flux_excl_blocked": {
+    "greedy_size": 4,
+    "greedy_set": [
+     "[C]",
+     "v(reaction1)",
+     "v(reaction4)",
+     "v(reaction6)"
+    ],
+    "greedy_stalled": false,
+    "min_size": 4,
+    "min_set": [
+     "[C]",
+     "v(reaction1)",
+     "v(reaction4)",
+     "v(reaction6)"
+    ]
+   },
+   "synergy_pairs_excl_blocked": 0,
+   "numeric_check": {
+    "status": "ok",
+    "numeric_dim": 4,
+    "symbolic_dim": 4,
+    "subspace_match": true,
+    "g_subset_of_numeric": true,
+    "g_finite_max_residual": 5.772059366903652e-15,
+    "g_finite_ok": true,
+    "extra_exact": 0,
+    "extra_not_symmetry": 0,
+    "points": 29,
+    "gap": {
+     "smallest_kept": 0.07663861398296909,
+     "largest_dropped": 2.350885008051846e-16
+    }
+   }
+  },
+  "exact_stoichiometry_unsupported": false,
+  "blocked_reactions": [],
+  "status": "ok",
+  "guard_status": "completed",
+  "exact_zero_float_nonzero": [],
+  "float_zero_exact_nonzero": [],
+  "guard_uncomparable": [],
+  "guard_pairs": 7,
+  "guard_times_ns": {
+   "launch": 4838384638798416,
+   "compare_start": 4838384934396583,
+   "ack": 4838384960929500,
+   "ordered": true
+  },
+  "sha256": "a633872e4c602922e85ac487ef52ac8bd8ead762ec7c0f86f9e93032a84c90f5",
+  "seconds": 1.1
+ }
+]

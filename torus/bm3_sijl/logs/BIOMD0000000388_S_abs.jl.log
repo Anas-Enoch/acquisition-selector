@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_RuBP, x_PGA, x_DPGA, x_GAP, x_Ru5P
+[ Info: Parameters: p_ATP, p_GAP2Ru5P__Km, p_GAP2Ru5P__V, p_GAP2sink__Km, p_GAP2sink__V, p_GAP_DH__Km, p_GAP_DH__V, p_PGA2sink__Km, p_PGA2sink__V, p_PGA_K__K1, p_PGA_K__K2, p_PGA_K__Vm, p_Ru5P_K__K1, p_Ru5P_K__K2, p_Ru5P_K__Vm, p_RuBisCO__Km, p_RuBisCO__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.247528125 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.056152542 seconds
+[ Info: Dimensions of the Wronskians [7, 7, 11, 11, 7]
+[ Info: Ranks of the Wronskians computed in 0.007368291 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 4.598570208
+[ Info: Selecting generators in 0.0587375
+[ Info: Inclusion checked with probability 0.9955 in 2.840011958 seconds
+[ Info: Global identifiability assessed in 22.987251917 seconds

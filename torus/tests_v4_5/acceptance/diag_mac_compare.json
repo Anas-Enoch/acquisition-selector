@@ -1,0 +1,118 @@
+{
+ "label": "EXPLORATORY diagnostics on the Mac, 11 December 2026; not acceptance runs",
+ "d1_579_v45_alone": {
+  "file": "BIOMD0000000579.xml",
+  "status": "timeout",
+  "reason": "timeout 240s",
+  "timeout_phase": "analysis",
+  "guard_status": "completed",
+  "guard_pairs": 554,
+  "seconds": 240.2,
+  "test_hook": null
+ },
+ "d1_guard_interval_s": 0.135,
+ "d1_guard_lists_empty": true,
+ "d2_579_v44_alone": {
+  "status": "ok",
+  "seconds": 180.2,
+  "seconds_october_record": 189.2,
+  "october_record_to_today": {
+   "values_compared": 91,
+   "other_differences": 0,
+   "other": [],
+   "gate_output_differences": 0,
+   "gate": []
+  },
+  "today_to_october_record": {
+   "values_compared": 91,
+   "other_differences": 0,
+   "other": [],
+   "gate_output_differences": 0,
+   "gate": []
+  }
+ },
+ "d3_003_v45_alone": {
+  "status": "ok",
+  "seconds": 1.1,
+  "guard_status": "completed",
+  "october_record_to_alone": {
+   "values_compared": 91,
+   "other_differences": 0,
+   "other": [],
+   "gate_output_differences": 0,
+   "gate": []
+  },
+  "october_record_to_full_run": {
+   "values_compared": 91,
+   "other_differences": 0,
+   "other": [],
+   "gate_output_differences": 4,
+   "gate": [
+    [
+     "dynamic.numeric_check.gap.smallest_kept",
+     "0.07970187037179592",
+     "0.07970187037179598"
+    ],
+    [
+     "dynamic.numeric_check.gap.largest_dropped",
+     "1.213369921706358e-16",
+     "1.302550274253863e-16"
+    ],
+    [
+     "steady.numeric_check.gap.smallest_kept",
+     "0.07663861398296909",
+     "0.07663861398296899"
+    ],
+    [
+     "steady.numeric_check.gap.largest_dropped",
+     "2.350885008051846e-16",
+     "2.3977665378995885e-16"
+    ]
+   ]
+  },
+  "alone_to_full_run": {
+   "values_compared": 110,
+   "other_differences": 3,
+   "other": [
+    [
+     "guard_times_ns.launch",
+     "4838384638798416",
+     "4834396744187625"
+    ],
+    [
+     "guard_times_ns.compare_start",
+     "4838384934396583",
+     "4834397111313541"
+    ],
+    [
+     "guard_times_ns.ack",
+     "4838384960929500",
+     "4834397114966083"
+    ]
+   ],
+   "gate_output_differences": 4,
+   "gate": [
+    [
+     "dynamic.numeric_check.gap.smallest_kept",
+     "0.07970187037179592",
+     "0.07970187037179598"
+    ],
+    [
+     "dynamic.numeric_check.gap.largest_dropped",
+     "1.213369921706358e-16",
+     "1.302550274253863e-16"
+    ],
+    [
+     "steady.numeric_check.gap.smallest_kept",
+     "0.07663861398296909",
+     "0.07663861398296899"
+    ],
+    [
+     "steady.numeric_check.gap.largest_dropped",
+     "2.350885008051846e-16",
+     "2.3977665378995885e-16"
+    ]
+   ]
+  }
+ }
+}

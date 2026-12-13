@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_T_Tumor_Cells, x_L_CD8_T_Cells, x_D_Dendritic_Cells, x_H_CD4_T_Cells
+[ Info: Parameters: c_H_CD4_T_Cells, p_a_1, p_a_2, p_a_3, p_alpha_1, p_alpha_2, p_b_1__1, p_b_2__1, p_b_3__1, p_beta_1, p_beta_2, p_beta_3, p_e, p_u_1, p_u_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.359694375 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.030565875 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 5, 5]
+[ Info: Ranks of the Wronskians computed in 0.007280125 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 2.690054166
+[ Info: Selecting generators in 0.021002541
+[ Info: Inclusion checked with probability 0.9955 in 5.614522833 seconds
+[ Info: Global identifiability assessed in 24.459853083 seconds

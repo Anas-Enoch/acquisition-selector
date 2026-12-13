@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy
+[ Info: Parameters: c_B_cells_healthy, c_CAR_T_cells, c_Leukaemic_B_cells, p_alpha, p_rho_L, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.239807958 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.005132875 seconds
+[ Info: Dimensions of the Wronskians [4, 3, 3]
+[ Info: Ranks of the Wronskians computed in 0.007596292 seconds
+[ Info: Global identifiability assessed in 7.998986208 seconds

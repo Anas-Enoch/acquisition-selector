@@ -1,0 +1,34 @@
+models 150, runs 450, completed 447
+B1 soundness: contradictions 0 []  -> PASS
+B2 breaking: identifiable model parameters equal under S_panel and S_abs in 124 of 149 models  -> FAIL
+   {'model': 'BIOMD0000000271', 'only_abs': ['p_kde', 'p_kdi'], 'only_panel': []}
+   {'model': 'BIOMD0000000272', 'only_abs': ['p_kde', 'p_kdi'], 'only_panel': []}
+   {'model': 'BIOMD0000000325', 'only_abs': ['p_BI', 'p_KD', 'p_TFs', 'p_k1', 'p_kdegC', 'p_kdegR', 'p_koff'], 'only_panel': []}
+   {'model': 'BIOMD0000000609', 'only_abs': ['p_bG', 'p_k450', 'p_kG', 'p_kGSH', 'p_kN', 'p_kPSH'], 'only_panel': []}
+   {'model': 'BIOMD0000000626', 'only_abs': ['p_ime1_1__pime_1', 'p_pime1_1__pime_1', 'p_pume6_1__pume_6', 'p_rim11_1__prim_11', 'p_rim11_1__urim_11'], 'only_panel': []}
+   {'model': 'BIOMD0000000661', 'only_abs': ['p_k3', 'p_k4', 'p_k8'], 'only_panel': []}
+   {'model': 'BIOMD0000000708', 'only_abs': ['p_delta_h', 'p_gamma'], 'only_panel': []}
+   {'model': 'BIOMD0000000709', 'only_abs': ['p_delta_h', 'p_gamma'], 'only_panel': []}
+   {'model': 'BIOMD0000000796', 'only_abs': ['p_a3', 'p_d', 'p_k4', 'p_u4'], 'only_panel': []}
+   {'model': 'BIOMD0000000798', 'only_abs': ['p_a', 'p_da', 'p_dl', 'p_ds', 'p_k1', 'p_k2', 'p_pa', 'p_pl', 'p_y'], 'only_panel': []}
+   {'model': 'BIOMD0000000830', 'only_abs': ['p_k_endo__k1', 'p_k_exo__k2', 'p_k_le__k6', 'p_k_shed__k4'], 'only_panel': []}
+   {'model': 'BIOMD0000000840', 'only_abs': ['p_alpha_1', 'p_alpha_2', 'p_beta', 'p_delta', 'p_gamma_3', 'p_rho'], 'only_panel': []}
+   {'model': 'BIOMD0000000852', 'only_abs': ['p_Ax', 'p_ModelValue_1', 'p_ModelValue_2', 'p_ModelValue_3', 'p_ax', 'p_dx0', 'p_rs'], 'only_panel': []}
+   {'model': 'BIOMD0000000875', 'only_abs': ['p_N', 'p_np'], 'only_panel': []}
+   {'model': 'BIOMD0000000884', 'only_abs': ['p_alpha', 'p_b', 'p_delta', 'p_gamma'], 'only_panel': []}
+   {'model': 'BIOMD0000000885', 'only_abs': ['p_k_1', 'p_r_2'], 'only_panel': []}
+   {'model': 'BIOMD0000000887', 'only_abs': ['p_beta', 'p_mu_2', 'p_nu', 'p_r', 'p_tau'], 'only_panel': []}
+   {'model': 'BIOMD0000000892', 'only_abs': ['p_beta', 'p_s'], 'only_panel': []}
+   {'model': 'BIOMD0000000922', 'only_abs': ['p_K0', 'p_Me', 'p_Ml', 'p_Te', 'p_Tl'], 'only_panel': []}
+   {'model': 'BIOMD0000000932', 'only_abs': ['p_b', 'p_k2', 'p_k4'], 'only_panel': []}
+   {'model': 'BIOMD0000000957', 'only_abs': ['p_mu', 'p_rho'], 'only_panel': []}
+   {'model': 'BIOMD0000000958', 'only_abs': ['p_rho1', 'p_rho2'], 'only_panel': []}
+   {'model': 'BIOMD0000000974', 'only_abs': ['p_alpha', 'p_gamma'], 'only_panel': []}
+   {'model': 'BIOMD0000001035', 'only_abs': ['p_a', 'p_d_1', 'p_m_1', 'p_m_2', 'p_r_1'], 'only_panel': []}
+   {'model': 'BIOMD0000001048', 'only_abs': ['p_T0', 'p_kf2', 'p_kr1', 'p_n'], 'only_panel': []}
+   targeted parameters identifiable under S_panel: 603 of 674; under S_rel: 0
+B3 negative control: 0 exceptions among 204 parameters moved by a surviving symmetry  -> PASS []
+incomplete runs: 3
+   BIOMD0000000863|S_rel: timeout after 300 s (see logs/BIOMD0000000863_S_rel.jl.log)
+   BIOMD0000000863|S_panel: timeout after 300 s (see logs/BIOMD0000000863_S_panel.jl.log)
+   BIOMD0000000863|S_abs: timeout after 300 s (see logs/BIOMD0000000863_S_abs.jl.log)

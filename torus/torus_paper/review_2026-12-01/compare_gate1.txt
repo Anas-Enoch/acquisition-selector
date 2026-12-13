@@ -1,0 +1,26 @@
+== dynamic
+  BIOMD 239: ODE-level unresolved; gate 1 numeric 47 vs 47, extra exact 0; BM2-A: -
+  BIOMD 293: ODE-level equal; gate 1 numeric 5 vs 4, extra exact 1; BM2-A: near-symmetry
+  BIOMD 320: ODE-level gap (3 -> 6); gate 1 numeric 6 vs 3, extra exact 3; BM2-A: exact missed
+  BIOMD 321: ODE-level gap (2 -> 5); gate 1 numeric 5 vs 2, extra exact 3; BM2-A: exact missed
+  BIOMD 463: ODE-level gap (5 -> 6); gate 1 numeric 6 vs 5, extra exact 1; BM2-A: exact missed
+  BIOMD 863: ODE-level gap (4 -> 5); gate 1 numeric 5 vs 4, extra exact 1; BM2-A: exact missed
+            equal | gate 1 flagged       1
+            equal | gate 1 not flagged   469
+   equal (tier 2) | gate 1 not flagged   12
+              gap | gate 1 flagged       4
+       unresolved | gate 1 not flagged   1
+== steady
+  BIOMD 239: ODE-level unresolved; gate 1 numeric 102 vs 102, extra exact 0; BM2-A: -
+  BIOMD 293: ODE-level equal; gate 1 numeric 40 vs 39, extra exact 1; BM2-A: near-symmetry
+  BIOMD 320: ODE-level gap (10 -> 13); gate 1 numeric 13 vs 10, extra exact 3; BM2-A: exact missed
+  BIOMD 321: ODE-level gap (5 -> 8); gate 1 numeric 8 vs 5, extra exact 3; BM2-A: exact missed
+  BIOMD 463: ODE-level gap (27 -> 28); gate 1 numeric 28 vs 27, extra exact 1; BM2-A: exact missed
+  BIOMD 608: ODE-level equal; gate 1 numeric 43 vs 40, extra exact 2; BM2-A: near-symmetry
+  BIOMD 863: ODE-level gap (9 -> 10); gate 1 numeric 10 vs 9, extra exact 1; BM2-A: exact missed
+            equal | gate 1 flagged       2
+            equal | gate 1 not flagged   468
+   equal (tier 2) | gate 1 not flagged   12
+              gap | gate 1 flagged       4
+       unresolved | gate 1 not flagged   1
+non-rational or failed: 139; BM2-A models among them: ['1022', '1042', '217', '246', '385', '426']

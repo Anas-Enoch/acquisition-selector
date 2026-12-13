@@ -1,0 +1,176 @@
+{
+ "mode": "test before the freeze (floors after concentrations, with all fluxes, without blocked fluxes)",
+ "all_equal": true,
+ "models": {
+  "TOY_A.xml": {
+   "equal": true,
+   "expected": [
+    0,
+    0,
+    0
+   ],
+   "n_blocked": 1,
+   "reduced_rank": 1,
+   "formal_rank": 1,
+   "declared": [
+    0,
+    0,
+    0
+   ],
+   "engine_interp": [
+    0,
+    0,
+    0
+   ]
+  },
+  "TOY_B.xml": {
+   "equal": true,
+   "expected": [
+    1,
+    0,
+    0
+   ],
+   "n_blocked": 1,
+   "reduced_rank": 4,
+   "formal_rank": 4,
+   "declared": [
+    1,
+    0,
+    0
+   ],
+   "engine_interp": [
+    1,
+    0,
+    0
+   ]
+  },
+  "TOY_C.xml": {
+   "equal": true,
+   "expected": [
+    1,
+    0,
+    1
+   ],
+   "n_blocked": 1,
+   "reduced_rank": 3,
+   "formal_rank": 4,
+   "declared": [
+    1,
+    0,
+    1
+   ],
+   "engine_interp": [
+    1,
+    0,
+    1
+   ]
+  },
+  "TOY_D.xml": {
+   "equal": true,
+   "expected": [
+    1,
+    0,
+    0
+   ],
+   "n_blocked": 0,
+   "reduced_rank": 3,
+   "formal_rank": 3,
+   "declared": [
+    1,
+    0,
+    0
+   ],
+   "engine_interp": [
+    1,
+    0,
+    0
+   ]
+  },
+  "TOY_E.xml": {
+   "equal": true,
+   "expected": [
+    1,
+    0,
+    0
+   ],
+   "n_blocked": 0,
+   "reduced_rank": 3,
+   "formal_rank": 3,
+   "declared": [
+    1,
+    0,
+    0
+   ],
+   "engine_interp": [
+    1,
+    0,
+    0
+   ]
+  },
+  "BIOMD0000000060.xml": {
+   "equal": true,
+   "expected": [
+    3,
+    2,
+    3
+   ],
+   "n_blocked": 3,
+   "reduced_rank": 4,
+   "formal_rank": 5,
+   "declared": [
+    3,
+    2,
+    3
+   ],
+   "engine_interp": [
+    3,
+    2,
+    3
+   ]
+  },
+  "BIOMD0000000113.xml": {
+   "equal": true,
+   "expected": [
+    2,
+    0,
+    1
+   ],
+   "n_blocked": 1,
+   "reduced_rank": 4,
+   "formal_rank": 5,
+   "declared": [
+    2,
+    0,
+    1
+   ],
+   "engine_interp": [
+    2,
+    0,
+    1
+   ]
+  },
+  "BIOMD0000000150.xml": {
+   "equal": true,
+   "expected": [
+    1,
+    0,
+    1
+   ],
+   "n_blocked": 2,
+   "reduced_rank": 4,
+   "formal_rank": 5,
+   "declared": [
+    1,
+    0,
+    1
+   ],
+   "engine_interp": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "script_sha256": "659b8cd7bf3d62fc8c086f0045e9d4d0ef65f0597d9e543b74a370f9660cb53e",
+ "spec_sha256": "62016e0962179f2e563588247325b3450490982be595cd6af51779553b298728"
+}

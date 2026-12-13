@@ -1,0 +1,3 @@
+a9d66adec6c8e6c5ab393d9754f554c64961fc872c18422f4fab137611903257  diag_mac_compare.py
+9af19c3bb62ff562072776dccd2a42b050e11288c9fb2a6541ee598d0d0e844d  diag_mac_compare.json
+007885a0fafa6a40ebf71db0bfc9c7bf5560573e771c9c1be698ad5e02fa14c8  ../../torus_paper/review_2026-12-11/TORUS_V4_5_ACCEPTANCE_REPORT_2026-12-11_ADDENDUM_A1.md

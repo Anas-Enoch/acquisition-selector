@@ -1,0 +1,16 @@
+ode = @ODEmodel(
+    x_sigb'(t) = p_IPTG*p_kbs + p_kxd*x_x(t) - p_kxs*x_sigb(t) + p_kzd*x_lacz(t) - p_kzs*x_sigb(t) - x_sigb(t)*(p_kbd + p_kbx*x_x(t)),
+    x_lacz'(t) = -p_kzd*x_lacz(t) + p_kzs*x_sigb(t),
+    x_x'(t) = -p_kxd*x_x(t) + p_kxs*x_sigb(t),
+    y1(t) = x_sigb(t),
+    y2(t) = c_lacz * x_lacz(t),
+    y3(t) = c_x * x_x(t)
+)
+t0 = time()
+res = assess_identifiability(ode)
+open(OUTFILE, "a") do io
+    for (k, v) in res
+        println(io, "BIOMD0000000460	S_panel\t", k, "\t", v)
+    end
+    println(io, "BIOMD0000000460	S_panel\t__seconds__\t", round(time() - t0, digits=1))
+end

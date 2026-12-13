@@ -1,0 +1,10 @@
+desr cross-check (desr_check.py, 120 s per model) on the 487 rational models of ode_scaling_results.jsonl
+files unique: True
+status: {'ok': 421, 'error': 12, 'timeout': 54}
+same lattice (identical FLINT Hermite normal form): 421 of 421 completed
+dimension equal to ode_scaling dynamic dim g_ODE: 421 of 421
+gap models: {'320': ('ok', True, 6), '321': ('ok', True, 5), '463': ('timeout', None, None), '863': ('timeout', None, None)}
+errors: Counter({'TooLarge': 12}) ['13', '18', '23', '391', '392', '457', '503', '572', '579', '602', '70', '725']
+errors on tier-1 models: []
+timeouts: 54 of which tier-1 models: 53
+desr seconds: median 0.67 max 117.33

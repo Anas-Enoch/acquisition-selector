@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_M_Tumor_Cells, x_N_CTL, x_Z_THL
+[ Info: Parameters: c_M_Tumor_Cells, c_N_CTL, c_Z_THL, p_alpha_1, p_alpha_2, p_d_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.747272333 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.859151041 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 4]
+[ Info: Ranks of the Wronskians computed in 0.007528083 seconds
+[ Info: Global identifiability assessed in 8.634168542 seconds

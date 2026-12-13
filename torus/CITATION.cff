@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+type: software
+title: "TORUS reproduction package: reaction-wise scaling symmetries and measurement selection in SBML models"
+version: 2.0.0
+date-released: 2026-12-13
+repository-code: "https://github.com/Anas-Enoch/acquisition-selector/tree/torus/torus"
+authors:
+  - family-names: Enoch
+    given-names: Anas
+    affiliation: "Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco"
+    orcid: "https://orcid.org/0009-0000-2920-622X"
+license:
+  - MIT
+  - CC-BY-4.0
+  - Apache-2.0
+abstract: >-
+  Code, specifications, frozen records and per-model results behind the TORUS manuscript: a census of
+  reaction-wise scaling symmetries in 1058 curated BioModels SBML files, its exact rational recomputation, the
+  comparison with the ODE-level scaling algebra, the exception audit (BM2-A), the comparison with independent
+  identifiability tools (BM2-B), the structural measurement benchmark (BM3), the corrective amendment CA-1 with engine
+  v4.5, its acceptance record, exact census v0.2 and the post hoc reduced-pool recomputation, and the post hoc
+  semantic and modelling-contract audit. Code is under the MIT License, records and results under CC BY 4.0, the
+  bundled Python 3 port of desr under the Apache License 2.0, and the SBML files under CC0. The manuscript is not
+  included.
+keywords:
+  - structural identifiability
+  - scaling symmetries
+  - SBML
+  - BioModels
+  - reproducibility

@@ -1,0 +1,22 @@
+ode = @ODEmodel(
+    x_Susceptible'(t) = -p_beta*x_Infected(t)*x_Susceptible(t)/x_Total_population(t),
+    x_Exposed'(t) = p_beta*x_Infected(t)*x_Susceptible(t)/x_Total_population(t) - p_epsilon*x_Exposed(t),
+    x_Infected'(t) = -p_alpha*x_Infected(t) + p_epsilon*x_Exposed(t) - p_gamma*x_Infected(t),
+    x_Recovered'(t) = p_gamma*x_Infected(t),
+    x_Deceased'(t) = p_alpha*x_Infected(t),
+    x_Total_population'(t) = 0,
+    y1(t) = x_Susceptible(t),
+    y2(t) = x_Exposed(t),
+    y3(t) = x_Infected(t),
+    y4(t) = x_Recovered(t),
+    y5(t) = x_Deceased(t),
+    y6(t) = x_Total_population(t)
+)
+t0 = time()
+res = assess_identifiability(ode)
+open(OUTFILE, "a") do io
+    for (k, v) in res
+        println(io, "BIOMD0000000974	S_abs\t", k, "\t", v)
+    end
+    println(io, "BIOMD0000000974	S_abs\t__seconds__\t", round(time() - t0, digits=1))
+end

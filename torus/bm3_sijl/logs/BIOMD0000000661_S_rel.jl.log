@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_LT, x_RT, x_m, x_Lm, x_Rm, x_SL
+[ Info: Parameters: c_LT, c_Lm, c_RT, c_Rm, c_SL, c_T, c_m, p_k1, p_k10, p_k11, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.505738792 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.80527875 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 4, 6, 7, 2, 4]
+[ Info: Ranks of the Wronskians computed in 0.007395417 seconds
+[ Info: Global identifiability assessed in 8.417925792 seconds

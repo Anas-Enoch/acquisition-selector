@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Deceased, x_Total_population
+[ Info: Parameters: c_Deceased, c_Exposed, c_Infected, c_Recovered, p_alpha, p_beta, p_epsilon, p_gamma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.629329792 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.950850167 seconds
+[ Info: Dimensions of the Wronskians [2, 2, 1, 3, 3, 2]
+[ Info: Ranks of the Wronskians computed in 0.00776975 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.996366125
+[ Info: Selecting generators in 0.005324708
+[ Info: Inclusion checked with probability 0.9955 in 2.741123458 seconds
+[ Info: Global identifiability assessed in 19.99577175 seconds

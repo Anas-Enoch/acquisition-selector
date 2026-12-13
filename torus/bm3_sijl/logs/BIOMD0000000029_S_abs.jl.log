@@ -1,0 +1,22 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_MpY, x_MpT, x_Mpp
+[ Info: Parameters: p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_Km6, p_Km7, p_Km8, p_MEK, p_MKP3, p_kcat1, p_kcat2, p_kcat3, p_kcat4, p_kcat5, p_kcat6, p_kcat7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.124637542 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.880229958 seconds
+[ Info: Dimensions of the Wronskians [24, 25, 25, 23]
+[ Info: Ranks of the Wronskians computed in 0.009291042 seconds
+┌ Warning: One of the Wronskians has corank greater than one, so the results of the algorithm will be valid only for multiexperiment identifiability. If you still would like to assess single-experiment identifiability, we recommend using SIAN (https://github.com/alexeyovchinnikov/SIAN-Julia) or transforming all the parameters to states with zero derivative
+└ @ StructuralIdentifiability ~/.julia/packages/StructuralIdentifiability/spVk8/src/global_identifiability.jl:122
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 4.257004416
+[ Info: Selecting generators in 0.111770916
+[ Info: Inclusion checked with probability 0.9955 in 4.513089625 seconds
+[ Info: Global identifiability assessed in 27.561026292 seconds

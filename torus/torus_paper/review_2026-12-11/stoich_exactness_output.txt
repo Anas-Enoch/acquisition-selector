@@ -1,0 +1,5 @@
+{"models": 626, "pairs": 32515, "both_sides": 806, "noninteger": 59, "missing_attr": 16661, "zero_mismatch": 0, "lastbit": 0, "limden": 0, "nsimp": 0, "blocked_diff": 0, "changed_set_diff": 0}
+models with a species on both sides of some reaction: 55 | with a non-integer coefficient: 17 | with both: 3
+models with blocked reactions (exact): 226
+float example: 0.1 + 0.2 - 0.3 = 5.551115123125783e-17 | limit_denominator: 0 | nsimplify: 277555756156289/5000000000000000000000000000000 | exact: 0
+0.1 + 0.2 = 0.30000000000000004 | nsimplify: 3/10 | limit_denominator: 3/10

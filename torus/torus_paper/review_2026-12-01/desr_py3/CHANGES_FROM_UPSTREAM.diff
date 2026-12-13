@@ -1,0 +1,364 @@
+--- upstream/desr/diophantine.py
++++ desr_py3/diophantine.py
+@@ -38,7 +38,7 @@
+ # THE SOFTWARE.
+ from copy import deepcopy
+ from math import copysign, sqrt, log10, floor
+-from fractions import gcd
++from math import gcd
+ from sympy import Matrix, zeros, ones, eye
+ from itertools import chain, product
+ 
+@@ -53,7 +53,7 @@
+ 
+ 
+ def nonzero(m):
+-    return [(i, j) for i, j in product(xrange(m.shape[0]), xrange(m.shape[1]))
++    return [(i, j) for i, j in product(range(m.shape[0]), range(m.shape[1]))
+             if m[i, j] != 0]
+ 
+ 
+@@ -129,11 +129,11 @@
+             if k > 1:
+                 k = k - 1
+         else:
+-            for i in reversed(xrange(k - 1)):
++            for i in reversed(range(k - 1)):
+                 reduce_matrix(A, B, L, k, i, D)
+             k = k + 1
+     try:
+-        rank = A.shape[0] - next(i for i in xrange(A.shape[0])
++        rank = A.shape[0] - next(i for i in range(A.shape[0])
+                                  if nonzero(A[i, :]))
+     except StopIteration:
+         assert False, "A matrix contains only zeros"
+@@ -159,7 +159,7 @@
+     if the first nonzero column j of A contains only one nonzero entry, which
+     is negative+ This assumes A is a nonzero matrix with at least two rows+
+     """
+-    nonzero_columns = zip(*nonzero(A))[1]  # Should always be nonzero
++    nonzero_columns = list(zip(*nonzero(A)))[1]  # Should always be nonzero
+     # Get the first nonzero column
+     nonzero_col = A[:, min(nonzero_columns)]
+     # Get the nonzero elements
+@@ -169,7 +169,7 @@
+ 
+ 
+ def reduce_matrix(A, B, L, k, i, D):
+-    nonzero_i_elems = zip(*nonzero(A[i, :]))
++    nonzero_i_elems = list(zip(*nonzero(A[i, :])))
+     if len(nonzero_i_elems):
+         col1 = nonzero_i_elems[1][0]
+         if A[i, col1] < 0:
+@@ -178,7 +178,7 @@
+             B[i, :] *= -1
+     else:
+         col1 = A.shape[1]
+-    nonzero_k_elems = zip(*nonzero(A[k, :]))
++    nonzero_k_elems = list(zip(*nonzero(A[k, :])))
+     if len(nonzero_k_elems):
+         col2 = nonzero_k_elems[1][0]
+     else:
+@@ -233,7 +233,7 @@
+     Nd = Qd[:m, m]
+     Cn = 0
+     Cd = 1
+-    for i in xrange(m):
++    for i in range(m):
+         num, den = multr(Nn[i], Nd[i], Nn[i], Nd[i])
+         num, den = multr(num, den, Qn[i, i], Qd[i, i])
+         Cn, Cd = addr(Cn, Cd, num, den)
+@@ -268,7 +268,7 @@
+                 else:
+                     # now update U
+                     Un[i - 1], Ud[i - 1] = 0, 1
+-                    for j in xrange(i, m):
++                    for j in range(i, m):
+                         # Loops from back of xs
+                         num, den = multr(Qn[i - 1, j], Qd[i - 1, j], x[j], 1)
+                         Un[i - 1], Ud[i - 1] = addr(Un[i - 1], Ud[i - 1], num,
+@@ -296,14 +296,14 @@
+     m = A.shape[0]
+     N = deepcopy(A)
+     D = ones(*A.shape)
+-    for i in xrange(m - 1):
+-        for j in xrange(i + 1, m):
++    for i in range(m - 1):
++        for j in range(i + 1, m):
+             N[j, i] = N[i, j]
+             D[j, i] = D[i, j]
+             n, d = ratior(N[i, j], D[i, j], N[i, i], D[i, i])
+             N[i, j], D[i, j] = n, d
+-        for k in xrange(i + 1, m):
+-            for l in xrange(k, m):
++        for k in range(i + 1, m):
++            for l in range(k, m):
+                 n, d = multr(N[k, i], D[k, i], N[i, l], D[i, l])
+                 N[k, l], D[k, l] = subr(N[k, l], D[k, l], n, d)
+     return N, D
+@@ -315,8 +315,8 @@
+     """
+     m = A.shape[0]
+     B = zeros(m, m)
+-    for i in xrange(m):
+-        for j in xrange(m):
++    for i in range(m):
++        for j in range(m):
+             B[i, j] = A[i, :].dot(A[j, :])  # dotproduct(A[i], A[j], n)
+     return Matrix(B)
+ 
+@@ -370,7 +370,7 @@
+     g = abs(gcd(r, s))
+     if s < 0:
+         g = -g
+-    return r / g, s / g
++    return r // g, s // g
+ 
+ 
+ def multr(a, b, c, d):
+@@ -378,21 +378,21 @@
+     r = a * c
+     s = b * d
+     g = abs(gcd(r, s))
+-    return r / g, s / g
++    return r // g, s // g
+ 
+ 
+ def subr(a, b, c, d):
+     t = a * d - b * c
+     u = b * d
+     g = abs(gcd(t, u))
+-    return t / g, u / g
++    return t // g, u // g
+ 
+ 
+ def addr(a, b, c, d):
+     t = a * d + b * c
+     u = b * d
+     g = abs(gcd(t, u))
+-    return t / g, u / g
++    return t // g, u // g
+ 
+ 
+ def comparer(a, b, c, d):
+@@ -408,6 +408,6 @@
+ #     printnp(A)
+     n = A.shape[1]
+     lcv = zeros(n, 1)
+-    for j in xrange(n):
++    for j in range(n):
+         lcv[j] = x.dot(A[:, j])
+     return lcv
+--- upstream/desr/matrix_normal_forms.py
++++ desr_py3/matrix_normal_forms.py
+@@ -23,7 +23,7 @@
+         [0, 2]
+     '''
+     indices = []
+-    for row_ind in xrange(matrix_.shape[0]):
++    for row_ind in range(matrix_.shape[0]):
+         row = matrix_[row_ind, :]
+         for ind, col in enumerate(row):
+             if col != 0:
+@@ -72,24 +72,24 @@
+     # The first r rows are non-zero. Determine r and check rows r through m are 0.
+     row_is_zero = [all([i == 0 for i in row]) for row in matrix_.tolist()]
+     r = m - sum(map(int, row_is_zero))
+-    for i in xrange(r, m):
++    for i in range(r, m):
+         if not row_is_zero[i]:
+             return False
+ 
+     # If b_{i,j_i} are the indices of the first non-zero entry of row i then j_i are strictly ascending
+     indices = get_pivot_row_indices(matrix_[:r, :])
+-    for i in xrange(len(indices) - 1):
++    for i in range(len(indices) - 1):
+         if indices[i] >= indices[i + 1]:
+             return False
+ 
+     # Check each of the pivots are positive
+-    for i in xrange(r):
++    for i in range(r):
+         if matrix_[i, indices[i]] <= 0:
+             return False
+ 
+     # Check we are 0 to the right of the pivot
+-    for i in xrange(r):
+-        for k in xrange(i):
++    for i in range(r):
++        for k in range(i):
+             if not (0 <= matrix_[k, indices[i]] < matrix_[i, indices[i]]):
+                 return False
+     return True
+@@ -143,7 +143,7 @@
+     if matrix_.shape[0] == 1:
+         hnf = matrix_.copy()
+         unimodular_matrix = sympy.Matrix([[1]])
+-        rank = 1 - int(hnf.is_zero)
++        rank = 1 - int(hnf.is_zero_matrix)
+     else:
+         hnf, unimodular_matrix, rank = diophantine.lllhermite(matrix_, m1=1, n1=1)
+ 
+@@ -225,7 +225,7 @@
+     prod = matrix_ * hermite_multiplier
+     hermite_form, residue = prod[:, :r], prod[:, r:]
+     # Condition a)
+-    if not residue.is_zero:
++    if not residue.is_zero_matrix:
+         return False
+     if not is_hnf_col(hermite_form):
+         return False
+@@ -234,7 +234,7 @@
+     if not is_hnf_col(herm_mul_n):
+         return False
+     # Condition c)
+-    for i in xrange(r):
++    for i in range(r):
+         pivot_val = max(herm_mul_n[i, :])
+         if any(herm_mul_i.row(i).applyfunc(lambda x: abs(x) >= pivot_val)):
+             return False
+@@ -409,7 +409,7 @@
+         matrices: tuple
+             The resulting matrices.
+ 
+-    >>> matrices = [sympy.eye(3) for _ in xrange(2)]
++    >>> matrices = [sympy.eye(3) for _ in range(2)]
+     >>> matrices = _swap_ij_rows(matrices, 0, 1)
+     >>> matrices[0]
+     Matrix([
+@@ -445,7 +445,7 @@
+         matrices : tuple
+             The resulting matrices.
+ 
+-    >>> matrices = [sympy.eye(3) for _ in xrange(2)]
++    >>> matrices = [sympy.eye(3) for _ in range(2)]
+     >>> matrices = _swap_ij_cols(matrices, 0, 1)
+     >>> matrices[0]
+     Matrix([
+@@ -569,7 +569,7 @@
+         return False
+ 
+     current_int = matrix_[0, 0]
+-    for i in xrange(1, min(matrix_.shape)):
++    for i in range(1, min(matrix_.shape)):
+         next_int = matrix_[i, i]
+         # All zeros go at the end
+         if (current_int == 0):
+@@ -650,7 +650,7 @@
+     assert row_actions * matrix_ * col_actions == transformed
+ 
+     # Now make sure the pivot is in the right place
+-    for i in xrange(min(*transformed.shape) - 1):
++    for i in range(min(*transformed.shape) - 1):
+         if transformed[i+1,i+1] == 0:
+             break
+         # Move the pivot entry down if it's 0
+@@ -659,11 +659,11 @@
+             transformed, col_actions = _swap_ij_cols([transformed, col_actions], i, i+1)
+ 
+     assert row_actions * matrix_ *  col_actions == transformed
+-    assert transformed[1:, 0].is_zero
+-    assert transformed[0, 1:].is_zero
++    assert transformed[1:, 0].is_zero_matrix
++    assert transformed[0, 1:].is_zero_matrix
+ 
+     # Enforce diagonal entries to divide the next diagonal entry
+-    for i in xrange(min(*transformed.shape) - 1):
++    for i in range(min(*transformed.shape) - 1):
+         assert row_actions * matrix_ * col_actions == transformed
+         if transformed[i+1,i+1] == 0:
+             break
+--- upstream/desr/ode_system.py
++++ desr_py3/ode_system.py
+@@ -129,7 +129,7 @@
+             tuple: The constant variables.
+ 
+         >>> _input = {'x': 'c_0*x*y', 'y': 'c_1*(1-x)*(1-y)*t'}
+-        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.iteritems()}
++        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.items()}
+         >>> system = ODESystem.from_dict(_input)
+         >>> system.non_constant_variables
+         (x, y)
+@@ -195,7 +195,7 @@
+             initial_conditions (dict): non-constant variable: initial value constant.
+ 
+         >>> _input = {'x': 'c_0*x*y', 'y': 'c_1*(1-x)*(1-y)*t'}
+-        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.iteritems()}
++        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.items()}
+         >>> system = ODESystem.from_dict(_input)
+         >>> system.update_initial_conditions({'x': 'x_0'})
+         >>> system.initial_conditions
+@@ -410,7 +410,7 @@
+             ODESystem: System of ODEs.
+ 
+         >>> _input = {'x': 'c_0*x*y', 'y': 'c_1*(1-x)*(1-y)'}
+-        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.iteritems()}
++        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.items()}
+         >>> ODESystem.from_dict(_input)
+         dt/dt = 1
+         dx/dt = c_0*x*y
+@@ -419,7 +419,7 @@
+         dc_1/dt = 0
+ 
+         >>> _input = {'y':  'c_0*x*y', 'z': 'c_1*(1-y)*z**2'}
+-        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.iteritems()}
++        >>> _input = {sympy.Symbol(k): sympy.sympify(v) for k, v in _input.items()}
+         >>> ODESystem.from_dict(_input, indep_var=sympy.Symbol('x'))
+         dx/dx = 1
+         dy/dx = c_0*x*y
+@@ -600,7 +600,7 @@
+         [0, 0, 1,  0, 0, 0,  1,  0],
+         [0, 0, 0,  0, 0, 0,  0, -1]])
+         '''
+-        exprs = [self._indep_var * expr / var for var, expr in self.derivative_dict.iteritems() if expr != 1]
++        exprs = [self._indep_var * expr / var for var, expr in self.derivative_dict.items() if expr != 1]
+         exprs.extend([var / init_cond for var, init_cond in self.initial_conditions.items()])
+         exprs.extend([eq.lhs / eq.rhs for eq in self.constraints])
+         matrices = [rational_expr_to_power_matrix(expr, self.variables) for expr in exprs]
+@@ -624,7 +624,7 @@
+         [1, 0, 0, 0, -1, -1, -1],
+         [0, 1, 1, 1, -1,  0,  0]])
+         '''
+-        exprs = [self._indep_var * expr / var for var, expr in self.derivative_dict.iteritems() if expr != 1]
++        exprs = [self._indep_var * expr / var for var, expr in self.derivative_dict.items() if expr != 1]
+         exprs.extend([var / init_cond for var, init_cond in self.initial_conditions.items()])
+         exprs.extend([eq.lhs / eq.rhs for eq in self.constraints])
+         return maximal_scaling_matrix(exprs, variables=self.variables)
+@@ -764,7 +764,7 @@
+             denom_terms = list(denom_terms)
+ 
+             # Find the lowest power
+-            ref_power = min(denom_terms, key=lambda x: map(abs, monomial_to_powers(x, variables)))
++            ref_power = min(denom_terms, key=lambda x: list(map(abs, monomial_to_powers(x, variables))))
+ 
+             denom_terms.remove(ref_power)  # Use the last term of the denominator as our reference power
+ 
+@@ -808,7 +808,7 @@
+     num_nonzero = sum(map(int, row_is_zero))
+     if num_nonzero == 0:
+         return sympy.zeros(1, len(variables))
+-    assert hermite_rform[-num_nonzero:, :].is_zero
++    assert hermite_rform[-num_nonzero:, :].is_zero_matrix
+ 
+     # Make sure we have the right number of columns
+     assert multiplier_rform.shape[1] == len(variables)
+--- upstream/desr/sympy_helper.py
++++ desr_py3/sympy_helper.py
+@@ -9,7 +9,7 @@
+ import fractions
+ import re
+ import sympy
+-from __builtin__ import isinstance
++
+ 
+ def is_monomial(expr):
+    ''' Determine whether expr is a monomial
+@@ -216,7 +216,7 @@
+         >>> dict_as_eqns({x: 1, y: z, x*y: 1 - z})
+         [Eq(x*y, -z + 1), Eq(x, 1), Eq(y, z)]
+     '''
+-    return [sympy.Eq(lhs, rhs) for lhs, rhs in dict_.iteritems()]
++    return [sympy.Eq(lhs, rhs) for lhs, rhs in dict_.items()]
+ 
+ def str_eqns_to_sympy_eqns(str_eqns):
+     ''' Take string equations and sympify

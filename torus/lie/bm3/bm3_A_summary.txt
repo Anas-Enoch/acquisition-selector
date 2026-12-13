@@ -1,0 +1,39 @@
+models with panels: 622; status {'ok': 622}
+
+== dynamic|param_selection_conc: 555 panels
+A1  exact residual d_pi(panel) = exact floor: 555 of 555; exact floor = census floor: 555 of 555
+    floor 0 (panel removes every targeted direction): 318; floor > 0: 237
+A2  status: {'computed': 419, 'covered by item-3 certificate': 9, 'non-rational (outside A2)': 127}
+    models with g_T = g_ODE: ODE-level residual d_pi equals A1 residual in 416 of 416
+    gap model BIOMD0000000320.xml: panel ['[A_B]']; reaction-wise residual d_pi 1 (floor 1); ODE-level residual d_pi 4; parameters moved at ODE level: ['F_B', 'F_G', 'Q', 'f_COMT', 'f_H', 'ki']
+    gap model BIOMD0000000463.xml: panel ['[species_1]', '[species_20]', '[species_27]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['parameter_12', 'parameter_13', 'parameter_14', 'parameter_15', 'parameter_17', 'parameter_23', 'parameter_24', 'parameter_30', 'parameter_31', 'parameter_32', 'parameter_33', 'parameter_34', 'parameter_35', 'parameter_36', 'parameter_37', 'parameter_38', 'parameter_6', 'parameter_9', 'reaction_34::KmB', 'reaction_34::KmC', 'reaction_34::KmD', 'reaction_34::KmE', 'reaction_34::KmF', 'reaction_34::KmG', 'reaction_34::KmH']
+    gap model BIOMD0000000863.xml: panel ['[TV]', '[nTeff]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['K_D', 'alpha', 'delta', 'mAb']
+
+== dynamic|param_selection_conc_flux: 555 panels
+A1  exact residual d_pi(panel) = exact floor: 555 of 555; exact floor = census floor: 555 of 555
+    floor 0 (panel removes every targeted direction): 318; floor > 0: 237
+A2  status: {'computed': 419, 'covered by item-3 certificate': 9, 'non-rational (outside A2)': 127}
+    models with g_T = g_ODE: ODE-level residual d_pi equals A1 residual in 416 of 416
+    gap model BIOMD0000000320.xml: panel ['[A_B]']; reaction-wise residual d_pi 1 (floor 1); ODE-level residual d_pi 4; parameters moved at ODE level: ['F_B', 'F_G', 'Q', 'f_COMT', 'f_H', 'ki']
+    gap model BIOMD0000000463.xml: panel ['[species_1]', '[species_20]', '[species_27]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['parameter_12', 'parameter_13', 'parameter_14', 'parameter_15', 'parameter_17', 'parameter_23', 'parameter_24', 'parameter_30', 'parameter_31', 'parameter_32', 'parameter_33', 'parameter_34', 'parameter_35', 'parameter_36', 'parameter_37', 'parameter_38', 'parameter_6', 'parameter_9', 'reaction_34::KmB', 'reaction_34::KmC', 'reaction_34::KmD', 'reaction_34::KmE', 'reaction_34::KmF', 'reaction_34::KmG', 'reaction_34::KmH']
+    gap model BIOMD0000000863.xml: panel ['[TV]', '[nTeff]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['K_D', 'alpha', 'delta', 'mAb']
+
+== steady|param_selection_conc: 605 panels
+A1  exact residual d_pi(panel) = exact floor: 605 of 605; exact floor = census floor: 605 of 605
+    floor 0 (panel removes every targeted direction): 14; floor > 0: 591
+A2  status: {'computed': 457, 'covered by item-3 certificate': 11, 'non-rational (outside A2)': 136, 'unresolved (not computed: memory limit (3 GiB) reached in tier 1)': 1}
+    models with g_T = g_ODE: ODE-level residual d_pi equals A1 residual in 453 of 453
+    gap model BIOMD0000000321.xml: panel ['[A_dopa]', '[C_dopa]', '[C_OMD]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 5; parameters moved at ODE level: ['CL_OMD', 'CL_dopa0', 'F_G', 'Q', 'f_AADC', 'f_COMT', 'f_H', 'ka_b']
+    gap model BIOMD0000000320.xml: panel ['[A_B]', '[A_M]', '[C1_M]', '[C1_B]', '[A_dopa]', '[C_dopa]', '[C_OMD]']; reaction-wise residual d_pi 3 (floor 3); ODE-level residual d_pi 6; parameters moved at ODE level: ['CL_B', 'CL_M', 'CL_OMD', 'CL_dB', 'CL_dM', 'CL_dopa0', 'F_B', 'F_G', 'Q', 'f_COMT', 'f_H', 'ka_B', 'ka_M', 'ka_c']
+    gap model BIOMD0000000463.xml: panel ['[species_11]', '[species_13]', '[species_14]', '[species_31]', '[species_32]', '[species_33]', '[species_34]', '[species_1]', '[species_4]', '[species_2]', '[species_3]', '[species_6]', '[species_8]', '[species_9]', '[species_10]', '[species_12]', '[species_20]', '[species_27]', '[species_7]', '[species_28]', '[species_29]', '[species_30]']; reaction-wise residual d_pi 4 (floor 4); ODE-level residual d_pi 5; parameters moved at ODE level: ['parameter_1', 'parameter_10', 'parameter_11', 'parameter_12', 'parameter_13', 'parameter_14', 'parameter_15', 'parameter_17', 'parameter_18', 'parameter_19', 'parameter_2', 'parameter_20', 'parameter_21', 'parameter_22', 'parameter_23', 'parameter_24', 'parameter_30', 'parameter_31', 'parameter_32', 'parameter_33', 'parameter_34', 'parameter_35', 'parameter_36', 'parameter_37', 'parameter_38', 'parameter_5', 'parameter_6', 'parameter_8', 'parameter_9']
+    gap model BIOMD0000000863.xml: panel ['[TV]', '[U]', '[nTeff]', '[dTeff]']; reaction-wise residual d_pi 5 (floor 5); ODE-level residual d_pi 6; parameters moved at ODE level: ['K_D', 'Ktcd', 'alpha', 'd0', 'delta', 'kLN', 'k_el', 'kapo', 'kdif', 'kpdl', 'kpro', 'mAb', 'mu', 'n_e', 'r', 'tau']
+
+== steady|param_selection_conc_flux: 622 panels
+A1  exact residual d_pi(panel) = exact floor: 622 of 622; exact floor = census floor: 622 of 622
+    floor 0 (panel removes every targeted direction): 358; floor > 0: 264
+A2  status: {'computed': 470, 'covered by item-3 certificate': 12, 'non-rational (outside A2)': 139, 'unresolved (not computed: memory limit (3 GiB) reached in tier 1)': 1}
+    models with g_T = g_ODE: ODE-level residual d_pi equals A1 residual in 466 of 466
+    gap model BIOMD0000000321.xml: panel ['[A_dopa]', '[C_dopa]', '[C_OMD]', 'v(l_dopa_absorption)']; reaction-wise residual d_pi 1 (floor 1); ODE-level residual d_pi 4; parameters moved at ODE level: ['CL_OMD', 'F_G', 'Q', 'f_AADC', 'f_COMT', 'f_H', 'ka_b']
+    gap model BIOMD0000000320.xml: panel ['[A_B]', '[A_M]', '[C1_M]', '[C1_B]', 'v(ro_04_5127_absorption)', '[A_dopa]', '[C_dopa]', '[C_OMD]', 'v(l_dopa_absorption)']; reaction-wise residual d_pi 1 (floor 1); ODE-level residual d_pi 4; parameters moved at ODE level: ['CL_OMD', 'F_B', 'F_G', 'Q', 'f_COMT', 'f_H', 'ka_B', 'ka_c']
+    gap model BIOMD0000000463.xml: panel ['[species_11]', '[species_13]', '[species_14]', '[species_31]', '[species_32]', '[species_33]', '[species_34]', '[species_1]', '[species_4]', '[species_2]', '[species_3]', '[species_6]', '[species_8]', '[species_9]', '[species_10]', '[species_12]', '[species_20]', '[species_27]', 'v(reaction_1)', 'v(reaction_16)', '[species_7]', '[species_28]', '[species_29]', '[species_30]']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['parameter_10', 'parameter_11', 'parameter_12', 'parameter_13', 'parameter_14', 'parameter_15', 'parameter_17', 'parameter_18', 'parameter_19', 'parameter_20', 'parameter_22', 'parameter_23', 'parameter_24', 'parameter_30', 'parameter_31', 'parameter_32', 'parameter_33', 'parameter_34', 'parameter_35', 'parameter_36', 'parameter_37', 'parameter_38', 'parameter_6', 'parameter_8', 'parameter_9']
+    gap model BIOMD0000000863.xml: panel ['[TV]', '[U]', '[nTeff]', '[dTeff]', 'v(Tumor_Growth)', 'v(NonDiff_T_Cells_Influx)', 'v(PDL1_Production)']; reaction-wise residual d_pi 2 (floor 2); ODE-level residual d_pi 3; parameters moved at ODE level: ['K_D', 'alpha', 'delta', 'mAb', 'tau']

@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Cdk1CycB, x_APC, x_CycB
+[ Info: Parameters: p_AK, p_AP, p_Acdc, p_Adeg, p_Awee, p_BK, p_BP, p_Bcdc, p_Bdeg, p_Bwee, p_EC50K, p_EC50P, p_EC50apc, p_EC50cdc, p_EC50wee, p_Ks
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 5.324391 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.055583417 seconds
+[ Info: Dimensions of the Wronskians [12, 24, 6]
+[ Info: Ranks of the Wronskians computed in 0.009549167 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 3.133760125
+[ Info: Selecting generators in 0.037316792
+[ Info: Inclusion checked with probability 0.9955 in 3.053602834 seconds
+[ Info: Global identifiability assessed in 26.194436417 seconds

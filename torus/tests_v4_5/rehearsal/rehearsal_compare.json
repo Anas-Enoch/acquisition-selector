@@ -1,0 +1,45 @@
+{
+ "files": 101,
+ "status_v45": {
+  "skipped": 35,
+  "ok": 63,
+  "crash": 2,
+  "timeout": 1
+ },
+ "status_changed": [],
+ "files_with_field_differences": [
+  "BIOMD0000000225.xml",
+  "BIOMD0000000236.xml"
+ ],
+ "guard": {
+  "completed": 99,
+  "not_completed": 2
+ },
+ "guard_entries": [],
+ "no_guard_status": [],
+ "unsupported": [],
+ "r2_checked": 38,
+ "r2_violations": [],
+ "probe_checked": 63,
+ "probe_floor_differs": [],
+ "probe_blocked_differs": [],
+ "clock_not_ordered": [],
+ "blocked_models": 25,
+ "legacy_timeouts": [
+  [
+   "BIOMD0000000907.xml",
+   "analysis",
+   "completed"
+  ]
+ ],
+ "n_field_differences": 2,
+ "first_differences": [
+  "(('BIOMD0000000225.xml', 'derived_from_v43_status'), 'missing')",
+  "(('BIOMD0000000236.xml', 'derived_from_v43_status'), 'missing')"
+ ],
+ "seconds_ratio_cloud_v45_over_mac_v44": {
+  "median": 2.0,
+  "max": 9.19,
+  "n": 63
+ }
+}

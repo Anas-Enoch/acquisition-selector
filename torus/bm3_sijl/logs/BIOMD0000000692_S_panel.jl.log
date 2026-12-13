@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Pi, x_RasGTP, x_RasGTP_minus_NF1, x_RasGTP_minus_NF1_star_, x_RasGDP_minus_NF1_Pi, x_RasGDP_NF1, x_RasGDP, x_NF1
+[ Info: Parameters: c_NF1, c_RasGDP, c_RasGDP_NF1, c_RasGDP_minus_NF1_Pi, c_RasGTP, c_RasGTP_minus_NF1, c_RasGTP_minus_NF1_star_, p_GAP_dissociation__kb, p_GAP_dissociation__kf, p_GTP_hydrolysis_sbo_1_sbc___kb, p_GTP_hydrolysis_sbo_1_sbc___kf, p_GTP_hydrolysis_sbo_2_sbc___kb, p_GTP_hydrolysis_sbo_2_sbc___kf, p_NF1_binding__kb, p_NF1_binding__kf, p_Ras_activation__kb, p_Ras_activation__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.065371334 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.944946708 seconds
+[ Info: Dimensions of the Wronskians [3, 4, 3, 4, 4, 5, 3, 5]
+[ Info: Ranks of the Wronskians computed in 0.01938475 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 3.363675417
+[ Info: Selecting generators in 0.027659792
+[ Info: Inclusion checked with probability 0.9955 in 3.395617875 seconds
+[ Info: Global identifiability assessed in 30.293167 seconds

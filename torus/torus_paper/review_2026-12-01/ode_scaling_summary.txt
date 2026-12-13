@@ -1,0 +1,49 @@
+models 626: nonrational 139, ok 487
+non-rational reasons: {'non-integer power of an unknown': 96, 'function exp of an unknown': 31, 'function Abs of an unknown': 2, 'function log of an unknown': 8, 'function tanh of an unknown': 2}
+rational models 487: tier 1 (exact Hubert-Labahn) computed in 474, not computed (size bound) in 13
+stoichiometry: exact value equals the engine's double in 487 of 487
+time-dependent right-hand sides: 6; reduction via SymPy fallback: 9
+tier 2 not evaluable mod p: 10 ['BIOMD0000000012.xml', 'BIOMD0000000112.xml', 'BIOMD0000000239.xml', 'BIOMD0000000528.xml', 'BIOMD0000000529.xml', 'BIOMD0000000615.xml', 'BIOMD0000000751.xml', 'BIOMD0000000845.xml', 'BIOMD0000000889.xml', 'BIOMD0000000900.xml']
+
+== dynamic
+tier 1: inclusion g_T in g_F holds in 474 of 474
+tier 1: g_T = g_F in 470 of 474; gaps 4
+  BIOMD0000000321.xml: dim 2 -> 5, parameter-acting 1 -> 4; moved only at ODE level: ['F_G', 'f_AADC', 'f_COMT']
+     extra direction: {'f_AADC': 1}
+     extra direction: {'f_COMT': 1, 'C_OMD': 1}
+     extra direction: {'F_G': 1, 'C_dopa': 1, 'C_OMD': 1}
+  BIOMD0000000320.xml: dim 3 -> 6, parameter-acting 2 -> 5; moved only at ODE level: ['F_B', 'F_G', 'f_COMT']
+     extra direction: {'C1_M': 1, 'ki': 1, 'A_M': 1, 'F_B': 1, 'C1_B': 1, 'C2_B': 1, 'C2_M': 1}
+     extra direction: {'f_COMT': 1, 'C_OMD': 1}
+     extra direction: {'F_G': 1, 'C_dopa': 1, 'C_OMD': 1}
+  BIOMD0000000463.xml: dim 5 -> 6, parameter-acting 5 -> 6; moved only at ODE level: ['parameter_23', 'parameter_6']
+     extra direction: {'parameter_6': 1, 'parameter_23': 1, 'species_8': 1, 'species_9': 1, 'parameter_12': -1, 'species_10': 1, 'species_11': 1, 'parameter_13': -1, 'species_12': 1, 'species_13': 1, 'parameter_14': -1, 'species_14': 1, 'parameter_15': -1, 'species_15': 1, 'species_31': 1, 'species_17': 1, 'species_18': 1, 'species_19': 1, 'species_21': 1, 'species_20': 1, 'species_22': 1, 'parameter_17': -2, 'species_28': 1, 'species_29': 1, 'species_30': 1, 'species_24': 1, 'species_26': 1, 'species_27': 1, 'species_23': 1, 'species_25': 1, 'species_16': 1, 'species_32': 1, 'species_33': 1, 'species_34': 1, 'reaction_34::KmB': 1, 'reaction_34::KmC': 1, 'reaction_34::KmD': 1, 'reaction_34::KmE': 1, 'reaction_34::KmF': 1, 'reaction_34::KmG': 1, 'reaction_34::KmH': 1, 'species_7': 1, 'species_35': 1}
+  BIOMD0000000863.xml: dim 4 -> 5, parameter-acting 4 -> 5; moved only at ODE level: ['U']
+     extra direction: {'alpha': 2, 'U': -1}
+tier 2 versus tier 1 (mod-p bound vs dim g_F): {'equal': 465, 'not evaluable': 9}
+tier 2 only: g_T = g_F certified in 12 of 13
+  BIOMD0000000239.xml: dim g_T 47, mod-p bound None (candidate gap or not evaluable)
+OVERALL dynamic: g_T = g_F established in 482 of 487 rational models; exact gaps 4; unresolved 1
+
+== steady
+tier 1: inclusion g_T in g_F holds in 474 of 474
+tier 1: g_T = g_F in 470 of 474; gaps 4
+  BIOMD0000000321.xml: dim 5 -> 8, parameter-acting 4 -> 7; moved only at ODE level: ['F_G', 'f_AADC', 'f_COMT']
+     extra direction: {'f_AADC': 1}
+     extra direction: {'f_COMT': 1, 'C_OMD': 1}
+     extra direction: {'F_G': 1, 'C_dopa': 1, 'C_OMD': 1}
+  BIOMD0000000320.xml: dim 10 -> 13, parameter-acting 9 -> 12; moved only at ODE level: ['F_B', 'F_G', 'f_COMT']
+     extra direction: {'f_COMT': 1, 'C_OMD': 1}
+     extra direction: {'F_G': 1, 'C_dopa': 1, 'C_OMD': 1}
+     extra direction: {'ka_M': 1, 'F_B': 1, 'C1_B': 1, 'CL_M': 1, 'C2_B': 1, 'CL_dM': 1}
+  BIOMD0000000463.xml: dim 27 -> 28, parameter-acting 21 -> 22; moved only at ODE level: ['parameter_23']
+     extra direction: {'parameter_1': 1, 'species_4': 1, 'parameter_48': -1, 'parameter_5': 1, 'parameter_23': -1}
+  BIOMD0000000863.xml: dim 9 -> 10, parameter-acting 9 -> 10; moved only at ODE level: []
+     extra direction: {'r': 1, 'tau': 1, 'U': 1, 'mu': 1, 'dTeff': 1, 'd0': 1, 'Ktcd': 1, 'kapo': -1, 'Kpdl': 1}
+tier 2 versus tier 1 (mod-p bound vs dim g_F): {'equal': 465, 'not evaluable': 9}
+tier 2 only: g_T = g_F certified in 12 of 13
+  BIOMD0000000239.xml: dim g_T 102, mod-p bound None (candidate gap or not evaluable)
+OVERALL steady: g_T = g_F established in 482 of 487 rational models; exact gaps 4; unresolved 1
+
+consistency: g_T basis violates the mod-p system in 0 models []
+seconds: median 0.18, max 156.43, total 844.2

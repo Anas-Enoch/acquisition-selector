@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK
+[ Info: Parameters: c_IkBd, c_IkBd_NIK, c_NIK, c_p100_NIK, c_p52, p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.366086042 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.852266625 seconds
+[ Info: Dimensions of the Wronskians [7, 5, 3, 3, 3, 5]
+[ Info: Ranks of the Wronskians computed in 0.0074085 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 3.347583583
+[ Info: Selecting generators in 0.031374417
+[ Info: Inclusion checked with probability 0.9955 in 2.88082525 seconds
+[ Info: Global identifiability assessed in 24.623872375 seconds

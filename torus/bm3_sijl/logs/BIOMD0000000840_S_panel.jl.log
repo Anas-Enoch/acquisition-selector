@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_C1, x_C2, x_A, x_T
+[ Info: Parameters: c_A, c_C1, c_C2, c_T, p_alpha_1, p_alpha_2, p_beta, p_delta, p_epsilon, p_gamma_1, p_gamma_2, p_gamma_3, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.287968625 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.805309042 seconds
+[ Info: Dimensions of the Wronskians [3, 5, 5, 3, 4]
+[ Info: Ranks of the Wronskians computed in 0.007301208 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 2.938707583
+[ Info: Selecting generators in 0.028775375
+[ Info: Inclusion checked with probability 0.9955 in 2.740977958 seconds
+[ Info: Global identifiability assessed in 23.703424291 seconds

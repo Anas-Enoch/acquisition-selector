@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_STU, x_STUS, x_STUST, x_STUSU, x_SU, x_ST, x_SUST, x_SUSTU
+[ Info: Parameters: c_ST, c_STUS, c_STUST, c_STUSU, c_SU, c_SUST, c_SUSTU, p_S, p_T, p_U, p_k1, p_k10, p_k10r, p_k1r, p_k2, p_k2r, p_k3, p_k3r, p_k4, p_k5, p_k5r, p_k6, p_k6r, p_k7, p_k7r, p_k9, p_k9r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.292218 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.997913 seconds
+[ Info: Dimensions of the Wronskians [5, 4, 4, 4, 8, 6, 4, 7]
+[ Info: Ranks of the Wronskians computed in 0.008747917 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:04[K
+[ Info: Search for polynomial generators concluded in 38.725005917
+[ Info: Selecting generators in 0.106349458
+[ Info: Inclusion checked with probability 0.9955 in 2.848411292 seconds
+[ Info: Global identifiability assessed in 65.507621709 seconds

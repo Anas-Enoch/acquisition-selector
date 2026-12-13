@@ -1,0 +1,23 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_C3, x_C3b, x_C3bB_closed, x_C3bB_open, x_C3bBb, x_Bb, x_Factor_B, x_Factor_D
+[ Info: Parameters: c_Bb, c_C3b, c_C3bB_closed, c_C3bB_open, c_C3bBb, c_Factor_B, p_d1, p_d2, p_k1, p_k10, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9, p_ks1, p_ks2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.528289208 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.126070083 seconds
+[ Info: Dimensions of the Wronskians [5, 10, 7, 1, 2, 4, 6, 5]
+[ Info: Ranks of the Wronskians computed in 0.007880333 seconds
+┌ Warning: One of the Wronskians has corank greater than one, so the results of the algorithm will be valid only for multiexperiment identifiability. If you still would like to assess single-experiment identifiability, we recommend using SIAN (https://github.com/alexeyovchinnikov/SIAN-Julia) or transforming all the parameters to states with zero derivative
+└ @ StructuralIdentifiability ~/.julia/packages/StructuralIdentifiability/spVk8/src/global_identifiability.jl:122
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 2.069283125
+[ Info: Selecting generators in 0.034455625
+[ Info: Inclusion checked with probability 0.9955 in 2.763172667 seconds
+[ Info: Global identifiability assessed in 23.554395875 seconds

@@ -1,0 +1,10 @@
+records 625; rows 625; evaluated 625; not evaluated 0; missing 0
+C1 declared, reduced rank and floor = engine: 625 of 625 models
+C2 engine interpretation, reduced rank and floor = engine: 625 of 625 models
+C3 declared, six formal steady integers = engine: 625 of 625 models
+C3 engine interpretation, six formal steady integers = engine: 625 of 625 models
+C4 internal violations: 0; models where the two interpretations differ: 0
+models with a blocked reaction: 225
+descriptive, formal pool:  {'D1_floor_positive': 264, 'D2_fluxes_lower_conc_floor': 599, 'floor_zero': 361, 'models': 625}
+descriptive, reduced pool: {'D1_floor_positive': 323, 'D2_fluxes_lower_conc_floor': 553, 'floor_zero': 302, 'models': 625}
+reduced floor above formal: 109 models; reduced rank below formal: 109 models; floor increase distribution {0: 516, 3: 8, 1: 69, 2: 20, 6: 3, 7: 1, 4: 2, 5: 1, 19: 1, 9: 1, 12: 2, 11: 1}

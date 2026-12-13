@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_php, x_pser
+[ Info: Parameters: c_php, c_pser, p_PDH__KAp3g, p_PDH__KAphp, p_PDH__KiAser, p_PDH__kcatA, p_PSA__KCphp, p_PSA__KCpser, p_PSA__kcatC, p_PSP__KBpser, p_PSP__KBser, p_PSP__kcatB, p_p3g, p_ser, p_serA, p_serB, p_serC
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.442413791 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.041423792 seconds
+[ Info: Dimensions of the Wronskians [9, 9]
+[ Info: Ranks of the Wronskians computed in 0.014881709 seconds
+[ Info: Global identifiability assessed in 4.700555958 seconds

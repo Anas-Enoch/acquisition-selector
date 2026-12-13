@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_RuBP, x_PGA, x_DPGA, x_GAP, x_Ru5P
+[ Info: Parameters: c_DPGA, c_GAP, c_PGA, c_Ru5P, c_RuBP, p_ATP, p_GAP2Ru5P__Km, p_GAP2Ru5P__V, p_GAP2sink__Km, p_GAP2sink__V, p_GAP_DH__Km, p_GAP_DH__V, p_PGA2sink__Km, p_PGA2sink__V, p_PGA_K__K1, p_PGA_K__K2, p_PGA_K__Vm, p_Ru5P_K__K1, p_Ru5P_K__K2, p_Ru5P_K__Vm, p_RuBisCO__Km, p_RuBisCO__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.550925334 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.069548459 seconds
+[ Info: Dimensions of the Wronskians [7, 11, 11, 7, 7]
+[ Info: Ranks of the Wronskians computed in 0.007552209 seconds
+[ Info: Global identifiability assessed in 4.796851584 seconds

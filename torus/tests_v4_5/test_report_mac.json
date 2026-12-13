@@ -1,0 +1,67 @@
+[
+ {
+  "test": "recorded toy values",
+  "outcome": "PASS",
+  "note": "TOY_A to TOY_E: blocked sets and floors as recorded"
+ },
+ {
+  "test": "no blocked reaction: reduced pool equals formal pool",
+  "outcome": "PASS",
+  "note": "4 toy models without a blocked reaction"
+ },
+ {
+  "test": "blocked fluxes leave the reduced pool",
+  "outcome": "PASS",
+  "note": "no blocked flux in a reduced-pool panel; dynamic records unchanged in shape"
+ },
+ {
+  "test": "blocked set against the kernel definition",
+  "outcome": "PASS",
+  "note": "kernel definition agrees on four toys"
+ },
+ {
+  "test": "TOY_F guard",
+  "outcome": "PASS",
+  "note": "exact 0, float -5.551115123125783e-17"
+ },
+ {
+  "test": "TOY_G guard",
+  "outcome": "PASS",
+  "note": "exact 1/100000000000000000, float 0.0"
+ },
+ {
+  "test": "partial result (initial assignment)",
+  "outcome": "PASS",
+  "note": "incomplete; R4 uncomparable; TOY_F entry kept; no reduced-pool fields"
+ },
+ {
+  "test": "guard file and clock order",
+  "outcome": "PASS",
+  "note": "8 stored guard results; launch <= comparison start <= acknowledgement in every record"
+ },
+ {
+  "test": "persistence 1: stopped after acknowledgement",
+  "outcome": "PASS",
+  "note": "timeout record carries the completed guard and the TOY_F entry"
+ },
+ {
+  "test": "persistence 2: hang before the guard result",
+  "outcome": "PASS",
+  "note": "not_completed after 60.1 s; nothing stored"
+ },
+ {
+  "test": "persistence 3: acknowledgement withheld",
+  "outcome": "PASS",
+  "note": "stored result kept after 60.1 s without acknowledgement"
+ },
+ {
+  "test": "v4.4 fields unchanged on the fixtures",
+  "outcome": "PASS",
+  "note": "718 v4.4 field values identical over 8 files (run time excluded)"
+ },
+ {
+  "test": "BIOMD 60, 113, 150 recorded values",
+  "outcome": "PASS",
+  "note": "floors after concentrations, with all fluxes, without blocked fluxes: (3,2,3), (2,0,1), (1,0,1)"
+ }
+]

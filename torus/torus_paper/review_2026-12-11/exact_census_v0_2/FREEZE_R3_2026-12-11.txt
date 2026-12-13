@@ -1,0 +1,6 @@
+# Exact census v0.2, part R3: freeze before the cohort run
+# written 2026-12-11T18:42:54Z; no cohort result exists at this time
+b7f11f0717d8f6ac3ec47b81da58d7495e7ae8e97571aeeb2a9229125f269347  EXACT_CENSUS_v0_2_R3_SPEC.md
+b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68  exact_census_v0_2_r3.py
+b22cab2905a546fbbb9ab0512fe0daee23cd47f34800cf3d8ac61117bc047e52  toy_check.json
+5c73032053a5ec70a21997e434f5e9bfd740b5e1accc132ac6b086a7a9df7c58  precheck_extra.json

@@ -1,0 +1,3 @@
+{"files": 1058, "reactions": 53443, "pairs": 162828, "engine_unsupported_before_reactions": 408, "level3_unset_refs": 0, "engine_loaded": 648, "engine_pairs": 40151, "engine_skipped_libsbml_crash": 2}
+files with any exact/float disagreement: 0
+files where an initial assignment or a rule targets a species reference: 0

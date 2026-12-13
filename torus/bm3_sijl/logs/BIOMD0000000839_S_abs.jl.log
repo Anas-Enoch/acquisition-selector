@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_BMAL1, x_ROR, x_REV, x_DBP, x_E4BP4, x_CRY, x_PER, x_PERCRY
+[ Info: Parameters: p_ModelValue_0, p_ModelValue_1, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_8, p_gamma_E4, p_gamma_bp, p_gamma_c, p_gamma_cp, p_gamma_db, p_gamma_p, p_gamma_pc, p_gamma_rev, p_gamma_ror, p_k_D
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.605424125 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.9960905 seconds
+[ Info: Dimensions of the Wronskians [9, 9, 26, 30, 7, 50, 4, 53]
+[ Info: Ranks of the Wronskians computed in 0.008114625 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 2.662369458
+[ Info: Selecting generators in 0.1461455
+[ Info: Inclusion checked with probability 0.9955 in 2.685977042 seconds
+[ Info: Global identifiability assessed in 25.050794209 seconds

@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Target_cells, x_Infected_cells, x_Infected_cells_antiviral, x_Refractory_cells, x_Virions, x_IFN
+[ Info: Parameters: p_Beta, p_Delta, p_Phi, p_Pi, p_Rho, p_c, p_f, p_k, p_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.394837291 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.05888675 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 4, 3, 3, 4]
+[ Info: Ranks of the Wronskians computed in 0.007345667 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.7674535
+[ Info: Selecting generators in 0.008886917
+[ Info: Inclusion checked with probability 0.9955 in 2.67902525 seconds
+[ Info: Global identifiability assessed in 19.06454925 seconds

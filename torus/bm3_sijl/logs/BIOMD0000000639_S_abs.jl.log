@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.569523 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.896568208 seconds
+[ Info: Dimensions of the Wronskians [8, 4, 3, 6, 3, 4, 3]
+[ Info: Ranks of the Wronskians computed in 0.010153375 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 4.103087666
+[ Info: Selecting generators in 0.041996333
+[ Info: Inclusion checked with probability 0.9955 in 2.858632375 seconds
+[ Info: Global identifiability assessed in 27.327731541 seconds

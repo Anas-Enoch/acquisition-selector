@@ -1,0 +1,15 @@
+compartments: [('geometry', '1E-12')]
+  species CDK2cycA | boundaryCondition: false | constant: false | initial: 0
+  species CyclinA | boundaryCondition: false | constant: false | initial: 4E-7
+  species Cdk2 | boundaryCondition: false | constant: false | initial: 1E-7
+  species CDK2cycA_star_ | boundaryCondition: false | constant: false | initial: 0
+listOfParameters present with 2 entries
+listOfRules present with 1 entries
+  reaction Binding | reversible: true | reactants: [('Cdk2', '1'), ('CyclinA', '1')] | products: [('CDK2cycA', '1')] | modifiers: None
+  reaction Activation | reversible: true | reactants: [('CDK2cycA', '1')] | products: [('CDK2cycA_star_', '1')] | modifiers: None
+level/version: 2 1 | rules: 1 | events: 0 | function definitions: 0 | global parameters: 2
+  kinetic law Binding = kf * Cdk2 * CyclinA * geometry - kb * CDK2cycA * geometry | local parameters: [('kf', 19000000.0), ('kb', 25.0)]
+  kinetic law Activation = kf * CDK2cycA * geometry - kb * CDK2cycA_star_ * geometry | local parameters: [('kf', 0.813), ('kb', 0.557)]
+rule: assignment total_fluorescence = CDK2cycA * 599990 * 1e6 / 43200 + CDK2cycA_star_ * 599990 * 1e6 / 43200 + basal_fluorescence
+global parameters: [('basal_fluorescence', 1.21210648148148, 'variable'), ('total_fluorescence', 0.138886574074074, 'variable')]
+-> neither kinetic law contains a global parameter, so the rule does not enter the ODE

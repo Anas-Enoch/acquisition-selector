@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK1_active, x_APC_active
+[ Info: Parameters: c_APC_active, p_a1, p_a2, p_b1, p_b2, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.16155725 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.882893125 seconds
+[ Info: Dimensions of the Wronskians [5, 5]
+[ Info: Ranks of the Wronskians computed in 0.0075605 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:01[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.855415792
+[ Info: Selecting generators in 0.007459959
+[ Info: Inclusion checked with probability 0.9955 in 2.716990458 seconds
+[ Info: Global identifiability assessed in 21.978551875 seconds

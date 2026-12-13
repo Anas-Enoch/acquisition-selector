@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Normal_Th_cells, x_Pathogen_Virus, x_Single_Infected_Th_Cells, x_Recombinant_Virus, x_Double_Infected_Th_Cells
+[ Info: Parameters: p_a, p_alpha, p_b, p_beta, p_c, p_d, p_k, p_lamda, p_q, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.530662375 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.797246666 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 3, 4, 4]
+[ Info: Ranks of the Wronskians computed in 0.0073645 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 1.756049708
+[ Info: Selecting generators in 0.018613292
+[ Info: Inclusion checked with probability 0.9955 in 3.265709541 seconds
+[ Info: Global identifiability assessed in 20.28095275 seconds

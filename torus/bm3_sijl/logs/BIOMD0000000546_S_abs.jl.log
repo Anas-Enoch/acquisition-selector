@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3
+[ Info: Parameters: p_beta_a, p_c_V, p_delta_Es, p_pi_a, p_rho_E
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.589896791 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.806785666 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 3]
+[ Info: Ranks of the Wronskians computed in 0.007699542 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.880229084
+[ Info: Selecting generators in 0.00496725
+[ Info: Inclusion checked with probability 0.9955 in 2.753158 seconds
+[ Info: Global identifiability assessed in 22.546867333 seconds

@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_C_Uninfected_CD4, x_I_Infected_CD4, x_F_CTL, x_V_Virus
+[ Info: Parameters: c_F_CTL, c_I_Infected_CD4, p_C_ast, p_N, p_a, p_b, p_beta, p_e, p_k, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.421172209 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.993262542 seconds
+[ Info: Dimensions of the Wronskians [3, 5, 4, 4]
+[ Info: Ranks of the Wronskians computed in 0.007241291 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 1.783736666
+[ Info: Selecting generators in 0.008014375
+[ Info: Inclusion checked with probability 0.9955 in 2.536120375 seconds
+[ Info: Global identifiability assessed in 22.483999167 seconds

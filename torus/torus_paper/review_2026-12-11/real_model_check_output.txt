@@ -1,0 +1,48 @@
+model: Morris2002_CellCycle_CDK2Cyclin
+species rows: ['CDK2cycA', 'CyclinA', 'Cdk2', 'CDK2cycA_star_']
+reactions: ['Binding', 'Activation']
+          CDK2cycA: ['1', '-1']
+           CyclinA: ['-1', '0']
+              Cdk2: ['-1', '0']
+    CDK2cycA_star_: ['0', '1']
+rank N = 2 | reactions = 2 | dim ker N = 0 | blocked: ['Binding', 'Activation']
+  v[Binding] = -geometry*(Binding.kb*CDK2cycA - Binding.kf*Cdk2*CyclinA)
+  v[Activation] = -geometry*(Activation.kb*CDK2cycA_star_ - Activation.kf*CDK2cycA)
+compartment 'geometry' size: 1e-12
+
+----- real_model_check.py 150,60,113 -----
+
+=== BIOMD 150: Morris2002_CellCycle_CDK2Cyclin | species 4 reactions 2 rank N 2
+   BLOCKED Binding: {'Cdk2': -1, 'CyclinA': -1, 'CDK2cycA': 1}  v = -Binding_kb*CDK2cycA*geometry + Binding_kf*Cdk2*CyclinA*geometry
+   BLOCKED Activation: {'CDK2cycA': -1, 'CDK2cycA_star_': 1}  v = -Activation_kb*CDK2cycA_star_*geometry + Activation_kf*CDK2cycA*geometry
+   engine float path, steady: d_pi none 3, all conc 1, conc + all fluxes (published) 0, conc + fluxes that can be nonzero 1
+   exact residual directions after all concentrations and all non-blocked fluxes that move a parameter: 1
+   direction: {'Binding::kf': '1', 'Binding::kb': '1', 'Activation::kf': '1', 'Activation::kb': '1'}
+      rate Binding: scales by lam^1  (blocked: True; covariance verified: True)
+      rate Activation: scales by lam^1  (blocked: True; covariance verified: True)
+      every rate law covariant with its stated weight: True | species weights all zero: True | rates with nonzero weight are all blocked: True
+
+=== BIOMD 60: Keizer1996_Ryanodine_receptor_adaptation | species 4 reactions 3 rank N 3
+   BLOCKED Closed_state_1: {'Po1': -1, 'Pc1': 1}  v = -Closed_state_1_Ca**4*Closed_state_1_ka_plus*Pc1 + Closed_state_1_ka_minus*Po1
+   BLOCKED Open_state_2: {'Po1': -1, 'Po2': 1}  v = Open_state_2_Ca**3*Open_state_2_kb_plus*Po1 - Open_state_2_kb_minus*Po2
+   BLOCKED Closed_State_2: {'Po1': -1, 'Pc2': 1}  v = -Closed_State_2_kc_minus*Pc2 + Closed_State_2_kc_plus*Po1
+   engine float path, steady: d_pi none 6, all conc 3, conc + all fluxes (published) 2, conc + fluxes that can be nonzero 3
+   exact residual directions after all concentrations and all non-blocked fluxes that move a parameter: 3
+   direction: {'Closed_state_1::ka_plus': '-4', 'Closed_state_1::Ca': '1'}
+      every rate law covariant with its stated weight: True | species weights all zero: True | rates with nonzero weight are all blocked: True
+   direction: {'Open_state_2::kb_plus': '-3', 'Open_state_2::Ca': '1'}
+      every rate law covariant with its stated weight: True | species weights all zero: True | rates with nonzero weight are all blocked: True
+
+=== BIOMD 113: Dupont1992_Ca_dpt_protein_phospho | species 4 reactions 7 rank N 3
+           R0: {'Z': 1}  v = cytosol*v0
+           R1: {'Z': 1}  v = cytosol*v1_beta
+           R2: {'Z': -1, 'Y': 1}  v = Vm2*Z**2*cytosol/(Kp**2 + Z**2)
+           R3: {'Y': -1, 'Z': 1}  v = Vm3*Y**2*Z**4*store/((K_A**4 + Z**4)*(Kr**2 + Y**2))
+           Rf: {'Y': -1, 'Z': 1}  v = Y*kf*store
+           R_eff: {'Z': -1}  v = Z*cytosol*k
+   BLOCKED Protein_Phosphorylation: {'W_star': 1}  v = cytosol*vp*(-W_star/(K2 + W_star) + Z*vMK*(1 - W_star)/(vp*(Ka + Z)*(K1 - W_star + 1)))/Wt
+   engine float path, steady: d_pi none 4, all conc 2, conc + all fluxes (published) 0, conc + fluxes that can be nonzero 1
+   exact residual directions after all concentrations and all non-blocked fluxes that move a parameter: 1
+   direction: {'vp': '1', 'vMK': '1'}
+      rate Protein_Phosphorylation: scales by lam^1  (blocked: True; covariance verified: True)
+      every rate law covariant with its stated weight: True | species weights all zero: True | rates with nonzero weight are all blocked: True

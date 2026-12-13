@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_ORN, x_ARGin
+[ Info: Parameters: c_ARGin, c_ORN, p_ARGex, p_Arginase__Kioarg, p_Arginase__Kmarg, p_Arginase__Vmaxarg, p_Arginine_transport__Kiornhat, p_Arginine_transport__Kmhat, p_Arginine_transport__Kmlat, p_Arginine_transport__Vmaxhat, p_Arginine_transport__Vmaxlat, p_NOS__Kmnos1, p_NOS__Vmaxnos1, p_ODC__Kmodc, p_ODC__Vmaxodc, p_Ornithine_efflux__Kiornhat, p_Ornithine_efflux__Kmeffllat, p_Ornithine_efflux__Kmhat, p_Ornithine_efflux__Kmlat, p_Ornithine_efflux__Vmaxefflhat, p_Ornithine_efflux__Vmaxeffllat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.334114 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.869726708 seconds
+[ Info: Dimensions of the Wronskians [27, 27]
+[ Info: Ranks of the Wronskians computed in 0.009322333 seconds
+[ Info: Global identifiability assessed in 5.424851875 seconds

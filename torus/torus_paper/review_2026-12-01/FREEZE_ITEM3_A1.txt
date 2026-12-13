@@ -1,0 +1,19 @@
+TORUS item 3 freeze A1, 2026-12-01T21:07:46Z, before the full v0.2 run.
+e660ec2d360ac750e35e3b0ca0f2595a8c438263b9a4237b62828493bb54b29e  ODE_SCALING_SPEC_v0.1.md
+0529aa759a830e2bd5c5378a7c4ba266c991565277ec39d0f39dd654091a530b  ode_scaling.py
+2439269a9cf4f995ba0d247639ece0215ac1cd3978214d7a0899a3ad0eb8eb8e  ode_scaling_v0.1.py
+c561d0aea20ccd8992d32308ce6e8437215bd9ca68206c08f58b8b662bd9a8ea  desr_check.py
+3c55c1ebdabcaac5317ec68c7b82862850d5e7e6e9b0a71c7695da73317ef192  ode_scaling_results_v0.1_partial.jsonl
+python Python 3.13.18 numpy 2.4.4 python-flint 0.9.0
+A1 fix, 2026-12-01T21:09:08Z: the run was stopped at 112 models because three models (BIOMD 172, 176, 177) were classified rational when an earlier species hit the tier-1 size bound before a species with a non-integer power was checked. Rationality is now decided for every f_i before any expansion. Run restarted from scratch; aborted output kept.
+71e94ac46a87370e036763071737fecd7a239fba348419cbb60907f51f966170  ode_scaling.py
+262e52467d9a4a82ed46d449ff8cea7da1546b707b697b1480f4cdde2573430e  aborted_v0.2_pre_fix.jsonl
+A1 revision v0.3, 2026-12-01T21:14:32Z: v0.2 run stopped at 283 models after an out-of-memory kill (BIOMD 239). Aborted output kept.
+a3cc49b1a85aeb9186ebd9fdd6aff9f7f3fefe1d6c2aea58c18479a3e565b11d  ODE_SCALING_SPEC_v0.1.md
+516bc505dd8a2ff30dead372617400fcf7129cc2255c136ca28ec3388bd26c6c  ode_scaling.py
+3cdd8065adc3ceac24a147f39bdad088e4feaa895031027dd6ddd4aa24010759  aborted_v0.2_oom.jsonl
+spec text corrected (partial v0.2 summary had been read):
+0151dfa32e8bcbbacfb5859fc56fe11157b1f6c2427fd8f5d18e36ebc4992997  ODE_SCALING_SPEC_v0.1.md
+v0.3.1, 2026-12-01T21:21:21Z, after the full v0.3 run: the reported non-rationality reason depended on set order (BIOMD 411: sin vs exp across runs). Only that label changes; full rerun to check determinism.
+94003284d48bbd424ceca37b6375b02c5513293498e8c23413814d179b88709d  ode_scaling.py
+d31568962f932f420a75702919dff30e697b9bbd3cd36f3eb56cdaaa37168bfb  ode_scaling_results_v0.3.jsonl

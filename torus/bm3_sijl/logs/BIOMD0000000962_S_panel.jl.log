@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Unquarantined_Infected, x_Quarantined_Infected, x_Confirmed_Infected
+[ Info: Parameters: c_Confirmed_Infected, c_Quarantined_Infected, c_Unquarantined_Infected, p_ModelValue_0, p_ModelValue_1, p_ModelValue_13, p_ModelValue_14, p_ModelValue_15, p_ModelValue_17, p_ModelValue_2, p_ModelValue_20, p_ModelValue_23, p_ModelValue_26, p_ModelValue_29, p_ModelValue_3, p_ModelValue_32, p_ModelValue_35, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_7, p_ModelValue_8, p_ModelValue_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.19573825 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.850077583 seconds
+[ Info: Dimensions of the Wronskians [3, 2, 2, 3]
+[ Info: Ranks of the Wronskians computed in 0.007272292 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 4.977221417
+[ Info: Selecting generators in 0.024048
+[ Info: Inclusion checked with probability 0.9955 in 2.945477041 seconds
+[ Info: Global identifiability assessed in 23.947206084 seconds

@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy
+[ Info: Parameters: p_alpha, p_rho_L, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.204425 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.183944334 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 3]
+[ Info: Ranks of the Wronskians computed in 0.007479666 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.688056833
+[ Info: Selecting generators in 0.003807292
+[ Info: Inclusion checked with probability 0.9955 in 2.683805292 seconds
+[ Info: Global identifiability assessed in 21.237786167 seconds

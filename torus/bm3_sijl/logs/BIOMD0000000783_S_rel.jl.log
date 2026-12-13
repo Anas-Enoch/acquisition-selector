@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Tumor_Cells, x_y_Effector_Cells, x_z_Helper_T_Cells
+[ Info: Parameters: c_x_Tumor_Cells, c_y_Effector_Cells, c_z_Helper_T_Cells, p_alpha, p_beta, p_delta_1, p_delta_2, p_omega_1, p_omega_2, p_rho, p_sigma_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.7597285 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.827991625 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 4]
+[ Info: Ranks of the Wronskians computed in 0.007824042 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 2.5519565
+[ Info: Selecting generators in 0.010831792
+[ Info: Inclusion checked with probability 0.9955 in 3.170470375 seconds
+[ Info: Global identifiability assessed in 21.440818167 seconds

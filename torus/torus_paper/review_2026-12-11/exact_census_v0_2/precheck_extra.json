@@ -1,0 +1,132 @@
+{
+ "note": "pre-freeze code checks beyond the specified toy check; not part of R3",
+ "cases": [
+  {
+   "case": "TOY_F (L2, exact cancellation 0.1+0.2-0.3)",
+   "expected": [
+    "B",
+    null
+   ],
+   "got": [
+    "B",
+    []
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "TOY_G (L2, 1e-17 coefficient)",
+   "expected": [
+    "B",
+    null
+   ],
+   "got": [
+    "B",
+    []
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "TOY_F_IA (L2, species reference set by an initial assignment)",
+   "expected": [
+    "U3",
+    null
+   ],
+   "got": [
+    "U3",
+    "reaction R4, species X: species reference id 'sr_ia' is the target of an initial assignment"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 chain X->A, 2.5A->B, 0.4B-> : kernel nonzero everywhere",
+   "expected": [
+    "B",
+    []
+   ],
+   "got": [
+    "B",
+    []
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 X->A, 2.5A->B : both blocked",
+   "expected": [
+    "B",
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "got": [
+    "B",
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 reaction with exact-zero net on A only: not a column",
+   "expected": [
+    "B",
+    []
+   ],
+   "got": [
+    "B",
+    []
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 stoichiometry absent",
+   "expected": [
+    "U3",
+    null
+   ],
+   "got": [
+    "U3",
+    "reaction R3, species B: stoichiometry absent in Level 3"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 constant absent on a species",
+   "expected": [
+    "U4",
+    null
+   ],
+   "got": [
+    "U4",
+    "species A constant absent in Level 3"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 undeclared species",
+   "expected": [
+    "U2",
+    null
+   ],
+   "got": [
+    "U2",
+    "reaction R9: species reference to undeclared species 'Z'"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "L3 stoichiometry NaN",
+   "expected": [
+    "U3",
+    null
+   ],
+   "got": [
+    "U3",
+    "reaction R1, species A: stoichiometry 'NaN' is not finite"
+   ],
+   "as_expected": true
+  }
+ ],
+ "script_sha256": "b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68"
+}

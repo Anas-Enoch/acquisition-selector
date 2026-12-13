@@ -1,0 +1,13 @@
+runs 621; status {'ok': 621}
+A1r: 620 of 620 reduced panels reach the exact reduced floor
+    exact reduced floor = engine reduced floor: 620 of 620
+    panels containing a blocked flux: 0
+A2r status: {'computed': 470, 'non-rational (outside A2)': 138, 'covered by item-3 certificate': 11, 'unresolved (not computed: memory limit (3 GiB) reached in tier 1)': 1}
+    models with g_T = g_ODE: ODE-level residual equals A1r residual in 466 of 466
+    gap model BIOMD0000000320.xml: reaction-wise residual 1 (floor 1); ODE-level 4
+    gap model BIOMD0000000321.xml: reaction-wise residual 1 (floor 1); ODE-level 4
+    gap model BIOMD0000000463.xml: reaction-wise residual 2 (floor 2); ODE-level 3
+    gap model BIOMD0000000863.xml: reaction-wise residual 2 (floor 2); ODE-level 3
+no reduced panel: [{'file': 'BIOMD0000000915.xml', 'd_pi': 1, 'floor': 1, 'engine_floor_reduced': 1}]
+frozen BM3, same models: {'panels': 621, 'A1_pass': 621, 'A2_status': {'computed': 470, 'non-rational (outside A2)': 139, 'covered by item-3 certificate': 11, 'unresolved (not computed: memory limit (3 GiB) reached in tier 1)': 1}, 'A2_models_gT_eq_gODE': 466, 'A2_equal': 466, 'gap_models': ['BIOMD0000000320.xml', 'BIOMD0000000321.xml', 'BIOMD0000000463.xml', 'BIOMD0000000863.xml'], 'excluded_from_both_sides': ['BIOMD0000000579.xml']}
+paired (differing panels): 145; reduced floor > formal 108, = 37, < 0

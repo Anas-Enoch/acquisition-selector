@@ -1,0 +1,16 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_MpY, x_MpT, x_Mpp
+[ Info: Parameters: c_M, c_MpT, c_MpY, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_Km6, p_Km7, p_Km8, p_MEK, p_MKP3, p_kcat1, p_kcat2, p_kcat3, p_kcat4, p_kcat5, p_kcat6, p_kcat7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.561813917 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.258504459 seconds
+[ Info: Dimensions of the Wronskians [25, 24, 23, 25]
+[ Info: Ranks of the Wronskians computed in 0.007416625 seconds
+┌ Warning: One of the Wronskians has corank greater than one, so the results of the algorithm will be valid only for multiexperiment identifiability. If you still would like to assess single-experiment identifiability, we recommend using SIAN (https://github.com/alexeyovchinnikov/SIAN-Julia) or transforming all the parameters to states with zero derivative
+└ @ StructuralIdentifiability ~/.julia/packages/StructuralIdentifiability/spVk8/src/global_identifiability.jl:122
+[ Info: Global identifiability assessed in 5.001447042 seconds

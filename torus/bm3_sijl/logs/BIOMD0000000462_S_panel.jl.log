@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Abeta, x_AbDim, x_AbP, x_Nep
+[ Info: Parameters: c_AbDim, c_AbP, c_Abeta, p_Source, p_kdedimer, p_kdeg, p_kdegNep, p_kdimer, p_kdisagg, p_kpf, p_kpg, p_kpghalf, p_kprod
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.878301625 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.858430416 seconds
+[ Info: Dimensions of the Wronskians [9, 14, 2, 5]
+[ Info: Ranks of the Wronskians computed in 0.007717417 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 2.470726542
+[ Info: Selecting generators in 0.013896083
+[ Info: Inclusion checked with probability 0.9955 in 2.675253333 seconds
+[ Info: Global identifiability assessed in 24.08632575 seconds

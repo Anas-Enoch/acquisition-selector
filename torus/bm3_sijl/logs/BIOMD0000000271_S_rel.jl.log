@@ -1,0 +1,15 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_Epo, x_Epo_EpoR, x_Epo_EpoRi, x_dEpoi, x_dEpoe
+[ Info: Parameters: c_Epo, c_EpoR, c_Epo_EpoR, c_Epo_EpoRi, c_dEpoe, c_dEpoi, p_Bmax, p_kde, p_kdi, p_ke, p_kex, p_koff, p_kon, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.673972875 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.845730583 seconds
+[ Info: Dimensions of the Wronskians [4, 2, 3, 3, 2, 6]
+[ Info: Ranks of the Wronskians computed in 0.007416209 seconds
+[ Info: Global identifiability assessed in 8.49036875 seconds

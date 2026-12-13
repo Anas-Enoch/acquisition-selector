@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_auxin, x_TIR1, x_auxinTIR1, x_auxinTIR1VENUS, x_VENUS
+[ Info: Parameters: c_TIR1, c_VENUS, c_auxin, c_auxinTIR1, c_auxinTIR1VENUS, p_alpha_tr, p_delta, p_ka, p_kd, p_la, p_lambda, p_ld, p_lm, p_mu
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.31744325 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.872368166 seconds
+[ Info: Dimensions of the Wronskians [3, 5, 3, 5, 5]
+[ Info: Ranks of the Wronskians computed in 0.007313584 seconds
+[ Info: Global identifiability assessed in 7.890872334 seconds

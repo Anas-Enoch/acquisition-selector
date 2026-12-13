@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_auxin, x_TIR1, x_auxinTIR1, x_auxinTIR1VENUS, x_VENUS
+[ Info: Parameters: c_TIR1, c_VENUS, c_auxinTIR1, c_auxinTIR1VENUS, p_alpha_tr, p_delta, p_ka, p_kd, p_la, p_lambda, p_ld, p_lm, p_mu
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.215962583 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.788590167 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 5, 5, 5]
+[ Info: Ranks of the Wronskians computed in 0.00731525 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 1.905318166
+[ Info: Selecting generators in 0.017581792
+[ Info: Inclusion checked with probability 0.9955 in 3.455930375 seconds
+[ Info: Global identifiability assessed in 24.185392583 seconds

@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Zombie, x_Removal
+[ Info: Parameters: c_Removal, c_Susceptible, c_Zombie, p_alpha, p_beta, p_delta, p_p, p_zeta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.531481333 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.772305667 seconds
+[ Info: Dimensions of the Wronskians [4, 4, 3]
+[ Info: Ranks of the Wronskians computed in 0.007279041 seconds
+[ Info: Global identifiability assessed in 7.842102709 seconds

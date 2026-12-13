@@ -150,3 +150,29 @@ No false symmetry was found. The NEAR_SYMMETRY label and the 1e-11 float floor w
   (runs/ebi_user_full_v44_derived/).
 - Exact census (torus_paper/review_2026-11-30/): the twelve integers per model were recomputed in exact rational
   arithmetic from the declared decimals and agree with v4.3 in 628/628 models.
+
+## v4.5 (2026-12-11; corrective amendment CA-1 v1.0: steady-state measurement constraints; new fields only)
+- Reason. At steady state a stoichiometrically blocked reaction has zero flux, so the absolute measurement of that flux
+  imposes no constraint, yet v4.4 credits it (external review of 11 December 2026, Finding A; exploratory probes in
+  torus_paper/review_2026-12-11/). The amendment text is torus_paper/review_2026-12-11/
+  TORUS_CORRECTIVE_AMENDMENT_CA1_v1.0.md (4620fff1…), with erratum E1 (table references only).
+- New file `biomodels_torus_v4_5.py` (7cf19f2b…) beside v4.4, which is unchanged. Built from the v4.4 source by exact
+  replacements (tests_v4_5/build_v4_5.py). `load`, `fix_exponents`, the weight calculus, the algebra, the selection
+  routines, the three checks, the seeds and the dynamic regime are untouched. Every v4.4 field keeps its meaning.
+- Guard (CA-1 item 1b). First action of the worker: for every reaction and every species it references, the exact net
+  coefficient (attribute decimals of the raw XML, summed as fractions) against the float sum of the v4.4 path. The
+  parent stores the result in `torus_guard.jsonl` before it acknowledges, and merges it into the final record whatever
+  the status. `guard_status` is `completed`, `incomplete` or `not_completed` on every record.
+- Time limits. A 60 s preflight limit from launch to acknowledgement (new cutoff). The 240 s limit is unchanged in
+  length; it charges elapsed time from launch minus the interval from the start of the comparison to the
+  acknowledgement. Timeout records carry `timeout_phase`.
+- Steady regime (CA-1 items 1 and 2). The set B of stoichiometrically blocked reactions is computed from the exact
+  matrix in rational arithmetic (`blocked_reactions`). The concentration-plus-flux rank, parameter floor, greedy panel,
+  stall flag, brute-force minimum and synergy count are recomputed on the pool without B, in new fields with the
+  suffix `_excl_blocked`. The algebra, its dimensions and every concentration-only quantity are unchanged.
+- Documented incompleteness (CA-1 item 5). B does not contain every flux that vanishes at every steady state: TOY_E,
+  and 11 reactions in BIOMD 802, 863, 882, 914 and 924, stay in the reduced pool.
+- Unit tests (tests_v4_5/test_ca1_v4_5.py): 13 of 13 pass on the cloud machine; not yet run on the Mac.
+- Not yet done under this entry: the full run on all 1058 files and the acceptance checks R1 to R4 of CA-1 section 3.
+  Until they pass, no v4.5 number is a result, and the census numbers remain those of the v4.4-derived records.
+- Implementation readings left to the owner's review: torus_paper/review_2026-12-11/ENGINE_v4_5_IMPLEMENTATION_NOTE.md.

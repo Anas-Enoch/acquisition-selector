@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_VIIa_TF, x_X, x_VIIa_TF_X, x_VIIa_TF_Xa, x_Xa, x_TFPI, x_Xa_TFPI, x_Xa_TFPI_VIIa_TF
+[ Info: Parameters: c_TFPI, c_VIIa_TF, c_VIIa_TF_X, c_VIIa_TF_Xa, c_X, c_Xa, c_Xa_TFPI, c_Xa_TFPI_VIIa_TF, p_reaction_1__k1, p_reaction_1__k2, p_reaction_2__k1, p_reaction_3__k1, p_reaction_3__k2, p_reaction_4__k1, p_reaction_4__k2, p_reaction_5__k1, p_reaction_5__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.642757958 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.904136666 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 7, 4, 5, 3, 5, 3]
+[ Info: Ranks of the Wronskians computed in 0.007414292 seconds
+[ Info: Global identifiability assessed in 8.697126834 seconds

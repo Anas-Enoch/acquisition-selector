@@ -1,0 +1,15 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Infected, x_Recovered, x_Confirmed
+[ Info: Parameters: c_Confirmed, c_Infected, c_Recovered, c_Susceptible, p_beta, p_mu, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.626310083 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.879188 seconds
+[ Info: Dimensions of the Wronskians [2, 2, 3, 2]
+[ Info: Ranks of the Wronskians computed in 0.007394125 seconds
+[ Info: Global identifiability assessed in 4.716915084 seconds

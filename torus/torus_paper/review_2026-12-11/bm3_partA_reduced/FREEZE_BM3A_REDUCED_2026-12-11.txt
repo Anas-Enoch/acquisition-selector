@@ -1,0 +1,6 @@
+# BM3 Part A on the reduced pool: freeze before the run
+# written 2026-12-11T18:57:08Z; only the three pre-freeze test models have been run
+766cb490a04758f7ed2db514b3642e6b2e19a39f07ec03f1884cc44b2f9f7cf5  BM3_PARTA_REDUCED_POSTHOC_SPEC.md
+1dcda770c3fc9a8fb69daa158f200f4a82ed55fd05d577819ce48334deb242b8  bm3_partA_reduced.py
+5c839d6fe9d17b8d4dd96cb027cf1dfdfb3df7ae5e889b844cccb1a4158e0bfb  pretest/pretest_out.jsonl
+f04d8b2f5ef4b348244e6f2cb978e8da7dc0d673f5f7727ef16749bec1221e86  pretest/pretest_check.json

@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: p_H_b, p_H_bh, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 7.74332675 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 2.221820625 seconds
+[ Info: Dimensions of the Wronskians [4, 2, 2, 2]
+[ Info: Ranks of the Wronskians computed in 0.029605083 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:02[K
+[ Info: Search for polynomial generators concluded in 1.792718792
+[ Info: Selecting generators in 0.00585875
+[ Info: Inclusion checked with probability 0.9955 in 2.841676333 seconds
+[ Info: Global identifiability assessed in 33.750596 seconds

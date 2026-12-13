@@ -1,0 +1,71 @@
+{
+ "mode": "toy check (not part of R3)",
+ "all_equal": true,
+ "fixtures": {
+  "TOY_A.xml": {
+   "census": [
+    "R1"
+   ],
+   "expected": [
+    "R1"
+   ],
+   "equal": true,
+   "rows": 1,
+   "cols": 1,
+   "rank": 1,
+   "level": 2
+  },
+  "TOY_B.xml": {
+   "census": [
+    "R3"
+   ],
+   "expected": [
+    "R3"
+   ],
+   "equal": true,
+   "rows": 3,
+   "cols": 3,
+   "rank": 2,
+   "level": 2
+  },
+  "TOY_C.xml": {
+   "census": [
+    "R3"
+   ],
+   "expected": [
+    "R3"
+   ],
+   "equal": true,
+   "rows": 3,
+   "cols": 1,
+   "rank": 1,
+   "level": 2
+  },
+  "TOY_D.xml": {
+   "census": [],
+   "expected": [],
+   "equal": true,
+   "rows": 2,
+   "cols": 4,
+   "rank": 2,
+   "level": 2
+  },
+  "TOY_E.xml": {
+   "census": [],
+   "expected": [],
+   "equal": true,
+   "rows": 2,
+   "cols": 2,
+   "rank": 1,
+   "level": 2
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "flint": "0.9.0",
+  "expat": "expat_2.9.0",
+  "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+  "script_sha256": "b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68",
+  "spec_sha256": "b7f11f0717d8f6ac3ec47b81da58d7495e7ae8e97571aeeb2a9229125f269347"
+ }
+}

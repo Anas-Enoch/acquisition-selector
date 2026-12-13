@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0000001, x_species_0000002, x_species_0000006, x_species_0000007, x_species_0000008, x_species_0000009, x_species_0000011
+[ Info: Parameters: c_species_0000002, c_species_0000006, c_species_0000007, c_species_0000008, c_species_0000009, c_species_0000011, p_k1, p_k10, p_k11, p_k12, p_k13a, p_k13b, p_k17, p_k18, p_k19, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k9, p_species_0000016, p_species_0000017
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.525780584 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.810338042 seconds
+[ Info: Dimensions of the Wronskians [5, 4, 5, 6, 5, 4, 6]
+[ Info: Ranks of the Wronskians computed in 0.007866875 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 9.835848167
+[ Info: Selecting generators in 0.209154916
+[ Info: Inclusion checked with probability 0.9955 in 2.998285125 seconds
+[ Info: Global identifiability assessed in 28.662587875 seconds

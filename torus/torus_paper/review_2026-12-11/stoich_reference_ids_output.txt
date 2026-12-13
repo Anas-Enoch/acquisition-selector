@@ -1,0 +1,4 @@
+analysed models 626; species references 33390; with an id 52; without a stoichiometry attribute 16707; with stoichiometryMath 0
+models where an initial assignment targets a species reference: []
+models where a rule targets a species reference: []
+distinct coefficient texts: 57 | non-integer texts and counts: {'0.5': 9, '0.001': 9, '0.25': 5, '1.5': 5, '0.218': 2, '0.1': 1, '0.02': 1, '0.6': 1, '0.574': 1, '0.144': 1, '0.05': 1, '0.012': 1, '0.162': 1, '0.04': 1, '0.014': 1, '0.004': 1, '0.751': 1, '0.023': 1, '0.025': 1, '0.015': 1, '0.127': 1, '0.026': 1, '0.018': 1, '0.016': 1, '0.068': 1}

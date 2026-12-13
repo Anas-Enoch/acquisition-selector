@@ -1,0 +1,388 @@
+file,line,term,occurrences_on_line,disposition,line_text
+torus_main.tex,49,identifiable,1,revised or new in D16,\abstract{Scaling symmetries often make biochemical kinetic models structurally non-identifiable. TORUS derives diagonal
+torus_main.tex,53,exact,1,revised or new in D16,"then a linear matroid, so greedy selection is exact at every budget. Selection for the non-submodular parameter-acting"
+torus_main.tex,57,survival,1,revised or new in D16,"direction survived for certain in 562 and 254 models respectively, computed post hoc inside TORUS's algebra,"
+torus_main.tex,58,exact,1,revised or new in D16,without independent validation. An exact ODE-level comparison found missed symmetries in 4 of 487
+torus_main.tex,58,independent,1,revised or new in D16,without independent validation. An exact ODE-level comparison found missed symmetries in 4 of 487
+torus_main.tex,58,validation,1,revised or new in D16,without independent validation. An exact ODE-level comparison found missed symmetries in 4 of 487
+torus_main.tex,59,identifiable,1,revised or new in D16,"rational models. In 37 of 42 planned runs of StructuralIdentifiability.jl no prediction was contradicted, and"
+torus_main.tex,60,identifiable,1,revised or new in D16,TORUS recovered 98\% of non-identifiable parameter instances with relative and 69\% with absolute data; BIOMD 863 was
+torus_main.tex,64,certificate,1,revised or new in D16,"conditions, a detected symmetry certifies non-identifiability for the equations TORUS reads; eliminating these"
+torus_main.tex,64,identifiable,1,revised or new in D16,"conditions, a detected symmetry certifies non-identifiability for the equations TORUS reads; eliminating these"
+torus_main.tex,65,identifiable,1,revised or new in D16,symmetries does not establish identifiability.}
+torus_main.tex,67,identifiable,1,reviewed; unchanged,"\keywords{structural identifiability, scaling symmetry, Lie symmetry, SBML, BioModels, measurement selection, matroid}"
+torus_intro.tex,10,identifiable,1,reviewed; unchanged,"A parameter of a dynamical model is structurally identifiable if, with perfect noise-free data from the chosen"
+torus_intro.tex,11,identifiable,1,reviewed; unchanged,"measurements, it is determined uniquely, or up to finitely many values~\cite{bellman1970}. Structural identifiability"
+torus_intro.tex,12,identifiable,1,reviewed; unchanged,is necessary for reliable parameter estimation but not sufficient: a structurally identifiable parameter may still be
+torus_intro.tex,13,identifiable,1,reviewed; unchanged,"practically non-identifiable from finite, noisy data~\cite{raue2009,gutenkunst2007}. Kinetic models in systems biology"
+torus_intro.tex,15,identifiable,1,reviewed; unchanged,"parameters of interest identifiable, and which would not help at all?"
+torus_intro.tex,19,identifiable,1,revised or new in D16,"unchanged, every symbol that the group actually moves is non-identifiable from those outputs. Scaling symmetries are a common case in biochemical models: kinetic laws are"
+torus_intro.tex,21,identifiable,1,reviewed; unchanged,"scale factor~\cite{raue2014}. Simple scaling arguments have been used to test identifiability~\cite{castro2020}, and"
+torus_intro.tex,22,exact,1,reviewed; unchanged,the scaling symmetries of a rational dynamical system can be computed exactly by linear or lattice
+torus_intro.tex,30,identifiable,1,reviewed; unchanged,"subsets of increasing size, and closed the remaining gap with a local identifiability test. Joubert, Stigter and"
+torus_intro.tex,42,survival,1,reviewed; unchanged,"eliminate them, and how often do such symmetries survive realistic measurement scenarios across a curated repository?"
+torus_intro.tex,47,exact,1,reviewed; unchanged,yields linear constraints whose solution space is an algebra $\mathfrak g$ of exact diagonal scaling symmetries.
+torus_intro.tex,49,exact,1,revised or new in D16,"is sound but incomplete: every detected symmetry is an exact symmetry of the analysed system, and some"
+torus_intro.tex,49,complete,1,revised or new in D16,"is sound but incomplete: every detected symmetry is an exact symmetry of the analysed system, and some"
+torus_intro.tex,54,exact,1,reviewed; unchanged,"none. The elimination criterion is that of Anguelova et al.; in this setting maximum-rank selection is a linear matroid, so the classical greedy theorem makes greedy selection exact for the maximum-rank objective at ever"
+torus_intro.tex,55,exact,1,reviewed; unchanged,"parameter-acting symmetries, we give an exact residual formula and show that the objective is not submodular;"
+torus_intro.tex,59,exact,1,revised or new in D16,"60-digit numerical audit of the exceptions, an exact comparison with the ODE-level scaling algebra of the"
+torus_intro.tex,60,independent,1,revised or new in D16,"rational models, and an independent comparison with StructuralIdentifiability.jl quantify how often scaling"
+torus_intro.tex,60,identifiable,1,revised or new in D16,"rational models, and an independent comparison with StructuralIdentifiability.jl quantify how often scaling"
+torus_intro.tex,61,survival,1,revised or new in D16,"symmetries survive relative data, absolute concentrations and fluxes, and, descriptively, how much of the"
+torus_intro.tex,62,identifiable,1,revised or new in D16,non-identifiability found by that tool they account for (Sections~\ref{sec:results} and~\ref{sec:validation}). A post
+torus_intro.tex,62,validation,1,revised or new in D16,non-identifiability found by that tool they account for (Sections~\ref{sec:results} and~\ref{sec:validation}). A post
+torus_intro.tex,64,independent,1,reviewed; unchanged,"stated modelling contract, the inputs of the independent comparisons, and how many detected symmetries survive"
+torus_intro.tex,64,survival,1,reviewed; unchanged,"stated modelling contract, the inputs of the independent comparisons, and how many detected symmetries survive"
+torus_intro.tex,68,complete,1,reviewed; unchanged,"We do not claim a new elimination criterion, a complete account of structural identifiability, or that TORUS is the"
+torus_intro.tex,68,identifiable,1,reviewed; unchanged,"We do not claim a new elimination criterion, a complete account of structural identifiability, or that TORUS is the"
+torus_intro.tex,70,complete,1,reviewed; unchanged,"exponent parameters are fixed correctly or completely in general, or that the selected panels are optimal for full"
+torus_intro.tex,71,identifiable,1,reviewed; unchanged,"identifiability. The mathematical tools used (weighted homogeneity, rank and kernel computations, the greedy theorem for"
+torus_intro.tex,72,certificate,1,revised or new in D16,"matroids) are standard. Under the conditions stated in Section~\ref{subsec:residual}, detected symmetries certify non-identifiability;"
+torus_intro.tex,72,identifiable,1,revised or new in D16,"matroids) are standard. Under the conditions stated in Section~\ref{subsec:residual}, detected symmetries certify non-identifiability;"
+torus_intro.tex,73,identifiable,1,revised or new in D16,eliminating them does not establish identifiability.
+torus_intro.tex,77,independent,1,reviewed; unchanged,"Section~\ref{sec:validation} the exception audit and the independent comparison, and Section~\ref{sec:discussion}"
+torus_intro.tex,77,validation,1,reviewed; unchanged,"Section~\ref{sec:validation} the exception audit and the independent comparison, and Section~\ref{sec:discussion}"
+torus_methods.tex,36,survival,1,reviewed; unchanged,"assignments, and Section~\ref{subsec:auditresults} reports which detected symmetries survive under them. Models containing events, rate or algebraic rules, assignment rules on dynamic species,"
+torus_methods.tex,57,certificate,1,reviewed; unchanged,"is covariant, as certified by the weight calculus of Section~\ref{subsec:calculus}, and"
+torus_methods.tex,63,exact,1,reviewed; unchanged,Every element of $\mathfrak g$ is an exact symmetry of \eqref{eq:ode}. If $x(t)$ solves \eqref{eq:ode} with
+torus_methods.tex,103,exact,1,reviewed; unchanged,and~\ref{subsec:odelevel} describe how such cases were adjudicated and how often the inclusion is strict. Every detected symmetry is exact; the absence of a detected symmetry is not evidence of
+torus_methods.tex,104,identifiable,1,reviewed; unchanged,identifiability.
+torus_methods.tex,109,exact,3,reviewed; unchanged,"number of unknown weights and $d=\dim\mathfrak g$. After the census, the quantities of items 1--3 of Section~\ref{subsec:scenarios} (six integers per model and regime) were recomputed in exact rational arithmetic with FL"
+torus_methods.tex,119,independent,1,reviewed; unchanged,"ODE systems and with a worked example, that a model can have more independent scaling symmetries than fundamental"
+torus_methods.tex,131,independent,1,reviewed; unchanged,"second dimension, which rescales the second module independently of the first, is not induced by any change of units."
+torus_methods.tex,187,identifiable,1,reviewed; unchanged,factors in observation functions are standard in identifiability analysis~\cite{raue2014}. A gain shared by two outputs that are not identically zero forces their scaling weights to agree and removes every direction in w
+torus_methods.tex,204,survival,1,reviewed; unchanged,coordinates of the unknown weights. The detected symmetries that survive $S$ form the residual algebra
+torus_methods.tex,221,certificate,1,revised or new in D16,A residual direction $w\in\mathfrak g_S$ certifies that parameter $p_k$ is structurally non-identifiable from
+torus_methods.tex,221,identifiable,1,revised or new in D16,A residual direction $w\in\mathfrak g_S$ certifies that parameter $p_k$ is structurally non-identifiable from
+torus_methods.tex,242,certificate,2,revised or new in D16,"as the certificate conditions. Certificates are sufficient, not necessary: non-identifiabilities that do not come"
+torus_methods.tex,242,identifiable,1,revised or new in D16,"as the certificate conditions. Certificates are sufficient, not necessary: non-identifiabilities that do not come"
+torus_methods.tex,245,certificate,1,reviewed; unchanged,"Two qualifications apply at steady state. First, a certificate presupposes that an admissible steady state exists."
+torus_methods.tex,248,certificate,1,reviewed; unchanged,"dimension is then a lower bound, a surviving direction is still a valid certificate, and a computed reduction is an"
+torus_methods.tex,248,survival,1,reviewed; unchanged,"dimension is then a lower bound, a surviving direction is still a valid certificate, and a computed reduction is an"
+torus_methods.tex,249,exact,1,reviewed; unchanged,upper bound only when the baseline from which it is counted is exact.
+torus_methods.tex,251,exact,1,reviewed; unchanged,\subsection{Matroid structure and exact greedy selection for maximum rank}\label{subsec:matroid}
+torus_methods.tex,253,exact,1,reviewed; unchanged,\begin{proposition}[Exact greedy selection for maximum rank]\label{prop:matroid}
+torus_methods.tex,259,exact,1,reviewed; unchanged,\item[(c)] Every inclusion-minimal $S\subseteq M$ with $\operatorname{rank}(L_SG)=r^{*}$ has exactly $r^{*}$
+torus_methods.tex,261,exact,1,reviewed; unchanged,exactly $d$ elements.
+torus_methods.tex,267,independent,2,reviewed; unchanged,"keeps its selection independent. In a matroid every independent set extends to a basis, and all bases have $r^{*}$"
+torus_methods.tex,268,independent,1,reviewed; unchanged,"elements, so greedy stops either after $B$ independent additions or at a basis. (c) An inclusion-minimal spanning set is"
+torus_methods.tex,269,independent,1,reviewed; unchanged,"independent, since a dependent element could be removed without lowering the rank. It is therefore a basis."
+torus_methods.tex,283,identifiable,1,reviewed; unchanged,"nothing about full structural identifiability, for which minimal output sets need further measurements and an"
+torus_methods.tex,284,identifiable,1,reviewed; unchanged,identifiability test~\cite{anguelova2012}.
+torus_methods.tex,319,exact,1,reviewed; unchanged,$K$. The residual $d_\pi(S)$ is computed exactly from \eqref{eq:paramB}. Selection for it uses a myopic greedy rule
+torus_methods.tex,339,exact,1,reviewed; unchanged,test. The acceptance run failed one of the four checks (Section~\ref{subsec:cohort}). The exact recomputation
+torus_methods.tex,340,exact,1,reviewed; unchanged,of the reduced-pool quantities (exact census v0.2) was specified and frozen before it was run.
+torus_methods.tex,346,independent,1,reviewed; unchanged,"reported label (the reason a model is not rational) was made independent of set ordering, and a full rerun"
+torus_methods.tex,348,independent,1,reviewed; unchanged,"\item \textbf{Independent comparison (BM2-B).} The question, cohort, model translation, predictions and criteria were"
+torus_methods.tex,351,exact,1,reviewed; unchanged,"\item \textbf{Structural measurement benchmark (BM3).} The protocol, the exact measurement constraints and the"
+torus_methods.tex,352,exact,1,reviewed; unchanged,"criteria were frozen by SHA-256 checksum before the exact computations, and the identifiability-tool inputs"
+torus_methods.tex,352,identifiable,1,reviewed; unchanged,"criteria were frozen by SHA-256 checksum before the exact computations, and the identifiability-tool inputs"
+torus_methods.tex,353,exact,1,reviewed; unchanged,"and predictions before any tool run. The code was first tested on 8 models, whose exact outputs were seen."
+torus_methods.tex,362,independent,1,reviewed; unchanged,"One of them, the explanation of the manifest discrepancies, was then checked by an independent reviewer with"
+torus_methods.tex,370,exact,1,reviewed; unchanged,4.3 (SHA-256 \texttt{f50f5049\ldots}) with random seed 20261011. The exact recomputation of Section~\ref{subsec:calculus} also revealed that v4.3 analysed the wrong system for two models. In BIOMD 225 and 236 the dynamic
+torus_methods.tex,404,exact,1,reviewed; unchanged,"Section~\ref{subsec:scenarios}, written to new record fields, and a guard that compares the exact and the"
+torus_methods.tex,410,complete,1,reviewed; unchanged,"completed in 180\,s under v4.4 and again reached the limit under v4.5. In the other 1057 files no status and no"
+torus_methods.tex,414,exact,1,reviewed; unchanged,those of a separately implemented exact computation in all 625 completed models) and R4 (no guard mismatch in
+torus_methods.tex,414,complete,1,reviewed; unchanged,those of a separately implemented exact computation in all 625 completed models) and R4 (no guard mismatch in
+torus_methods.tex,419,complete,1,reviewed; unchanged,"Quantities on the reduced pool are reported for the 625 models that completed under v4.5, and every comparison of the"
+torus_methods.tex,422,complete,1,reviewed; unchanged,97 of the 167 reactions of BIOMD 579 were stoichiometrically blocked; the largest number among the 625 completed
+torus_methods.tex,453,exact,1,reviewed; unchanged,"reactions, which are determined from the exact stoichiometric coefficients. Items 2, 3, 5 and 6 are computed for both"
+torus_methods.tex,467,exact,2,reviewed; unchanged,Two exact recomputations accompany the reduced pool (exact census v0.2). The blocked sets were recomputed from the
+torus_methods.tex,470,exact,1,reviewed; unchanged,would not be detected. The reduced-pool rank and parameter floor were recomputed in exact rational arithmetic and
+torus_methods.tex,480,independent,1,reviewed; unchanged,"\item \textbf{Numeric Lie algebra.} Independently of the weight calculus, the infinitesimal scaling condition"
+torus_methods.tex,489,exact,1,reviewed; unchanged,missed exact symmetry.
+torus_methods.tex,499,exact,1,reviewed; unchanged,Twelve models in which the numeric dimension of gate~1 differed from $d$ (11 in the dynamic regime and 12 at steady state; the version-4.3 census flags exactly these 12) were adjudicated in both regimes. The
+torus_methods.tex,500,exact,2,reviewed; unchanged,"reaction-wise algebra was rebuilt in exact rational arithmetic, with SBML decimals read as exact rationals. A"
+torus_methods.tex,508,exact,1,reviewed; unchanged,\item \emph{exact missed symmetry}: residual below $10^{-40}$;
+torus_methods.tex,515,exact,1,revised or new in D16,"determinations from residuals at 60 digits, not proofs. Whether a direction is an exact symmetry was decided"
+torus_methods.tex,516,exact,1,revised or new in D16,"separately, in exact arithmetic, by the later ODE-level comparison of Section~\ref{subsec:odelevel} for the rational"
+torus_methods.tex,524,exact,1,reviewed; unchanged,"decimals, stoichiometric coefficients and compartment sizes as exact rationals and with exponent parameters fixed as in"
+torus_methods.tex,529,complete,1,reviewed; unchanged,"scalings that leave the ODE invariant, so the comparison tests completeness within that class. At steady"
+torus_methods.tex,533,exact,1,reviewed; unchanged,exactly with FLINT~\cite{flint} (lowest terms with SymPy in 9 models whose rate laws contain constants such as
+torus_methods.tex,534,independent,1,reviewed; unchanged,"logarithms or exponentials of numbers), and the lattice was compared with that returned by desr~\cite{desr}, an independent"
+torus_methods.tex,537,certificate,1,reviewed; unchanged,"When expanding a model's numerators exceeded a fixed size bound or 3\,GiB of memory, a certified bound was used"
+torus_methods.tex,539,exact,1,reviewed; unchanged,"$\sum_j w_j x_j\,\partial f/\partial x_j=s f$. Evaluating these identities, with exact forward differentiation, at random"
+torus_methods.tex,543,exact,1,reviewed; unchanged,"The bound was also computed wherever the exact algebra was, as a check. It follows the strategy of Hubert and"
+torus_methods.tex,549,complete,1,reviewed; unchanged,comparison: it is an empirical completeness check within the diagonal scaling class.
+torus_methods.tex,551,independent,1,reviewed; unchanged,\subsection{Independent identifiability comparison (BM2-B)}\label{subsec:bm2b}
+torus_methods.tex,551,identifiable,1,reviewed; unchanged,\subsection{Independent identifiability comparison (BM2-B)}\label{subsec:bm2b}
+torus_methods.tex,553,identifiable,1,reviewed; unchanged,"BM2-B asks whether an established identifiability tool, sharing no code or method with TORUS, agrees that the symbols"
+torus_methods.tex,554,complete,1,reviewed; unchanged,TORUS places in a scaling orbit are non-identifiable. The direction tested is soundness; completeness is reported
+torus_methods.tex,554,identifiable,1,reviewed; unchanged,TORUS places in a scaling orbit are non-identifiable. The direction tested is soundness; completeness is reported
+torus_methods.tex,573,identifiable,1,reviewed; unchanged,"$\mathfrak g$. Every parameter with nonzero weight in some direction of $\mathfrak g$ is predicted non-identifiable,"
+torus_methods.tex,576,identifiable,1,revised or new in D16,non-identifiable. These rules use weight support; by condition (C5) of Section~\ref{subsec:residual} they assert
+torus_methods.tex,577,identifiable,1,revised or new in D16,non-identifiability at configurations where the parameter is nonzero.
+torus_methods.tex,581,identifiable,1,reviewed; unchanged,out without a verdict. Amendment~1 then moved the 21 rational models (42 runs) to StructuralIdentifiability.jl
+torus_methods.tex,587,complete,1,reviewed; unchanged,"\item \textbf{H1, soundness (gate).} Zero contradictions among completed runs. A contradiction is a predicted"
+torus_methods.tex,588,identifiable,2,reviewed; unchanged,"non-identifiable parameter, or non-observable state, that the tool classifies as identifiable or observable."
+torus_methods.tex,589,complete,1,reviewed; unchanged,An identifiable verdict from an incomplete StrikePy run counts toward H1.
+torus_methods.tex,589,identifiable,1,reviewed; unchanged,An identifiable verdict from an incomplete StrikePy run counts toward H1.
+torus_methods.tex,590,complete,1,reviewed; unchanged,"\item \textbf{H2, completeness (descriptive).} Per scenario, the share of tool-non-identifiable parameter instances"
+torus_methods.tex,590,identifiable,1,reviewed; unchanged,"\item \textbf{H2, completeness (descriptive).} Per scenario, the share of tool-non-identifiable parameter instances"
+torus_methods.tex,594,identifiable,2,reviewed; unchanged,"StructuralIdentifiability.jl returns \texttt{:nonidentifiable}, \texttt{:locally} or \texttt{:globally}. Only the"
+torus_methods.tex,595,identifiable,2,reviewed; unchanged,split between non-identifiable and identifiable (locally or globally) is used. In version 0.5.34 the
+torus_methods.tex,596,identifiable,1,reviewed; unchanged,"\texttt{:nonidentifiable} verdict comes from a single-experiment local test. A warning the tool may raise, that"
+torus_methods.tex,597,identifiable,2,reviewed; unchanged,"results hold only for multi-experiment identifiability, concerns only the split between global and local identifiability."
+torus_methods.tex,603,identifiable,2,reviewed; unchanged,\item (b) A local identifiability check of BIOMD 863 (\texttt{assess\_local\_identifiability} with
+torus_methods.tex,611,exact,1,reviewed; unchanged,panel attained the exact minimum residual parameter-acting scaling dimension available from its candidate pool. A2
+torus_methods.tex,613,identifiable,1,reviewed; unchanged,"algebras agreed before measurement. For 150 models, StructuralIdentifiability.jl v0.5.34~\cite{sijl} compared three"
+torus_methods.tex,616,identifiable,1,reviewed; unchanged,"non-identifiability. The primary endpoint, B2, tested whether the selected panel and full calibration identified the"
+torus_methods.tex,617,survival,1,reviewed; unchanged,same set of model parameters. B3 tested whether parameters moved by a surviving scaling symmetry remained
+torus_methods.tex,618,identifiable,1,reviewed; unchanged,non-identifiable.
+torus_methods.tex,627,exact,1,reviewed; unchanged,and smaller than the set of species. The translation is that of BM2-B (Section~\ref{subsec:bm2b}) with exact rational
+torus_methods.tex,629,exact,1,reviewed; unchanged,Predictions were computed in exact arithmetic before any run: every parameter with nonzero weight in the residual
+torus_methods.tex,631,identifiable,1,revised or new in D16,"non-identifiable, at configurations where it is nonzero (condition (C5) of Section~\ref{subsec:residual})."
+torus_methods.tex,635,complete,1,reviewed; unchanged,"models that completed under version 4.5. The protocol was frozen by SHA-256 checksum before the run, but after the"
+torus_methods.tex,648,exact,1,revised or new in D16,"reaction-wise algebra was rebuilt in exact rational arithmetic, and the hash of its saturated integer lattice, in"
+torus_methods.tex,649,exact,1,revised or new in D16,"Hermite normal form, was compared with the fingerprint saved by the exact ODE-level comparison of 1 December 2026"
+torus_methods.tex,651,exact,1,revised or new in D16,"algebras equal. E3 therefore links the audit to a later exact reconstruction, not to the October census, whose"
+torus_methods.tex,652,exact,1,revised or new in D16,floating-point basis is linked to the exact algebra only through the integers of E2. A matching fingerprint shows the
+torus_methods.tex,671,complete,1,revised or new in D16,"simulators. Without a disagreement it is partial when coverage is incomplete (a comparison not formed, a failed"
+torus_methods.tex,689,complete,1,revised or new in D16,"complete SBML experiment. For a contract with admissible set $C$, the compatible algebra $\mathfrak h(C)$ is the set of"
+torus_methods.tex,700,exact,1,revised or new in D16,contains an exponential or vanishes identically; otherwise $U=\mathfrak g$. An exact witness of incompatibility lowers
+torus_methods.tex,702,certificate,1,revised or new in D16,"the status of a model is \emph{certified compatible} if $L=\mathfrak g$, \emph{demonstrated reduction} if"
+torus_methods.tex,703,exact,1,revised or new in D16,"$L=U\neq\mathfrak g$, and \emph{unresolved} if $L\neq U$. Rational assignments are not decided exactly in general: a"
+torus_methods.tex,715,survival,1,revised or new in D16,"$\dim\pi(U_O)$, lowered by any witness that lies in $U_O$; it is compared with $\dim\pi(\mathfrak g_O)$. Survival is"
+torus_methods.tex,717,survival,1,revised or new in D16,zero while $\dim\pi(\mathfrak g_O)>0$; survival is \emph{undecided} otherwise; and the baseline is \emph{undefined} if
+torus_methods.tex,726,certificate,1,revised or new in D16,"Survival is a statement about weights. It is not by itself a certificate of non-identifiability, which needs the"
+torus_methods.tex,726,survival,1,revised or new in D16,"Survival is a statement about weights. It is not by itself a certificate of non-identifiability, which needs the"
+torus_methods.tex,726,identifiable,1,revised or new in D16,"Survival is a statement about weights. It is not by itself a certificate of non-identifiability, which needs the"
+torus_methods.tex,727,certificate,1,revised or new in D16,"certificate conditions of Section~\ref{subsec:residual}, in particular movement: under K-IA(b) a parameter assigned"
+torus_methods.tex,729,certificate,1,revised or new in D16,"of a model whose joint domain is not established, has no certified movement. Because $\mathfrak h(C)\subseteq\mathfrak"
+torus_methods.tex,730,survival,1,revised or new in D16,"g$, the endpoint measures how much of the detected algebra survives; a constrained model can have scalings outside"
+torus_methods.tex,732,independent,1,reviewed; unchanged,algebra with its own weight calculus and has no independent comparator. The statements it rests on (that
+torus_methods.tex,733,certificate,1,revised or new in D16,"$\mathfrak h(C)$ is a subspace, the conditions that define $L$ and $U$, and the certificate conditions) are standard"
+torus_methods.tex,737,identifiable,1,reviewed; unchanged,StructuralIdentifiability.jl was rebuilt from its frozen source. It was compared with TORUS's system as rational
+torus_methods.tex,742,identifiable,1,revised or new in D16,agreement between references. Layer~3 rebuilt the inputs and ran no identifiability analysis: equality of a rebuilt input
+torus_methods.tex,748,survival,1,reviewed; unchanged,"evaluation, and are labelled as supplementary derivations: the survival classes above (the frozen aggregation classifies the"
+torus_methods.tex,749,survival,1,reviewed; unchanged,"retained fraction, not survival), the stratification of the historical BM2-B and BM3 outcomes by comparator input fidelity, the"
+torus_methods.tex,751,independent,1,reviewed; unchanged,of the frozen SBML files and code. An independent reviewer reproduced the selection of the manifest rows from the
+torus_methods.tex,753,exact,1,reviewed; unchanged,without TORUS or libSBML; exact replay of the original static reader and of libSBML's preprocessing was not possible in
+torus_methods.tex,759,exact,1,reviewed; unchanged,"NumPy~\cite{harris2020}, SciPy~\cite{virtanen2020} and mpmath~\cite{mpmath}; the exact recomputation and the ODE-level comparison use python-flint, a Python interface to FLINT~\cite{flint}, and the latter is cross-checke"
+torus_methods.tex,759,identifiable,1,reviewed; unchanged,"NumPy~\cite{harris2020}, SciPy~\cite{virtanen2020} and mpmath~\cite{mpmath}; the exact recomputation and the ODE-level comparison use python-flint, a Python interface to FLINT~\cite{flint}, and the latter is cross-checke"
+torus_methods.tex,760,identifiable,1,reviewed; unchanged,"StructuralIdentifiability.jl~\cite{sijl} in Julia and StrikePy~\cite{strikepy} in Python, and the post hoc audit"
+torus_results.tex,20,complete,1,reviewed; unchanged,"All figures in this section come from the exploratory census (Section~\ref{subsec:status}) of the EBI cohort, run with engine version 4.3, with the v4.4 exclusion of BIOMD 225 and 236 (Section~\ref{subsec:cohort}). They "
+torus_results.tex,20,survival,1,reviewed; unchanged,"All figures in this section come from the exploratory census (Section~\ref{subsec:status}) of the EBI cohort, run with engine version 4.3, with the v4.4 exclusion of BIOMD 225 and 236 (Section~\ref{subsec:cohort}). They "
+torus_results.tex,36,certificate,1,reviewed; unchanged,"of the cohort. Every steady-state count below is therefore an algebraic count, and its reading as a certificate for a"
+torus_results.tex,43,complete,1,reviewed; unchanged,"exception audit (Section~\ref{subsec:bm2aresults}). Among the 599 models with a symmetry and a completed simulation, the trajectory identity (gate~2) held in 598; BIOMD 182 exceeded the threshold, at $1.24\times10^{-5}$."
+torus_results.tex,44,exact,1,reviewed; unchanged,"(BIOMD 306, 307, 308, 310, 311, 486 and 487) gave a control error of exactly 0 because their simulated trajectories are"
+torus_results.tex,49,complete,1,reviewed; unchanged,"macOS, in the original census, 579 and 723 completed and 704 and 985 passed. Across the 595 models analysed on both sources in the original analyses (versions 4.2 and 4.3), every substantive result (dimensions, floors, p"
+torus_results.tex,54,independent,1,reviewed; unchanged,"scaling symmetry. The median dimension of $\mathfrak g$ is 3 (interquartile range 1--5, maximum 47), and 442 models have two or more independent scalings. In 582 models (93.0\%) at least one symmetry moves a parameter, s"
+torus_results.tex,56,certificate,1,revised or new in D16,"structurally non-identifiable, under the certificate conditions of Section~\ref{subsec:residual}. In the remaining 44 models there is either no symmetry (27) or the symmetries move only"
+torus_results.tex,56,identifiable,1,revised or new in D16,"structurally non-identifiable, under the certificate conditions of Section~\ref{subsec:residual}. In the remaining 44 models there is either no symmetry (27) or the symmetries move only"
+torus_results.tex,58,survival,2,reviewed; unchanged,"(contract K-IA(a)), a parameter-acting direction survives for certain in 562 of the 626 models (89.8\%), survival is"
+torus_results.tex,60,certificate,2,revised or new in D16,"statement about weights, not a count of certificates). In the steady-state regime, where each steady-state equation may rescale, the algebra is larger: median dimension 8.5 (interquartile range 5--18, maximum 182), with "
+torus_results.tex,65,certificate,1,reviewed; unchanged,"counted, and a comparison over all symbols would need parameter units, which 499 of the 626 models leave at least partly undeclared. The steady-state count is an algebraic comparison; its reading as an observation-level "
+torus_results.tex,68,survival,1,reviewed; unchanged,"\caption{Census of curated BioModels (exploratory; relaxed modelling contract, initial assignments ignored). The upper three rows give the number of models in which a parameter-acting scaling symmetry survives the stated"
+torus_results.tex,83,exact,1,reviewed; unchanged,"\footnotetext[2]{The exact count under the formal constraints of the reduced pool: every concentration and the flux of every reaction that is not stoichiometrically blocked. Read observationally, and conditional on the e"
+torus_results.tex,83,survival,1,reviewed; unchanged,"\footnotetext[2]{The exact count under the formal constraints of the reduced pool: every concentration and the flux of every reaction that is not stoichiometrically blocked. Read observationally, and conditional on the e"
+torus_results.tex,92,survival,1,reviewed; unchanged,"parameter-acting symmetry survives under the relaxed contract; with dependency-defining initial assignments kept, one"
+torus_results.tex,93,survival,1,revised or new in D16,"survives for certain in 254 (40.6\%), with 7 undecided and 3 eliminated (Section~\ref{subsec:auditresults}; a"
+torus_results.tex,94,survival,1,revised or new in D16,"statement about weights). Because every concentration functional is then zero, the surviving directions move"
+torus_results.tex,105,survival,1,reviewed; unchanged,"Under the formal concentration constraints of every species, a parameter-acting symmetry survives in 608 of the"
+torus_results.tex,109,survival,1,reviewed; unchanged,"With every concentration and every flux of the reduced pool imposed, a parameter-acting symmetry survives in"
+torus_results.tex,110,exact,1,reviewed; unchanged,323 of the 625 models that completed the corrective recomputation (51.7\%). This is the exact count under the reduced
+torus_results.tex,110,complete,1,reviewed; unchanged,323 of the 625 models that completed the corrective recomputation (51.7\%). This is the exact count under the reduced
+torus_results.tex,111,exact,1,reviewed; unchanged,"formal constraints, not a bound, and exact census v0.2 reproduces it (Section~\ref{subsec:scenarios}). On the original"
+torus_results.tex,116,survival,1,reviewed; unchanged,"$\mathfrak g$ survives these measurements, because the reduced pool can retain fluxes and concentrations that vanish"
+torus_results.tex,121,survival,1,reviewed; unchanged,"On the original pool, the models in which a symmetry survives every concentration and every flux are the same 264"
+torus_results.tex,124,exact,1,reviewed; unchanged,which are exactly the constraints that \eqref{eq:stoich} and all absolute concentrations impose in the dynamic regime.
+torus_results.tex,156,validation,1,revised or new in D16,\section{Exception audit and comparisons}\label{sec:validation}
+torus_results.tex,163,exact,1,revised or new in D16,"the double-precision check had failed to recover it. This is high-precision numerical evidence, not an exact"
+torus_results.tex,174,exact,1,revised or new in D16,"Exact missed symmetry\footnotemark[2] & 320, 321, 463, 863 & Holds to $\le 4\times10^{-61}$ \\"
+torus_results.tex,177,certificate,1,reviewed; unchanged,Unresolved & 1042 & Not certified \\
+torus_results.tex,181,exact,1,revised or new in D16,"\footnotetext[2]{Protocol label, assigned from the 60-digit residual. Exactness was established afterwards for all four"
+torus_results.tex,182,exact,1,revised or new in D16,by the exact ODE-level comparison (Section~\ref{subsec:odelevelresults}).}
+torus_results.tex,185,exact,1,revised or new in D16,Four models have ODE-level scaling symmetries outside the reaction-wise algebra; that they are exact was established
+torus_results.tex,186,exact,1,revised or new in D16,in exact arithmetic by the comparison of Section~\ref{subsec:odelevelresults}. BIOMD 320 and 321 are two
+torus_results.tex,191,certificate,1,revised or new in D16,symbols across six species. For these four models the census counts of symbols certified non-identifiable are lower bounds.
+torus_results.tex,191,identifiable,1,revised or new in D16,symbols across six species. For these four models the census counts of symbols certified non-identifiable are lower bounds.
+torus_results.tex,195,exact,3,revised or new in D16,"exact symmetries. It flagged seven models as having missed exact symmetries, of which four are exact (Section~\ref{subsec:odelevelresults}); 293 and 608 are"
+torus_results.tex,196,exact,2,revised or new in D16,"near-symmetries and 1042 is unresolved. High precision separates such cases but does not prove exactness, which needs exact verification."
+torus_results.tex,202,exact,1,reviewed; unchanged,"algebra was computed exactly for 474 of the 487 models, and the certified bound settled 12 of the other 13. In 482 of"
+torus_results.tex,202,certificate,1,reviewed; unchanged,"algebra was computed exactly for 474 of the 487 models, and the certified bound settled 12 of the other 13. In 482 of"
+torus_results.tex,205,complete,1,reviewed; unchanged,"comparator is the full diagonal scaling algebra of the ODE, so this agreement is a completeness result for diagonal"
+torus_results.tex,209,exact,1,revised or new in D16,"the four models labelled exact missed symmetries in the exception audit, BIOMD 320, 321, 463 and 863, with the same number"
+torus_results.tex,212,exact,1,reviewed; unchanged,"unresolved: in BIOMD 239 (363 unknowns) the exact computation exceeded 3\,GiB, and the bound does not apply because its"
+torus_results.tex,214,exact,1,reviewed; unchanged,"in all 465 models, and desr returned the same lattice in all 421 of the 474 exactly computed models that it completed within 120\,s, among them BIOMD 320 and 321; the other 53, among them BIOMD 463 and 863, timed out. Th"
+torus_results.tex,214,complete,1,reviewed; unchanged,"in all 465 models, and desr returned the same lattice in all 421 of the 474 exactly computed models that it completed within 120\,s, among them BIOMD 320 and 321; the other 53, among them BIOMD 463 and 863, timed out. Th"
+torus_results.tex,218,complete,1,reviewed; unchanged,"Thus, agreement with the equation-wise covariance comparator does not establish completeness for"
+torus_results.tex,222,independent,1,reviewed; unchanged,\subsection{Independent identifiability comparison (BM2-B)}\label{subsec:bm2bresults}
+torus_results.tex,222,identifiable,1,reviewed; unchanged,\subsection{Independent identifiability comparison (BM2-B)}\label{subsec:bm2bresults}
+torus_results.tex,224,complete,2,reviewed; unchanged,"\paragraph{Completion.} StructuralIdentifiability.jl completed 37 of the 42 planned runs, on 19 of the 21 rational"
+torus_results.tex,224,identifiable,1,reviewed; unchanged,"\paragraph{Completion.} StructuralIdentifiability.jl completed 37 of the 42 planned runs, on 19 of the 21 rational"
+torus_results.tex,225,complete,1,reviewed; unchanged,models (19 runs with relative data and 18 with absolute data). The five incomplete runs are both runs of BIOMD 12 (a
+torus_results.tex,227,complete,1,reviewed; unchanged,"relative data under amendment~3a), and the absolute-data run of BIOMD 76 (timeout at 900\,s). StrikePy completed 1 of"
+torus_results.tex,229,independent,1,reviewed; unchanged,a tool error. The five non-rational models are therefore essentially unvalidated by an independent tool.
+torus_results.tex,229,validation,1,reviewed; unchanged,a tool error. The five non-rational models are therefore essentially unvalidated by an independent tool.
+torus_results.tex,231,identifiable,1,reviewed; unchanged,\paragraph{Soundness (H1).} No prediction was contradicted. StructuralIdentifiability.jl classified as
+torus_results.tex,232,complete,1,reviewed; unchanged,"non-identifiable every TORUS prediction in the completed runs: 212 model-parameter instances, 75 initial conditions and"
+torus_results.tex,232,identifiable,1,reviewed; unchanged,"non-identifiable every TORUS prediction in the completed runs: 212 model-parameter instances, 75 initial conditions and"
+torus_results.tex,236,complete,1,reviewed; unchanged,\paragraph{Completeness (H2).} TORUS predicted 212 of the 234 non-identifiable model-parameter instances found by
+torus_results.tex,236,identifiable,1,reviewed; unchanged,\paragraph{Completeness (H2).} TORUS predicted 212 of the 234 non-identifiable model-parameter instances found by
+torus_results.tex,237,identifiable,2,revised or new in D16,StructuralIdentifiability.jl (90.6\%; Table~\ref{tab:bm2b}). This is coverage of the tool's non-identifiability
+torus_results.tex,238,complete,1,revised or new in D16,verdicts by scaling certificates; it is distinct from completeness within diagonal scalings
+torus_results.tex,238,certificate,1,revised or new in D16,verdicts by scaling certificates; it is distinct from completeness within diagonal scalings
+torus_results.tex,239,complete,1,revised or new in D16,(Section~\ref{subsec:odelevelresults}). Completeness was high with relative data and lower with
+torus_results.tex,240,exact,1,reviewed; unchanged,absolute data. Four of the 22 instances not predicted are the exact symmetries of BIOMD 321 outside the reaction-wise
+torus_results.tex,241,identifiable,1,reviewed; unchanged,"algebra (Section~\ref{subsec:bm2aresults}). The other 18 are non-scaling non-identifiabilities, all with absolute"
+torus_results.tex,246,identifiable,1,reviewed; unchanged,model parameter identifiable.
+torus_results.tex,249,complete,1,reviewed; unchanged,\caption{Completeness against StructuralIdentifiability.jl (descriptive): TORUS-predicted over tool-non-identifiable
+torus_results.tex,249,identifiable,2,reviewed; unchanged,\caption{Completeness against StructuralIdentifiability.jl (descriptive): TORUS-predicted over tool-non-identifiable
+torus_results.tex,251,complete,1,reviewed; unchanged,is BIOMD 321 (the other stratum-B models did not complete or are non-rational).}\label{tab:bm2b}
+torus_results.tex,258,complete,1,reviewed; unchanged,"All completed runs (19 models, 37 runs) & 169/172 (98.3\%) & 43/62 (69.4\%) & 212/234 (90.6\%) \\"
+torus_results.tex,267,identifiable,1,reviewed; unchanged,"data, $f_{\mathrm{AADC}}$, $F_G$ and $f_{\mathrm{COMT}}$ are non-identifiable; with absolute data, $f_{\mathrm{AADC}}$"
+torus_results.tex,268,identifiable,2,reviewed; unchanged,"is non-identifiable and $f_{\mathrm{COMT}}$ becomes identifiable, consistent with absolute measurement breaking its"
+torus_results.tex,269,identifiable,1,revised or new in D16,"missed direction. Not anticipated: $F_G$ remains non-identifiable with absolute data, through a non-scaling"
+torus_results.tex,271,exact,1,revised or new in D16,"amendment~3b, frozen before running, stopped at its 3600\,s limit without output. Its missed symmetry is established in exact"
+torus_results.tex,272,independent,1,revised or new in D16,arithmetic by the ODE-level comparison (Section~\ref{subsec:odelevelresults}) but has no independent confirmation by an
+torus_results.tex,273,identifiable,1,revised or new in D16,identifiability tool.
+torus_results.tex,276,identifiable,1,reviewed; unchanged,"hold only for multi-experiment identifiability; the logs of the second batch were deleted, so whether those runs"
+torus_results.tex,277,identifiable,1,reviewed; unchanged,raised it is unknown. In version 0.5.34 the non-identifiable verdict comes from a single-experiment local test and the
+torus_results.tex,278,identifiable,1,reviewed; unchanged,"warning concerns only the split between global and local identifiability. H1, H2 and H3 use only the split between"
+torus_results.tex,279,identifiable,2,reviewed; unchanged,"identifiable and non-identifiable, so they are unaffected."
+torus_results.tex,282,complete,1,revised or new in D16,comparator input files: those of the 37 completed runs and of BIOMD 76 with absolute data (the construction of both
+torus_results.tex,287,identifiable,1,revised or new in D16,"(Section~\ref{subsec:auditresults}). Historical outcomes: the audit ran no identifiability tool, so the verdicts behind"
+torus_results.tex,293,exact,1,reviewed; unchanged,\paragraph{Frozen result.} All 2337 panels attained their exact pool-specific floors (A1). A2 passed in every evaluable comparison where the
+torus_results.tex,296,complete,1,reviewed; unchanged,"steady-state comparator of A2 is equation-wise (Section~\ref{subsec:bm3}). Of 450 independent-tool runs, 447 completed. BIOMD 863 timed out in all three scenarios. B1 passed with zero"
+torus_results.tex,296,independent,1,reviewed; unchanged,"steady-state comparator of A2 is equation-wise (Section~\ref{subsec:bm3}). Of 450 independent-tool runs, 447 completed. BIOMD 863 timed out in all three scenarios. B1 passed with zero"
+torus_results.tex,297,survival,1,reviewed; unchanged,"contradictions, and B3 passed with zero exceptions among 204 parameters moved by surviving symmetries. B2 failed: the"
+torus_results.tex,298,identifiable,1,reviewed; unchanged,"identifiable sets agreed in 124 of 149 evaluable models, while full calibration identified 97 additional parameters"
+torus_results.tex,299,identifiable,1,reviewed; unchanged,"across the other 25 models. Of the 674 parameters the panels targeted, 603 were identifiable with the panel and none"
+torus_results.tex,305,complete,1,revised or new in D16,"differs from TORUS's system as rational functions. Their six analyses are among the 447 completed analyses of B1, and"
+torus_results.tex,306,identifiable,1,revised or new in D16,"both models are among the 124 with equal identifiable sets in B2, but these analyses did not test TORUS's predictions."
+torus_results.tex,314,identifiable,1,revised or new in D16,"no identifiability analysis was rerun; B1, B2 and B3 are the frozen endpoints reported above, and B2 remains failed."
+torus_results.tex,319,complete,1,reviewed; unchanged,"Of the 625 models that completed under version 4.5, 621 have a steady-state panel from the pool of concentrations and"
+torus_results.tex,322,exact,1,reviewed; unchanged,"reduced-pool panels attained the exact floor of the reduced pool (A1), and none contains a blocked flux. A2 was"
+torus_results.tex,325,certificate,1,reviewed; unchanged,"models, for 11 models settled only by the certified bound and for the unresolved BIOMD 239. The reduced-pool panel"
+torus_results.tex,326,exact,1,reviewed; unchanged,"equals the original one in 475 models. In the 145 models where it differs, the exact floor of the reduced pool is"
+torus_results.tex,336,exact,1,revised or new in D16,"in input file and integers and panels (E1 and E2), with no panel discrepancy. In 470 of them the exactly rebuilt"
+torus_results.tex,337,exact,1,revised or new in D16,algebra also matched the lattice fingerprint of the 1 December exact comparison (E3); in the other 154 E3 does not
+torus_results.tex,338,exact,1,revised or new in D16,"apply, and the link to the census rests on E1 and E2. E3 is agreement with a later exact reconstruction, not"
+torus_results.tex,344,complete,1,reviewed; unchanged,\paragraph{Reading of SBML.} Layer~1 completed for 624 models; for BIOMD 498 and 739 it crashed on a piecewise
+torus_results.tex,362,independent,1,revised or new in D16,checker classified as inconsistent 346 rows for parameters that TORUS fixed as exponents. Independent inspection of
+torus_results.tex,366,exact,1,revised or new in D16,the separately implemented reconstruction of the three mechanisms and the exact witnesses of dependence in the
+torus_results.tex,367,complete,1,revised or new in D16,"complete kinetic law, obtained for 324 rows. The remaining 22 kinetic-law checks were inconclusive, and for two rows"
+torus_results.tex,372,exact,1,revised or new in D16,cannot evaluate exactly. These findings do not establish universal correctness or completeness of exponent fixing.
+torus_results.tex,372,complete,1,revised or new in D16,cannot evaluate exactly. These findings do not establish universal correctness or completeness of exponent fixing.
+torus_results.tex,374,survival,1,reviewed; unchanged,\paragraph{Initial assignments.} Table~\ref{tab:kia} gives the survival classes under contract K-IA(a) (a
+torus_results.tex,375,independent,1,reviewed; unchanged,"supplementary derivation; TORUS-side, with no independent comparator). Over all 626 models the effect of initial"
+torus_results.tex,378,survival,1,reviewed; unchanged,"visible in P4, where initial assignments can act: under relative time courses survival is certain in 50 of the 69"
+torus_results.tex,388,complete,1,reviewed; unchanged,any cohort model: block L1-H is partial in all 75 models with an initial assignment and a completed Layer~1 run. The
+torus_results.tex,389,independent,1,reviewed; unchanged,initial-assignment results therefore have neither an independent comparator nor a check of the underlying reading.
+torus_results.tex,391,certificate,1,revised or new in D16,"observation regime (Section~\ref{subsec:audit}); they are not counts of non-identifiability certificates, which also"
+torus_results.tex,391,identifiable,1,revised or new in D16,"observation regime (Section~\ref{subsec:audit}); they are not counts of non-identifiability certificates, which also"
+torus_results.tex,392,certificate,1,revised or new in D16,"need movement and the other certificate conditions of Section~\ref{subsec:residual}. Under K-IA(b) in particular, a"
+torus_results.tex,396,survival,1,reviewed; unchanged,\caption{Survival of detected parameter-acting scaling directions with dependency-defining initial assignments kept
+torus_results.tex,397,independent,1,reviewed; unchanged,"(contract K-IA(a); post hoc supplementary derivation, computed inside TORUS's algebra, no independent comparator)."
+torus_results.tex,398,certificate,1,revised or new in D16,"Number of models, for relative time courses (algebra $\mathfrak g$) and absolute concentrations of every species (algebra $\mathfrak g_O$, with $w_x=0$). P1: all 626 models; P4: models with an initial assignment in scope"
+torus_results.tex,398,survival,1,revised or new in D16,"Number of models, for relative time courses (algebra $\mathfrak g$) and absolute concentrations of every species (algebra $\mathfrak g_O$, with $w_x=0$). P1: all 626 models; P4: models with an initial assignment in scope"
+torus_results.tex,405,survival,1,reviewed; unchanged,Survival certain & 562 & 50 & 254 & 27 \\
+torus_results.tex,406,survival,1,reviewed; unchanged,Survival undecided & 16 & 16 & 7 & 7 \\
+torus_results.tex,427,identifiable,1,reviewed; unchanged,\paragraph{What the audit does not establish.} The audit ran no identifiability tool. It does not show that every
+torus_results.tex,428,complete,1,reviewed; unchanged,"detected scaling is a symmetry of the dynamics, that the reaction-wise algebra is complete, or that TORUS reads a model"
+torus_results.tex,430,independent,1,revised or new in D16,"independent validation, and it recomputed none of the historical identifiability outcomes of BM2-B and BM3."
+torus_results.tex,430,identifiable,1,revised or new in D16,"independent validation, and it recomputed none of the historical identifiability outcomes of BM2-B and BM3."
+torus_results.tex,430,validation,1,revised or new in D16,"independent validation, and it recomputed none of the historical identifiability outcomes of BM2-B and BM3."
+torus_discussion.tex,14,certificate,1,revised or new in D16,scaling symmetry in 93\% of the models (582); under the certificate conditions of Section~\ref{subsec:residual} the
+torus_discussion.tex,15,identifiable,1,revised or new in D16,parameters it moves are structurally non-identifiable. This follows from the algebra (Remark~\ref{rem:relative});
+torus_discussion.tex,17,survival,1,reviewed; unchanged,"enough in 42\% of the models (264). The symmetries that survive move only parameters and inputs, so no concentration"
+torus_discussion.tex,18,complete,1,reviewed; unchanged,"measurement, however complete, can remove them; they need prior knowledge of a parameter or a measured input. With"
+torus_discussion.tex,19,survival,1,reviewed; unchanged,"dependency-defining initial assignments kept, a parameter-acting direction survives for certain in 562 and 254 of the"
+torus_discussion.tex,21,independent,1,revised or new in D16,"supplementary derivation inside TORUS's algebra, without independent validation, and they concern weights, not"
+torus_discussion.tex,21,validation,1,revised or new in D16,"supplementary derivation inside TORUS's algebra, without independent validation, and they concern weights, not"
+torus_discussion.tex,22,certificate,1,revised or new in D16,certificates (Section~\ref{subsec:audit}). Over all 626 models the counts change
+torus_discussion.tex,24,survival,1,reviewed; unchanged,"data, survival is certain in only 50. Third, in time courses fluxes break no detected symmetry that the absolute concentrations of every species leave intact (Remark~\ref{rem:flux}), although a flux can take the place of"
+torus_discussion.tex,38,complete,1,reviewed; unchanged,"their pipeline is more complete than TORUS for full identifiability. It adds a connectivity condition, considers"
+torus_discussion.tex,38,identifiable,1,reviewed; unchanged,"their pipeline is more complete than TORUS for full identifiability. It adds a connectivity condition, considers"
+torus_discussion.tex,39,identifiable,1,reviewed; unchanged,"translation and affine symmetries, and ends with a local identifiability test that catches non-symmetry"
+torus_discussion.tex,43,complete,1,revised or new in D16,"needed, and non-rational kinetic laws are handled when the arguments of their transcendental functions have weight zero (Section~\ref{subsec:calculus}). For the rational models of this cohort, the ODE-level computation o"
+torus_discussion.tex,49,independent,1,reviewed; unchanged,"symmetries explicit, note that a model can have more independent scaling symmetries than fundamental units, and extend"
+torus_discussion.tex,58,exact,1,reviewed; unchanged,"Matroids have also been used for identifiability and experimental design. Gross and Bl{\""u}thgen~\cite{gross2020} considered perturbations mild enough to cause a linear steady-state response, as in modular response analy"
+torus_discussion.tex,58,identifiable,7,reviewed; unchanged,"Matroids have also been used for identifiability and experimental design. Gross and Bl{\""u}thgen~\cite{gross2020} considered perturbations mild enough to cause a linear steady-state response, as in modular response analy"
+torus_discussion.tex,60,certificate,1,revised or new in D16,"Villaverde and Massonis~\cite{villaverde2021} showed that a test that relies on scaling symmetries alone, such as that of Castro and de Boer~\cite{castro2020}, can report a model as identifiable when a symmetry of anothe"
+torus_discussion.tex,60,identifiable,2,revised or new in D16,"Villaverde and Massonis~\cite{villaverde2021} showed that a test that relies on scaling symmetries alone, such as that of Castro and de Boer~\cite{castro2020}, can report a model as identifiable when a symmetry of anothe"
+torus_discussion.tex,61,identifiable,2,revised or new in D16,conditions of Section~\ref{subsec:residual} shows non-identifiability without an identifiability test. A model without
+torus_discussion.tex,63,complete,1,revised or new in D16,"complete for the diagonal scalings of rational systems but not for structural identifiability, general Lie-symmetry"
+torus_discussion.tex,63,identifiable,1,revised or new in D16,"complete for the diagonal scalings of rational systems but not for structural identifiability, general Lie-symmetry"
+torus_discussion.tex,64,identifiable,1,revised or new in D16,"analysis~\cite{massonis2020,shi2022}, or a differential-algebra identifiability test such as"
+torus_discussion.tex,65,identifiable,2,revised or new in D16,"StructuralIdentifiability.jl~\cite{dong2023}, which addresses structural identifiability itself. The matroid structure also"
+torus_discussion.tex,72,complete,1,reviewed; unchanged,"\item \textbf{Incompleteness.} Among the 487 rational models, the reaction-wise algebra equals the ODE-level"
+torus_discussion.tex,73,exact,1,reviewed; unchanged,"scaling algebra in 482, misses exact symmetries in 4 and is unresolved in 1"
+torus_discussion.tex,74,complete,2,revised or new in D16,"(Section~\ref{subsec:odelevelresults}). This is completeness within diagonal scalings, not completeness for"
+torus_discussion.tex,75,identifiable,1,revised or new in D16,"structural identifiability. At steady state the comparator is equation-wise,"
+torus_discussion.tex,76,complete,1,reviewed; unchanged,so these figures show agreement with an equation-wise computation on the full system and not completeness for
+torus_discussion.tex,79,complete,1,reviewed; unchanged,"For the 139 non-rational models no complete comparison was made. In the independent comparison, 18 of 62 non-identifiable parameter"
+torus_discussion.tex,79,independent,1,reviewed; unchanged,"For the 139 non-rational models no complete comparison was made. In the independent comparison, 18 of 62 non-identifiable parameter"
+torus_discussion.tex,79,identifiable,1,reviewed; unchanged,"For the 139 non-rational models no complete comparison was made. In the independent comparison, 18 of 62 non-identifiable parameter"
+torus_discussion.tex,81,identifiable,1,reviewed; unchanged,identifiability.
+torus_discussion.tex,82,exact,1,reviewed; unchanged,\item \textbf{Selection objective.} Exact attainment of the scaling objective leaves open other forms of parameter
+torus_discussion.tex,84,exact,1,reviewed; unchanged,models in which the primary endpoint failed were exactly those in which at least one relative output scale
+torus_discussion.tex,85,identifiable,1,revised or new in D16,remained non-identifiable with the panel. The rebuilt comparator inputs of all 25 equal TORUS's system
+torus_discussion.tex,89,survival,1,reviewed; unchanged,outputs. This ambiguity survives the selected panel because it lies outside the diagonal-scaling class
+torus_discussion.tex,93,independent,1,reviewed; unchanged,\item \textbf{Validation scope.} The independent comparison covered 19 small rational models. BM3 Part B ran the
+torus_discussion.tex,93,validation,1,reviewed; unchanged,\item \textbf{Validation scope.} The independent comparison covered 19 small rational models. BM3 Part B ran the
+torus_discussion.tex,95,independent,1,reviewed; unchanged,independent identifiability tool was run on a steady-state scenario: the steady-state comparisons in this
+torus_discussion.tex,95,identifiable,1,reviewed; unchanged,independent identifiability tool was run on a steady-state scenario: the steady-state comparisons in this
+torus_discussion.tex,96,identifiable,1,reviewed; unchanged,paper compare scaling algebras with an equation-wise comparator and are not identifiability tests. The five non-rational
+torus_discussion.tex,97,independent,1,revised or new in D16,"models in the comparison cohort have essentially no independent confirmation, and the missed symmetry of BIOMD 863 is"
+torus_discussion.tex,98,exact,1,revised or new in D16,established in exact arithmetic by the ODE-level comparison but not confirmed by an identifiability tool. In BM3 the comparator inputs of BIOMD
+torus_discussion.tex,98,identifiable,1,revised or new in D16,established in exact arithmetic by the ODE-level comparison but not confirmed by an identifiability tool. In BM3 the comparator inputs of BIOMD
+torus_discussion.tex,107,independent,1,reviewed; unchanged,"alone, no independent comparator, and no Layer~1 check of the constrained configurations for any model. The"
+torus_discussion.tex,108,certificate,1,revised or new in D16,initial-assignment survival counts concern weights and are not counts of certificates. The manifest audit found
+torus_discussion.tex,108,survival,1,revised or new in D16,initial-assignment survival counts concern weights and are not counts of certificates. The manifest audit found
+torus_discussion.tex,111,complete,1,revised or new in D16,"reproduced, and it does not establish that exponent fixing is correct or complete in general."
+torus_discussion.tex,123,identifiable,1,reviewed; unchanged,stoichiometrically blocked reactions. Structural identifiability is necessary but not sufficient for
+torus_discussion.tex,124,identifiable,1,reviewed; unchanged,practical identifiability~\cite{raue2009}.
+torus_discussion.tex,131,identifiable,1,reviewed; unchanged,"flag the parameters they move, which may well be structurally identifiable. Yet these parameters are likely to be"
+torus_discussion.tex,132,identifiable,1,reviewed; unchanged,"poorly determined by realistic data, in the sense of sloppy or practically non-identifiable"
+torus_discussion.tex,135,identifiable,1,reviewed; unchanged,practical non-identifiability that structural tools cannot see.
+torus_discussion.tex,139,exact,1,revised or new in D16,"TORUS derives diagonal scaling symmetries, exact for the system it reads, from individual SBML kinetic laws and, for typed scalar measurements,"
+torus_discussion.tex,140,exact,1,reviewed; unchanged,"selects measurements that eliminate them; by the classical greedy theorem for matroids, greedy selection is exact for"
+torus_discussion.tex,141,exact,1,reviewed; unchanged,"the maximum-rank objective at every budget. The parameter-acting residual is computed exactly, and selection for it is"
+torus_discussion.tex,143,survival,1,reviewed; unchanged,"symmetry under relative time-course data in about nine of ten models, and one that survives full absolute calibration"
+torus_discussion.tex,144,survival,1,revised or new in D16,"in about four of ten. With dependency-defining initial assignments kept, a parameter-acting direction survives for certain in 562"
+torus_discussion.tex,145,independent,1,revised or new in D16,"and 254 of the 626 models, a statement about weights derived inside TORUS's algebra without independent validation. At steady state the"
+torus_discussion.tex,145,validation,1,revised or new in D16,"and 254 of the 626 models, a statement about weights derived inside TORUS's algebra without independent validation. At steady state the"
+torus_discussion.tex,147,independent,1,reviewed; unchanged,establish how often flux measurements remove them. In the independent panel benchmark the primary endpoint failed:
+torus_discussion.tex,151,certificate,1,revised or new in D16,"class, and for the equations it reads from SBML, a detected symmetry that meets the certificate conditions is a"
+torus_discussion.tex,152,certificate,1,revised or new in D16,"sufficient non-identifiability certificate; outside that class, a method that addresses structural identifiability"
+torus_discussion.tex,152,identifiable,2,revised or new in D16,"sufficient non-identifiability certificate; outside that class, a method that addresses structural identifiability"
+torus_supplement.tex,32,exact,1,reviewed; unchanged,"algebra $\g$. A reduction from a baseline is an upper bound only where the baseline is exact. Pool attainment, synergy"
+torus_supplement.tex,43,complete,1,reviewed; unchanged,exclusion. Quantities on the reduced pool come from engine version 4.5 and cover the 625 models that completed under
+torus_supplement.tex,44,complete,1,reviewed; unchanged,"it. BIOMD 579 completed in the original census and reached the 240\,s limit under version 4.5"
+torus_supplement.tex,60,survival,1,reviewed; unchanged,Survives all absolute concentrations$^{\ast}$ & 608 & 607 & 607 \\
+torus_supplement.tex,61,survival,1,reviewed; unchanged,Survives all concentrations and every flux of the pool & 264 & 264 & 323 \\
+torus_supplement.tex,62,survival,1,reviewed; unchanged,No parameter-acting symmetry survives all concentrations and every flux of the pool & 362 & 361 & 302 \\
+torus_supplement.tex,80,survival,1,reviewed; unchanged,The count 264 on the original pool equals the number of models in which a parameter-acting symmetry survives all
+torus_supplement.tex,91,complete,1,reviewed; unchanged,"the property of models evaluated''; the denominators are the models eligible for, and completed by, each computation,"
+torus_supplement.tex,104,independent,1,reviewed; unchanged,\multicolumn{4}{@{}l}{\emph{Concentrations only (pool-independent)}} \\
+torus_supplement.tex,126,complete,1,reviewed; unchanged,"on a different machine, alone and with an 1800\,s limit, it completed in 590\,s, and 97 of its 167 reactions were"
+torus_supplement.tex,127,complete,1,reviewed; unchanged,"blocked, more than in any of the 625 completed models. In that run its formal floor with all concentrations and fluxes"
+torus_supplement.tex,138,complete,1,reviewed; unchanged,"completed. In the other 1057 files no status and no substantive field differed. Among the validity-gate diagnostics,"
+torus_supplement.tex,144,exact,1,reviewed; unchanged,"\item \textbf{R3} (blocked sets equal those of a separate exact computation): passed, in all 625 completed models,"
+torus_supplement.tex,144,complete,1,reviewed; unchanged,"\item \textbf{R3} (blocked sets equal those of a separate exact computation): passed, in all 625 completed models,"
+torus_supplement.tex,146,exact,1,reviewed; unchanged,"\item \textbf{R4} (guard on exact against floating-point stoichiometric sums): passed. No mismatch in 162\,799"
+torus_supplement.tex,147,complete,2,reviewed; unchanged,"reaction--species pairs. The guard completed on 1054 files, was incomplete on 2 files that the engine skips"
+torus_supplement.tex,148,complete,1,reviewed; unchanged,"(BIOMD 40 and 437, which use \texttt{stoichiometryMath}), and did not complete on the 2 files on which libSBML crashes"
+torus_supplement.tex,154,complete,1,reviewed; unchanged,"(240.2\,s, analysis phase). BIOMD 579 alone under version 4.4 completed in 180.2\,s and reproduced the original record"
+torus_supplement.tex,160,complete,1,reviewed; unchanged,quantities cover the 625 models that completed under version 4.5.
+torus_supplement.tex,176,exact,1,reviewed; unchanged,"\paragraph{Exact census v0.2.} Two computations, each specified and frozen before it was run. The first recomputed"
+torus_supplement.tex,178,exact,2,reviewed; unchanged,exact fractions and exact rank computations in FLINT; it shares no code with the engine. Its sets equal the engine's
+torus_supplement.tex,181,exact,1,reviewed; unchanged,The second recomputed the reduced-pool rank and parameter floor in exact rational arithmetic. They equal the engine's
+torus_supplement.tex,182,exact,1,reviewed; unchanged,"values in 625 of 625 models, as do the six formal steady-state integers of the earlier exact recomputation. This"
+torus_supplement.tex,185,independent,1,reviewed; unchanged,"weight construction, and not independently of them."
+torus_supplement.tex,191,certificate,1,reviewed; unchanged,"known gaps. A2 was not evaluated for 138 non-rational models, for 11 models covered only by the certified bound and"
+torus_supplement.tex,206,exact,1,reviewed; unchanged,"Exact census v0.2, blocked sets: specification & {\scriptsize\texttt{b7f11f0717d8f6ac3ec47b81da58d7495e7ae8e97571aeeb2a9229125f269347}} \\"
+torus_supplement.tex,207,exact,1,reviewed; unchanged,"Exact census v0.2, blocked sets: results & {\scriptsize\texttt{9bba3d03c3185dc08d02c9f1e91e419ffa457984a1ba147aefcbe8b163a82caf}} \\"
+torus_supplement.tex,208,exact,1,reviewed; unchanged,"Exact census v0.2, reduced rank and floor: specification & {\scriptsize\texttt{62016e0962179f2e563588247325b3450490982be595cd6af51779553b298728}} \\"
+torus_supplement.tex,209,exact,1,reviewed; unchanged,"Exact census v0.2, reduced rank and floor: results & {\scriptsize\texttt{9ab912ba5d96ee1c4b02054dd46c8838cffb1756c60c07dfabeeabf75c068a5e}} \\"
+torus_supplement.tex,221,independent,1,reviewed; unchanged,"with no independent comparator. Under K-IA(b), BIOMD 784 is a member of P4 in the relative regime, but its endpoint"
+torus_supplement.tex,223,survival,1,revised or new in D16,"value zero do not move whatever their weight, so certain survival in this table is a statement about weights and not"
+torus_supplement.tex,224,certificate,1,revised or new in D16,about movement; it is not a count of non-identifiability certificates.
+torus_supplement.tex,224,identifiable,1,revised or new in D16,about movement; it is not a count of non-identifiability certificates.
+torus_supplement.tex,227,survival,1,reviewed; unchanged,\caption{Survival of detected parameter-acting scaling directions under contract K-IA(b) (number of models; post hoc
+torus_supplement.tex,235,survival,1,reviewed; unchanged,Survival certain & 561 & 50 & 254 & 28 \\
+torus_supplement.tex,236,survival,1,reviewed; unchanged,Survival undecided & 17 & 17 & 7 & 7 \\
+torus_supplement.tex,270,survival,1,reviewed; unchanged,Survival classes and P4 strata (D11) & {\scriptsize\texttt{c515ad70fd0db5f9f4c749025c3958421837523d29518b1354858c6902399224}} \\

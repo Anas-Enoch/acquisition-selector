@@ -1,0 +1,128 @@
+{
+  "models": 1,
+  "analysed": 1,
+  "not_analysed": {},
+  "dynamic": {
+    "median_dim_g": 1.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "flux_needed": {
+      "share": 0.0,
+      "n": 1
+    },
+    "median_abs_conc_needed": 1.0,
+    "median_species": 181.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 1
+    },
+    "has_synergy_pair": {
+      "share": null,
+      "n": 0
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 1
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 1
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 1
+    },
+    "g_finite_max_residual": 2.7471308258733597e-15,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "steady": {
+    "median_dim_g": 182.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "flux_needed": {
+      "share": 1.0,
+      "n": 1
+    },
+    "median_abs_conc_needed": 181.0,
+    "median_species": 181.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 1
+    },
+    "has_synergy_pair": {
+      "share": null,
+      "n": 0
+    },
+    "param_greedy_stalls_conc": {
+      "share": 1.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": null,
+      "n": 0
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": null,
+      "n": 0
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 1
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 1
+    },
+    "g_finite_max_residual": 2.121985200627474e-15,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "trajectory": {
+    "n": 1,
+    "statuses": {
+      "ok": 1
+    },
+    "pass_rate": 1.0,
+    "max_rel_err": 1.589305032087226e-10,
+    "control_ok_rate": 1.0,
+    "failures": []
+  },
+  "parse_check": {
+    "n": 1,
+    "max_rel_err": 0.0,
+    "over_1e_6": []
+  },
+  "code_sha256": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+  "seed": 20261011
+}

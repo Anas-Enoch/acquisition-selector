@@ -1,0 +1,21 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_Rim11, x_pUme6, x_pSok2, x_Ime1, x_pIme1, x_Ime2
+[ Info: Parameters: p_ime1_1__c_1, p_ime1_1__cime_1, p_ime1_1__dime_1, p_ime1_1__dprimeime_1, p_ime1_1__pime_1, p_ime1_1__sime_1, p_ime2_1__c_2, p_ime2_1__c_3, p_ime2_1__dime_2, p_ime2_1__sime_2, p_ime2_1__sprimeime_2, p_pime1_1__dpime_1, p_pime1_1__pime_1, p_pume6_1__pume_6, p_pume6_1__uume_6, p_rim11_1__prim_11, p_rim11_1__urim_11, p_sok2_1__csok_2, p_sok2_1__psok_2, p_sok2_1__usok_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.982802625 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.104542667 seconds
+[ Info: Dimensions of the Wronskians [3, 15, 5, 3, 3, 11]
+[ Info: Ranks of the Wronskians computed in 0.008115375 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:04[K
+[ Info: Search for polynomial generators concluded in 4.898848667
+[ Info: Selecting generators in 0.122425583
+[ Info: Inclusion checked with probability 0.9955 in 4.010815541 seconds
+[ Info: Global identifiability assessed in 30.924644334 seconds

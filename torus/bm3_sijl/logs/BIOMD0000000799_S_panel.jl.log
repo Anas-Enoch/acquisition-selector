@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Normal_Hematopoietic_Stem_Cell, x_y_Leukemic_Cell
+[ Info: Parameters: c_y_Leukemic_Cell, p_A, p_B, p_C, p_a, p_b, p_c
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 5.052521417 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.874246875 seconds
+[ Info: Dimensions of the Wronskians [6, 6]
+[ Info: Ranks of the Wronskians computed in 0.007699541 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 2.136188
+[ Info: Selecting generators in 0.008046625
+[ Info: Inclusion checked with probability 0.9955 in 5.875359667 seconds
+[ Info: Global identifiability assessed in 26.2442705 seconds

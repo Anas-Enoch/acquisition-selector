@@ -1,0 +1,794 @@
+{
+ "sources": {
+  "AGG": {
+   "path": "AGGREGATION_OUTPUT.json",
+   "sha256": "9d8c584c35b5e9a475cc206ed430c5429e943037b6eb6cd215b320437b09c28d"
+  },
+  "REP": {
+   "path": "PRODUCTION_AUDIT_REPORT_2026-12-13.md",
+   "sha256": "174e7924c0c8fb0aece1adc50345cdcb803ec7c46658f9d38e5b38e5e14678b0"
+  },
+  "E1": {
+   "path": "d10_2026-12-13/PRODUCTION_AUDIT_REPORT_2026-12-13_ERRATUM_E1.md",
+   "sha256": "dc858d7ba49741f4cc74ef4a7e4c975a0cde0fe6d8c3969174f25b1fe27a85d5"
+  },
+  "L3S": {
+   "path": "d10_2026-12-13/LAYER3_REPORTING_SUPPLEMENT_D10.json",
+   "sha256": "2f74fd087d5932cbc1487f723c7967f3e3b3bdb00d460bfb1a944bbea7380a88"
+  },
+  "D1R": {
+   "path": "d11_2026-12-13/D1_FIXED_PARAMETER_RECONCILIATION.json",
+   "sha256": "194ef5c524c03f850f3fa2bb4aa59acb25563ec23b32ff869e5946c94184bff2"
+  },
+  "D2": {
+   "path": "d11_2026-12-13/D2_LAYER1_L3F_CORRESPONDENCE.json",
+   "sha256": "7acda3dc0af42d6b070cbac18189e7b921b50cd451d1ca13354d6f05c26a1dea"
+  },
+  "D3": {
+   "path": "d11_2026-12-13/D3_HISTORICAL_JOIN.json",
+   "sha256": "d4838d2a764ed3daf9850ced9c5acc5b5f22aa7214395bf087648892b4b3ad7a"
+  },
+  "D45": {
+   "path": "d11_2026-12-13/D4_D5_RETENTION_AND_STRATA.json",
+   "sha256": "c515ad70fd0db5f9f4c749025c3958421837523d29518b1354858c6902399224"
+  },
+  "CLOS": {
+   "path": "d13_independent_audit_2026-12-13/D1_CLOSURE_RECORD.md",
+   "sha256": "365d9a7deb9e1d943493341acaab1cec5b48d2a04b06f66111564f24f001fff1"
+  },
+  "BREC": {
+   "path": "d1_reproduction_kit_2026-12-13/inputs/torus_production/RUN/records/B.jsonl",
+   "sha256": "e70827b33672b95484cb328a6befedec43e9e0d53e910dbf297ab6757f372814"
+  },
+  "REV": {
+   "path": "d13_independent_audit_2026-12-13/D13_INDEPENDENT_XML_RESULTS.json",
+   "sha256": "74af99330e64f7635ab9760b73ed13147dd90fd10b3aee6553dc9b71a7038a18"
+  }
+ },
+ "entries": [
+  {
+   "id": "N01 relaxed O-rel",
+   "manuscript": 582,
+   "recomputed": 582,
+   "match": true,
+   "source": "AGG",
+   "derivation": "P3 O-alg/O-rel"
+  },
+  {
+   "id": "N02 relaxed O-abs",
+   "manuscript": 264,
+   "recomputed": 264,
+   "match": true,
+   "source": "AGG",
+   "derivation": "P3 O-abs"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 certain",
+   "manuscript": 562,
+   "recomputed": 562,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 undecided",
+   "manuscript": 16,
+   "recomputed": 16,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 undefined",
+   "manuscript": 44,
+   "recomputed": 44,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 missing",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 certain",
+   "manuscript": 50,
+   "recomputed": 50,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 undecided",
+   "manuscript": 16,
+   "recomputed": 16,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 notest",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P1 full",
+   "manuscript": 549,
+   "recomputed": 549,
+   "match": true,
+   "source": "D45",
+   "derivation": "P1_full_retention"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 full",
+   "manuscript": 37,
+   "recomputed": 37,
+   "match": true,
+   "source": "D45",
+   "derivation": "P4_full_retention"
+  },
+  {
+   "id": "K-IA(a) O-alg/O-rel P4 members",
+   "manuscript": 69,
+   "recomputed": 69,
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model P4 = yes"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 certain",
+   "manuscript": 254,
+   "recomputed": 254,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 undecided",
+   "manuscript": 7,
+   "recomputed": 7,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 undefined",
+   "manuscript": 361,
+   "recomputed": 361,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 missing",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 certain",
+   "manuscript": 27,
+   "recomputed": 27,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 undecided",
+   "manuscript": 7,
+   "recomputed": 7,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 notest",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[a|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(a) O-abs P1 full",
+   "manuscript": 245,
+   "recomputed": 245,
+   "match": true,
+   "source": "D45",
+   "derivation": "P1_full_retention"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 full",
+   "manuscript": 18,
+   "recomputed": 18,
+   "match": true,
+   "source": "D45",
+   "derivation": "P4_full_retention"
+  },
+  {
+   "id": "K-IA(a) O-abs P4 members",
+   "manuscript": 37,
+   "recomputed": 37,
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model P4 = yes"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 certain",
+   "manuscript": 561,
+   "recomputed": 561,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 undecided",
+   "manuscript": 17,
+   "recomputed": 17,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 undefined",
+   "manuscript": 44,
+   "recomputed": 44,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 missing",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 certain",
+   "manuscript": 50,
+   "recomputed": 50,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 undecided",
+   "manuscript": 17,
+   "recomputed": 17,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 missing",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-alg/O-rel].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P1 full",
+   "manuscript": 548,
+   "recomputed": 548,
+   "match": true,
+   "source": "D45",
+   "derivation": "P1_full_retention"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 full",
+   "manuscript": 37,
+   "recomputed": 37,
+   "match": true,
+   "source": "D45",
+   "derivation": "P4_full_retention"
+  },
+  {
+   "id": "K-IA(b) O-alg/O-rel P4 members",
+   "manuscript": 71,
+   "recomputed": 71,
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model P4 = yes"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 certain",
+   "manuscript": 254,
+   "recomputed": 254,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 undecided",
+   "manuscript": 7,
+   "recomputed": 7,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 undefined",
+   "manuscript": 361,
+   "recomputed": 361,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 missing",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P1_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 certain",
+   "manuscript": 28,
+   "recomputed": 28,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 undecided",
+   "manuscript": 7,
+   "recomputed": 7,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 eliminated",
+   "manuscript": 3,
+   "recomputed": 3,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 notest",
+   "manuscript": 1,
+   "recomputed": 1,
+   "match": true,
+   "source": "D45",
+   "derivation": "D4[b|O-abs].P4_survival"
+  },
+  {
+   "id": "K-IA(b) O-abs P1 full",
+   "manuscript": 245,
+   "recomputed": 245,
+   "match": true,
+   "source": "D45",
+   "derivation": "P1_full_retention"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 full",
+   "manuscript": 19,
+   "recomputed": 19,
+   "match": true,
+   "source": "D45",
+   "derivation": "P4_full_retention"
+  },
+  {
+   "id": "K-IA(b) O-abs P4 members",
+   "manuscript": 38,
+   "recomputed": 38,
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model P4 = yes"
+  },
+  {
+   "id": "562/626 %",
+   "manuscript": 89.8,
+   "recomputed": 89.8,
+   "match": true,
+   "source": "-",
+   "derivation": "arithmetic"
+  },
+  {
+   "id": "254/626 %",
+   "manuscript": 40.6,
+   "recomputed": 40.6,
+   "match": true,
+   "source": "-",
+   "derivation": "arithmetic"
+  },
+  {
+   "id": "784 endpoint",
+   "manuscript": "crash,crash",
+   "recomputed": "crash,crash",
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model"
+  },
+  {
+   "id": "784 P4",
+   "manuscript": "a:NE,NE b:yes,NE",
+   "recomputed": "a:NE,NE b:yes,NE",
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model"
+  },
+  {
+   "id": "608 P4",
+   "manuscript": "a:no,no b:yes,yes",
+   "recomputed": "a:no,no b:yes,yes",
+   "match": true,
+   "source": "AGG",
+   "derivation": "per_model"
+  },
+  {
+   "id": "steady reduced (a), (b), unresolved",
+   "manuscript": "7,9,1,1",
+   "recomputed": "7,9,1,1",
+   "match": true,
+   "source": "AGG",
+   "derivation": "steady"
+  },
+  {
+   "id": "L1-H partial",
+   "manuscript": 75,
+   "recomputed": 75,
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-H"
+  },
+  {
+   "id": "reconstruction E3, E2, not computed",
+   "manuscript": "470,154,2",
+   "recomputed": "470,154,2",
+   "match": true,
+   "source": "AGG",
+   "derivation": "evidence_level"
+  },
+  {
+   "id": "not reconstructed",
+   "manuscript": "579,723",
+   "recomputed": "579,723",
+   "match": true,
+   "source": "AGG",
+   "derivation": "evidence_level"
+  },
+  {
+   "id": "240 s limit in report",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "REP",
+   "derivation": "Sect. 2"
+  },
+  {
+   "id": "v4.5 summary-row changes",
+   "manuscript": 0,
+   "recomputed": 0,
+   "match": true,
+   "source": "AGG",
+   "derivation": "625 common"
+  },
+  {
+   "id": "579 outside v4.5",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "AGG, E1",
+   "derivation": ""
+  },
+  {
+   "id": "Layer 1 completed",
+   "manuscript": 624,
+   "recomputed": 624,
+   "match": true,
+   "source": "BREC",
+   "derivation": "status"
+  },
+  {
+   "id": "Layer 1 crashed",
+   "manuscript": "498,739",
+   "recomputed": "498,739",
+   "match": true,
+   "source": "BREC",
+   "derivation": "status"
+  },
+  {
+   "id": "rates and RHS agree at every tested configuration",
+   "manuscript": 609,
+   "recomputed": 609,
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C, L1-D"
+  },
+  {
+   "id": "L1-C partial",
+   "manuscript": 12,
+   "recomputed": 12,
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C"
+  },
+  {
+   "id": "L1-C fail",
+   "manuscript": "393",
+   "recomputed": "393",
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C"
+  },
+  {
+   "id": "L1-C unresolved",
+   "manuscript": "183,966",
+   "recomputed": "183,966",
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C"
+  },
+  {
+   "id": "L1-B fail",
+   "manuscript": "393,584,608",
+   "recomputed": "393,584,608",
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-B"
+  },
+  {
+   "id": "584, 608 rates",
+   "manuscript": "PASS,PASS,PASS,PASS",
+   "recomputed": "PASS,PASS,PASS,PASS",
+   "match": true,
+   "source": "BREC",
+   "derivation": ""
+  },
+  {
+   "id": "L1-G census",
+   "manuscript": "1045,12,1,633",
+   "recomputed": "1045,12,1,633",
+   "match": true,
+   "source": "AGG",
+   "derivation": "l1g"
+  },
+  {
+   "id": "manifest",
+   "manuscript": "32999,1475,292,346,110",
+   "recomputed": "32999,1475,292,346,110",
+   "match": true,
+   "source": "AGG",
+   "derivation": "manifest"
+  },
+  {
+   "id": "mechanisms",
+   "manuscript": "153,132,61",
+   "recomputed": "153,132,61",
+   "match": true,
+   "source": "D1R",
+   "derivation": "summary"
+  },
+  {
+   "id": "reviewer 346, 342, 324, 22",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "CLOS",
+   "derivation": "closure table"
+  },
+  {
+   "id": "Layer 3 inputs",
+   "manuscript": "492,450,42",
+   "recomputed": "492,450,42",
+   "match": true,
+   "source": "L3S",
+   "derivation": "accounting"
+  },
+  {
+   "id": "rebuilt, not run",
+   "manuscript": "485,7",
+   "recomputed": "485,7",
+   "match": true,
+   "source": "L3S",
+   "derivation": "accounting"
+  },
+  {
+   "id": "L3-E pass, fail",
+   "manuscript": "479,6",
+   "recomputed": "479,6",
+   "match": true,
+   "source": "L3S",
+   "derivation": "verdicts"
+  },
+  {
+   "id": "L3-F fail inputs, models",
+   "manuscript": "44,14",
+   "recomputed": "44,14",
+   "match": true,
+   "source": "L3S, D2",
+   "derivation": ""
+  },
+  {
+   "id": "explained 41/13, unexplained 3/1, passes with parameter 0",
+   "manuscript": "41,13,3,1,0",
+   "recomputed": "41,13,3,1,0",
+   "match": true,
+   "source": "D2",
+   "derivation": "cross_tab_L3F"
+  },
+  {
+   "id": "BM2-B rebuilt, completed+76, L3-E pass, L3-F fail",
+   "manuscript": "38,42,37,1,38,2",
+   "recomputed": "38,42,37,1,38,2",
+   "match": true,
+   "source": "L3S",
+   "derivation": "by_family"
+  },
+  {
+   "id": "BM3 rebuilt, equal, F-fail runs, F-fail models, D-only runs, E-fail",
+   "manuscript": "447,441,42,14,3,6",
+   "recomputed": "447,441,42,14,3,6",
+   "match": true,
+   "source": "D3",
+   "derivation": "bm3"
+  },
+  {
+   "id": "B2 equal strata 107,14,1,2; exceptions 25 no FAIL; evaluable 149",
+   "manuscript": "107,14,1,2,25,149",
+   "recomputed": "107,14,1,2,25,149",
+   "match": true,
+   "source": "D3",
+   "derivation": "strata"
+  },
+  {
+   "id": "716/717 equal in B2",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "D3",
+   "derivation": "strata"
+  },
+  {
+   "id": "D16 flagged rows, distinct model-symbol pairs, distinct names, models",
+   "manuscript": "346,346,236,110",
+   "recomputed": "346,346,236,110",
+   "match": true,
+   "source": "REV",
+   "derivation": "rows with verdict INCONSISTENT"
+  },
+  {
+   "id": "D16 rows without positive-base witness",
+   "manuscript": "51 vPFK::nPFK; 246 n_ex1",
+   "recomputed": "51 vPFK::nPFK; 246 n_ex1",
+   "match": true,
+   "source": "REV",
+   "derivation": "basew empty"
+  },
+  {
+   "id": "D16 rows without kinetic-law witness",
+   "manuscript": 22,
+   "recomputed": 22,
+   "match": true,
+   "source": "REV",
+   "derivation": "ratew empty"
+  },
+  {
+   "id": "D16 rows with the parameter itself as exponent",
+   "manuscript": 342,
+   "recomputed": 342,
+   "match": true,
+   "source": "REV",
+   "derivation": ""
+  },
+  {
+   "id": "D16 E3 applies / E2 only",
+   "manuscript": "470,154",
+   "recomputed": "470,154",
+   "match": true,
+   "source": "AGG",
+   "derivation": "evidence_level; discrepancy at E3 = 0"
+  },
+  {
+   "id": "D16 183 unresolved by reference disagreement",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C, L1-D outcomes"
+  },
+  {
+   "id": "D16 966 unresolved by reference disagreement",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "BREC",
+   "derivation": "L1-C, L1-D outcomes"
+  },
+  {
+   "id": "D16 584 rates and RHS: all 12 configurations formed and value-scaled; L1-B FAIL",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "BREC",
+   "derivation": ""
+  },
+  {
+   "id": "D16 608 rates and RHS: all 12 configurations formed and value-scaled; L1-B FAIL",
+   "manuscript": true,
+   "recomputed": true,
+   "match": true,
+   "source": "BREC",
+   "derivation": ""
+  },
+  {
+   "id": "D16 PASS rate/RHS blocks with any term-scaled-only or outside-regime outcome",
+   "manuscript": 0,
+   "recomputed": 0,
+   "match": true,
+   "source": "BREC",
+   "derivation": ""
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_T_1, x_T_2, x_E_1_Innate, x_E_2_Adaptive
+[ Info: Parameters: c_E_1_Innate, c_E_2_Adaptive, c_T_1, c_T_2, p_a, p_b, p_beta, p_c_1, p_c_2, p_c_3, p_c_4, p_c_5, p_d_1, p_d_2, p_d_3, p_mu, p_nu, p_p, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.612525416 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.926039333 seconds
+[ Info: Dimensions of the Wronskians [12, 6, 5, 4]
+[ Info: Ranks of the Wronskians computed in 0.007649167 seconds
+[ Info: Global identifiability assessed in 9.126058459 seconds

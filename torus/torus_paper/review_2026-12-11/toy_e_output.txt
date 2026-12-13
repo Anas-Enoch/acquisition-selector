@@ -1,0 +1,5 @@
+engine v4.4, steady: {'dim_g': 3, 'param_acting_dim': 2, 'param_dim_after_all_abs_conc': 1, 'param_dim_after_all_conc_and_flux': 0} | greedy panel with fluxes: ['[X]', '[Y]', 'v(R1)']
+blocked by stoichiometry alone (probe 1): []
+linear relations among rate laws: ['(-1)*v[R1] + (1)*v[R2]'] | blocked once they are imposed (probe 2): ['R1', 'R2']
+recount: {'conc': 1, 'conc_flux_all': 0, 'conc_flux_excl': 1}
+exact: rate at a steady state 0 | after (kf,kb) -> lam*(kf,kb): 0 | dX/dt after: 0 | X and Y unchanged (weights 0)

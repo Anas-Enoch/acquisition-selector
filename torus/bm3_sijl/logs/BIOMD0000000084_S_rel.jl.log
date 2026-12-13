@@ -1,0 +1,17 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_Rin, x_x1, x_x1p, x_x2, x_x2p, x_x3, x_x3p
+[ Info: Parameters: c_R, c_Rin, c_x1, c_x1p, c_x2, c_x2p, c_x3, c_x3p, p_v1__Km1, p_v1__Vm1, p_v2__Km2, p_v2__Vm2, p_v3__Km3, p_v3__k3, p_v4__Km4, p_v4__Vm4, p_v5__Km5, p_v5__k5, p_v6__Km6, p_v6__Vm6, p_v7__Km7, p_v7__k7, p_v8__Inh, p_v8__Ki8, p_v8__Km8, p_v8__Vm8
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.594980292 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.85149725 seconds
+[ Info: Dimensions of the Wronskians [8, 8, 8, 8, 7, 8, 7, 8]
+[ Info: Ranks of the Wronskians computed in 0.007479458 seconds
+┌ Warning: One of the Wronskians has corank greater than one, so the results of the algorithm will be valid only for multiexperiment identifiability. If you still would like to assess single-experiment identifiability, we recommend using SIAN (https://github.com/alexeyovchinnikov/SIAN-Julia) or transforming all the parameters to states with zero derivative
+└ @ StructuralIdentifiability ~/.julia/packages/StructuralIdentifiability/spVk8/src/global_identifiability.jl:122
+[ Info: Global identifiability assessed in 4.755953417 seconds

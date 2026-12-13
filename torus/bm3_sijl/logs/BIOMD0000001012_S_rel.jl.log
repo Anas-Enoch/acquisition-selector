@@ -1,0 +1,15 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy, x_B_cell_progenitors
+[ Info: Parameters: c_B_cell_progenitors, c_B_cells_healthy, c_CAR_T_cells, c_Leukaemic_B_cells, p_C_50, p_I_0, p_alpha, p_beta, p_rho_L, p_tao_B, p_tao_C, p_tao_I
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.708088792 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.840766958 seconds
+[ Info: Dimensions of the Wronskians [9, 3, 4, 6]
+[ Info: Ranks of the Wronskians computed in 0.007628 seconds
+[ Info: Global identifiability assessed in 8.392730083 seconds

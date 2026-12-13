@@ -1,0 +1,6 @@
+1. Models where S_panel and S_abs both completed: 149. B2 exceptions: 25. Models with at least one non-identifiable output scale c_j under S_panel: 25. Same set: True.
+   In the 124 models meeting B2, output scales identifiable: 354, non-identifiable: 0.
+2. Parameters identifiable under S_abs but not under S_panel: 97 in 25 models; 30 of them targeted, 67 not targeted. None identifiable under S_panel but not under S_abs: True.
+3. Targeted parameters non-identifiable under S_panel: 71; of these, identifiable under S_abs: 30; non-identifiable under S_abs as well: 41.
+4. BM2-B runs repeated in BM3 (S_rel, S_abs): identical verdicts in 30, different in 0.
+5. Worked example, BIOMD 271 (panel: EpoR): Epo_EpoRi decays at rate kde + kdi; dEpoi' = kdi Epo_EpoRi and dEpoe' = kde Epo_EpoRi are pure accumulators measured in relative units. The data fix kde + kdi, c_dEpoi kdi and c_dEpoe kde: three relations for four unknowns, a one-parameter family that is not a diagonal scaling (kdi -> kdi + e, kde -> kde - e). SI.jl: kde, kdi, c_dEpoi, c_dEpoe non-identifiable under S_panel, all globally identifiable under S_abs. {'p_kde': 'nonidentifiable', 'p_kdi': 'nonidentifiable', 'c_dEpoi': 'nonidentifiable', 'c_dEpoe': 'nonidentifiable'} vs S_abs {'p_kde': 'globally', 'p_kdi': 'globally'}

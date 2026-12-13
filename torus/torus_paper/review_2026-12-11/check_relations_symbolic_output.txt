@@ -1,0 +1,11 @@
+BIOMD 802: relations 1, all identically zero symbolically: True; zero-flux set agrees with independent kernel: True; newly zero: ['cancer_cell_killing_C']
+      (1)*v[cancer_cell_killing_C] + (-1)*v[cancer_cell_killing_S]
+BIOMD 863: relations 1, all identically zero symbolically: True; zero-flux set agrees with independent kernel: True; newly zero: ['DSB_Formation', 'DSB_Repair']
+      (1)*v[DSB_Formation]
+BIOMD 882: relations 1, all identically zero symbolically: True; zero-flux set agrees with independent kernel: True; newly zero: ['Birth', 'Susceptible_to_Zombie_or_death']
+      (1)*v[Zombification] + (-1)*v[Susceptible_to_Zombie_or_death] + (1)*v[Removal_of_zombie_or_susceptible] + (-1)*v[Resurrection_to_Zombie] + (-1)*v[Deat
+BIOMD 914: relations 2, all identically zero symbolically: True; zero-flux set agrees with independent kernel: True; newly zero: ['Triggering_of_intermediate_transit_compartment_TRAN', 'Elimination_of_intermeidate_transit_compartment', 'Increase_in_vaccine_signal_to_reduce_tumor_size', 'Reduction_of_vaccine_signal']
+      (-1)*v[Elimination_of_intermeidate_transit_compartment] + (1)*v[Increase_in_vaccine_signal_to_reduce_tumor_size]
+      (1)*v[Removal_of_CyaA_E7_vaccine] + (-1)*v[Triggering_of_intermediate_transit_compartment_TRAN]
+BIOMD 924: relations 1, all identically zero symbolically: True; zero-flux set agrees with independent kernel: True; newly zero: ['reaction_for_Ea_production', 'reaction_for_Ea_decay']
+      (1)*v[reaction_for__EU_decay] + (-1)*v[reaction_for_Ea_production]

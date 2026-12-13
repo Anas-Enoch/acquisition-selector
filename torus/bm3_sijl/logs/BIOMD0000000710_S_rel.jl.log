@@ -1,0 +1,15 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_U_H, x_U_E, x_U_I, x_U_R, x_V, x_IFN, x_K
+[ Info: Parameters: c_IFN, c_K, c_U_E, c_U_H, c_U_I, c_U_R, c_V, p_Metabolite_0_0, p_Metabolite_6_0, p_a_I, p_delta_H, p_delta_I, p_delta_IFN, p_delta_K, p_delta_R, p_delta_V, p_k_E, p_k_I, p_k_R, p_p_V, p_phi_K, p_q_K
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.350037125 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.882480542 seconds
+[ Info: Dimensions of the Wronskians [3, 3, 4, 4, 5, 4, 3]
+[ Info: Ranks of the Wronskians computed in 0.007343875 seconds
+[ Info: Global identifiability assessed in 8.215245583 seconds

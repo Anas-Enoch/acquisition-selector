@@ -1,0 +1,101 @@
+OK   census of record (v4.4-derived, ok): 626
+OK   v4.5 completed: 625
+OK   model in the census and not in v4.5: ['BIOMD0000000579.xml']
+OK   R1: files whose status changed: ['BIOMD0000000579.xml']
+OK   R1: 579 v4.3/v4.4 seconds: 189.2
+OK   R1: 579 v4.5 status, phase, guard: ('timeout 240s', 'analysis', 'completed')
+OK   R1 verdict: False
+OK   R1: substantive differences elsewhere: 0
+OK   R1: gate floats differing / files: (792, 212)
+OK   R1: singular values / trajectory errors among them: (789, 3)
+OK   status counts v4.5: {'skipped': 423, 'ok': 625, 'crash': 2, 'timeout': 8}
+OK   R2 verdict / models without blocked reaction: (True, 400, 0)
+OK   R3 verdict / match / mismatch / unevaluable: ('PASSES', 625, 0, 0)
+OK   R4 verdict / pairs / guard status: (True, 162799, {'completed': 1054, 'incomplete': 2, 'not_completed': 2})
+OK   R4: incomplete / not completed files: (['40', '437'], ['429', '499'])
+OK   Mac diagnostic: 579 alone, v4.5: ('timeout', 240.2, 'analysis')
+OK   Mac diagnostic: 579 alone, v4.4: ('ok', 180.2, 91, 0)
+OK   Mac diagnostic: BIOMD 3 alone, v4.5: (0, 4)
+OK   exploratory run: 579 blocked / reactions / seconds / floors: (97, 167, 589.5, 0, 0)
+OK   largest blocked count among the 625: (74, 102, 175)
+OK   models with a blocked reaction / blocked / all reactions: (225, 1392, 14680)
+OK   all reactions blocked / some: (47, 178)
+OK   survival, original pool, 625: 264
+OK   survival, reduced pool, 625: (323, '51.7')
+OK   fluxes lower the concentration-only floor: original -> reduced, 625: (599, 553)
+OK   exact census v0.2: same four numbers: (264, 323, 599, 553)
+OK   exact census v0.2: reduced rank and floor equal the engine: (625, 625, 625, 0)
+OK   floor zero: original / reduced, 625: (361, 302)
+OK   reduced floor above / below the original: (109, 0)
+OK   increase by 1 / 2 / 3 / >=4 / max: (69, 20, 8, 12, 19, 451)
+OK   zero -> positive / no longer lowering (set differences): (59, 0, 46, 0)
+OK   626: param-acting / survive conc / survive conc+flux / zero / fluxes lower / conc alone: (622, 608, 264, 362, 600, 18)
+OK   625: param-acting / survive conc / conc alone: (621, 607, 18)
+OK   shares printed before the amendment: ('97.1', '42.2', '95.8', '2.9')
+OK   600 = 599 + BIOMD 579: (True, 0)
+OK   median concentrations for maximum rank (IQR): 626 / 625: ('5 (3--12)', '5 (3--12)')
+OK   264-model identity with the dynamic regime: 626 / 625: (True, True, False)
+OK   BIOMD 1-100: analysed / fluxes lower (626, 625 original, 625 reduced): (72, 72, 72, 72, 67)
+OK   time-dependent models: 28
+OK   synergy, original pool: 626 / 625: ('104 of 515', 10568, '104 of 515', 10568)
+OK   synergy, reduced pool: ('98 of 525', 9693)
+OK   synergy on the models evaluated with both pools: (515, 104, 93, 10)
+OK   stalls with fluxes: 626 / 625 original / 625 reduced: ('139 of 622', '138 of 621', '127 of 620')
+OK   greedy larger than minimum with fluxes: ('1 of 277', '1 of 277', '2 of 298')
+OK   concentration pool: stalls / larger (626; 625): ('120 of 605', '2 of 441', '119 of 604', '2 of 441')
+OK   dynamic: synergy / stalls / larger (conc, flux): ('5 of 479', 40, '5 of 555', '0 of 493', '0 of 426')
+OK   maximum-rank check at steady state, 626: (613, 1937, 0)
+OK   no reduced-pool selection record: [915]
+OK   BM3 frozen: completed / B2 / extra parameters / models: (447, '124 of 149', 97, 25, 0)
+OK   BM3 post hoc: panels frozen / reduced / without panel: (621, 620, [915])
+OK   BIOMD 915: reactions / blocked: (8, 8)
+OK   BM3 post hoc: A1 / floor = engine / panels with a blocked flux: (620, 620, 0)
+OK   BM3 post hoc: A2 computed / agreed / equal / non-rational / certificate / unresolved: (470, 466, 466, 138, 11, 1)
+OK   BM3 post hoc: gap models as in the frozen run: True
+OK   BM3 post hoc: panels equal / differing / floor higher / equal / lower: (475, 145, 108, 37, 0)
+OK   exploratory extension: larger algebra: 253
+OK   original census: median / max seconds / hours: (1.3, 189, 0.55)
+OK   sha256 CA-1 v1.0: 4620fff1e70fc4115becec4a0c54694d8ce35c931660f4a6643a91d441c7ea9b
+OK   sha256 engine v4.5: 7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52
+OK   sha256 v4.5 records: 502374c295f14b15f7b67dc5aa863d618fe3a2c6a0f99c3e7f7ae35e6ceb96be
+OK   sha256 acceptance evaluation: cb4e151be1059ccb00c171ef6bf9f5c33a0f70afc74c5c370950fb655026e0a2
+OK   sha256 census v0.2 R3 spec: b7f11f0717d8f6ac3ec47b81da58d7495e7ae8e97571aeeb2a9229125f269347
+OK   sha256 census v0.2 R3 results: 9bba3d03c3185dc08d02c9f1e91e419ffa457984a1ba147aefcbe8b163a82caf
+OK   sha256 census v0.2 reduced spec: 62016e0962179f2e563588247325b3450490982be595cd6af51779553b298728
+OK   sha256 census v0.2 reduced results: 9ab912ba5d96ee1c4b02054dd46c8838cffb1756c60c07dfabeeabf75c068a5e
+OK   sha256 BM3 Part A reduced protocol: 766cb490a04758f7ed2db514b3642e6b2e19a39f07ec03f1884cc44b2f9f7cf5
+OK   sha256 BM3 Part A reduced results: d83ddfb331734671fadbc7a564ba73d37481c8f2a489f6812e1adc7cecc4f288
+OK   probe note / per-model output hash prefixes: ('d7ed7ace', 'fdac33d3')
+OK   present: Proposition 2, the owner's two sentences
+OK   present: Tanburn et al. cited in Sect. 7.2
+OK   present: Tanburn et al. cited in Sect. 2.4
+OK   present: Meinsma cited in Sect. 2.4 with section and example
+OK   present: Meinsma bibliography entry
+OK   present: Meinsma DOI
+OK   present: empirical contribution, no priority claim (2.4)
+OK   present: empirical contribution, no priority claim (7.2)
+OK   present: bibliography entry
+OK   present: arXiv identifier in the entry
+OK   present: desr release in Sect. 7.2 as in the bibliography
+OK   present: desr bibliography note
+OK   present: BIOMD 579 facts kept
+OK   absent: abstract 96% claim
+OK   absent: 88.5% anywhere
+OK   absent: "exact measurement prioritisation"
+OK   absent: "exact measurement selection" in the title
+OK   absent: "There was no amendment"
+OK   absent: Discussion 96%
+OK   absent: Discussion 20% synergy
+OK   absent: "unless fluxes are measured"
+OK   absent: Table 3 steady 600 (95.8%)
+OK   absent: Table 3 steady 18 (2.9%)
+OK   absent: "common at steady state"
+OK   absent: "greedy selection exact at every cardinality budget" unscoped
+OK   absent: "This omission is not neutral"
+OK   absent: "gives no bound on the rank"
+OK   absent: "at least 323"
+OK   absent: "\geq" in the census table
+OK   absent: "97 more in the other 25"
+OK   abstract length: 242 words (limit 242)
+
+99 checks passed, 0 failed

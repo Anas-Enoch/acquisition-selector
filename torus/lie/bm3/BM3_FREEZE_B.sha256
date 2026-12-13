@@ -1,0 +1,6 @@
+TORUS-BM3 Part B freeze, 2026-12-02T01:57:39Z, generated from bm3_A.jsonl, before any StructuralIdentifiability.jl run.
+14f01c865b7e262124223f54f6e81af5fee02ead714671ce897c22226b43ddea  ../bm3_A.jsonl
+b1c705bc78ffca5cf9960412c12b0f8a723958f68fec5f33e2455d397e6beb82  predictions.json
+7a3ded0e749c51728319b91d7a9d24935515f1f2d1d105f7e8a644275214e342  manifest.txt
+3771ea69f73dc0ee739b7e1cfae21a1ab67b242a2f3722cde2dd5103cc9761cd  run_bm3.py
+be072758e9d91f0a80abf242942c8e1007c7dccca2c22b44ec923453fe513687  all 450 Julia files (sha256 of their sorted sha256 list)

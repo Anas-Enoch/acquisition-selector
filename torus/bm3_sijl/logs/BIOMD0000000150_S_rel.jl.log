@@ -1,0 +1,14 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK2cycA, x_CyclinA, x_Cdk2, x_CDK2cycA_star_
+[ Info: Parameters: c_CDK2cycA, c_CDK2cycA_star_, c_Cdk2, c_CyclinA, p_Activation__kb, p_Activation__kf, p_Binding__kb, p_Binding__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.458771458 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.806145166 seconds
+[ Info: Dimensions of the Wronskians [4, 3, 3, 3]
+[ Info: Ranks of the Wronskians computed in 0.007634667 seconds
+[ Info: Global identifiability assessed in 8.622890375 seconds

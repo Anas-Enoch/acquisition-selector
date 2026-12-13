@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_normalized_normal_cell_n, x_normalized_pre_cancer_cell_g, x_normalized_cancer_cell_a
+[ Info: Parameters: c_normalized_cancer_cell_a, p_K, p_K_A, p_beta_1, p_beta_2, p_beta_3, p_beta_4, p_beta_5, p_beta_6, p_delta, p_mu_A, p_mu_G, p_mu_N, p_r_A, p_r_G, p_r_N, p_xi, p_xi_A, p_xi_G
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.416925458 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.977093708 seconds
+[ Info: Dimensions of the Wronskians [5, 10, 8]
+[ Info: Ranks of the Wronskians computed in 0.007517209 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 6.411198334
+[ Info: Selecting generators in 0.060408417
+[ Info: Inclusion checked with probability 0.9955 in 2.90940325 seconds
+[ Info: Global identifiability assessed in 25.165701167 seconds

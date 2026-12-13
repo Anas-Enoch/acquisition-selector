@@ -1,0 +1,15 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_B, x_P, x_A, x_T
+[ Info: Parameters: c_A, c_B, c_P, c_T, p_a, p_b, p_beta_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r, p_r_1, p_r_2, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Note: the input model has nontrivial submodels. If the computation for the full model will be too heavy, you may want to try to first analyze one of the submodels. They can be produced using function `find_submodels`
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 3.670203333 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.851491541 seconds
+[ Info: Dimensions of the Wronskians [3, 4, 3, 4]
+[ Info: Ranks of the Wronskians computed in 0.007387 seconds
+[ Info: Global identifiability assessed in 8.443019666 seconds

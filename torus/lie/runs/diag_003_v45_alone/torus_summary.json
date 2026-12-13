@@ -1,0 +1,140 @@
+{
+  "models": 1,
+  "analysed": 1,
+  "not_analysed": {},
+  "dynamic": {
+    "median_dim_g": 1.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "flux_needed": {
+      "share": 0.0,
+      "n": 1
+    },
+    "median_abs_conc_needed": 1.0,
+    "median_species": 3.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 1
+    },
+    "has_synergy_pair": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 1
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 1
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 1
+    },
+    "g_finite_max_residual": 9.912712992534608e-15,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "steady": {
+    "median_dim_g": 4.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 1
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.0,
+      "n": 1
+    },
+    "flux_needed": {
+      "share": 1.0,
+      "n": 1
+    },
+    "median_abs_conc_needed": 1.0,
+    "median_species": 3.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 1
+    },
+    "has_synergy_pair": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 1
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 1
+    },
+    "numeric_check_match": {
+      "share": 1.0,
+      "n": 1
+    },
+    "numeric_check_validated": {
+      "share": 1.0,
+      "n": 1
+    },
+    "g_finite_max_residual": 5.772059366903652e-15,
+    "numeric_extra_dirs_not_symmetries": 0,
+    "numeric_extra_dirs_exact_missed": 0,
+    "numeric_dims_differ": []
+  },
+  "trajectory": {
+    "n": 1,
+    "statuses": {
+      "ok": 1
+    },
+    "pass_rate": 1.0,
+    "max_rel_err": 5.483835313181883e-15,
+    "control_ok_rate": 1.0,
+    "failures": []
+  },
+  "parse_check": {
+    "n": 1,
+    "max_rel_err": 2.18311468131183e-16,
+    "over_1e_6": []
+  },
+  "code_sha256": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52",
+  "seed": 20261011,
+  "engine_version": "4.5",
+  "test_hook": null,
+  "guard": {
+    "status": {
+      "completed": 1,
+      "incomplete": 0,
+      "not_completed": 0
+    },
+    "records_without_guard_status": 0,
+    "files_with_guard_entries": [],
+    "exact_stoichiometry_unsupported": []
+  }
+}

@@ -1,0 +1,20 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_H1, x_H2, x_M1, x_M2
+[ Info: Parameters: c_H2, c_M2, p_ah1, p_ah2, p_am1, p_am2, p_eh1, p_eh2, p_em1, p_em2, p_m1, p_m2, p_ph1, p_ph2, p_pm1, p_pm2, p_rm1, p_rm2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Functions to check involve states
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.350610333 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.05816825 seconds
+[ Info: Dimensions of the Wronskians [6, 6, 6, 7]
+[ Info: Ranks of the Wronskians computed in 0.008198542 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:04[K
+[ Info: Search for polynomial generators concluded in 2.410574292
+[ Info: Selecting generators in 0.029899666
+[ Info: Inclusion checked with probability 0.9955 in 3.042181333 seconds
+[ Info: Global identifiability assessed in 23.530166375 seconds
