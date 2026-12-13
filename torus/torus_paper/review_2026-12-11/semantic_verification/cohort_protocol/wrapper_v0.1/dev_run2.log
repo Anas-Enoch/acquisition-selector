@@ -1,0 +1,68 @@
+integrity: 57 of 57 freeze entries verified here; without a copy: 0
+control (v4.5) differences from the record: 0 exit 0
+adapter (v4.3): {'exit': 0, 'differences_outside_the_expected_ones': [], 'l1g_on_affected_files': {'FG14_dynamic_species_in_exponent_L2V4': {'verdict': 'FAIL', 'engine_status': 'ok', 'scanner': [['G14', 'reaction r1 exponent B']], 'as_in_expectations_v2': True}, 'FG14_dynamic_species_in_exponent_L3V1': {'verdict': 'FAIL', 'engine_status': 'ok', 'scanner': [['G14', 'reaction r1 exponent B']], 'as_in_expectations_v2': True}}, 'harness_own_verdict': 'NOT PASSED', 'mutation_and_control_rows': {'matched': 66, 'mismatched': 0, 'unexecuted': 0}}
+endpoint: {'v4.3': {'compared': 4688, 'mismatched': 56, 'instances': 44, 'basis_invariant': True, 'S3_holds': True}, 'v4.5': {'compared': 4688, 'mismatched': 56, 'instances': 44, 'basis_invariant': True, 'S3_holds': True}} errors: 0
+  MISMATCH v4.3 FIA6_nonrational L2V4 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 FIA6_nonrational L2V4 b O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 FIA6_nonrational L3V1 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 FIA6_nonrational L3V1 b O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 NC08_witness_closure L2V4 a O-abs.cap | expected None | actual 0
+  MISMATCH v4.3 NC08_witness_closure L2V4 b O-abs.cap | expected None | actual 0
+  MISMATCH v4.3 NC08_witness_closure L3V1 a O-abs.cap | expected None | actual 0
+  MISMATCH v4.3 NC08_witness_closure L3V1 b O-abs.cap | expected None | actual 0
+  MISMATCH v4.3 NC11_mixed_rational_nonrational L2V4 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 NC11_mixed_rational_nonrational L2V4 b O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 NC11_mixed_rational_nonrational L3V1 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 NC11_mixed_rational_nonrational L3V1 b O-abs.cap | expected None | actual 1
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a assignment p2.content | expected value-setting, nonzero | actual dependency
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a in_scope | expected [] | actual ['p2']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a independent_parameters | expected ['k1', 'k2', 'p1', 'p2'] | actual ['k1', 'k2', 'p1']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a movement | expected {'p1': 'free', 'k1': 'free', 'p2': 'free', 'k2': 'free'} | actual {'p1': 'free', 'k1': 'free', 'p2': 'dependent, rational, not identically zero', 'k2': 'fre
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a dim_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a status | expected certified compatible | actual unresolved
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a reason | expected no assignment in scope | actual domain
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a U | expected [{'p1': 1, 'x1': 1}, {'p2': 1, 'x2': 1}] | actual [{'p1': '1', 'x1': '1'}]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a L | expected [{'p1': 1, 'x1': 1}, {'p2': 1, 'x2': 1}] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.R | expected [2, 2, 2] | actual [0, 1, 2]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.certificates | expected ['p1', 'p2'] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.dim_L | expected 2 | actual 0
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.dim_U | expected 2 | actual 1
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.dim_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.lost | expected [] | actual ['p2']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.pi_common | expected {'L': 2, 'U': 2, 'g': 2, 'h': [2, 2]} | actual {'g': 2, 'L': 0, 'U': 1, 'h': [0, 1]}
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.pi_independent | expected {'L': 2, 'U': 2, 'g': 2, 'h': [2, 2]} | actual {'g': 1, 'L': 0, 'U': 1, 'h': [0, 1]}
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.pi_moving_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.retained | expected ['p1', 'p2'] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 a O-alg/O-rel.unresolved | expected [] | actual ['p1']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 b assignment p2.content | expected value-setting, nonzero | actual dependency
+  MISMATCH v4.3 NC12_value_setting_with_restriction L2V4 b movement | expected {'p1': 'free', 'k1': 'free', 'p2': 'fixed at a nonzero value', 'k2': 'free'} | actual {'p1': 'free', 'k1': 'free', 'p2': 'dependent, rational, not identically zero', 'k2': 'fre
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a assignment p2.content | expected value-setting, nonzero | actual dependency
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a in_scope | expected [] | actual ['p2']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a independent_parameters | expected ['k1', 'k2', 'p1', 'p2'] | actual ['k1', 'k2', 'p1']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a movement | expected {'p1': 'free', 'k1': 'free', 'p2': 'free', 'k2': 'free'} | actual {'p1': 'free', 'k1': 'free', 'p2': 'dependent, rational, not identically zero', 'k2': 'fre
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a dim_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a status | expected certified compatible | actual unresolved
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a reason | expected no assignment in scope | actual domain
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a U | expected [{'p1': 1, 'x1': 1}, {'p2': 1, 'x2': 1}] | actual [{'p1': '1', 'x1': '1'}]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a L | expected [{'p1': 1, 'x1': 1}, {'p2': 1, 'x2': 1}] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.R | expected [2, 2, 2] | actual [0, 1, 2]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.certificates | expected ['p1', 'p2'] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.dim_L | expected 2 | actual 0
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.dim_U | expected 2 | actual 1
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.dim_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.lost | expected [] | actual ['p2']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.pi_common | expected {'L': 2, 'U': 2, 'g': 2, 'h': [2, 2]} | actual {'g': 2, 'L': 0, 'U': 1, 'h': [0, 1]}
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.pi_independent | expected {'L': 2, 'U': 2, 'g': 2, 'h': [2, 2]} | actual {'g': 1, 'L': 0, 'U': 1, 'h': [0, 1]}
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.pi_moving_h | expected [2, 2] | actual [0, 1]
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.retained | expected ['p1', 'p2'] | actual []
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 a O-alg/O-rel.unresolved | expected [] | actual ['p1']
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 b assignment p2.content | expected value-setting, nonzero | actual dependency
+  MISMATCH v4.3 NC12_value_setting_with_restriction L3V1 b movement | expected {'p1': 'free', 'k1': 'free', 'p2': 'fixed at a nonzero value', 'k2': 'free'} | actual {'p1': 'free', 'k1': 'free', 'p2': 'dependent, rational, not identically zero', 'k2': 'fre
+  MISMATCH v4.5 FIA6_nonrational L2V4 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.5 FIA6_nonrational L2V4 b O-abs.cap | expected None | actual 1
+  MISMATCH v4.5 FIA6_nonrational L3V1 a O-abs.cap | expected None | actual 1
+  MISMATCH v4.5 FIA6_nonrational L3V1 b O-abs.cap | expected None | actual 1
+frozen l2c differences: 40
+E3: {'files': 71, 'item3_tier1_done': 64, 'applicable': 64, 'hash_equal': 64, 'item3_not_equal': [], 'item3_other': ['nonrational / None'], 'saturation_tested': 69, 'saturation_ok': 69, 'order_tested': 67, 'order_ok': 67, 'models_of_dimension_zero': 2, 'wrapper_errors': []} controls {'dimension_zero_hash_is_hash_of_empty_list': True} qualified True
+timings: {'integrity': 0.06, 'suite_control_v45': 18.17, 'suite_adapter_v43': 15.62, 'endpoint_acceptance': 3.36, 'e3_qualification': 1.96, 'total': 39.38}
+DECISION: {'control_reproduces_record': True, 'adapter_only_expected_differences': True, 'endpoint_v43_all_as_expected': False, 'endpoint_v45_all_as_expected': False, 'e3_qualified': True, 'acceptance': 'FAIL'}

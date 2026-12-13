@@ -1,0 +1,3 @@
+{"event": "refused", "reason": "budget", "remaining_s": 1000.0, "t": 1797115123.8237534, "utc": "2026-12-12T22:38:43Z", "window_s": 40.0}
+{"chunk_log": "A_20261212T223843Z.txt", "deadline": 1797115263.9014032, "event": "launch", "launch": 1797115123.9014032, "pas": "A", "pin": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa", "remaining_s": 1100.0, "t": 1797115123.9549048, "utc": "2026-12-12T22:38:43Z", "window_s": 140.0}
+{"event": "end", "rc": 0, "t": 1797115127.3328424, "utc": "2026-12-12T22:38:47Z"}

@@ -1,0 +1,60 @@
+{
+ "decision_script": "cw_decide_E1.py version 1.0",
+ "criterion": "owner directive of 2026-12-12, section 4, strict",
+ "run_started": "2026-12-12T04:07:55Z",
+ "conditions": {
+  "integrity_before: 57 of 57 freeze entries verified, none without a copy, no problem": true,
+  "integrity_before: the four constituent manifests verify, fixture and harness manifests are those of record": true,
+  "integrity_after: freeze manifest unchanged and no verified entry changed during the run": true,
+  "adapter: wrapper v0.1 files as hashed, supplementary manifest verified, one substitution, corrected expectations selected": true,
+  "input selection took effect: the 24 disputed rows carry the corrected expected values": true,
+  "control: frozen harness reproduces the results of record with no difference, exit 0, verdict PASSED": true,
+  "control: mutation and control rows 66 matched, 0 mismatched, 0 unexecuted": true,
+  "engine v4.3 as side T: exit 0, only the differences written down beforehand, both FG14 verdicts as expected": true,
+  "engine v4.3 as side T: mutation and control rows 66 matched, 0 mismatched, 0 unexecuted": true,
+  "endpoint, engine v4.3: 4,688 of 4,688 compared values as expected, 44 instances": true,
+  "endpoint, engine v4.3: change-of-basis invariance in every block and S3 in every regime": true,
+  "endpoint, engine v4.5: 4,688 of 4,688 compared values as expected, 44 instances": true,
+  "endpoint, engine v4.5: change-of-basis invariance in every block and S3 in every regime": true,
+  "endpoint: no execution error": true,
+  "E3: qualified (hash equal to item 3 in every applicable file, saturation, coordinate order, dimension zero, no wrapper error)": true,
+  "driver's own decision line reads PASS": true
+ },
+ "conditions_total": 16,
+ "conditions_met": 16,
+ "e3_counts": {
+  "files": 71,
+  "item3_tier1_done": 64,
+  "applicable": 64,
+  "hash_equal": 64,
+  "item3_not_equal": [],
+  "item3_other": [
+   "nonrational / None"
+  ],
+  "saturation_tested": 69,
+  "saturation_ok": 69,
+  "order_tested": 67,
+  "order_ok": 67,
+  "models_of_dimension_zero": 2,
+  "wrapper_errors": []
+ },
+ "endpoint_summary": {
+  "v4.3": {
+   "compared": 4688,
+   "mismatched": 0,
+   "instances": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  },
+  "v4.5": {
+   "compared": 4688,
+   "mismatched": 0,
+   "instances": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  }
+ },
+ "frozen_l2c_differences": 40,
+ "corrective_acceptance": "PASS",
+ "original_acceptance_of_record": "FAIL (wrapper v0.1 run of 2026-12-12T03:44:18Z, results 6f659bba...; unchanged by this run)"
+}

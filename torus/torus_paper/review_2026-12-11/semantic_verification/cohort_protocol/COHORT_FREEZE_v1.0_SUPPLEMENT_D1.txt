@@ -1,0 +1,29 @@
+# TORUS cohort semantic audit: supplementary manifest D1 (owner decisions; historical Julia extraction, pre-run). Written 2026-12-12T16:21:18Z, before the extraction.
+# Owner directive of 2026-12-12 (Final Qualification Ruling and Historical Extraction Authorisation). It adds to freeze v1.0 and supplements E1 and B1; it replaces nothing.
+# Paths are relative to the repository root. Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# No cohort model was run. The wrapper was not modified. No git commit was made.
+#
+# A. Owner-decision supplement and the read-only inspection it requires
+1f727066a013beda6e160f69cd74e945c1a9fa6ac8960e91eb10dfbbcdfaedd8  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D1_2026-12-12.md
+376ddee0db8421dec286bfe6078afb3a65091f63e8918d585085652c81c4d2f2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/precedence_inspection_v0.2/KNOWN_QUANTITY_PRECEDENCE_INSPECTION_v0.2.md
+92184eae9d72b681741df4c23d57894fde11383bf1e822a21b9bc576ef1d547e  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/precedence_inspection_v0.2/PROBE_known_exponent_is_assignment_target_L3V1.xml
+dbd26bdb59355a67a6b1220e6fe492af89d6e62871b64da8be813faded8f41d2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/precedence_inspection_v0.2/probe_output.json
+#
+# B. Extraction: run script (the two frozen commands plus recording) and bookkeeping script, both written before the run
+fb5c9766f44f26df57720eb1278446e81b9a8309816c952bd0aa7d8c4726aaf7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/julia_extraction_v1/run_historical_extraction_v1.zsh
+fe69903a16ebca22c6eacc652e963d51ef4fbf31f4b887060a7316513a3e60eb  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/julia_extraction_v1/check_extraction_v1.py
+#
+# C. Frozen inputs of the extraction, unchanged (the 495 Julia source files are bound by the inventory below)
+72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976  torus_paper/review_2026-12-11/semantic_verification/fixture_qualification_v3/julia/extract_models.jl
+41b0638f4ebabfcc16edd2675f3a419b1fd0d3446a95605e4956af69b9915634  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/frozen_v1/COHORT_SOURCE_INVENTORY_v0.2.tsv
+7d64f424b948b73e159226206f7a209726f52f5463376aaeab5762096009c506  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/frozen_v1/COHORT_POPULATIONS_v0.2.json
+09fda7872b86b8ae02f2baf4c5089aabd17072a6508e2660284b956765a42de5  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/frozen_v1/SYMBOL_MAPS_DRYRUN_v0.2.json
+#
+# D. Records this supplement depends on, unchanged
+328dc489e732526e8e8d812867c2525d7feb110d8b866cb78f265290fb6e2861  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0.txt
+eec9fe7e50106af340aa447b19c618f92f1f42ef8b52ec1e578f4f166914a5f1  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt
+a556fbf78bf9e3a260f55848dff31734818228602b8bfeb26e03a6efdcf72844  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_B1.txt
+7d7120b4e03c6213a6d98768cb92e9e0feaddd16fac3cb1be4dcec8e005d2380  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2/WRAPPER_v0.2.sha256
+0702763f20ecb651c510b8fe963cf8d3f01d1d05525b59eac84219c9801bf642  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2/DELIVERABLES_v0.2.sha256
+5f84cd534dd7a10debb7fbcd1278995d5652db5024d2a1ce85605e3e480e4ab7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2/cw_endpoint.py
+084ba9f49efe239154cb795e035f95f615668a56f9023228f65ddbd07dbb8196  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2/qualification_run/QUALIFICATION_DECISION_v0.2.json

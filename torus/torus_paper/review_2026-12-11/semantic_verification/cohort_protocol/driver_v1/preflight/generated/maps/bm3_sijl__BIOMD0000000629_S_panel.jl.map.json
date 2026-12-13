@@ -1,0 +1,60 @@
+{
+ "gains": [
+  [
+   "CA",
+   "c_CA"
+  ],
+  [
+   "LR",
+   "c_LR"
+  ],
+  [
+   "LRCA",
+   "c_LRCA"
+  ],
+  [
+   "R",
+   "c_R"
+  ]
+ ],
+ "parameters": [
+  [
+   "LRCA_complx::k1",
+   "p_LRCA_complx__k1"
+  ],
+  [
+   "LRCA_complx::k2",
+   "p_LRCA_complx__k2"
+  ],
+  [
+   "LR_complx::k1",
+   "p_LR_complx__k1"
+  ],
+  [
+   "LR_complx::k2",
+   "p_LR_complx__k2"
+  ]
+ ],
+ "states": [
+  [
+   "CA",
+   "x_CA"
+  ],
+  [
+   "L",
+   "x_L"
+  ],
+  [
+   "LR",
+   "x_LR"
+  ],
+  [
+   "LRCA",
+   "x_LRCA"
+  ],
+  [
+   "R",
+   "x_R"
+  ]
+ ]
+}

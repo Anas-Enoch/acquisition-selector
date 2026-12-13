@@ -1,0 +1,2231 @@
+{
+ "aggregation": {
+  "blocks": 16,
+  "by_status": {
+   "certified compatible": 2,
+   "demonstrated reduction": 5,
+   "no admissible configuration": 2,
+   "unresolved": 7
+  },
+  "rule": "A block without an interval is counted under its status and listed; it contributes to no sum and no ratio, and no zero is written in its place. The sums over all 16 blocks equal the sums over the 14 blocks that have an interval.",
+  "sum_dim_g": 33,
+  "sum_dim_h_high": 24,
+  "sum_dim_h_low": 9,
+  "what": "tally over the 16 targeted blocks of engine v4.3, Level 3 Version 1, contract b",
+  "with_interval": 14,
+  "without_interval": [
+   "B3a_identically_zero_restriction",
+   "B6c_fixed_target_denominator"
+  ]
+ },
+ "auxiliary_classes": {
+  "fixed": "a quantity whose value the contract holds: a compartment size, or an auxiliary target of a value-setting initial assignment; it is substituted and never remains",
+  "free": "a global parameter that is not the target of a rule or of an initial assignment: TORUS treats every such parameter as an unknown that may scale, and neither contract holds its value",
+  "unresolved": "anything else that remains (a species outside the unknowns, a compartment without size, time, an unknown identifier): conservative fallback L = 0, U = g"
+ },
+ "cases": {
+  "B1a_auxiliary_free": {
+   "analytic": "q is a free parameter of the model, so it may scale with p1: h = g, dimension 1, under both contracts.",
+   "branch": "B1",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "aux:free"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "p1": "unresolved"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "retained": [
+        "p1"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "model": "ONE: dx1/dt = p1 - k1*x1; global parameter q = 3 (constant, in no rate law); p1 := 2*q",
+   "parameters": [
+    "p1",
+    "k1"
+   ]
+  },
+  "B1b_auxiliary_fixed_by_assignment": {
+   "analytic": "q is fixed by its own value-setting assignment and is eliminated: p1 := 6. Contract a relaxes values: h = g. Contract b holds p1 at 6: w_p1 = 0, h = 0. This is the fixed, non-zero auxiliary of the directive.",
+   "branch": "B1",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "aux-target:value-set-substituted"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "p1": "free"
+     },
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "p1"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "retained": [
+        "p1"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [],
+     "U": [],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "aux-target:value-set-substituted"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "p1": "fixed at a nonzero value"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1"
+       ],
+       "retained": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    }
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "model": "ONE; global parameter q in no rate law; q := 3; p1 := 2*q",
+   "parameters": [
+    "p1",
+    "k1"
+   ]
+  },
+  "B1c_auxiliary_unresolved": {
+   "analytic": "Whether the quantity of s0 may scale is not established by the contract. Conservative fallback: L = 0, U = g. The true dimension is 1 if s0 is free and 0 if it is held; both lie in [0, 1].",
+   "branch": "B1",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "aux:unresolved",
+      "fallback"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "k1": "unresolved",
+      "p1": "unresolved"
+     },
+     "reason_contains": [
+      "auxiliary symbol"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "model": "ONE; species s0 (boundary, constant, in no reaction and no rate law); p1 := 2*s0",
+   "parameters": [
+    "p1",
+    "k1"
+   ]
+  },
+  "B2a_rule_defined_symbol": {
+   "analytic": "Following the rule, p2 = 6*k1 and w_k1 = 0 on g, so h = span(m1), dimension 1. The wrapper does not follow rules: it must give L = 0 and U = g and no certificate. 1 lies in [0, 2].",
+   "branch": "B2",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "deps:rule-defined",
+      "fallback"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      2
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "k1": "unresolved",
+      "k2": "unresolved",
+      "p1": "unresolved",
+      "p2": "unresolved"
+     },
+     "reason_contains": [
+      "dependencies not enumerated"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        2
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD: dx_i/dt = p_i - k_i*x_i, i = 1, 2; parameter r with assignment rule r = 2*k1; p2 := 3*r",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B2b_function_call": {
+   "analytic": "Expanding f, p2 = 2*p1 and h = span(m1 + m2), dimension 1. The wrapper does not expand function definitions: L = 0, U = g, no certificate. 1 lies in [0, 2].",
+   "branch": "B2",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "deps:function-call",
+      "fallback"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      2
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "k1": "unresolved",
+      "k2": "unresolved",
+      "p1": "unresolved",
+      "p2": "unresolved"
+     },
+     "reason_contains": [
+      "dependencies not enumerated"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        2
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD; function definition f(a) = 2*a; p2 := f(p1)",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B3a_identically_zero_restriction": {
+   "analytic": "The written denominator is identically zero: the expression has no value at any configuration, under either contract. It is not a value-setting assignment. No interval, ratio or regime output exists.",
+   "branch": "B3",
+   "contracts": {
+    "a": {
+     "absent": [
+      "dim_h",
+      "U",
+      "L",
+      "cap",
+      "regimes",
+      "movement"
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "domain:empty-proven"
+     ],
+     "reason": "a restriction is identically zero",
+     "status": "no admissible configuration"
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD; p2 := p1/(p1 - p1)",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B4a_exp_denominator_retained_direction": {
+   "analytic": "h requires w_p1 = 0 and w_p2 = w_p3: h = span(m2 + m3), dimension 1. Along m2 + m3 the value of p1 does not change, so the written restriction exp(p1) + 1 != 0 and the dependency are both preserved: the retained direction is justified. The joint domain is not established (exp inside a denominator), so U = g. The frozen witness search needs a single-term residual and the denominator c + 1 has two terms: no witness, no cap.",
+   "branch": "B4",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p2": 1,
+       "p3": 1,
+       "x2": 1,
+       "x3": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      },
+      {
+       "p3": 1,
+       "x3": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "exp-in-denominator"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      3
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "k1": "unresolved",
+      "k2": "unresolved",
+      "k3": "unresolved",
+      "p1": "unresolved",
+      "p2": "unresolved",
+      "p3": "unresolved"
+     },
+     "reason_contains": [
+      "non-rational",
+      "joint domain not established"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        3,
+        3
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 3,
+       "dim_g": 3,
+       "dim_h": [
+        1,
+        3
+       ],
+       "lost": [],
+       "retained": [
+        "p2",
+        "p3"
+       ],
+       "unresolved": [
+        "p1"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    },
+    {
+     "p3": 1,
+     "x3": 1
+    }
+   ],
+   "model": "MOD3: three modules; p2 := p3/(exp(p1) + 1)",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2",
+    "p3",
+    "k3"
+   ]
+  },
+  "B4b_exp_denominator_binding_restriction": {
+   "analytic": "In lowest terms p2 = p3 on the domain exp(p1) != p3. A scaling of p3 moves an admissible point onto the excluded set, and so does a scaling of p1: on a positive base domain h = 0. Without the restriction the direction m2 + m3 would be kept; reading the restriction must drop it: L = 0. U = g (joint domain not established).",
+   "branch": "B4",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      },
+      {
+       "p3": 1,
+       "x3": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "exp-in-denominator"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      3
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "k1": "unresolved",
+      "k2": "unresolved",
+      "k3": "unresolved",
+      "p1": "unresolved",
+      "p2": "unresolved",
+      "p3": "unresolved"
+     },
+     "reason_contains": [
+      "domain",
+      "joint domain not established"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        3,
+        3
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 3,
+       "dim_g": 3,
+       "dim_h": [
+        0,
+        3
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1",
+        "p2",
+        "p3"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    },
+    {
+     "p3": 1,
+     "x3": 1
+    }
+   ],
+   "model": "MOD3; p2 := p3*(exp(p1) - p3)/(exp(p1) - p3)",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2",
+    "p3",
+    "k3"
+   ]
+  },
+  "B5a_local_parameters_shared_name": {
+   "analytic": "The assignment targets the global k only: w_k = w_d3 = 0 on g. h = span(a1, a2), dimension 2: the two local directions are kept and the global one is lost. An implementation that maps the name k to a local parameter loses the wrong direction.",
+   "branch": "B5",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "r1::k": 1,
+       "x1": 1
+      },
+      {
+       "r2::k": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "r1::k": 1,
+       "x1": 1
+      },
+      {
+       "r2::k": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "local-parameters:injective"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      2,
+      2
+     ],
+     "in_scope": [
+      "k"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "d1": "free",
+      "d2": "free",
+      "d3": "free",
+      "k": "dependent, rational, not identically zero",
+      "r1::k": "free",
+      "r2::k": "free"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        2,
+        2,
+        3
+       ],
+       "cap": null,
+       "certificates": [
+        "r1::k",
+        "r2::k"
+       ],
+       "dim_L": 2,
+       "dim_U": 2,
+       "dim_g": 3,
+       "dim_h": [
+        2,
+        2
+       ],
+       "lost": [
+        "k"
+       ],
+       "retained": [
+        "r1::k",
+        "r2::k"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "r1::k": 1,
+     "x1": 1
+    },
+    {
+     "r2::k": 1,
+     "x2": 1
+    },
+    {
+     "k": 1,
+     "x3": 1
+    }
+   ],
+   "model": "dx_i/dt = k - d_i*x_i, i = 1, 2, 3; in r1 and r2 the symbol k is reaction-local, in r3 it is the global k; k := 2*d3",
+   "parameters": [
+    "k",
+    "d1",
+    "d2",
+    "d3",
+    "r1::k",
+    "r2::k"
+   ]
+  },
+  "B5b_local_parameter_collision": {
+   "analytic": "Truth: w_r1__k = w_d4 = 0, h = span(a1, a2, a3), dimension 3. Wrapper v0.1 writes the local parameter r1::k as the symbol r1__k, the same symbol as the global parameter: the mapping is not injective and the constraint can land on the wrong coordinate. Required: detect it, L = 0, U = g, no certificate and no exclusion. 3 lies in [0, 4].",
+   "branch": "B5",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "r1::k": 1,
+       "x1": 1
+      },
+      {
+       "r2::k": 1,
+       "x2": 1
+      },
+      {
+       "k": 1,
+       "x3": 1
+      },
+      {
+       "r1__k": 1,
+       "x4": 1
+      }
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "symbols:non-injective",
+      "fallback"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      4
+     ],
+     "in_scope": [
+      "r1__k"
+     ],
+     "joint_domain": "not established",
+     "movement": {
+      "d1": "unresolved",
+      "d2": "unresolved",
+      "d3": "unresolved",
+      "d4": "unresolved",
+      "k": "unresolved",
+      "r1::k": "unresolved",
+      "r1__k": "unresolved",
+      "r2::k": "unresolved"
+     },
+     "reason_contains": [
+      "symbol mapping not injective"
+     ],
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        4,
+        4
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 4,
+       "dim_g": 4,
+       "dim_h": [
+        0,
+        4
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "k",
+        "r1::k",
+        "r1__k",
+        "r2::k"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "r1::k": 1,
+     "x1": 1
+    },
+    {
+     "r2::k": 1,
+     "x2": 1
+    },
+    {
+     "k": 1,
+     "x3": 1
+    },
+    {
+     "r1__k": 1,
+     "x4": 1
+    }
+   ],
+   "model": "As B5a, with a fourth module dx4/dt = r1__k - d4*x4 whose production parameter is the GLOBAL parameter named r1__k; r1__k := 2*d4",
+   "parameters": [
+    "k",
+    "d1",
+    "d2",
+    "d3",
+    "r1::k",
+    "r2::k",
+    "d4",
+    "r1__k"
+   ]
+  },
+  "B6a_fixed_target_downstream": {
+   "analytic": "Contract a: the value of p1 is relaxed, p2 = 2*p1 stays: h = span(m1 + m2), dimension 1. Contract b: p1 = 3 and then p2 = 6 are both held: w_p1 = w_p2 = 0, h = 0.",
+   "branch": "B6",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "p1": "free",
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": {
+     "L": [],
+     "U": [],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "contract-b:fixed-target-substituted"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p1",
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "p1": "fixed at a nonzero value",
+      "p2": "fixed at a nonzero value"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1",
+        "p2"
+       ],
+       "retained": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    }
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD; p1 := 3; p2 := 2*p1",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B6b_fixed_target_chain": {
+   "analytic": "Contract a: w_p2 = w_p1 and w_p3 = w_p2 = w_p1: h = span(m1 + m2 + m3), dimension 1. Contract b: 3, 6, 9 are held one after the other: h = 0.",
+   "branch": "B6",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "p3": 1,
+       "x1": 1,
+       "x2": 1,
+       "x3": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "p3": 1,
+       "x1": 1,
+       "x2": 1,
+       "x3": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2",
+      "p3"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "k3": "free",
+      "p1": "free",
+      "p2": "dependent, rational, not identically zero",
+      "p3": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        3
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2",
+        "p3"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 3,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "retained": [
+        "p1",
+        "p2",
+        "p3"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": {
+     "L": [],
+     "U": [],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "contract-b:fixed-target-substituted"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p1",
+      "p2",
+      "p3"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "k3": "free",
+      "p1": "fixed at a nonzero value",
+      "p2": "fixed at a nonzero value",
+      "p3": "fixed at a nonzero value"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        3
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 3,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1",
+        "p2",
+        "p3"
+       ],
+       "retained": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    }
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    },
+    {
+     "p3": 1,
+     "x3": 1
+    }
+   ],
+   "model": "MOD3; p1 := 3; p2 := 2*p1; p3 := p2 + p1",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2",
+    "p3",
+    "k3"
+   ]
+  },
+  "B6c_fixed_target_denominator": {
+   "analytic": "Contract a: p2 = 1/(p1 - 1) is not homogeneous: w_p1 = 0 and w_p2 = 0, h = 0. Contract b: p1 is held at 1 and the written denominator p1 - 1 becomes identically zero: no admissible configuration. The restriction must survive the substitution.",
+   "branch": "B6",
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "p1": "free",
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1",
+        "p2"
+       ],
+       "retained": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": {
+     "absent": [
+      "dim_h",
+      "U",
+      "L",
+      "cap",
+      "regimes",
+      "movement"
+     ],
+     "branches_forbidden": [],
+     "branches_required": [
+      "contract-b:fixed-target-substituted",
+      "domain:empty-proven"
+     ],
+     "reason": "a restriction is identically zero",
+     "status": "no admissible configuration"
+    }
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD; p1 := 1; p2 := 1/(p1 - 1)",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B6d_fixed_zero_target_downstream": {
+   "analytic": "Contract a: h = span(m1 + m2), dimension 1. Contract b: p1 is held at 0 and p2 at 0; a value of zero constrains the configuration and not the weight, so h = g, dimension 2, and neither parameter moves.",
+   "branch": "B6",
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "p1": "free",
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "contract-b:fixed-target-substituted"
+     ],
+     "cap": null,
+     "closure": false,
+     "dim_h": [
+      2,
+      2
+     ],
+     "in_scope": [
+      "p1",
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "k1": "free",
+      "k2": "free",
+      "p1": "identically zero",
+      "p2": "identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        2,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 2,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        2,
+        2
+       ],
+       "lost": [],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    }
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "model": "MOD; p1 := 0; p2 := 2*p1",
+   "parameters": [
+    "p1",
+    "k1",
+    "p2",
+    "k2"
+   ]
+  },
+  "B7a_restricted_cap_with_closure": {
+   "analytic": "g = span(e1, {x: 1}) with e1 = {p1: 1, p2: -1}. The relation forces w_p1 = 0 and then w_p2 = 0: h = span({x: 1}), dimension 1. L = span({x: 1}), U = g. Witness e1 at p1 = 1, p2 = e, x = 1, lambda = 2: scaled p2 is e/2, the relation requires exp(2). Global cap 2 - 1 = 1 = dim L: closure, h = L. Under absolute observations the restricted upper algebra is span(e1) before closure and contains the witness: cap min(1, 1 - 1) = 0. NOTE: because the global cap already closes the interval, the restricted cap does not change the bound in this case; B7b is the case where it does.",
+   "branch": "B7",
+   "cap_trace_O_abs": {
+    "branch": "first",
+    "dim_restricted_upper_before_closure": 1,
+    "witness_in_restricted_upper": true
+   },
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "x": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": -1
+      },
+      {
+       "x": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "witness:extended-search",
+      "cap:restricted-first-branch"
+     ],
+     "cap": 1,
+     "closure": true,
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "p1": "free",
+      "p2": "unresolved"
+     },
+     "reason": "witness closure",
+     "regimes": {
+      "O-abs": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": 0,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1",
+        "p2"
+       ],
+       "retained": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": 1,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [
+        "p1",
+        "p2"
+       ],
+       "retained": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": {
+      "in_span": [
+       {
+        "p1": 1,
+        "p2": -1
+       }
+      ]
+     }
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "p2": -1
+    },
+    {
+     "x": 1
+    }
+   ],
+   "model": "dx/dt = -p1*p2*x; p2 := exp(p1)   (the control of the owner's directive)",
+   "parameters": [
+    "p1",
+    "p2"
+   ],
+   "verification": [
+    {
+     "direction": {
+      "p1": 1,
+      "p2": -1
+     },
+     "expect": {
+      "O_abs_cap": 0,
+      "O_abs_cap_branch": "first",
+      "O_abs_dim_h": [
+       0,
+       0
+      ],
+      "cap": 1,
+      "closure": true,
+      "dim_h": [
+       1,
+       1
+      ],
+      "member_of_U": true,
+      "member_of_restricted_upper": true,
+      "scaled_target_value": "E/2",
+      "value_the_relation_requires": "exp(2)",
+      "verified": true,
+      "violated_relation_target": "p2"
+     },
+     "lam": 2,
+     "name": "explicit witness of the directive",
+     "point": {
+      "p1": "1",
+      "p2": "E",
+      "x": "1"
+     }
+    },
+    {
+     "direction": {
+      "x": 1
+     },
+     "expect": {
+      "O_abs_cap": null,
+      "O_abs_dim_h": [
+       0,
+       1
+      ],
+      "cap": null,
+      "dim_h": [
+       1,
+       2
+      ],
+      "verified": false
+     },
+     "lam": 2,
+     "name": "negative control: a direction of h is not a witness",
+     "point": {
+      "p1": "1",
+      "p2": "E",
+      "x": "1"
+     }
+    }
+   ]
+  },
+  "B7b_restricted_cap_without_closure": {
+   "analytic": "g = span(e1, e2, {x1: 1}, {x2: 1}), dimension 4. h = span({x1: 1}, {x2: 1}), dimension 2; under absolute observations h = 0. L = span({x1: 1}, {x2: 1}), U = g. Any witness gives the global cap 3 > dim L: no closure, dim h in [2, 3]. Under absolute observations the restricted upper algebra is span(e1, e2), dimension 2. A witness inside it gives the cap min(3, 2 - 1) = 1 and dim h in [0, 1]; without the first branch of A1 3.4 the bound would be 2. A witness outside it (e1 + {x1: 1}) gives the inherited cap 3 and the bound 2.",
+   "branch": "B7",
+   "cap_trace_O_abs": {
+    "branch": "first",
+    "dim_restricted_upper_before_closure": 2,
+    "witness_in_restricted_upper": true
+   },
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "x1": 1
+      },
+      {
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": -1
+      },
+      {
+       "x1": 1
+      },
+      {
+       "p3": 1,
+       "p4": -1
+      },
+      {
+       "x2": 1
+      }
+     ],
+     "branches_forbidden": [
+      "fallback"
+     ],
+     "branches_required": [
+      "witness:extended-search",
+      "cap:restricted-first-branch"
+     ],
+     "cap": 3,
+     "closure": false,
+     "dim_h": [
+      2,
+      3
+     ],
+     "in_scope": [
+      "p2",
+      "p4"
+     ],
+     "joint_domain": "established",
+     "movement": {
+      "p1": "free",
+      "p2": "unresolved",
+      "p3": "free",
+      "p4": "unresolved"
+     },
+     "reason": "non-rational",
+     "regimes": {
+      "O-abs": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": 1,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+       ]
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        2,
+        2
+       ],
+       "cap": 3,
+       "certificates": [],
+       "dim_L": 2,
+       "dim_U": 4,
+       "dim_g": 4,
+       "dim_h": [
+        2,
+        3
+       ],
+       "lost": [],
+       "retained": [],
+       "unresolved": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": {
+      "in_span": [
+       {
+        "p1": 1,
+        "p2": -1
+       },
+       {
+        "p3": 1,
+        "p4": -1
+       }
+      ]
+     }
+    },
+    "b": "same as a"
+   },
+   "g": [
+    {
+     "p1": 1,
+     "p2": -1
+    },
+    {
+     "x1": 1
+    },
+    {
+     "p3": 1,
+     "p4": -1
+    },
+    {
+     "x2": 1
+    }
+   ],
+   "model": "dx1/dt = -p1*p2*x1, dx2/dt = -p3*p4*x2; p2 := exp(p1); p4 := exp(p3)   (added by the author: see the note in B7a)",
+   "parameters": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "verification": [
+    {
+     "direction": {
+      "p1": 1,
+      "p2": -1
+     },
+     "expect": {
+      "O_abs_cap": 1,
+      "O_abs_cap_branch": "first",
+      "O_abs_dim_h": [
+       0,
+       1
+      ],
+      "cap": 3,
+      "closure": false,
+      "dim_h": [
+       2,
+       3
+      ],
+      "member_of_U": true,
+      "member_of_restricted_upper": true,
+      "scaled_target_value": "E/2",
+      "value_the_relation_requires": "exp(2)",
+      "verified": true,
+      "violated_relation_target": "p2"
+     },
+     "lam": 2,
+     "name": "witness inside the restricted algebra (first branch)",
+     "point": {
+      "p1": "1",
+      "p2": "E",
+      "p3": "1",
+      "p4": "E",
+      "x1": "1",
+      "x2": "1"
+     }
+    },
+    {
+     "direction": {
+      "p1": 1,
+      "p2": -1,
+      "x1": 1
+     },
+     "expect": {
+      "O_abs_cap": 3,
+      "O_abs_cap_branch": "second",
+      "O_abs_dim_h": [
+       0,
+       2
+      ],
+      "cap": 3,
+      "closure": false,
+      "dim_h": [
+       2,
+       3
+      ],
+      "member_of_U": true,
+      "member_of_restricted_upper": false,
+      "scaled_target_value": "E/2",
+      "value_the_relation_requires": "exp(2)",
+      "verified": true,
+      "violated_relation_target": "p2"
+     },
+     "lam": 2,
+     "name": "witness outside the restricted algebra (second branch)",
+     "point": {
+      "p1": "1",
+      "p2": "E",
+      "p3": "1",
+      "p4": "E",
+      "x1": "1",
+      "x2": "1"
+     }
+    },
+    {
+     "direction": {
+      "x1": 1
+     },
+     "expect": {
+      "O_abs_cap": null,
+      "O_abs_dim_h": [
+       0,
+       2
+      ],
+      "cap": null,
+      "dim_h": [
+       2,
+       4
+      ],
+      "verified": false
+     },
+     "lam": 2,
+     "name": "negative control: a direction of h is not a witness",
+     "point": {
+      "p1": "1",
+      "p2": "E",
+      "p3": "1",
+      "p4": "E",
+      "x1": "1",
+      "x2": "1"
+     }
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "absent": "absent: the output must not contain these keys",
+  "bases": "g, U, L are compared as subspaces, independently of the basis",
+  "lists": "in_scope, retained, lost, unresolved, certificates are compared as sorted lists",
+  "not_compared": "descriptive fields of each assignment, projections pi_independent and pi_moving_h, timings",
+  "reason": "reason: exact string or null; reason_contains: every listed text must occur in the reason",
+  "witness": "in_span: the wrapper's witness direction must lie in the span given, be verified and be a member of U"
+ },
+ "contracts": {
+  "a": "K-IA(a): dependency-preserving, value-relaxed",
+  "b": "K-IA(b): initial-assignment-preserving"
+ },
+ "criterion": [
+  "Every condition of the corrective acceptance E1 holds for wrapper v0.2 on the existing suite: integrity before and after; frozen harness control with no difference as data; engine v4.3 as side T with only the differences written down beforehand; mutation and control rows 66/0/0 in both suite runs; 4,688 of 4,688 compared values per engine against expectations v2 with erratum E1; change-of-basis invariance and S3 everywhere; no execution error; E3 qualified.",
+  "Every compared value of every targeted block is as expected, for engines v4.3 and v4.5, both SBML levels, both contracts.",
+  "Every required branch tag is present and every forbidden tag absent in every targeted block (the branch actually reached).",
+  "Every witness verification gives the expected result, including the negative controls and the second-branch control.",
+  "The aggregation tally equals the expectation above.",
+  "For each of the seven branches the outcome is one of: qualified with analytically justified outputs, or a tested conservative fallback. A branch with any mismatch is not qualified. There is no partial pass."
+ ],
+ "date": "2026-12-12",
+ "levels": [
+  "L2V4",
+  "L3V1"
+ ],
+ "scope": "targeted qualification of the seven untested branches of section 6 of CORRECTIVE_ACCEPTANCE_REPORT_E1.md",
+ "status": "hand-derived; hashed before wrapper v0.2 exists",
+ "version": "branch expectations v1"
+}

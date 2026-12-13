@@ -1,0 +1,1008 @@
+{
+ "adds_to": "corrective expectations v1 (b007cdf2...), which are not changed",
+ "aux_class": [
+  {
+   "expect": "free",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "q0",
+   "note": "free global parameter",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [],
+   "targets": []
+  },
+  {
+   "expect": "unresolved",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "n",
+   "note": "fixed exponent: a known quantity, never free",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [],
+   "targets": []
+  },
+  {
+   "expect": "unresolved",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "c1",
+   "note": "compartment",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [],
+   "targets": []
+  },
+  {
+   "expect": "unresolved",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "q1",
+   "note": "target of an initial assignment",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [],
+   "targets": [
+    "q1"
+   ]
+  },
+  {
+   "expect": "unresolved",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "q2",
+   "note": "defined by a rule",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [
+    "q2"
+   ],
+   "targets": []
+  },
+  {
+   "expect": "unresolved",
+   "known": [
+    "c1",
+    "n"
+   ],
+   "name": "n",
+   "note": "fixed exponent that is also a target",
+   "parameters": [
+    "q0",
+    "q1",
+    "q2",
+    "n"
+   ],
+   "rules": [],
+   "targets": [
+    "n"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "expression": "p1",
+   "leaves": [
+    "1/10",
+    "1/5",
+    "3/10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><apply><minus/><apply><plus/><cn> 0.1 </cn><cn> 0.2 </cn></apply><cn> 0.3 </cn></apply></apply></math>",
+   "name": "exact decimal cancellation",
+   "outcome": "exact"
+  },
+  {
+   "leaves": [
+    0.5,
+    0.5
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><apply><minus/><cn> 0.5 </cn><cn> 0.5 </cn></apply></apply></math>",
+   "name": "floating-point leaves that cancel: the simplified result shows no floating-point number",
+   "outcome": "unavailable"
+  },
+  {
+   "leaves": [
+    "1/2",
+    null
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><apply><minus/><cn> 0.5 </cn><cn> 0.5 </cn></apply></apply></math>",
+   "name": "a missing leaf that cancels",
+   "outcome": "unavailable"
+  },
+  {
+   "expression": "p1",
+   "leaves": [
+    "1/2",
+    "1/2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><apply><minus/><cn> 0.5 </cn><cn> 0.5 </cn></apply></apply></math>",
+   "name": "exact leaves that cancel",
+   "outcome": "exact"
+  },
+  {
+   "expression": "p1*(1000000000000000000001/10000000000000000000000)",
+   "leaves": [
+    "1000000000000000000001/10000000000000000000000"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci> p1 </ci><cn> 0.1000000000000000000001 </cn></apply></math>",
+   "name": "literal longer than a double as coefficient",
+   "outcome": "exact"
+  }
+ ],
+ "criterion": [
+  "Every control of every list gives the expected outcome, for both engines where an engine is named.",
+  "Safeguard S1 is qualified only with zero mismatches. C1 and C2 are not qualified without it."
+ ],
+ "date": "2026-12-12",
+ "engine_exponent": [
+  {
+   "effective": "1/10",
+   "engine_double": 0.1
+  },
+  {
+   "effective": "2",
+   "engine_double": 2.0
+  },
+  {
+   "effective": "3/10",
+   "engine_double": 0.30000000000000004
+  },
+  {
+   "effective": "1/3",
+   "engine_double": 0.3333333333333333
+  },
+  {
+   "effective": null,
+   "engine_double": 2500000.0
+  },
+  {
+   "effective": null,
+   "engine_double": "nan"
+  }
+ ],
+ "engine_reproduction": [
+  {
+   "case": "C1c_known_quantities_as_arguments_L3V1",
+   "engines": [
+    "v4.3",
+    "v4.5"
+   ],
+   "exponents": {
+    "n": "2"
+   },
+   "reproduced": true
+  },
+  {
+   "case": "C1a_known_exponent_dependency_target_L2V4",
+   "engines": [
+    "v4.3",
+    "v4.5"
+   ],
+   "exponents": {
+    "n": "2"
+   },
+   "reproduced": true
+  },
+  {
+   "case": "C1d_known_compartment_value_set_target_L3V1",
+   "engines": [
+    "v4.3",
+    "v4.5"
+   ],
+   "exponents": {},
+   "reproduced": true
+  }
+ ],
+ "exponent_guard": [
+  {
+   "assigned": "1000000000000000000001/10000000000000000000000",
+   "engine_double": 0.1,
+   "name": "equal after rounding to a double, not equal exactly",
+   "outcome": "fallback"
+  },
+  {
+   "assigned": "30000000000000004/100000000000000000",
+   "engine_double": 0.30000000000000004,
+   "name": "the engine replaced the double by a nearby fraction",
+   "outcome": "fallback"
+  },
+  {
+   "assigned": "1/3",
+   "engine_double": 0.3333333333333333,
+   "name": "assigned 1/3; the engine used 1/3",
+   "outcome": "consistent"
+  },
+  {
+   "assigned": "2500000",
+   "engine_double": 2500000.0,
+   "name": "the engine kept a floating-point exponent",
+   "outcome": "fallback"
+  },
+  {
+   "assigned": "1/10",
+   "engine_double": 0.1,
+   "name": "plain decimal",
+   "outcome": "consistent"
+  },
+  {
+   "assigned": "2",
+   "engine_double": "nan",
+   "name": "engine value not finite",
+   "outcome": "fallback"
+  }
+ ],
+ "known_targets": [
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 3 </cn></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "constant",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><divide/><apply><times/><cn type=\"integer\"> 3 </cn><apply><minus/><ci> p1 </ci><cn type=\"integer\"> 1 </cn></apply></apply><apply><minus/><ci> p1 </ci><cn type=\"integer\"> 1 </cn></apply></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "reviewer's counterexample: 3*(p1 - 1)/(p1 - 1) reduces to 3 and excludes p1 = 1",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> p1 </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "dependency",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> q </ci></apply></math>",
+    "q": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 3 </cn></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "6"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "constant through an auxiliary target",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> q </ci></apply></math>",
+    "q": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><divide/><apply><times/><cn type=\"integer\"> 3 </cn><apply><minus/><ci> p1 </ci><cn type=\"integer\"> 1 </cn></apply></apply><apply><minus/><ci> p1 </ci><cn type=\"integer\"> 1 </cn></apply></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "restriction inherited through an auxiliary target",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> q0 </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "free global parameter",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><divide/><cn type=\"integer\"> 3 </cn><apply><minus/><apply><plus/><cn> 0.1 </cn><cn> 0.2 </cn></apply><cn> 0.3 </cn></apply></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "empty"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "written denominator exactly zero after decimal cancellation",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 0 </cn></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "size zero is not admissible",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><cn type=\"integer\"> 1 </cn></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "negative size is not admissible",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><exp/><cn type=\"integer\"> 1 </cn></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "value not rational",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><cn type=\"integer\"> 3 </cn><apply><minus/><apply><plus/><cn> 0.1 </cn><cn> 0.2 </cn></apply><cn> 0.3 </cn></apply></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "exact decimals in a constant",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> r </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [
+    "q0"
+   ],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "rule-defined or otherwise unestablished quantity",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> c2 </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1",
+    "c2": "0.5"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "1"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment",
+    "c2": "compartment"
+   },
+   "name": "another known compartment as argument",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><ci> c2 </ci></math>",
+    "c2": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><ci> c1 </ci></math>"
+   },
+   "attributes": {
+    "c1": "1",
+    "c2": "2"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    },
+    "c2": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment",
+    "c2": "compartment"
+   },
+   "name": "two known targets that name each other",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "n": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 2 </cn></math>"
+   },
+   "attributes": {
+    "n": "2"
+   },
+   "engine_exponents": {
+    "n": "2"
+   },
+   "expect": {
+    "n": {
+     "outcome": "value-set",
+     "value": "2"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "n": "exponent"
+   },
+   "name": "fixed exponent, assigned value equal to the engine's",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "n": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 3 </cn></math>"
+   },
+   "attributes": {
+    "n": "2"
+   },
+   "engine_exponents": {
+    "n": "2"
+   },
+   "expect": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "n": "exponent"
+   },
+   "name": "fixed exponent, assigned value differs from the engine's",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "n": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn> 0.1000000000000000000001 </cn></math>"
+   },
+   "attributes": {
+    "n": "0.1"
+   },
+   "engine_exponents": {
+    "n": "1/10"
+   },
+   "expect": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "n": "exponent"
+   },
+   "name": "fixed exponent, equal to the engine's only after rounding",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> n </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1",
+    "n": "2"
+   },
+   "engine_exponents": {
+    "n": "2"
+   },
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "4"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment",
+    "n": "exponent"
+   },
+   "name": "fixed exponent as argument, attribute equal to the engine's value",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> n </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1",
+    "n": "0.30000000000000004"
+   },
+   "engine_exponents": {
+    "n": "3/10"
+   },
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment",
+    "n": "exponent"
+   },
+   "name": "fixed exponent as argument, attribute text not the engine's value",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  }
+ ],
+ "pair": [
+  {
+   "leaves": [
+    "1/10",
+    "1/5"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><apply><minus/><ci> a </ci><cn> 0.1 </cn></apply><cn> 0.2 </cn></apply></math>",
+   "name": "same tree, two decimals",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><apply><minus/><ci> a </ci><cn> 0.1 </cn></apply><cn> 0.2 </cn></apply></math>",
+   "name": "same literals in the same number and order, same doubles, other structure",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><ci> a </ci><apply><minus/><cn> 0.1 </cn><cn> 0.2 </cn></apply></apply></math>"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><cn> 0.1 </cn><cn> 0.2 </cn></apply></math>",
+   "name": "same shape and literals, other operator",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn> 0.1 </cn><cn> 0.2 </cn></apply></math>"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><cn> 0.1 </cn><cn> 0.2 </cn></apply></math>",
+   "name": "same shape and operator, one literal differs",
+   "outcome": "unavailable",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><cn> 0.1 </cn><cn> 0.3 </cn></apply></math>"
+  },
+  {
+   "leaves": [
+    "1000000000000000000001/10000000000000000000000",
+    "1/10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><cn> 0.1000000000000000000001 </cn><cn> 0.1 </cn></apply></math>",
+   "name": "literal longer than a double",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "1/10",
+    "1/5"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> a </ci><cn> 0.1 </cn><cn> 0.2 </cn><ci> b </ci></apply></math>",
+   "name": "sum of four terms, which libSBML nests",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><notanumber/></apply></math>",
+   "name": "not a number",
+   "outcome": "unavailable",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><cn type=\"integer\"> 2 </cn><ci> x </ci></apply></math>",
+   "name": "literal and name exchanged",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> x </ci><cn type=\"integer\"> 2 </cn></apply></math>"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> a </ci><cn type=\"integer\"> 1 </cn></apply></math>",
+   "name": "other name",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> b </ci><cn type=\"integer\"> 1 </cn></apply></math>"
+  },
+  {
+   "leaves": [
+    "1/10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci> p1 </ci><cn type=\"e-notation\"> 1 <sep/> -1 </cn></apply></math>",
+   "name": "e-notation",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "1/3"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><ci> p1 </ci><cn type=\"rational\"> 1 <sep/> 3 </cn></apply></math>",
+   "name": "rational",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><ci> p1 </ci><cn> 0x10 </cn></apply></math>",
+   "name": "text libSBML reads as zero",
+   "outcome": "unavailable",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><ci> x </ci></apply></math>",
+   "name": "root without degree: the implied degree is the integer 2",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "3"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><degree><cn type=\"integer\"> 3 </cn></degree><ci> x </ci></apply></math>",
+   "name": "root with degree",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><log/><ci> x </ci></apply></math>",
+   "name": "logarithm without base: the implied base is the integer 10",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><sin/><ci> x </ci></apply></math>",
+   "name": "other function of the same shape",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><cos/><ci> x </ci></apply></math>"
+  },
+  {
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><ci> f </ci><ci> x </ci><cn type=\"integer\"> 2 </cn></apply></math>",
+   "name": "call of a function definition",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><ci> f </ci><ci> x </ci><cn type=\"integer\"> 2 </cn></apply></math>",
+   "name": "call of another function definition",
+   "outcome": "no correspondence",
+   "tree_of": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><ci> g </ci><ci> x </ci><cn type=\"integer\"> 2 </cn></apply></math>"
+  },
+  {
+   "leaves": [
+    "1/2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><minus/><cn> 0.5 </cn></apply></math>",
+   "name": "unary minus",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "1"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><apply><plus/><ci> x </ci><cn type=\"integer\"> 1 </cn></apply><annotation encoding=\"text\">note</annotation></semantics></math>",
+   "name": "semantics wrapper",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><pi/><cn type=\"integer\"> 2 </cn></apply></math>",
+   "name": "constant pi beside a literal",
+   "outcome": "paired",
+   "tree_of": "own"
+  },
+  {
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><piecewise><piece><cn type=\"integer\"> 1 </cn><apply><gt/><ci> x </ci><cn type=\"integer\"> 0 </cn></apply></piece><otherwise><cn type=\"integer\"> 2 </cn></otherwise></piecewise></math>",
+   "name": "piecewise is not supported: no correspondence, hence fallback",
+   "outcome": "no correspondence",
+   "tree_of": "own"
+  }
+ ],
+ "regression_note": {
+  "clock": "the field `seconds` is a clock reading and is not compared, as in the v0.2 round",
+  "frozen_criterion": "every field wrapper v0.2 wrote for the 176 regression blocks and the 128 branch blocks is unchanged, except the list `branches`",
+  "named_exception": "the field `version` reads 'cohort wrapper v0.2' in the v0.2 outputs and must read 'cohort wrapper v0.3' in the v0.3 outputs. The frozen criterion did not name it. It is compared apart: every block must carry exactly the new label, and no other field may differ."
+ },
+ "status": "hand-typed; hashed before wrapper v0.3 exists",
+ "version": "safeguard controls S1",
+ "walk": [
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><exp/><apply><times/><pi/><ci> p1 </ci></apply></apply></math>",
+   "name": "pi inside an exponential argument",
+   "unread": [
+    "exp"
+   ]
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><pi/><ci> p1 </ci></apply></math>",
+   "name": "pi as a coefficient",
+   "unread": [
+    "pi"
+   ]
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><plus/><apply><exp/><ci> p1 </ci></apply><pi/></apply></math>",
+   "name": "pi beside an exponential",
+   "unread": [
+    "exp",
+    "pi"
+   ]
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><exp/><apply><times/><exponentiale/><ci> p1 </ci></apply></apply></math>",
+   "name": "e inside an exponential argument is not changed",
+   "unread": [
+    "exp",
+    "exponentiale"
+   ]
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><power/><ci> p1 </ci><cn type=\"integer\"> 2 </cn></apply></math>",
+   "name": "integer exponent",
+   "unread": []
+  },
+  {
+   "denominators": 1,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><power/><ci> p1 </ci><apply><minus/><cn type=\"integer\"> 2 </cn></apply></apply></math>",
+   "name": "negative integer exponent",
+   "unread": []
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><power/><ci> p1 </ci><cn> 2.0000000000000000000001 </cn></apply></math>",
+   "name": "exponent equal to 2 only as a double",
+   "unread": [
+    "power"
+   ]
+  },
+  {
+   "denominators": 0,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><power/><ci> p1 </ci><cn> 2.0 </cn></apply></math>",
+   "name": "decimal exponent that is exactly an integer",
+   "unread": []
+  },
+  {
+   "denominators": 1,
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><exp/><apply><divide/><pi/><ci> p1 </ci></apply></apply></math>",
+   "name": "denominator inside an exponential argument with pi",
+   "unread": [
+    "exp"
+   ]
+  }
+ ]
+}

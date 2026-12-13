@@ -1,0 +1,113 @@
+{
+ "adapter": "input-selection adapter E1, version 1.0",
+ "adapter_sha256": "8b67d87f1892b713ac0a1defd57b3921e024c4c870a23e062942103b4ce171ce",
+ "checked": "2026-12-12T04:07:54Z",
+ "driver": "/home/claude/semver/cohort_wrapper/cw_accept.py",
+ "wrapper_v0_1_files": {
+  "cw_endpoint.py": "e5960806633c5e0a0c4ea61ac3ee2d4fafc06ecf1591f5f2581c8cc29e311ced",
+  "cw_accept.py": "2f8068ac62ae0244f70230f2d3888e4911bc9d7e26f10eee5b94c399dff8eb45",
+  "cw_report.py": "d1c94bf5c8be6243f20d57c9ceeab740af521d9fd8d96e37bf5b6820a2156e73"
+ },
+ "wrapper_files_as_hashed": true,
+ "supplementary_manifest": {
+  "path": "/mnt/user-data/outputs/torus_cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt",
+  "sha256": "eec9fe7e50106af340aa447b19c618f92f1f42ef8b52ec1e578f4f166914a5f1",
+  "entries": 20,
+  "verified": 20,
+  "detail": [
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_ERRATUM_E1_2026-12-12.md",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_E1.json",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/EXPECTATION_DIFF_E1.json",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/EXPECTATION_DIFF_E1.diff",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/apply_erratum_E1.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_E1/cw_accept_adapter_E1.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_E1/cw_decide_E1.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0.txt",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_SEMANTIC_AUDIT_PROTOCOL_v0.2_AMENDMENT_A1.md",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2/ACCEPTANCE_EXPECTATIONS_v2.json",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2/ACCEPTANCE_v2.sha256",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/WRAPPER_v0.1.sha256",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_endpoint.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_accept.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_report.py",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/DELIVERABLES_v0.1.sha256",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/acceptance_run/acceptance_results.json",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/ACCEPTANCE_REPORT_v0.1.md",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/ACCEPTANCE_DECISION_NOTE.md",
+    "status": "verified"
+   },
+   {
+    "path": "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/DEVELOPMENT_LEDGER.md",
+    "status": "verified"
+   }
+  ]
+ },
+ "corrected_expectations": {
+  "path": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_E1.json",
+  "sha256": "534524a6021af5e539e7c12666c8a368f93b8f98d1d6484f34e0f45eafd371a6",
+  "expected_sha256": "534524a6021af5e539e7c12666c8a368f93b8f98d1d6484f34e0f45eafd371a6"
+ },
+ "substitution": {
+  "file": "cw_accept.py",
+  "old": "EXPECT = f\"{PROTO}/acceptance_v2/ACCEPTANCE_EXPECTATIONS_v2.json\"",
+  "new": "EXPECT = f\"{PROTO}/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_E1.json\"",
+  "occurrences_of_old": 1,
+  "where": "in memory only"
+ },
+ "problems": []
+}

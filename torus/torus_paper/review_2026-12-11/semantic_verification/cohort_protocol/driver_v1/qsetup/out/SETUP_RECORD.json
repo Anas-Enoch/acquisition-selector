@@ -1,0 +1,346 @@
+{
+ "acceptance_run_of_record": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+ "engines": {
+  "v4.3": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35",
+  "v4.4": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+  "v4.5": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52"
+ },
+ "fixture_manifest": "8833c8cc72168627c9b66eface844121a7b9b4e8f45933b6ce0bc7baae492fc5",
+ "limit_s": 240,
+ "results_v3_sha256": "9254103a1da9be12e29c1ac7dce5b53c1cbf29dd252b68993f29bbcd0b7c49e7",
+ "seed": 20261011,
+ "snapshot": {
+  "F01_assembly_volume_L2V4.xml": {
+   "sha256": "72a128527edb15a89be7012824199d8ef9af640514b323230f8835229180316f",
+   "source": "/home/claude/semver/v3/fixtures/files/F01_assembly_volume_L2V4.xml"
+  },
+  "F01_assembly_volume_L3V1.xml": {
+   "sha256": "d9f018600c6177230a52e1677db90374dc790e08dd1e1cfa252509526afc1364",
+   "source": "/home/claude/semver/v3/fixtures/files/F01_assembly_volume_L3V1.xml"
+  },
+  "F11_mm_cancel_L2V4.xml": {
+   "sha256": "6b7eac55607a8b31c0466c5351b6b3cb069e0c5fe9a8b1ec0215d5a14dfddd73",
+   "source": "/home/claude/semver/v3/fixtures/files/F11_mm_cancel_L2V4.xml"
+  },
+  "F11_mm_cancel_L3V1.xml": {
+   "sha256": "b0f2231971800cbff406cb1932cf3178747bde968509e28dc83417b0dd524e58",
+   "source": "/home/claude/semver/v3/fixtures/files/F11_mm_cancel_L3V1.xml"
+  },
+  "FBD_basis_L2V4.xml": {
+   "sha256": "4786560e17467ee43e04e529b546d7abdd12b01f4fe3e0d329be54e8daa64920",
+   "source": "/home/claude/semver/v3/fixtures/files/FBD_basis_L2V4.xml"
+  },
+  "FBD_basis_L3V1.xml": {
+   "sha256": "7b9d0269169a56c9270d386ef6bff3f1a25a37ec7eff67c62aa1636d447992c9",
+   "source": "/home/claude/semver/v3/fixtures/files/FBD_basis_L3V1.xml"
+  },
+  "FG00_admissible_control_L2V4.xml": {
+   "sha256": "b21621c78283e9e428e509130a8ccd8d6a2a2b1b66249292a7db1bd2762d4ada",
+   "source": "/home/claude/semver/v3/fixtures/files/FG00_admissible_control_L2V4.xml"
+  },
+  "FG00_admissible_control_L3V1.xml": {
+   "sha256": "85af41abd6d8ed0b316ebe19d0647772f06dfa796fa8675bd550aa8735aace5d",
+   "source": "/home/claude/semver/v3/fixtures/files/FG00_admissible_control_L3V1.xml"
+  },
+  "FG01_event_L2V4.xml": {
+   "sha256": "73beac535a7d4925ad255055aa1bfce401a9d35adbee2da725eedae935e4ca21",
+   "source": "/home/claude/semver/v3/fixtures/files/FG01_event_L2V4.xml"
+  },
+  "FG01_event_L3V1.xml": {
+   "sha256": "86749eb642d45900361b7ef17bdd0100103a004625274d257f76fa936002779d",
+   "source": "/home/claude/semver/v3/fixtures/files/FG01_event_L3V1.xml"
+  },
+  "FG02_rate_rule_L2V4.xml": {
+   "sha256": "5d083e8adcd8eec6714991048d932a003f8a6a833f90a4997f74aeaae7269789",
+   "source": "/home/claude/semver/v3/fixtures/files/FG02_rate_rule_L2V4.xml"
+  },
+  "FG02_rate_rule_L3V1.xml": {
+   "sha256": "0928bb4f05d9eeaead973f723623874504953b0ab3c9a1f485477dc1d2bdf678",
+   "source": "/home/claude/semver/v3/fixtures/files/FG02_rate_rule_L3V1.xml"
+  },
+  "FG03_algebraic_rule_L2V4.xml": {
+   "sha256": "feaaec9cba4fb0fb2ed9bd923dfa48fe12fd212c2dac4d68a50c591158c68296",
+   "source": "/home/claude/semver/v3/fixtures/files/FG03_algebraic_rule_L2V4.xml"
+  },
+  "FG03_algebraic_rule_L3V1.xml": {
+   "sha256": "db1a80a9ae554956335109dfc907d63fcff471a5547e495852fe40fd616b452e",
+   "source": "/home/claude/semver/v3/fixtures/files/FG03_algebraic_rule_L3V1.xml"
+  },
+  "FG04a_conversion_factor_model_L3V1.xml": {
+   "sha256": "8d75c4d69abb8b94db0ee59954beaf22f21a53d76b38caf898d0f99ca281bf16",
+   "source": "/home/claude/semver/v3/fixtures/files/FG04a_conversion_factor_model_L3V1.xml"
+  },
+  "FG04b_conversion_factor_species_L3V1.xml": {
+   "sha256": "5c9c0d654ec9f4554bcc68abcbbf8130aec6859247cccc9243a952e83c21b0e1",
+   "source": "/home/claude/semver/v3/fixtures/files/FG04b_conversion_factor_species_L3V1.xml"
+  },
+  "FG05_rule_on_dynamic_species_L2V4.xml": {
+   "sha256": "57e9d52aec7b2981838aac18940c9d3205a2e6c5ab3e2d77d78e81ea815c181c",
+   "source": "/home/claude/semver/v3/fixtures/files/FG05_rule_on_dynamic_species_L2V4.xml"
+  },
+  "FG05_rule_on_dynamic_species_L3V1.xml": {
+   "sha256": "a6ac8cced8ec6484ee1ae4a50047430db6ddd0777447833e62dd433359df6c02",
+   "source": "/home/claude/semver/v3/fixtures/files/FG05_rule_on_dynamic_species_L3V1.xml"
+  },
+  "FG06_variable_stoichiometry_L2V4.xml": {
+   "sha256": "c471122f080f5678f62536d233e6e9456758a8bf665ec0a8514ed13dbc7141dd",
+   "source": "/home/claude/semver/v3/fixtures/files/FG06_variable_stoichiometry_L2V4.xml"
+  },
+  "FG06_variable_stoichiometry_L3V1.xml": {
+   "sha256": "874e3ce37771c10c1e94726194b725e92b59485fe32581f5a9edf0923711956d",
+   "source": "/home/claude/semver/v3/fixtures/files/FG06_variable_stoichiometry_L3V1.xml"
+  },
+  "FG07_variable_compartment_L2V4.xml": {
+   "sha256": "70926dff78f5e1e2f0dafa1acd1a5c96755a1f71082a24e15211974a565ea23f",
+   "source": "/home/claude/semver/v3/fixtures/files/FG07_variable_compartment_L2V4.xml"
+  },
+  "FG07_variable_compartment_L3V1.xml": {
+   "sha256": "62b60db76552f69f3cc210bbee3eae2c5d93d1f11023079101b2198b7fc89547",
+   "source": "/home/claude/semver/v3/fixtures/files/FG07_variable_compartment_L3V1.xml"
+  },
+  "FG08_piecewise_L2V4.xml": {
+   "sha256": "0bf621aae0e7426cbfb5e59415d48d1a390bd88b7e9c952eaa4afad25ee6d3fd",
+   "source": "/home/claude/semver/v3/fixtures/files/FG08_piecewise_L2V4.xml"
+  },
+  "FG08_piecewise_L3V1.xml": {
+   "sha256": "2ea59133ccb29af42ceacbba9cb341a9ea81fc7323dc1e42f516f7b334f580a5",
+   "source": "/home/claude/semver/v3/fixtures/files/FG08_piecewise_L3V1.xml"
+  },
+  "FG08b_piecewise_in_rule_L2V4.xml": {
+   "sha256": "53384e4d58a844d131fa38707edc4d115b1489add1653e2034ce6ec2becfc421",
+   "source": "/home/claude/semver/v3/fixtures/files/FG08b_piecewise_in_rule_L2V4.xml"
+  },
+  "FG08b_piecewise_in_rule_L3V1.xml": {
+   "sha256": "0e7e63945ac64e471f9bb8f6a26ff13c1a383b8a5be740e4a12110c3ab8cecea",
+   "source": "/home/claude/semver/v3/fixtures/files/FG08b_piecewise_in_rule_L3V1.xml"
+  },
+  "FG09_delay_L2V4.xml": {
+   "sha256": "9556ec939032d1bfd5ce42a361aaf309374c7bf69b0e1a76c3b41c10189a38ee",
+   "source": "/home/claude/semver/v3/fixtures/files/FG09_delay_L2V4.xml"
+  },
+  "FG09_delay_L3V1.xml": {
+   "sha256": "c53fa8810ea3180585bc6aeadc1c869342c0e89dcf9b8034bf0015e3248566b3",
+   "source": "/home/claude/semver/v3/fixtures/files/FG09_delay_L3V1.xml"
+  },
+  "FG10_floor_L2V4.xml": {
+   "sha256": "741934224d0b9bdd93b7bf8806ed88c4ecfcd2f6e6c116c2cee356a4beadf023",
+   "source": "/home/claude/semver/v3/fixtures/files/FG10_floor_L2V4.xml"
+  },
+  "FG10_floor_L3V1.xml": {
+   "sha256": "72b1b7a357696db8e9f82dc25644446b4bafb6e5862e67cbfed5e243852a1d4a",
+   "source": "/home/claude/semver/v3/fixtures/files/FG10_floor_L3V1.xml"
+  },
+  "FG11_ceiling_L2V4.xml": {
+   "sha256": "bf1e9e7f5265a715d8f7e04617356dd173f7464d1af81eaec41f9b267ba61292",
+   "source": "/home/claude/semver/v3/fixtures/files/FG11_ceiling_L2V4.xml"
+  },
+  "FG11_ceiling_L3V1.xml": {
+   "sha256": "4f597642e9fc1819fc831f393bb8119186ae4ce0a3bae3d5aa4304424554c807",
+   "source": "/home/claude/semver/v3/fixtures/files/FG11_ceiling_L3V1.xml"
+  },
+  "FG12_rateOf_L3V2.xml": {
+   "sha256": "c4d694f3933894bf8aa7e7cd1e19ddbef46ddae0af09d3df4bd9b84e7c6e8622",
+   "source": "/home/claude/semver/v3/fixtures/files/FG12_rateOf_L3V2.xml"
+  },
+  "FG13_symbolic_exponent_L2V4.xml": {
+   "sha256": "bad85f47cc8c8f61f6c8a138e0e163923e708f54756ff5326f46837f3d3dd24e",
+   "source": "/home/claude/semver/v3/fixtures/files/FG13_symbolic_exponent_L2V4.xml"
+  },
+  "FG13_symbolic_exponent_L3V1.xml": {
+   "sha256": "f4e4c0eb789e82b924ced7c12c48456141bfe0de91312b2cbbbd33810deab03e",
+   "source": "/home/claude/semver/v3/fixtures/files/FG13_symbolic_exponent_L3V1.xml"
+  },
+  "FG14_dynamic_species_in_exponent_L2V4.xml": {
+   "sha256": "135bb57058615d6706d7981f391d83472170dede8add1173e5a1f3adfafa1418",
+   "source": "/home/claude/semver/v3/fixtures/files/FG14_dynamic_species_in_exponent_L2V4.xml"
+  },
+  "FG14_dynamic_species_in_exponent_L3V1.xml": {
+   "sha256": "79d85e4690536d69345857339c00e5e2c8ceb08824dd420affd2792dcc71fe2f",
+   "source": "/home/claude/semver/v3/fixtures/files/FG14_dynamic_species_in_exponent_L3V1.xml"
+  },
+  "FG15_reaction_without_law_L2V4.xml": {
+   "sha256": "db3af1eef08352806befa9fb9a672db8f5fb3e962c5bb31a2b0e4a498b5a19c2",
+   "source": "/home/claude/semver/v3/fixtures/files/FG15_reaction_without_law_L2V4.xml"
+  },
+  "FG15_reaction_without_law_L3V1.xml": {
+   "sha256": "a8e3b3b1cf7b1824d9ea9a89955a1ce9c7fc3938b957c05511a798cfd0726424",
+   "source": "/home/claude/semver/v3/fixtures/files/FG15_reaction_without_law_L3V1.xml"
+  },
+  "FG16_no_active_reaction_L2V4.xml": {
+   "sha256": "b3714809739b06bf055cb939b0c8d1e7db5fe650456b32b89975a7d7f2234e60",
+   "source": "/home/claude/semver/v3/fixtures/files/FG16_no_active_reaction_L2V4.xml"
+  },
+  "FG16_no_active_reaction_L3V1.xml": {
+   "sha256": "2bbc959bd71da21f3421376eaaf257342754ea9f7e7f7ed5e7d57754faae29b4",
+   "source": "/home/claude/semver/v3/fixtures/files/FG16_no_active_reaction_L3V1.xml"
+  },
+  "FIA1_sum_L2V4.xml": {
+   "sha256": "7aaec64351c917cb09a9fd76bed477c81cffdd11f27e60d70c37e23882d5e4f3",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA1_sum_L2V4.xml"
+  },
+  "FIA1_sum_L3V1.xml": {
+   "sha256": "588e1152c43f9a27bebd4beb52a791b8dcb3788b72a851ea1309c9580851359f",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA1_sum_L3V1.xml"
+  },
+  "FIA2_certificate_L2V4.xml": {
+   "sha256": "c5689268a89c50fd5f72c0a76bce12cd445ee772235ba8de3dbc7410c142609a",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA2_certificate_L2V4.xml"
+  },
+  "FIA2_certificate_L3V1.xml": {
+   "sha256": "b7b12fcdabda6d39314dbeb571c889987c81063d9b410674cacc6ea1abb3fc27",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA2_certificate_L3V1.xml"
+  },
+  "FIA3_state_L2V4.xml": {
+   "sha256": "5db332a4a9fa9a74ad9620357e10b6552cd6192a30493d2cf13c5d78972ed131",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA3_state_L2V4.xml"
+  },
+  "FIA3_state_L3V1.xml": {
+   "sha256": "34ff47831f63526a95ec1b8d85b4c710bdc3edd351260b70c24b1df1b7435d8d",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA3_state_L3V1.xml"
+  },
+  "FIA4_chain_mixed_L2V4.xml": {
+   "sha256": "e61346b96df1eac2144defb0c86ec9bba9ce0bf80d6e38f0d83b7c6b7f1e2b26",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA4_chain_mixed_L2V4.xml"
+  },
+  "FIA4_chain_mixed_L3V1.xml": {
+   "sha256": "cadf2d9cccf118a72c196933a9118699edbbc0d4f99de9ea1a08396a07eb447b",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA4_chain_mixed_L3V1.xml"
+  },
+  "FIA5_value_setting_L2V4.xml": {
+   "sha256": "5e80df2ddff6dffbe6eb84a32dbfbfd1a23fcb4fe023c9426eda2a0fa3fd2b73",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA5_value_setting_L2V4.xml"
+  },
+  "FIA5_value_setting_L3V1.xml": {
+   "sha256": "c309c9494ae6ea5e0e3194adae8d213232f44fa680ae2629f750a24907e4cf98",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA5_value_setting_L3V1.xml"
+  },
+  "FIA5z_value_zero_L2V4.xml": {
+   "sha256": "14336f6f9010e2f2e21573f1f1af0c035630bebb4cff2a9f8b0acfdb5f50bf39",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA5z_value_zero_L2V4.xml"
+  },
+  "FIA5z_value_zero_L3V1.xml": {
+   "sha256": "3428b81dc70865c30af91b216da8096ff3d9b823f2f196ba4c555393beeed6fd",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA5z_value_zero_L3V1.xml"
+  },
+  "FIA6_nonrational_L2V4.xml": {
+   "sha256": "53c4b9f5f6df52d27527aef6024a96a16e78cb1ae6a1bb9d771ef1846f518da8",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA6_nonrational_L2V4.xml"
+  },
+  "FIA6_nonrational_L3V1.xml": {
+   "sha256": "e977f6c8527b319beeef68348b4e923b03f577a333728fb32364224d1207dce2",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA6_nonrational_L3V1.xml"
+  },
+  "FIA7_chain_elimination_L2V4.xml": {
+   "sha256": "2a55e1ea2be7c1ff2e2f0b58158b0ec280845fc8a58dc64e63674d338ea2b625",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA7_chain_elimination_L2V4.xml"
+  },
+  "FIA7_chain_elimination_L3V1.xml": {
+   "sha256": "b4ac69826a4c5b331772ea0febc6d4af15d28e9834aaa3cb10bef22388d8f677",
+   "source": "/home/claude/semver/v3/fixtures/files/FIA7_chain_elimination_L3V1.xml"
+  },
+  "NC01_cancelled_factor_restricting_L2V4.xml": {
+   "sha256": "fbe1a96f0ac99c0e466493f61b0f913156768049ab44b97241409a25ba6426eb",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC01_cancelled_factor_restricting_L2V4.xml"
+  },
+  "NC01_cancelled_factor_restricting_L3V1.xml": {
+   "sha256": "163ccdad2a75264bdfde61832b80ebd937525a04eac84cdb66d188154879b847",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC01_cancelled_factor_restricting_L3V1.xml"
+  },
+  "NC02_cancelled_factor_no_real_zero_L2V4.xml": {
+   "sha256": "869efcb5d4cef509429aebb8d74850f7c7e030501cf1502a5d520376b19ad805",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC02_cancelled_factor_no_real_zero_L2V4.xml"
+  },
+  "NC02_cancelled_factor_no_real_zero_L3V1.xml": {
+   "sha256": "017ab9c117667d8b1da87c5fa1909efbfb75c17fd4a7bb477e2820d615ee99f5",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC02_cancelled_factor_no_real_zero_L3V1.xml"
+  },
+  "NC03_nested_denominator_harmless_L2V4.xml": {
+   "sha256": "a99364a4525243bac57d72c0af5e00b5e266b909ae3041a7729981710f2fe737",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC03_nested_denominator_harmless_L2V4.xml"
+  },
+  "NC03_nested_denominator_harmless_L3V1.xml": {
+   "sha256": "9a89e8cc7c0aeee0cdbde74c24d8dfcfdd8c1ec4041a57960f796b577cf1bf03",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC03_nested_denominator_harmless_L3V1.xml"
+  },
+  "NC04_nested_denominator_restricting_L2V4.xml": {
+   "sha256": "1fa639c4ea4ff44b0f8552497ce3e706a5b7c18166313d92295b79fd6f5e43dd",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC04_nested_denominator_restricting_L2V4.xml"
+  },
+  "NC04_nested_denominator_restricting_L3V1.xml": {
+   "sha256": "f47f02a970b7f255868c16dfa932b47beada6673c55898f4dbb6092cf153b88d",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC04_nested_denominator_restricting_L3V1.xml"
+  },
+  "NC05_identically_zero_expression_L2V4.xml": {
+   "sha256": "14a12b26ab94dd1ca18cfa4c505ed47e3528cf785a53d4837af6a5e6ab2451fe",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC05_identically_zero_expression_L2V4.xml"
+  },
+  "NC05_identically_zero_expression_L3V1.xml": {
+   "sha256": "08f897ff71061f03efebcf27f2c44eb9496ea0910e93b9e722da72176b4c5099",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC05_identically_zero_expression_L3V1.xml"
+  },
+  "NC06_target_from_initial_state_L2V4.xml": {
+   "sha256": "4a8e2c70330ad4d1f3fd7df057045c698b828c2ef0fa3cbf614967fbc2b7dfc3",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC06_target_from_initial_state_L2V4.xml"
+  },
+  "NC06_target_from_initial_state_L3V1.xml": {
+   "sha256": "a980b6d915a6bc32141463b10d9200afcc86bfff97d6c4315eba54a3210f99c2",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC06_target_from_initial_state_L3V1.xml"
+  },
+  "NC07_observation_restricted_L2V4.xml": {
+   "sha256": "faafa0418482d7dd27915b99b761258c37e71c3bd160494ac8c0767ffd16d8f5",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC07_observation_restricted_L2V4.xml"
+  },
+  "NC07_observation_restricted_L3V1.xml": {
+   "sha256": "e2ff1097db1c868f5e9a26980fe367c97094ad58f047809b2e39146f37b0500c",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC07_observation_restricted_L3V1.xml"
+  },
+  "NC08_witness_closure_L2V4.xml": {
+   "sha256": "019dbf691b5cabe9e80fd6861950778cf17bfdd81858dcb17dd05f5235382a86",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC08_witness_closure_L2V4.xml"
+  },
+  "NC08_witness_closure_L3V1.xml": {
+   "sha256": "296efa8275bac038d9148c2dc279b14b6c95e394c4bc0092a9148737bc07c8bd",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC08_witness_closure_L3V1.xml"
+  },
+  "NC09_new_symmetry_zero_target_L2V4.xml": {
+   "sha256": "80d35546947476fc681ebc241c59ba68e4794e2cd62bab4013978ce7207649d5",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC09_new_symmetry_zero_target_L2V4.xml"
+  },
+  "NC09_new_symmetry_zero_target_L3V1.xml": {
+   "sha256": "54d41ab60fefbf42c0e1d5f64c64a34faf68d0e84be5d62ee1708c1105643931",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC09_new_symmetry_zero_target_L3V1.xml"
+  },
+  "NC10_new_symmetry_dependency_L2V4.xml": {
+   "sha256": "2a1d7c2a730cf1183145a2a0bcd4ada2993736c6682a1ebac1d028d6862fcecb",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC10_new_symmetry_dependency_L2V4.xml"
+  },
+  "NC10_new_symmetry_dependency_L3V1.xml": {
+   "sha256": "fc15c654e8cb68b24eeef6729ff105ec27da1f75a06b05e7e5c4265309b3a41a",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC10_new_symmetry_dependency_L3V1.xml"
+  },
+  "NC11_mixed_rational_nonrational_L2V4.xml": {
+   "sha256": "c1f75e6c5f18da5c3e9cddb9e1671a68bcde73e7b460d2da17b575d04987b6b7",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC11_mixed_rational_nonrational_L2V4.xml"
+  },
+  "NC11_mixed_rational_nonrational_L3V1.xml": {
+   "sha256": "23600d66b60566f13c73f9540a4b1a1ce2e242169d3c9cd5a605befcfe7a6d6f",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC11_mixed_rational_nonrational_L3V1.xml"
+  },
+  "NC12_value_setting_with_restriction_L2V4.xml": {
+   "sha256": "bb65a6686701c89ea31cfffb490f341178be95c3d43b5551694f4fe9aedb91c2",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC12_value_setting_with_restriction_L2V4.xml"
+  },
+  "NC12_value_setting_with_restriction_L3V1.xml": {
+   "sha256": "fa92ce986586402479dcfc193d7bca9bff4defb3b63c7c0b994c885a7a9e83aa",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v1/cases/NC12_value_setting_with_restriction_L3V1.xml"
+  },
+  "NC13_mixed_domain_collapse_L2V4.xml": {
+   "sha256": "b70b4e7cfbfb4f58e3f4a3f33a206ef71b3d3f09573efe2f1435783fe2d85dbe",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v2/cases/NC13_mixed_domain_collapse_L2V4.xml"
+  },
+  "NC13_mixed_domain_collapse_L3V1.xml": {
+   "sha256": "97e7fddd4b81d3b25e1807fec57d4b14a6fba025ef7640662b3b0b6e2ca2900c",
+   "source": "/mnt/user-data/outputs/torus_cohort_protocol/acceptance_v2/cases/NC13_mixed_domain_collapse_L3V1.xml"
+  }
+ }
+}

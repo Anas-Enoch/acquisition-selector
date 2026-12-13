@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "a",
+   "p_a"
+  ],
+  [
+   "b",
+   "p_b"
+  ],
+  [
+   "c",
+   "p_c"
+  ],
+  [
+   "d_1",
+   "p_d_1"
+  ],
+  [
+   "e",
+   "p_e"
+  ],
+  [
+   "h_1",
+   "p_h_1"
+  ],
+  [
+   "h_2",
+   "p_h_2"
+  ],
+  [
+   "m_1",
+   "p_m_1"
+  ],
+  [
+   "m_2",
+   "p_m_2"
+  ],
+  [
+   "n",
+   "p_n"
+  ],
+  [
+   "r_1",
+   "p_r_1"
+  ]
+ ],
+ "states": [
+  [
+   "free_virus",
+   "x_free_virus"
+  ],
+  [
+   "immune_cells",
+   "x_immune_cells"
+  ],
+  [
+   "infected_cancer_cells",
+   "x_infected_cancer_cells"
+  ],
+  [
+   "uninfected_cancer_cells",
+   "x_uninfected_cancer_cells"
+  ]
+ ]
+}

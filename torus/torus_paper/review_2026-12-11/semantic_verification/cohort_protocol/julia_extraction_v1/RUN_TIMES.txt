@@ -1,0 +1,6 @@
+bm3 started 2026-12-12T16:37:59Z
+bm3 exit 0
+bm3 finished 2026-12-12T16:38:18Z
+bm2b started 2026-12-12T16:38:18Z
+bm2b exit 0
+bm2b finished 2026-12-12T16:38:25Z

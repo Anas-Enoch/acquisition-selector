@@ -1,0 +1,27 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "ModelValue_1",
+   "p_ModelValue_1"
+  ]
+ ],
+ "states": [
+  [
+   "I_a",
+   "x_I_a"
+  ],
+  [
+   "I_b",
+   "x_I_b"
+  ],
+  [
+   "S_b",
+   "x_S_b"
+  ],
+  [
+   "S_h",
+   "x_S_h"
+  ]
+ ]
+}

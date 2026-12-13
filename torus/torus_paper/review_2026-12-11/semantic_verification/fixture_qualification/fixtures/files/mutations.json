@@ -1,0 +1,135 @@
+[
+ {
+  "n": "1",
+  "what": "volume factor dropped on side T",
+  "fixture": "F01_assembly_volume",
+  "block": "L1-D",
+  "expect": "FAIL"
+ },
+ {
+  "n": "2",
+  "what": "hasOnlySubstanceUnits flipped on side T",
+  "fixture": "F02_amount_species",
+  "block": "L1-D",
+  "expect": "FAIL"
+ },
+ {
+  "n": "3",
+  "what": "boundary species made dynamic on side T",
+  "fixture": "F05_boundary_constant",
+  "block": "L1-E",
+  "expect": "FAIL"
+ },
+ {
+  "n": "4",
+  "what": "assignment rule left unsubstituted on side T",
+  "fixture": "F06_assignment_rules",
+  "block": "L1-C",
+  "expect": "FAIL"
+ },
+ {
+  "n": "5",
+  "what": "local and global parameter swapped on side T",
+  "fixture": "F08_local_shadow",
+  "block": "L1-C",
+  "expect": "FAIL"
+ },
+ {
+  "n": "6",
+  "what": "stoichiometric sign flipped on side T",
+  "fixture": "F01_assembly_volume",
+  "block": "L1-D",
+  "expect": "FAIL"
+ },
+ {
+  "n": "7",
+  "what": "time frozen at 0 on side T",
+  "fixture": "F09_time",
+  "block": "L1-C",
+  "expect": "FAIL"
+ },
+ {
+  "n": "8",
+  "what": "stale assignment-rule value after a dependency changes, side T",
+  "fixture": "F06_assignment_rules",
+  "block": "L1-B",
+  "expect": "FAIL"
+ },
+ {
+  "n": "9",
+  "what": "known compartment size made an unknown on side T",
+  "fixture": "F01_assembly_volume",
+  "block": "manifest",
+  "expect": "INCONSISTENT"
+ },
+ {
+  "n": "10",
+  "what": "unknown parameter fixed at its value on side T",
+  "fixture": "F01_assembly_volume",
+  "block": "manifest",
+  "expect": "INCONSISTENT"
+ },
+ {
+  "n": "11",
+  "what": "initial-assignment dependency removed from the SBML-side record",
+  "fixture": "FIA2_certificate",
+  "block": "manifest",
+  "expect": "differs from the expected manifest"
+ },
+ {
+  "n": "12",
+  "what": "initial condition declared known in the call line",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-H",
+  "expect": "FAIL"
+ },
+ {
+  "n": "13",
+  "what": "two independent output gains shared",
+  "fixture": "FX1_S_rel.jl",
+  "block": "L3-G",
+  "expect": "FAIL"
+ },
+ {
+  "n": "14",
+  "what": "absolute output made relative",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-G",
+  "expect": "FAIL"
+ },
+ {
+  "n": "15a",
+  "what": "two parameters exchanged in one equation of the Julia source",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-A / L3-D / L3-E",
+  "expect": "L3-A FAIL; L3-D PASS (needs Julia); L3-E FAIL"
+ },
+ {
+  "n": "15b",
+  "what": "two SBML identifiers mapped to one Julia symbol",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-B / manifest",
+  "expect": "FAIL"
+ },
+ {
+  "n": "15c",
+  "what": "a parameter replaced by its numerical value in the Julia source",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-E / manifest",
+  "expect": "FAIL"
+ },
+ {
+  "n": "15d",
+  "what": "control: consistent one-to-one renaming of every symbol",
+  "fixture": "FX1_S_abs.jl",
+  "block": "L3-E",
+  "expect": "PASS"
+ },
+ {
+  "n": "16",
+  "what": "L2-C computed vector by vector",
+  "fixture": "FBD_basis",
+  "block": "L2-C invariance",
+  "expect": "invariance check fails"
+ }
+]

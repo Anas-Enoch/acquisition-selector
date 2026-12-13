@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/mnt/attach/outputs/torus_cohort_protocol/ops_d9/test_ops_A1b.py", line 36, in <module>
+    main(sys.argv[1], sys.argv[2])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/outputs/torus_cohort_protocol/ops_d9/test_ops_A1b.py", line 24, in main
+    kc = json.loads(k.stdout); sl.wait(timeout=10)
+                               ~~~~~~~^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1281, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 2078, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['setsid', 'sleep', '120']' timed out after 10 seconds

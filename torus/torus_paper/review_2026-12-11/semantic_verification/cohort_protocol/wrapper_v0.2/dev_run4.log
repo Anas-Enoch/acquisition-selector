@@ -1,0 +1,13 @@
+integrity: 57 of 57 freeze entries verified here; without a copy: 0
+control (v4.5) differences from the record: 0 exit 0
+adapter (v4.3): {'exit': 0, 'differences_outside_the_expected_ones': [], 'l1g_on_affected_files': {'FG14_dynamic_species_in_exponent_L2V4': {'verdict': 'FAIL', 'engine_status': 'ok', 'scanner': [['G14', 'reaction r1 exponent B']], 'as_in_expectations_v2': True}, 'FG14_dynamic_species_in_exponent_L3V1': {'verdict': 'FAIL', 'engine_status': 'ok', 'scanner': [['G14', 'reaction r1 exponent B']], 'as_in_expectations_v2': True}}, 'harness_own_verdict': 'NOT PASSED', 'mutation_and_control_rows': {'matched': 66, 'mismatched': 0, 'unexecuted': 0}}
+endpoint: {'v4.3': {'compared': 4688, 'mismatched': 0, 'instances': 44, 'basis_invariant': True, 'S3_holds': True}, 'v4.5': {'compared': 4688, 'mismatched': 0, 'instances': 44, 'basis_invariant': True, 'S3_holds': True}} errors: 0
+frozen l2c differences: 40
+E3: {'files': 71, 'item3_tier1_done': 64, 'applicable': 64, 'hash_equal': 64, 'item3_not_equal': [], 'item3_other': ['nonrational / None'], 'saturation_tested': 69, 'saturation_ok': 69, 'order_tested': 67, 'order_ok': 67, 'models_of_dimension_zero': 2, 'wrapper_errors': []} controls {'dimension_zero_hash_is_hash_of_empty_list': True} qualified True
+timings: {'integrity': 5.39, 'suite_control_v45': 15.73, 'suite_adapter_v43': 15.64, 'endpoint_acceptance': 3.55, 'targeted_branch_cases': 5.16, 'e3_qualification': 1.84, 'total': 47.98}
+DECISION: {'control_reproduces_record': True, 'adapter_only_expected_differences': True, 'endpoint_v43_all_as_expected': True, 'endpoint_v45_all_as_expected': True, 'e3_qualified': True, 'acceptance': 'PASS'}
+regression against v0.1 outputs: 176 blocks compared, 0 with a difference
+targeted: {'v4.3': {'compared': 2332, 'mismatched': 0, 'blocks': 64, 'basis_invariant': True, 'S3_holds': True}, 'v4.5': {'compared': 2332, 'mismatched': 0, 'blocks': 64, 'basis_invariant': True, 'S3_holds': True}} errors: 0
+targeted by branch: {'B1': (840, 0), 'B2': (560, 0), 'B3': (80, 0), 'B4': (560, 0), 'B5': (560, 0), 'B6': (1008, 0), 'B7': (1056, 0)}
+tally: {'as_expected': True, 'sums_equal_without_the_blocks_that_have_no_interval': True, 'no_interval_rows_carry_no_number': True} | rule W2 controls as expected: True
+supplements: [('COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt', 'eec9fe7e', 20, 0), ('COHORT_FREEZE_v1.0_SUPPLEMENT_B1.txt', 'a556fbf7', 45, 0)]

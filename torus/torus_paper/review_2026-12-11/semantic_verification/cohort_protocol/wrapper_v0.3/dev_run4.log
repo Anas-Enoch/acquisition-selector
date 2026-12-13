@@ -1,0 +1,11 @@
+corrective: compared 3228 mismatched 0 errors 0
+probe PROBE_root_degree_one_L3V1.xml v4.3 a unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.3 b unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.5 a unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.5 b unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_compartment_without_size_as_target v4.3 a unresolved [0, 1] ['known-target:dependency', 'literals:exact', 'fallback'] | mismatches 0
+probe PROBE_compartment_without_size_as_target v4.3 b unresolved [0, 1] ['known-target:dependency', 'literals:exact', 'fallback'] | mismatches 0
+probe PROBE_compartment_without_size_as_target v4.5 a unresolved [0, 1] ['known-target:dependency', 'literals:exact', 'fallback'] | mismatches 0
+probe PROBE_compartment_without_size_as_target v4.5 b unresolved [0, 1] ['known-target:dependency', 'literals:exact', 'fallback'] | mismatches 0
+controls: 142 not as expected: 0
+against v0.2 outputs: blocks 344 differences 0 | tags gained: {'literals:exact': 344, 'known:argument-substituted': 16}

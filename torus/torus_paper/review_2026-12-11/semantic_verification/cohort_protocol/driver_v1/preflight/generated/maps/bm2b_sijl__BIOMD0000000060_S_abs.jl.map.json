@@ -1,0 +1,55 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "Closed_State_2::kc_minus",
+   "p_Closed_State_2__kc_minus"
+  ],
+  [
+   "Closed_State_2::kc_plus",
+   "p_Closed_State_2__kc_plus"
+  ],
+  [
+   "Closed_state_1::Ca",
+   "p_Closed_state_1__Ca"
+  ],
+  [
+   "Closed_state_1::ka_minus",
+   "p_Closed_state_1__ka_minus"
+  ],
+  [
+   "Closed_state_1::ka_plus",
+   "p_Closed_state_1__ka_plus"
+  ],
+  [
+   "Open_state_2::Ca",
+   "p_Open_state_2__Ca"
+  ],
+  [
+   "Open_state_2::kb_minus",
+   "p_Open_state_2__kb_minus"
+  ],
+  [
+   "Open_state_2::kb_plus",
+   "p_Open_state_2__kb_plus"
+  ]
+ ],
+ "states": [
+  [
+   "Pc1",
+   "x_Pc1"
+  ],
+  [
+   "Pc2",
+   "x_Pc2"
+  ],
+  [
+   "Po1",
+   "x_Po1"
+  ],
+  [
+   "Po2",
+   "x_Po2"
+  ]
+ ]
+}

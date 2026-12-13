@@ -1,0 +1,60 @@
+{
+ "gains": [
+  [
+   "lacz",
+   "c_lacz"
+  ],
+  [
+   "x",
+   "c_x"
+  ]
+ ],
+ "parameters": [
+  [
+   "IPTG",
+   "p_IPTG"
+  ],
+  [
+   "kbd",
+   "p_kbd"
+  ],
+  [
+   "kbs",
+   "p_kbs"
+  ],
+  [
+   "kxd",
+   "p_kxd"
+  ],
+  [
+   "kxs",
+   "p_kxs"
+  ],
+  [
+   "kzd",
+   "p_kzd"
+  ],
+  [
+   "kzs",
+   "p_kzs"
+  ],
+  [
+   "kzx",
+   "p_kzx"
+  ]
+ ],
+ "states": [
+  [
+   "lacz",
+   "x_lacz"
+  ],
+  [
+   "sigb",
+   "x_sigb"
+  ],
+  [
+   "x",
+   "x_x"
+  ]
+ ]
+}

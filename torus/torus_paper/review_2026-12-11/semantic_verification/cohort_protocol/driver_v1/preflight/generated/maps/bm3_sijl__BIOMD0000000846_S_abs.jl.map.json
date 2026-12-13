@@ -1,0 +1,43 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "K",
+   "p_K"
+  ],
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "mu",
+   "p_mu"
+  ],
+  [
+   "phi_tilde",
+   "p_phi_tilde"
+  ],
+  [
+   "r",
+   "p_r"
+  ],
+  [
+   "r_tilde",
+   "p_r_tilde"
+  ]
+ ],
+ "states": [
+  [
+   "C",
+   "x_C"
+  ],
+  [
+   "S",
+   "x_S"
+  ],
+  [
+   "V_C",
+   "x_V_C"
+  ]
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "gains": [
+  [
+   "CDK2cycA",
+   "c_CDK2cycA"
+  ],
+  [
+   "CDK2cycA_star_",
+   "c_CDK2cycA_star_"
+  ],
+  [
+   "Cdk2",
+   "c_Cdk2"
+  ],
+  [
+   "CyclinA",
+   "c_CyclinA"
+  ]
+ ],
+ "parameters": [
+  [
+   "Activation::kb",
+   "p_Activation__kb"
+  ],
+  [
+   "Activation::kf",
+   "p_Activation__kf"
+  ],
+  [
+   "Binding::kb",
+   "p_Binding__kb"
+  ],
+  [
+   "Binding::kf",
+   "p_Binding__kf"
+  ]
+ ],
+ "states": [
+  [
+   "CDK2cycA",
+   "x_CDK2cycA"
+  ],
+  [
+   "CDK2cycA_star_",
+   "x_CDK2cycA_star_"
+  ],
+  [
+   "Cdk2",
+   "x_Cdk2"
+  ],
+  [
+   "CyclinA",
+   "x_CyclinA"
+  ]
+ ]
+}

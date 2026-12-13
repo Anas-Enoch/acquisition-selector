@@ -1,0 +1,458 @@
+{
+ "started": "2026-12-12T22:39:56Z",
+ "inputs": {
+  "expectations": {
+   "sha256": "8d9da42be7b60e44574828299b810a16395ca6db19b53835155ec95878e7f7f3",
+   "frozen": "8d9da42be7b60e44574828299b810a16395ca6db19b53835155ec95878e7f7f3",
+   "ok": true
+  },
+  "erratum_E1": {
+   "sha256": "1fee2967ad2a300f85b56e2463fd98442fc528c9b96390e5d2859efab8335905",
+   "frozen": "1fee2967ad2a300f85b56e2463fd98442fc528c9b96390e5d2859efab8335905",
+   "ok": true
+  },
+  "bindings_qual": {
+   "sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+   "frozen": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+   "ok": true
+  },
+  "wrapper_run_of_record": {
+   "sha256": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+   "frozen": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+   "ok": true
+  },
+  "results_v3": {
+   "sha256": "9254103a1da9be12e29c1ac7dce5b53c1cbf29dd252b68993f29bbcd0b7c49e7",
+   "frozen": "9254103a1da9be12e29c1ac7dce5b53c1cbf29dd252b68993f29bbcd0b7c49e7",
+   "ok": true
+  },
+  "dryrun_maps": {
+   "sha256": "09fda7872b86b8ae02f2baf4c5089aabd17072a6508e2660284b956765a42de5",
+   "frozen": "09fda7872b86b8ae02f2baf4c5089aabd17072a6508e2660284b956765a42de5",
+   "ok": true
+  },
+  "populations": {
+   "sha256": "7d64f424b948b73e159226206f7a209726f52f5463376aaeab5762096009c506",
+   "frozen": "7d64f424b948b73e159226206f7a209726f52f5463376aaeab5762096009c506",
+   "ok": true
+  }
+ },
+ "Q1": {
+  "true_rc": 0,
+  "true_ok": true,
+  "altered_rc": 2,
+  "altered_problems": [
+   "engine_v43: hash differs: f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35 instead of 0000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "run_refused_rc": 2,
+  "run_refused": {
+   "refused": "bindings: engine_v43: hash differs: f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35 instead of 0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "ok": true
+ },
+ "Q2": {
+  "counts": {
+   "A": 3756,
+   "B": 626,
+   "C_l1g": 1058,
+   "C_comparator": 495,
+   "D": 4375
+  },
+  "biomd579": {
+   "A": true,
+   "B": true,
+   "D": false
+  },
+  "biomd12_in_C": true,
+  "byte_order": true,
+  "biomd12_historical": {
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl": {
+    "status": "error",
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side."
+   },
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl": {
+    "status": "error",
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side."
+   }
+  },
+  "ok": true
+ },
+ "Q3": {
+  "runs": {
+   "A": {
+    "rc": 0,
+    "out": {
+     "ran": 300,
+     "stopped": false,
+     "terminal": 300,
+     "open_claims": []
+    },
+    "seconds": 78.0,
+    "err": ""
+   },
+   "B": {
+    "rc": 0,
+    "out": {
+     "ran": 50,
+     "stopped": false,
+     "terminal": 50,
+     "open_claims": []
+    },
+    "seconds": 4.8,
+    "err": ""
+   },
+   "C": {
+    "rc": 0,
+    "out": {
+     "ran": 98,
+     "stopped": false,
+     "terminal": 98,
+     "open_claims": []
+    },
+    "seconds": 3.8,
+    "err": ""
+   },
+   "D": {
+    "rc": 0,
+    "out": {
+     "ran": 350,
+     "stopped": false,
+     "terminal": 350,
+     "open_claims": []
+    },
+    "seconds": 78.6,
+    "err": ""
+   }
+  },
+  "counts": {
+   "A": 300,
+   "B": 50,
+   "C_l1g": 83,
+   "C_comparator": 15,
+   "D": 350
+  },
+  "expected": {
+   "A": 300,
+   "B": 50,
+   "C_l1g": 83,
+   "C_comparator": 15,
+   "D": 350
+  },
+  "not_completed": [],
+  "direct_calls": 783,
+  "mismatches": [],
+  "ok": true
+ },
+ "Q4": {
+  "compared": 176,
+  "mismatches": [],
+  "ok": true
+ },
+ "Q5": {
+  "got": {
+   "A": {
+    "members": 50,
+    "E1": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E2a": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E2b": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E3": {
+     "PASS": 48,
+     "FAIL": 0,
+     "NOT APPLICABLE": 2,
+     "MISSING": 0
+    }
+   },
+   "D": {
+    "members": 50,
+    "E1": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E2a": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E2b": {
+     "PASS": 50,
+     "FAIL": 0,
+     "NOT APPLICABLE": 0,
+     "MISSING": 0
+    },
+    "E3": {
+     "PASS": 48,
+     "FAIL": 0,
+     "NOT APPLICABLE": 2,
+     "MISSING": 0
+    }
+   }
+  },
+  "ok": true
+ },
+ "Q6": {
+  "got": {
+   "v4.3": {
+    "NOT_APPLICABLE": 4,
+    "PARTIAL": 46
+   },
+   "v4.5": {
+    "NOT_APPLICABLE": 4,
+    "PARTIAL": 46
+   }
+  },
+  "ok": true
+ },
+ "Q7": {
+  "cases": 14,
+  "mismatches": [],
+  "runner": {
+   "L3": null,
+   "domain_flag": false,
+   "extraction": null,
+   "role": "runner"
+  },
+  "ok": true
+ },
+ "Q8": {
+  "files": 35,
+  "mismatches": [],
+  "ok": true
+ },
+ "Q9": {
+  "rc": 0,
+  "accepted": true,
+  "problems": [],
+  "per_model_rows": {
+   "v4.3": 50,
+   "v4.5": 50
+  },
+  "ok": true
+ },
+ "Q10": {
+  "records": 42,
+  "equal": true,
+  "ok": true
+ },
+ "Q11": {
+  "entries": 492,
+  "converted": 492,
+  "errors": [],
+  "roles": [
+   "global parameter",
+   "local parameter",
+   "observation gain of species",
+   "species value used as a parameter (boundaryCondition)",
+   "species value used as a parameter (constant)",
+   "state"
+  ],
+  "local_from_original": [
+   "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000863_S_rel.jl"
+  ],
+  "panel": [
+   "B",
+   "A"
+  ],
+  "expected_entries_corrected": 492,
+  "expected_entries_typed": 494,
+  "ok": true
+ },
+ "controls": {
+  "K1": {
+   "status": "time limit",
+   "payload": null,
+   "resume_ran": 0,
+   "mock": "sleep",
+   "ok": true
+  },
+  "K2": {
+   "status": "crash",
+   "error": "RuntimeError: mock crash",
+   "ok": true
+  },
+  "K3": {
+   "status": "crash",
+   "error": "worker died (exit code 137)",
+   "ok": true
+  },
+  "K4": {
+   "killed_rc": -9,
+   "records_after_kill": 8,
+   "open_claim": [
+    "[\"endpoint\", \"v4.3\", \"F01_assembly_volume_L3V1.xml\", \"a\"]"
+   ],
+   "resume_rc": 0,
+   "attempt_of_ninth": 2,
+   "equal_to_uninterrupted": true,
+   "ok": true
+  },
+  "K5": {
+   "rcs": [
+    -9,
+    -9,
+    0
+   ],
+   "record": {
+    "attempt": 2,
+    "error": "lost process: no terminal record after 2 attempts",
+    "seconds": 0.0,
+    "status": "crash"
+   },
+   "further_resume_ran": 0,
+   "ok": true
+  },
+  "K6": {
+   "quarantined": 1,
+   "rerun_ran": 1,
+   "log_events": 1,
+   "equal": true,
+   "ok": true
+  },
+  "K7": {
+   "rc": 4,
+   "out": {
+    "refused": "store corruption: records/A.jsonl line 4: record_id does not match its record"
+   },
+   "line": 4,
+   "of_lines": 6,
+   "bytes_changed": 1,
+   "unchanged": true,
+   "ok": true
+  },
+  "K8": {
+   "exception": "DuplicateRecord",
+   "unchanged": true,
+   "ok": true
+  },
+  "K9": {
+   "provenance": {
+    "differs": 0,
+    "matches": 0,
+    "not recorded": 1
+   },
+   "mock_label": "bound file extraction_FIXTURE is a mock",
+   "check": [],
+   "ok": true
+  },
+  "K10": {
+   "summary_row": null,
+   "listed": [
+    {
+     "file": "F01_assembly_volume_L3V1.xml",
+     "reason": "a Layer 1 block FAILs with the two references disagreeing (L1-C); no row of the frozen §8.2 table applies"
+    }
+   ],
+   "reason": "a Layer 1 block FAILs with the two references disagreeing (L1-C); no row of the frozen §8.2 table applies",
+   "check": [],
+   "ok": true
+  },
+  "K11": {
+   "execution": {
+    "attempt": 1,
+    "available": {
+     "E1": "PASS",
+     "E3": "PASS"
+    },
+    "error": "RuntimeError: mock rerun crash",
+    "seconds": 0.055,
+    "status": "crash"
+   },
+   "evidence": "not computed",
+   "available": {
+    "E1": "PASS",
+    "E3": "PASS"
+   },
+   "row": 1,
+   "check": [],
+   "ok": true
+  },
+  "K12": {
+   "math_status": {
+    "status not determined by R5": 1
+   },
+   "listed": [
+    {
+     "L3": {
+      "L3-A": "PASS",
+      "L3-B": "PASS",
+      "L3-C": "PASS",
+      "L3-D": "PASS",
+      "L3-E": "NOT APPLICABLE",
+      "L3-F": "PASS",
+      "L3-G": "PASS",
+      "L3-H": "PASS"
+     },
+     "construction": "constructed",
+     "domain_flag": false,
+     "path": "fixture_l3/FX1_S_rel"
+    }
+   ],
+   "check": [],
+   "ok": true
+  },
+  "K13": {
+   "steps": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "open_claims": 0,
+   "equal": true,
+   "ok": true
+  },
+  "K14": {
+   "terminal_events": 798,
+   "records": 798,
+   "bindings_verified": [
+    "start",
+    "end",
+    "start",
+    "end",
+    "start",
+    "end",
+    "start",
+    "end"
+   ],
+   "environment_keys": [
+    "bindings_mode",
+    "bindings_sha256",
+    "driver",
+    "packages",
+    "platform",
+    "python",
+    "seeds",
+    "verified"
+   ],
+   "ok": true
+  }
+ },
+ "seconds": 424.4
+}

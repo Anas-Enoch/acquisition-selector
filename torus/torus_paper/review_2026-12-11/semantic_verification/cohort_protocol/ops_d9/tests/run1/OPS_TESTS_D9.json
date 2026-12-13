@@ -1,0 +1,103 @@
+{
+ "started": "2026-12-13T01:12:01Z",
+ "T1": {
+  "rc": 0,
+  "post_clear": true,
+  "kind": "exact",
+  "ok": true
+ },
+ "T2": {
+  "rc": 0,
+  "pre_checkpoint": "matches last checkpoint",
+  "ok": true
+ },
+ "T3": {
+  "rc": 11,
+  "out": {
+   "refused": "concurrent launch"
+  },
+  "new_executions": 0,
+  "ok": true
+ },
+ "T4": {
+  "first": {
+   "supervisor_rc": 247,
+   "post_clear": true,
+   "stop": []
+  },
+  "killed_row": {
+   "exec_id": "20dd951ca39744759e12b7c9ce2018ca",
+   "pas": "A",
+   "start": "2026-12-13T01:12:46Z",
+   "conservative_s": 10.12,
+   "supervisor_s": 20.01,
+   "charged_s": 20.01,
+   "kind": "conservative to confirmed inactive (ops, now)"
+  },
+  "second_rc": 0,
+  "second_clear": true,
+  "records": 300,
+  "attempt2": 1,
+  "ok": true
+ },
+ "T5": {
+  "rc": 12,
+  "stop": [
+   "executions.jsonl: line 5 malformed"
+  ],
+  "ok": true
+ },
+ "T6": {
+  "rc": 12,
+  "stop": [
+   "live processes in recorded sessions: ['e60b512e8aa34a80bb1fdff5fdd36ec1']"
+  ],
+  "contain_rc": 0,
+  "contained": true,
+  "killed": 1,
+  "live_after": {},
+  "ok": true
+ },
+ "T7": {
+  "rc": 12,
+  "stop": [
+   "supervisor launch at 2026-12-13T01:14:20Z without a driver execution"
+  ],
+  "ok": true
+ },
+ "T8": {
+  "rc": 0,
+  "row": {
+   "exec_id": "synthetic-old-boot",
+   "pas": "A",
+   "start": "synthetic",
+   "conservative_s": 1000.0,
+   "supervisor_s": 20.0,
+   "charged_s": 1000.0,
+   "kind": "conservative to later boot"
+  },
+  "stop": [],
+  "ok": true
+ },
+ "T9": {
+  "rc": 12,
+  "stop": [
+   "unidentified processes touching the audit: [971]"
+  ],
+  "ok": true
+ },
+ "T10": {
+  "rc": 0,
+  "clear": true,
+  "remaining": 86400.0,
+  "pin": {
+   "bindings_sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+   "verify_rc": 0,
+   "problems": []
+  },
+  "store": null,
+  "ok": true
+ },
+ "left_processes": "",
+ "all_ok": true
+}

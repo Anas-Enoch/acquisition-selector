@@ -1,0 +1,7 @@
+{
+ "code_sha256": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+ "seed": 20261011,
+ "engine": "v4.4",
+ "limit_s": 240,
+ "role": "census_v44"
+}

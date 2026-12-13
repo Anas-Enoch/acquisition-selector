@@ -1,0 +1,39 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "A",
+   "p_A"
+  ],
+  [
+   "B",
+   "p_B"
+  ],
+  [
+   "C",
+   "p_C"
+  ],
+  [
+   "a",
+   "p_a"
+  ],
+  [
+   "b",
+   "p_b"
+  ],
+  [
+   "c",
+   "p_c"
+  ]
+ ],
+ "states": [
+  [
+   "x_Normal_Hematopoietic_Stem_Cell",
+   "x_x_Normal_Hematopoietic_Stem_Cell"
+  ],
+  [
+   "y_Leukemic_Cell",
+   "x_y_Leukemic_Cell"
+  ]
+ ]
+}

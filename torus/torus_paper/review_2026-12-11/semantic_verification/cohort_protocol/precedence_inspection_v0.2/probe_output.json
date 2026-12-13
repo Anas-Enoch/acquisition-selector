@@ -1,0 +1,372 @@
+{
+ "a": {
+  "file": "PROBE_known_exponent_is_assignment_target_L3V1.xml",
+  "contract": "a",
+  "coordinates": {
+   "parameters": [
+    "p1",
+    "k1"
+   ],
+   "states": [
+    "x1"
+   ]
+  },
+  "g": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "assignments": [
+   {
+    "target": "n",
+    "written": "p1",
+    "after_elimination_and_constants": "p1",
+    "reduced_numerator": "p1",
+    "reduced_denominator": "1",
+    "content": "dependency",
+    "form": "rational explicit",
+    "restriction_polynomials": [],
+    "auxiliary_target": true,
+    "unread_nodes": []
+   }
+  ],
+  "notes": [],
+  "version": "cohort wrapper v0.2",
+  "branches": [],
+  "in_scope": [],
+  "auxiliary_in_scope": [
+   "n"
+  ],
+  "independent_parameters": [
+   "p1",
+   "k1"
+  ],
+  "joint_domain": "established",
+  "auxiliary_classes": {},
+  "fallback": [],
+  "interval_defined": true,
+  "U": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "L": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "witness": null,
+  "witness_record": null,
+  "witness_note": "not searched",
+  "cap": null,
+  "closure": false,
+  "dim_h": [
+   1,
+   1
+  ],
+  "status": "certified compatible",
+  "reason": null,
+  "movement": {
+   "p1": "free",
+   "k1": "free"
+  },
+  "dependent_targets_changing_along_L": [],
+  "regimes": {
+   "O-alg/O-rel": {
+    "dim_g": 1,
+    "dim_L": 1,
+    "dim_U": 1,
+    "cap": null,
+    "dim_h": [
+     1,
+     1
+    ],
+    "pi_common": {
+     "g": 1,
+     "L": 1,
+     "U": 1,
+     "h": [
+      1,
+      1
+     ]
+    },
+    "pi_independent": {
+     "g": 1,
+     "L": 1,
+     "U": 1,
+     "h": [
+      1,
+      1
+     ]
+    },
+    "pi_moving_h": [
+     1,
+     1
+    ],
+    "R": [
+     1,
+     1,
+     1
+    ],
+    "retained": [
+     "k1",
+     "p1"
+    ],
+    "lost": [],
+    "unresolved": [],
+    "retained_weight_not_moving": [],
+    "certificates": [
+     "k1",
+     "p1"
+    ],
+    "S3_check": true
+   },
+   "O-abs": {
+    "dim_g": 0,
+    "dim_L": 0,
+    "dim_U": 0,
+    "cap": null,
+    "dim_h": [
+     0,
+     0
+    ],
+    "pi_common": {
+     "g": 0,
+     "L": 0,
+     "U": 0,
+     "h": [
+      0,
+      0
+     ]
+    },
+    "pi_independent": {
+     "g": 0,
+     "L": 0,
+     "U": 0,
+     "h": [
+      0,
+      0
+     ]
+    },
+    "pi_moving_h": [
+     0,
+     0
+    ],
+    "R": null,
+    "retained": [],
+    "lost": [],
+    "unresolved": [],
+    "retained_weight_not_moving": [],
+    "certificates": [],
+    "S3_check": true,
+    "cap_trace": {
+     "branch": "none",
+     "witness_in_restricted_upper": null,
+     "dim_restricted_upper_before_closure": 0
+    }
+   }
+  },
+  "frozen_l2c": {
+   "d": 1,
+   "compatible": 1,
+   "status": "certified compatible",
+   "interval": [
+    1,
+    1
+   ],
+   "basis_invariant": true
+  },
+  "basis_invariant": true
+ },
+ "b": {
+  "file": "PROBE_known_exponent_is_assignment_target_L3V1.xml",
+  "contract": "b",
+  "coordinates": {
+   "parameters": [
+    "p1",
+    "k1"
+   ],
+   "states": [
+    "x1"
+   ]
+  },
+  "g": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "assignments": [
+   {
+    "target": "n",
+    "written": "p1",
+    "after_elimination_and_constants": "p1",
+    "reduced_numerator": "p1",
+    "reduced_denominator": "1",
+    "content": "dependency",
+    "form": "rational explicit",
+    "restriction_polynomials": [],
+    "auxiliary_target": true,
+    "unread_nodes": []
+   }
+  ],
+  "notes": [],
+  "version": "cohort wrapper v0.2",
+  "branches": [],
+  "in_scope": [],
+  "auxiliary_in_scope": [
+   "n"
+  ],
+  "independent_parameters": [
+   "p1",
+   "k1"
+  ],
+  "joint_domain": "established",
+  "auxiliary_classes": {},
+  "fallback": [],
+  "interval_defined": true,
+  "U": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "L": [
+   {
+    "p1": "1",
+    "k1": "-1",
+    "x1": "1"
+   }
+  ],
+  "witness": null,
+  "witness_record": null,
+  "witness_note": "not searched",
+  "cap": null,
+  "closure": false,
+  "dim_h": [
+   1,
+   1
+  ],
+  "status": "certified compatible",
+  "reason": null,
+  "movement": {
+   "p1": "free",
+   "k1": "free"
+  },
+  "dependent_targets_changing_along_L": [],
+  "regimes": {
+   "O-alg/O-rel": {
+    "dim_g": 1,
+    "dim_L": 1,
+    "dim_U": 1,
+    "cap": null,
+    "dim_h": [
+     1,
+     1
+    ],
+    "pi_common": {
+     "g": 1,
+     "L": 1,
+     "U": 1,
+     "h": [
+      1,
+      1
+     ]
+    },
+    "pi_independent": {
+     "g": 1,
+     "L": 1,
+     "U": 1,
+     "h": [
+      1,
+      1
+     ]
+    },
+    "pi_moving_h": [
+     1,
+     1
+    ],
+    "R": [
+     1,
+     1,
+     1
+    ],
+    "retained": [
+     "k1",
+     "p1"
+    ],
+    "lost": [],
+    "unresolved": [],
+    "retained_weight_not_moving": [],
+    "certificates": [
+     "k1",
+     "p1"
+    ],
+    "S3_check": true
+   },
+   "O-abs": {
+    "dim_g": 0,
+    "dim_L": 0,
+    "dim_U": 0,
+    "cap": null,
+    "dim_h": [
+     0,
+     0
+    ],
+    "pi_common": {
+     "g": 0,
+     "L": 0,
+     "U": 0,
+     "h": [
+      0,
+      0
+     ]
+    },
+    "pi_independent": {
+     "g": 0,
+     "L": 0,
+     "U": 0,
+     "h": [
+      0,
+      0
+     ]
+    },
+    "pi_moving_h": [
+     0,
+     0
+    ],
+    "R": null,
+    "retained": [],
+    "lost": [],
+    "unresolved": [],
+    "retained_weight_not_moving": [],
+    "certificates": [],
+    "S3_check": true,
+    "cap_trace": {
+     "branch": "none",
+     "witness_in_restricted_upper": null,
+     "dim_restricted_upper_before_closure": 0
+    }
+   }
+  },
+  "frozen_l2c": {
+   "d": 1,
+   "compatible": 1,
+   "status": "certified compatible",
+   "interval": [
+    1,
+    1
+   ],
+   "basis_invariant": true
+  },
+  "basis_invariant": true
+ }
+}

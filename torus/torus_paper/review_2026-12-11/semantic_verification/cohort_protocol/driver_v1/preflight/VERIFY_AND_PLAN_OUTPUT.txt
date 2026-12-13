@@ -1,0 +1,188 @@
+START=2026-12-12T21:36:25Z
+{
+ "bindings": "/home/claude/torus_production/B_PROD.json",
+ "ok": true,
+ "problems": []
+}
+EXIT=0
+{
+ "pas": "A",
+ "tasks": 3756,
+ "first": [
+  [
+   "reconstruction",
+   "v4.3",
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "manifest",
+   "v4.3",
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "endpoint",
+   "v4.3",
+   "BIOMD0000000002.xml",
+   "a"
+  ]
+ ],
+ "last": [
+  [
+   "endpoint",
+   "v4.3",
+   "BIOMD0000001078.xml",
+   "b"
+  ],
+  [
+   "steady",
+   "v4.3",
+   "BIOMD0000001078.xml",
+   "a"
+  ],
+  [
+   "steady",
+   "v4.3",
+   "BIOMD0000001078.xml",
+   "b"
+  ]
+ ]
+}
+EXIT=0
+{
+ "pas": "B",
+ "tasks": 626,
+ "first": [
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000000003.xml",
+   null
+  ],
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000000004.xml",
+   null
+  ]
+ ],
+ "last": [
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000001065.xml",
+   null
+  ],
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000001077.xml",
+   null
+  ],
+  [
+   "layer1",
+   "v4.3",
+   "BIOMD0000001078.xml",
+   null
+  ]
+ ]
+}
+EXIT=0
+{
+ "pas": "C",
+ "tasks": 1553,
+ "first": [
+  [
+   "l1g",
+   null,
+   "BIOMD0000000001.xml",
+   null
+  ],
+  [
+   "l1g",
+   null,
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "l1g",
+   null,
+   "BIOMD0000000003.xml",
+   null
+  ]
+ ],
+ "last": [
+  [
+   "comparator",
+   null,
+   "bm3_sijl/BIOMD0000001056_S_abs.jl",
+   null
+  ],
+  [
+   "comparator",
+   null,
+   "bm3_sijl/BIOMD0000001056_S_panel.jl",
+   null
+  ],
+  [
+   "comparator",
+   null,
+   "bm3_sijl/BIOMD0000001056_S_rel.jl",
+   null
+  ]
+ ]
+}
+EXIT=0
+{
+ "pas": "D",
+ "tasks": 4375,
+ "first": [
+  [
+   "reconstruction",
+   "v4.5",
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "manifest",
+   "v4.5",
+   "BIOMD0000000002.xml",
+   null
+  ],
+  [
+   "endpoint",
+   "v4.5",
+   "BIOMD0000000002.xml",
+   "a"
+  ]
+ ],
+ "last": [
+  [
+   "steady",
+   "v4.5",
+   "BIOMD0000001078.xml",
+   "a"
+  ],
+  [
+   "steady",
+   "v4.5",
+   "BIOMD0000001078.xml",
+   "b"
+  ],
+  [
+   "layer1",
+   "v4.5",
+   "BIOMD0000001078.xml",
+   null
+  ]
+ ]
+}
+EXIT=0
+END=2026-12-12T21:36:32Z

@@ -1,0 +1,15 @@
+corrective: compared 3228 mismatched 0 errors 0
+probe PROBE_root_degree_one_L3V1.xml v4.3 a unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.3 b unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.5 a unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+probe PROBE_root_degree_one_L3V1.xml v4.5 b unresolved [0, 2] ['literals:unavailable', 'fallback'] | mismatches 0
+Traceback (most recent call last):
+  File "/home/claude/semver/cohort_wrapper_v0.3/dev_corrective.py", line 48, in <module>
+    got = ce.endpoint(E, X, f"{PROTO}/corrective_qualification_v1_S1/addendum_A1/{PR['file']}", key)
+  File "/home/claude/semver/cohort_wrapper_v0.3/cw_endpoint.py", line 317, in endpoint
+    if any(K[k] == "exponent" for k in k_targets + k_args):
+       ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/semver/cohort_wrapper_v0.3/cw_endpoint.py", line 317, in <genexpr>
+    if any(K[k] == "exponent" for k in k_targets + k_args):
+           ~^^^
+KeyError: 'c1'

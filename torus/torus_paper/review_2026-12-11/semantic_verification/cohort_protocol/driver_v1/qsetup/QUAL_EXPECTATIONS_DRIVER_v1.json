@@ -1,0 +1,409 @@
+{
+ "version": "driver qualification expectations v1",
+ "date": "2026-12-12",
+ "status": "written before any driver code exists",
+ "sources": {
+  "setup_inventory": "69ec39ab791417c938375b9e613bade8a7b0f7f88b953e2a3b0fa336d9d1b3c7",
+  "wrapper_run_of_record": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+  "results_v3": "9254103a1da9be12e29c1ac7dce5b53c1cbf29dd252b68993f29bbcd0b7c49e7"
+ },
+ "q1": {
+  "verify_true_bindings": "pass",
+  "altered_role": "engine_v43",
+  "altered_refused": true
+ },
+ "q2": {
+  "A": 3756,
+  "B": 626,
+  "C_l1g": 1058,
+  "C_comparator": 495,
+  "D": 4375,
+  "biomd579_in": [
+   "A",
+   "B"
+  ],
+  "biomd579_not_in": [
+   "D"
+  ],
+  "biomd12_in_C": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl"
+  ],
+  "byte_order": true
+ },
+ "q3": {
+  "records": {
+   "A": 300,
+   "B": 50,
+   "C_l1g": 83,
+   "C_comparator": 15,
+   "D": 350
+  },
+  "every_payload_equals_direct_call": true
+ },
+ "q4": {
+  "compared": 176,
+  "mismatches": 0,
+  "ignore_keys": [
+   "seconds"
+  ]
+ },
+ "q5": {
+  "A": {
+   "members": 50,
+   "E1": "PASS",
+   "E2a": "PASS",
+   "E2b": "PASS",
+   "E3_PASS": 48,
+   "E3_NOT_APPLICABLE": 2
+  },
+  "D": {
+   "members": 50,
+   "E1": "PASS",
+   "E2a": "PASS",
+   "E2b": "PASS",
+   "E3": "equal to the direct computation (not typed: v4.5 is a diagnostic)",
+   "E3_NOT_APPLICABLE": 2
+  }
+ },
+ "q6": {
+  "v4.3": {
+   "NOT_APPLICABLE": 4,
+   "PARTIAL": 46
+  },
+  "v4.5": {
+   "NOT_APPLICABLE": 4,
+   "PARTIAL": 46
+  }
+ },
+ "q7": {
+  "engine_side_T": "v4.5",
+  "cases": {
+   "fixture_l3/FX1_S_abs": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/FX1_S_panel": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/FX1_S_rel": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/FX2_S_abs": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/FX3_S_abs": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m12": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "FAIL"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m13": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "FAIL",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m14": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "PARTIAL",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PARTIAL",
+     "L3-F": "PARTIAL",
+     "L3-G": "FAIL",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": null
+   },
+   "fixture_l3/m15a": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "FAIL",
+     "L3-F": "FAIL",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m15b": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "FAIL",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "FAIL",
+     "L3-F": "FAIL",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m15c": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "FAIL",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "FAIL",
+     "L3-F": "FAIL",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m15d": {
+    "L3": {
+     "L3-A": "FAIL",
+     "L3-B": "PASS",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PASS",
+     "L3-F": "PASS",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": {}
+   },
+   "fixture_l3/m15e": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "FAIL",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PARTIAL",
+     "L3-F": "PARTIAL",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": null
+   },
+   "fixture_l3/m15f": {
+    "L3": {
+     "L3-A": "PASS",
+     "L3-B": "PARTIAL",
+     "L3-C": "PASS",
+     "L3-D": "PASS",
+     "L3-E": "PARTIAL",
+     "L3-F": "PARTIAL",
+     "L3-G": "PASS",
+     "L3-H": "PASS"
+    },
+    "L3E_flags": null
+   }
+  },
+  "runner": {
+   "path": "fixture_runner/extract_models.jl",
+   "extraction": null,
+   "L3": null,
+   "domain_flag": false
+  }
+ },
+ "q8": {
+  "files": 35,
+  "v45_status_equals_results_v3": true,
+  "verdicts": "equal to a direct call"
+ },
+ "q9": {
+  "accepted": true,
+  "invariant_problems": 0,
+  "per_model_rows": {
+   "v4.3": 50,
+   "v4.5": 50
+  }
+ },
+ "q10": {
+  "members": [
+   "F01_assembly_volume_L2V4.xml",
+   "F01_assembly_volume_L3V1.xml",
+   "F11_mm_cancel_L2V4.xml",
+   "F11_mm_cancel_L3V1.xml",
+   "FBD_basis_L2V4.xml",
+   "FBD_basis_L3V1.xml"
+  ],
+  "passes": [
+   "A",
+   "B"
+  ]
+ },
+ "q11": {
+  "dry_run_entries": 494,
+  "known_roles": [
+   "global parameter",
+   "local parameter",
+   "observation gain of species",
+   "species value used as a parameter (boundaryCondition)",
+   "species value used as a parameter (constant)",
+   "state"
+  ],
+  "synthetic_predictions": {
+   "BIOMD9999999999|meta": {
+    "panel": [
+     "B",
+     "A"
+    ]
+   }
+  },
+  "synthetic_panel_expected": [
+   "B",
+   "A"
+  ]
+ },
+ "controls": {
+  "K1": {
+   "mock": "sleep 60 s",
+   "limit_s": 2,
+   "status": "time limit",
+   "payload": null,
+   "rerun_on_resume": false
+  },
+  "K2": {
+   "mock": "raise RuntimeError('mock crash')",
+   "status": "crash",
+   "error_contains": "RuntimeError: mock crash"
+  },
+  "K3": {
+   "mock": "os._exit(137)",
+   "status": "crash",
+   "error": "worker died (exit code 137)"
+  },
+  "K4": {
+   "members": 6,
+   "kill_during_task": 9,
+   "attempt_of_that_task": 2,
+   "identities_equal_uninterrupted": true,
+   "duplicates": 0
+  },
+  "K5": {
+   "status": "crash",
+   "error": "lost process: no terminal record after 2 attempts",
+   "further_resume_runs": 0
+  },
+  "K6": {
+   "quarantined_lines": 1,
+   "task_rerun": true,
+   "log_event": "quarantine"
+  },
+  "K7": {
+   "refused": "store corruption",
+   "store_unchanged": true
+  },
+  "K8": {
+   "exception": "DuplicateRecord",
+   "store_unchanged": true
+  },
+  "K9": {
+   "cell": [
+    "comparator",
+    "historical",
+    "provenance",
+    "not recorded"
+   ],
+   "value": 1
+  },
+  "K10": {
+   "summary_row": null,
+   "listed_in": "no row applies",
+   "i8_problems": 0
+  },
+  "K11": {
+   "status": "crash",
+   "available_keys": [
+    "E1",
+    "E3"
+   ],
+   "evidence_level": "not computed",
+   "summary_row": 1
+  },
+  "K12": {
+   "math_status": "status not determined by R5",
+   "listed_in": "comparator.not_determined_by_R5"
+  },
+  "K13": {
+   "open_claims_after_stop": 0,
+   "identities_equal_uninterrupted": true
+  },
+  "K14": {
+   "log_event_per_terminal_record": true,
+   "bindings_verified": 2,
+   "environment_keys": [
+    "python",
+    "platform",
+    "packages",
+    "bindings_sha256",
+    "seeds"
+   ]
+  }
+ },
+ "criterion": "Every part Q1–Q11 and every control K1–K14 as expected; no partial pass."
+}

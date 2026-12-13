@@ -1,0 +1,39 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "delta",
+   "p_delta"
+  ],
+  [
+   "p",
+   "p_p"
+  ],
+  [
+   "zeta",
+   "p_zeta"
+  ]
+ ],
+ "states": [
+  [
+   "Removal",
+   "x_Removal"
+  ],
+  [
+   "Susceptible",
+   "x_Susceptible"
+  ],
+  [
+   "Zombie",
+   "x_Zombie"
+  ]
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "decision_script": "cw_decide.py (wrapper v0.3) version 1.0",
+ "criterion": "CORRECTIVE_EXPECTATIONS_v1.json, SAFEGUARD_CONTROLS_S1.json and its addendum A1; strict; named exception: the field `version`",
+ "run_started": "2026-12-12T17:44:35Z",
+ "conditions": {
+  "integrity before: 57 of 57 freeze entries, none without a copy, no problem": true,
+  "integrity before: four constituent manifests verify; fixture and harness manifests of record": true,
+  "integrity before: supplements E1 (20), B1 (45), D2 (42), S1 (9) and S1-A1 (10) verify and are the frozen ones": true,
+  "the expectations, controls and v0.2 results read are the frozen files": true,
+  "integrity after: freeze manifest unchanged, no verified entry changed": true,
+  "wrapper is v0.3": true,
+  "control: frozen harness reproduces the results of record as data, exit 0, verdict PASSED": true,
+  "control: mutation and control rows 66 / 0 / 0": true,
+  "engine v4.3 as side T: exit 0, only the differences written down beforehand, both FG14 verdicts as expected": true,
+  "engine v4.3 as side T: mutation and control rows 66 / 0 / 0": true,
+  "regression: the 24 rows of erratum E1 carry the corrected expected values": true,
+  "regression, engine v4.3: 4,688 of 4,688 compared values as expected, 44 instances": true,
+  "regression, engine v4.3: change-of-basis invariance and S3 everywhere": true,
+  "regression, engine v4.5: 4,688 of 4,688 compared values as expected, 44 instances": true,
+  "regression, engine v4.5: change-of-basis invariance and S3 everywhere": true,
+  "regression: no execution error": true,
+  "regression: every field wrapper v0.1 wrote is unchanged, in all 176 blocks": true,
+  "regression: every field wrapper v0.2 wrote is unchanged in all 176 blocks; `branches` gains only the allowed tags; `version` reads the new label (named exception)": true,
+  "branch suite: every field wrapper v0.2 wrote is unchanged in all 128 blocks and 40 verification runs, with the same two exceptions": true,
+  "E3 qualified on fixtures (hash, saturation, coordinate order, dimension zero, no wrapper error)": true,
+  "branch suite, engine v4.3: 2,332 of 2,332 compared values as expected, 64 blocks": true,
+  "branch suite, engine v4.3: change-of-basis invariance and S3 everywhere": true,
+  "branch suite, engine v4.5: 2,332 of 2,332 compared values as expected, 64 blocks": true,
+  "branch suite, engine v4.5: change-of-basis invariance and S3 everywhere": true,
+  "branch suite: no execution error": true,
+  "branch suite: every required branch tag present and every forbidden tag absent": true,
+  "branch suite: every witness verification as expected": true,
+  "branch suite: tally as expected; a block without interval enters no sum and carries no number": true,
+  "branch suite: its 13 controls of rule W2 as expected": true,
+  "branch B1: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B2: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B3: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B4: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B5: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B6: still qualified (every value, tag and verification of its cases as expected)": true,
+  "branch B7: still qualified (every value, tag and verification of its cases as expected)": true,
+  "corrective, engine v4.3: every compared value as expected, 44 blocks": true,
+  "corrective, engine v4.3: change-of-basis invariance and S3 everywhere": true,
+  "corrective, engine v4.5: every compared value as expected, 44 blocks": true,
+  "corrective, engine v4.5: change-of-basis invariance and S3 everywhere": true,
+  "corrective: no execution error": true,
+  "corrective: every required branch tag present and every forbidden tag absent": true,
+  "corrective: every witness verification as expected, negative controls included": true,
+  "corrective: the witness records of C2d hold no floating-point number": true,
+  "no floating-point number in anything the wrapper writes on an exact path, in the 464 blocks and runs of the three suites and the probes": true,
+  "controls of the corrective expectations, rule W2: 21 of 21 as expected": true,
+  "controls of the corrective expectations, literal reader: 18 of 18 as expected": true,
+  "controls of the corrective expectations, guard: 7 of 7 as expected": true,
+  "controls of safeguard S1: 79 of 79 as expected, list by list": true,
+  "controls of addendum A1: 17 of 17 as expected, list by list": true,
+  "no control outside the frozen lists, none missing": true,
+  "probes of addendum A1: the two files as frozen, 8 blocks, every compared value and tag as expected, no error": true,
+  "defect C1 (assignments that target a known quantity): qualified, with safeguard S1": true,
+  "defect C2 (exact numerical literals): qualified, with its controls and safeguard S1": true,
+  "driver's own decision line for the regression suite reads PASS": true
+ },
+ "conditions_total": 55,
+ "conditions_met": 55,
+ "branches": {
+  "B1": {
+   "compared": 840,
+   "mismatched": 0,
+   "tag_rows": 48,
+   "cases": [
+    "B1a_auxiliary_free",
+    "B1b_auxiliary_fixed_by_assignment",
+    "B1c_auxiliary_unresolved"
+   ],
+   "qualified": true
+  },
+  "B2": {
+   "compared": 560,
+   "mismatched": 0,
+   "tag_rows": 32,
+   "cases": [
+    "B2a_rule_defined_symbol",
+    "B2b_function_call"
+   ],
+   "qualified": true
+  },
+  "B3": {
+   "compared": 80,
+   "mismatched": 0,
+   "tag_rows": 8,
+   "cases": [
+    "B3a_identically_zero_restriction"
+   ],
+   "qualified": true
+  },
+  "B4": {
+   "compared": 560,
+   "mismatched": 0,
+   "tag_rows": 32,
+   "cases": [
+    "B4a_exp_denominator_retained_direction",
+    "B4b_exp_denominator_binding_restriction"
+   ],
+   "qualified": true
+  },
+  "B5": {
+   "compared": 560,
+   "mismatched": 0,
+   "tag_rows": 32,
+   "cases": [
+    "B5a_local_parameters_shared_name",
+    "B5b_local_parameter_collision"
+   ],
+   "qualified": true
+  },
+  "B6": {
+   "compared": 1008,
+   "mismatched": 0,
+   "tag_rows": 48,
+   "cases": [
+    "B6a_fixed_target_downstream",
+    "B6b_fixed_target_chain",
+    "B6c_fixed_target_denominator",
+    "B6d_fixed_zero_target_downstream"
+   ],
+   "qualified": true
+  },
+  "B7": {
+   "compared": 1056,
+   "mismatched": 0,
+   "tag_rows": 48,
+   "cases": [
+    "B7a_restricted_cap_with_closure",
+    "B7b_restricted_cap_without_closure"
+   ],
+   "qualified": true
+  }
+ },
+ "defects": {
+  "C1": {
+   "compared": 1160,
+   "mismatched": 0,
+   "tag_rows": 104,
+   "verification_rows": 0,
+   "cases": [
+    "C1a_known_exponent_dependency_target",
+    "C1b_known_compartment_dependency_target",
+    "C1c_known_quantities_as_arguments",
+    "C1d_known_compartment_value_set_target"
+   ],
+   "qualified": true
+  },
+  "C2": {
+   "compared": 2084,
+   "mismatched": 0,
+   "tag_rows": 156,
+   "verification_rows": 248,
+   "cases": [
+    "C2a_decimal_cancellation_to_zero",
+    "C2b_decimal_zero_denominator",
+    "C2c_scientific_notation_and_coefficient",
+    "C2d_W2_rational_decimal_argument",
+    "C2e_W2_irrational_argument",
+    "C2f_literal_without_exact_value",
+    "C2g_literal_longer_than_a_double"
+   ],
+   "qualified": true
+  }
+ },
+ "safeguard_S1_qualified": true,
+ "regression_summary": {
+  "v4.3": {
+   "compared": 4688,
+   "mismatched": 0,
+   "instances": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  },
+  "v4.5": {
+   "compared": 4688,
+   "mismatched": 0,
+   "instances": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  }
+ },
+ "branch_summary": {
+  "v4.3": {
+   "compared": 2332,
+   "mismatched": 0,
+   "blocks": 64,
+   "basis_invariant": true,
+   "S3_holds": true
+  },
+  "v4.5": {
+   "compared": 2332,
+   "mismatched": 0,
+   "blocks": 64,
+   "basis_invariant": true,
+   "S3_holds": true
+  }
+ },
+ "corrective_summary": {
+  "v4.3": {
+   "compared": 1622,
+   "mismatched": 0,
+   "blocks": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  },
+  "v4.5": {
+   "compared": 1622,
+   "mismatched": 0,
+   "blocks": 44,
+   "basis_invariant": true,
+   "S3_holds": true
+  }
+ },
+ "controls_summary": {
+  "S1 build": {
+   "n": 5,
+   "not_as_expected": 0
+  },
+  "S1 classifier": {
+   "n": 6,
+   "not_as_expected": 0
+  },
+  "S1 engine exponent": {
+   "n": 6,
+   "not_as_expected": 0
+  },
+  "S1 engine reproduction": {
+   "n": 6,
+   "not_as_expected": 0
+  },
+  "S1 exponent guard": {
+   "n": 6,
+   "not_as_expected": 0
+  },
+  "S1 known targets": {
+   "n": 19,
+   "not_as_expected": 0
+  },
+  "S1 pair": {
+   "n": 22,
+   "not_as_expected": 0
+  },
+  "S1 walker": {
+   "n": 9,
+   "not_as_expected": 0
+  },
+  "S1-A1 build": {
+   "n": 8,
+   "not_as_expected": 0
+  },
+  "S1-A1 known targets": {
+   "n": 3,
+   "not_as_expected": 0
+  },
+  "S1-A1 known value": {
+   "n": 6,
+   "not_as_expected": 0
+  },
+  "guard": {
+   "n": 7,
+   "not_as_expected": 0
+  },
+  "literal reader": {
+   "n": 18,
+   "not_as_expected": 0
+  },
+  "rule W2": {
+   "n": 21,
+   "not_as_expected": 0
+  }
+ },
+ "probes_summary": {
+  "blocks": 8,
+  "compared": 284,
+  "mismatched": 0,
+  "files_as_frozen": true
+ },
+ "float_search": {
+  "blocks_searched": 464,
+  "blocks_with_a_floating_point_number": 0,
+  "provenance": {
+   "exact": 452,
+   "unavailable": 12,
+   "no initial assignment": 0
+  },
+  "blocks_without_provenance_record": 0
+ },
+ "e3_counts": {
+  "files": 71,
+  "item3_tier1_done": 64,
+  "applicable": 64,
+  "hash_equal": 64,
+  "item3_not_equal": [],
+  "item3_other": [
+   "nonrational / None"
+  ],
+  "saturation_tested": 69,
+  "saturation_ok": 69,
+  "order_tested": 67,
+  "order_ok": 67,
+  "models_of_dimension_zero": 2,
+  "wrapper_errors": []
+ },
+ "qualification": "PASS"
+}

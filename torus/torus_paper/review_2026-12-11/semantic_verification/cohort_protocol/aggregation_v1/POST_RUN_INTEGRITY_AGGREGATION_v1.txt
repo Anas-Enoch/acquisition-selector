@@ -1,0 +1,14 @@
+POST-RUN INTEGRITY, production aggregation v1 (cloud), 2026-12-12T19:35:13Z
+COHORT_FREEZE_v1.0_SUPPLEMENT_D5.txt: 11/11 OK
+COHORT_FREEZE_v1.0_SUPPLEMENT_D5_E1.txt: 1/1 OK
+aggregation_v1/AGGREGATION_v1_PRE_RUN.sha256: 6/6 OK
+draft v0.1: 0ba0508f0f06c4b7 (frozen 0ba0508f0f06c4b7)
+D4: d2150f9ef7305dba (frozen d2150f9ef7305dba)
+wrapper v0.3 manifest: 52dc5eceefa1a798; 7/7 file entries OK (its first line is an untagged title, not a file entry; no entry failed)
+run of record v0.3: 96848931620ac03f (frozen 96848931620ac03f)
+engine v4.3: f50f50498d4c3fc6 (f50f50498d4c3fc6)
+engine v4.5: 7cf19f2ba50176bb (7cf19f2ba50176bb)
+harness v3 manifest: 2e05529cc835c4df (2e05529cc835c4df); 8/8 file entries OK (its first line is an untagged title, not a file entry; no entry failed)
+git: no repository operation was made in this round (cloud has no clone)
+implementation folder after the run: agg_ranks.py aggregate.py check_output.py decide.py inventory.py qualify.py (no file added; run with python -I -B, no bytecode written)
+note: the run's one-line stdout summary was not saved as a file (tee targeted qualification_run/ before qualify.py created it); qualification_results.json holds every value that line summarises

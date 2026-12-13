@@ -1,0 +1,57 @@
+  ok   integrity before: 57 of 57 freeze entries, none without a copy, no problem
+  ok   integrity before: four constituent manifests verify; fixture and harness manifests of record
+  ok   integrity before: supplements E1 (20), B1 (45), D2 (42), S1 (9) and S1-A1 (10) verify and are the frozen ones
+  ok   the expectations, controls and v0.2 results read are the frozen files
+  ok   integrity after: freeze manifest unchanged, no verified entry changed
+  ok   wrapper is v0.3
+  ok   control: frozen harness reproduces the results of record as data, exit 0, verdict PASSED
+  ok   control: mutation and control rows 66 / 0 / 0
+  ok   engine v4.3 as side T: exit 0, only the differences written down beforehand, both FG14 verdicts as expected
+  ok   engine v4.3 as side T: mutation and control rows 66 / 0 / 0
+  ok   regression: the 24 rows of erratum E1 carry the corrected expected values
+  ok   regression, engine v4.3: 4,688 of 4,688 compared values as expected, 44 instances
+  ok   regression, engine v4.3: change-of-basis invariance and S3 everywhere
+  ok   regression, engine v4.5: 4,688 of 4,688 compared values as expected, 44 instances
+  ok   regression, engine v4.5: change-of-basis invariance and S3 everywhere
+  ok   regression: no execution error
+  ok   regression: every field wrapper v0.1 wrote is unchanged, in all 176 blocks
+  ok   regression: every field wrapper v0.2 wrote is unchanged in all 176 blocks; `branches` gains only the allowed tags; `version` reads the new label (named exception)
+  ok   branch suite: every field wrapper v0.2 wrote is unchanged in all 128 blocks and 40 verification runs, with the same two exceptions
+  ok   E3 qualified on fixtures (hash, saturation, coordinate order, dimension zero, no wrapper error)
+  ok   branch suite, engine v4.3: 2,332 of 2,332 compared values as expected, 64 blocks
+  ok   branch suite, engine v4.3: change-of-basis invariance and S3 everywhere
+  ok   branch suite, engine v4.5: 2,332 of 2,332 compared values as expected, 64 blocks
+  ok   branch suite, engine v4.5: change-of-basis invariance and S3 everywhere
+  ok   branch suite: no execution error
+  ok   branch suite: every required branch tag present and every forbidden tag absent
+  ok   branch suite: every witness verification as expected
+  ok   branch suite: tally as expected; a block without interval enters no sum and carries no number
+  ok   branch suite: its 13 controls of rule W2 as expected
+  ok   branch B1: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B2: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B3: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B4: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B5: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B6: still qualified (every value, tag and verification of its cases as expected)
+  ok   branch B7: still qualified (every value, tag and verification of its cases as expected)
+  ok   corrective, engine v4.3: every compared value as expected, 44 blocks
+  ok   corrective, engine v4.3: change-of-basis invariance and S3 everywhere
+  ok   corrective, engine v4.5: every compared value as expected, 44 blocks
+  ok   corrective, engine v4.5: change-of-basis invariance and S3 everywhere
+  ok   corrective: no execution error
+  ok   corrective: every required branch tag present and every forbidden tag absent
+  ok   corrective: every witness verification as expected, negative controls included
+  ok   corrective: the witness records of C2d hold no floating-point number
+  ok   no floating-point number in anything the wrapper writes on an exact path, in the 464 blocks and runs of the three suites and the probes
+  ok   controls of the corrective expectations, rule W2: 21 of 21 as expected
+  ok   controls of the corrective expectations, literal reader: 18 of 18 as expected
+  ok   controls of the corrective expectations, guard: 7 of 7 as expected
+  ok   controls of safeguard S1: 79 of 79 as expected, list by list
+  ok   controls of addendum A1: 17 of 17 as expected, list by list
+  ok   no control outside the frozen lists, none missing
+  ok   probes of addendum A1: the two files as frozen, 8 blocks, every compared value and tag as expected, no error
+  ok   defect C1 (assignments that target a known quantity): qualified, with safeguard S1
+  ok   defect C2 (exact numerical literals): qualified, with its controls and safeguard S1
+  ok   driver's own decision line for the regression suite reads PASS
+conditions met: 55 of 55
+CORRECTIVE QUALIFICATION: PASS

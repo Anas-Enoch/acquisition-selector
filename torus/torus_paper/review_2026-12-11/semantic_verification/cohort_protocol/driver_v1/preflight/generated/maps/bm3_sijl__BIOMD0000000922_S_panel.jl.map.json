@@ -1,0 +1,64 @@
+{
+ "gains": [
+  [
+   "Population_of_Larvae",
+   "c_Population_of_Larvae"
+  ],
+  [
+   "Population_of_Pupae",
+   "c_Population_of_Pupae"
+  ]
+ ],
+ "parameters": [
+  [
+   "Ar",
+   "p_Ar"
+  ],
+  [
+   "K0",
+   "p_K0"
+  ],
+  [
+   "Me",
+   "p_Me"
+  ],
+  [
+   "Ml",
+   "p_Ml"
+  ],
+  [
+   "Mp",
+   "p_Mp"
+  ],
+  [
+   "Te",
+   "p_Te"
+  ],
+  [
+   "Tl",
+   "p_Tl"
+  ],
+  [
+   "Tp",
+   "p_Tp"
+  ],
+  [
+   "ep",
+   "p_ep"
+  ]
+ ],
+ "states": [
+  [
+   "Population_of_Eggs",
+   "x_Population_of_Eggs"
+  ],
+  [
+   "Population_of_Larvae",
+   "x_Population_of_Larvae"
+  ],
+  [
+   "Population_of_Pupae",
+   "x_Population_of_Pupae"
+  ]
+ ]
+}

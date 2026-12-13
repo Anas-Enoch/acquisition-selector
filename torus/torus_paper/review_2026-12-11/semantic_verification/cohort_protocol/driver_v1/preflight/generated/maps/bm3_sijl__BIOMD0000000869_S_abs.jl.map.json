@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "IkBd_degradation::k1",
+   "p_IkBd_degradation__k1"
+  ],
+  [
+   "IkBd_degradation_by_NIK::Km",
+   "p_IkBd_degradation_by_NIK__Km"
+  ],
+  [
+   "IkBd_degradation_by_NIK::kcat",
+   "p_IkBd_degradation_by_NIK__kcat"
+  ],
+  [
+   "p100_degradation::k1",
+   "p_p100_degradation__k1"
+  ],
+  [
+   "p100_dimerization::k1",
+   "p_p100_dimerization__k1"
+  ],
+  [
+   "p100_dimerization::k2",
+   "p_p100_dimerization__k2"
+  ],
+  [
+   "p100_mRNA_Expressions::k1",
+   "p_p100_mRNA_Expressions__k1"
+  ],
+  [
+   "p100_processing::Km",
+   "p_p100_processing__Km"
+  ],
+  [
+   "p100_processing::kcat",
+   "p_p100_processing__kcat"
+  ],
+  [
+   "p100t",
+   "p_p100t"
+  ],
+  [
+   "p52_degradation::k1",
+   "p_p52_degradation__k1"
+  ]
+ ],
+ "states": [
+  [
+   "IkBd",
+   "x_IkBd"
+  ],
+  [
+   "NIK",
+   "x_NIK"
+  ],
+  [
+   "p100",
+   "x_p100"
+  ],
+  [
+   "p52",
+   "x_p52"
+  ]
+ ]
+}

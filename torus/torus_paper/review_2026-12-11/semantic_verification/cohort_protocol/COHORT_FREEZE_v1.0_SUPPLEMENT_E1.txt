@@ -1,0 +1,30 @@
+# TORUS cohort semantic audit: supplementary manifest E1 to freeze v1.0. Written 2026-12-12T04:07:17Z, before the corrective acceptance run.
+# Issued on the owner's ruling of 2026-12-12 (Acceptance Erratum and Single Corrective Run). It adds to COHORT_FREEZE_v1.0.txt and replaces nothing in it.
+# Paths are relative to the repository root. Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# It authorises one corrective acceptance run of wrapper v0.1 and nothing after it. No git commit was made.
+#
+# A. New records of erratum E1
+dfa312d730363360e0bafec8b29e7dc93cd4245ce061c5deb972d3d35ca207d1  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_ERRATUM_E1_2026-12-12.md
+534524a6021af5e539e7c12666c8a368f93b8f98d1d6484f34e0f45eafd371a6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_E1.json
+d71bb76fd4e117700f3b5189cca115024120d28ab2f1bc965345d87436158b32  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/EXPECTATION_DIFF_E1.json
+053d3a764791f96a381161f6e3c435ad75a80fcc0cd85182b99fd204a85e51f7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/EXPECTATION_DIFF_E1.diff
+a05ae8fdaf9fd1b039ee921a1313b4887d5033b067e0d70f3dedc48023e03d00  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2_E1/apply_erratum_E1.py
+8b67d87f1892b713ac0a1defd57b3921e024c4c870a23e062942103b4ce171ce  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_E1/cw_accept_adapter_E1.py
+dd3d5600485efb693c77b7ebceae75723b0587902746354b6f045ef9ab40c143  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_E1/cw_decide_E1.py
+#
+# B. Frozen records this erratum depends on, unchanged (listed to bind E1 to them)
+328dc489e732526e8e8d812867c2525d7feb110d8b866cb78f265290fb6e2861  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0.txt
+eaf18f2154ce1439ae21d84e1f69ee5b733a71953684e226af0e1ee336688b20  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_SEMANTIC_AUDIT_PROTOCOL_v0.2_AMENDMENT_A1.md
+98400b3d8df8ac1ab0c5988290afe2f3940f848de6c193d65e4bd90ecc54390f  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2/ACCEPTANCE_EXPECTATIONS_v2.json
+15a5ef24fb1555b84b8965d44d724338a4f4da393dded9799a80c81acdd8bf53  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/acceptance_v2/ACCEPTANCE_v2.sha256
+044aee918a02990bf5f0adfc3457b4684dd1879af4f51a0d872294dc56b9687d  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/WRAPPER_v0.1.sha256
+e5960806633c5e0a0c4ea61ac3ee2d4fafc06ecf1591f5f2581c8cc29e311ced  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_endpoint.py
+2f8068ac62ae0244f70230f2d3888e4911bc9d7e26f10eee5b94c399dff8eb45  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_accept.py
+d1c94bf5c8be6243f20d57c9ceeab740af521d9fd8d96e37bf5b6820a2156e73  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/cw_report.py
+#
+# C. Records of the failed acceptance run of wrapper v0.1 (FAIL of record), unchanged
+6c642297fba23e6a7e738370e9be41676c99ec09ad6c83f1f7536be1c66cd7f6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/DELIVERABLES_v0.1.sha256
+6f659bba34f562de8104ad11223d516ef5bffb9070573fd313f6cb921d08aa91  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/acceptance_run/acceptance_results.json
+8d545fdbd78c6b5000806c0f09bb362b7b3e2c3eeee87d44e9c6041d60fdd0e2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/ACCEPTANCE_REPORT_v0.1.md
+dfbfeaf074e46e6bd673da10032091625c2d080ac98f88364b91b351858f75d8  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/ACCEPTANCE_DECISION_NOTE.md
+e28082e1d61995452dafd5cbe1fd29f93dfac88b1d58bb3fdcba6a3d2c29fa05  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/DEVELOPMENT_LEDGER.md

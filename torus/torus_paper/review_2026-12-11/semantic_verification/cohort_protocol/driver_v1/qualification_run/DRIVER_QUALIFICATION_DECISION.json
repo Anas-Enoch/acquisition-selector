@@ -1,0 +1,136 @@
+{
+ "decision": "PASS",
+ "criteria": [
+  {
+   "criterion": "inputs are the frozen files",
+   "met": true
+  },
+  {
+   "criterion": "Q1",
+   "met": true
+  },
+  {
+   "criterion": "Q2",
+   "met": true
+  },
+  {
+   "criterion": "Q3",
+   "met": true
+  },
+  {
+   "criterion": "Q4",
+   "met": true
+  },
+  {
+   "criterion": "Q5",
+   "met": true
+  },
+  {
+   "criterion": "Q6",
+   "met": true
+  },
+  {
+   "criterion": "Q7",
+   "met": true
+  },
+  {
+   "criterion": "Q8",
+   "met": true
+  },
+  {
+   "criterion": "Q9",
+   "met": true
+  },
+  {
+   "criterion": "Q10",
+   "met": true
+  },
+  {
+   "criterion": "Q11",
+   "met": true
+  },
+  {
+   "criterion": "K1",
+   "met": true
+  },
+  {
+   "criterion": "K2",
+   "met": true
+  },
+  {
+   "criterion": "K3",
+   "met": true
+  },
+  {
+   "criterion": "K4",
+   "met": true
+  },
+  {
+   "criterion": "K5",
+   "met": true
+  },
+  {
+   "criterion": "K6",
+   "met": true
+  },
+  {
+   "criterion": "K7",
+   "met": true
+  },
+  {
+   "criterion": "K8",
+   "met": true
+  },
+  {
+   "criterion": "K9",
+   "met": true
+  },
+  {
+   "criterion": "K10",
+   "met": true
+  },
+  {
+   "criterion": "K11",
+   "met": true
+  },
+  {
+   "criterion": "K12",
+   "met": true
+  },
+  {
+   "criterion": "K13",
+   "met": true
+  },
+  {
+   "criterion": "K14",
+   "met": true
+  }
+ ],
+ "erratum_E1": {
+  "q11_dry_run_entries_typed": 494,
+  "corrected": 492,
+  "found": 492,
+  "typed_value_would_fail": true
+ },
+ "counts": {
+  "records": {
+   "A": 300,
+   "B": 50,
+   "C_l1g": 83,
+   "C_comparator": 15,
+   "D": 350
+  },
+  "direct_calls": 783,
+  "endpoint_compared": 176,
+  "layer3_cases": 14,
+  "l1g_files": 35,
+  "plan": {
+   "A": 3756,
+   "B": 626,
+   "C_l1g": 1058,
+   "C_comparator": 495,
+   "D": 4375
+  }
+ },
+ "seconds": 390.8
+}

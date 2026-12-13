@@ -1,0 +1,4 @@
+# Supplementary manifest D6-DRIVER-E2 (erratum E2: qualification bindings). Written 2026-12-12T20:13:50Z, before any driver code exists. Verify with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+876d4299e4841fc1abc5d09e9543abaa66960586afeed3556038425b0a123479  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/DRIVER_v1_ERRATUM_E2.md
+fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/B_QUAL_E2.json

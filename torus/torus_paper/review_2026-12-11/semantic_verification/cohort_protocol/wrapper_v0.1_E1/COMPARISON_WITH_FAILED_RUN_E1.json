@@ -1,0 +1,323 @@
+{
+ "failed_run": {
+  "file": "wrapper_v0.1/acceptance_run/acceptance_results.json",
+  "sha256": "6f659bba34f562de8104ad11223d516ef5bffb9070573fd313f6cb921d08aa91"
+ },
+ "corrective_run": {
+  "file": "wrapper_v0.1_E1/corrective_run/acceptance_results.json",
+  "sha256": "87eb6d45af26ee393e2c05d57bd5cc1ec6e32eb0b8f1fa226b278ab3c8e9c962"
+ },
+ "fields_left_out": [
+  "children_peak_rss_mb",
+  "finished",
+  "peak_rss_mb",
+  "seconds",
+  "started",
+  "timings"
+ ],
+ "differences_by_field": {
+  "/decision/acceptance": 1,
+  "/decision/endpoint_v43_all_as_expected": 1,
+  "/decision/endpoint_v45_all_as_expected": 1,
+  "/endpoint_acceptance/rows/*/expected": 24,
+  "/endpoint_acceptance/rows/*/ok": 24,
+  "/endpoint_acceptance/summary/v4.3/mismatched": 1,
+  "/endpoint_acceptance/summary/v4.5/mismatched": 1
+ },
+ "differences_total": 53,
+ "endpoint_rows_touched": 24,
+ "rows_touched": [
+  {
+   "engine": "v4.3",
+   "model": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.3",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 0,
+   "actual": 0,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  },
+  {
+   "engine": "v4.5",
+   "model": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "expected_in_failed_run": null,
+   "expected_in_corrective_run": 1,
+   "actual": 1,
+   "actual_same_in_both_runs": true
+  }
+ ],
+ "wrapper_outputs_identical": true,
+ "differences_outside_rows": [
+  {
+   "path": "/decision/acceptance",
+   "failed_run": "FAIL",
+   "corrective_run": "PASS"
+  },
+  {
+   "path": "/decision/endpoint_v43_all_as_expected",
+   "failed_run": false,
+   "corrective_run": true
+  },
+  {
+   "path": "/decision/endpoint_v45_all_as_expected",
+   "failed_run": false,
+   "corrective_run": true
+  },
+  {
+   "path": "/endpoint_acceptance/summary/v4.3/mismatched",
+   "failed_run": 12,
+   "corrective_run": 0
+  },
+  {
+   "path": "/endpoint_acceptance/summary/v4.5/mismatched",
+   "failed_run": 12,
+   "corrective_run": 0
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+TORUS cohort wrapper v0.1, hashed 2026-12-12T03:44:04Z, after development run 3 and before the acceptance run of record.
+e5960806633c5e0a0c4ea61ac3ee2d4fafc06ecf1591f5f2581c8cc29e311ced  cw_endpoint.py
+2f8068ac62ae0244f70230f2d3888e4911bc9d7e26f10eee5b94c399dff8eb45  cw_accept.py
+d1c94bf5c8be6243f20d57c9ceeab740af521d9fd8d96e37bf5b6820a2156e73  cw_report.py

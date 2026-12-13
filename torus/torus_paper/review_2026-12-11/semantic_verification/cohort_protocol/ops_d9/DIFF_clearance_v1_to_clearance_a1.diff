@@ -1,0 +1,25 @@
+--- clearance.py	2026-12-13 01:26:34.172892180 +0000
++++ clearance_a1.py	2026-12-13 01:26:34.170679741 +0000
+@@ -169,10 +169,12 @@
+     sup = {r["exec_id"]: r for r in sv.charges(out, budget)["executions"]}
+     boot, bt, now = cd.boot_id(), btime(), time.time(); rows, probs = [], []
+     O, _ = strict_jsonl(f"{ops}/ops_ledger.jsonl")
+-    opsconf = {}
++    opsconf, contained = {}, {}
+     for o in O:
+         if o.get("event") == "confirmed inactive":
+             opsconf.setdefault(o["exec_id"], o["t"])
++            if o.get("how") == "contained by clearance":
++                contained[o["exec_id"]] = max(contained.get(o["exec_id"], 0), o["t"])      # amendment A1
+     for e, s in sorted(L["starts"].items(), key=lambda kv: kv[1]["t"]):
+         c = L["closes"].get(e); bounds = []
+         if c and c["event"] == "end":
+@@ -195,6 +197,8 @@
+                 else:
+                     bounds.append(("now", now))
+             src, tb = min(bounds, key=lambda b: b[1]); charge, kind = tb - s["t"], f"conservative to {src}"
++        if e in contained and contained[e] - s["t"] > charge:                          # amendment A1: survivors charged through containment
++            charge, kind = contained[e] - s["t"], kind + "; survivors charged through containment"
+         if charge < 0:
+             probs.append(f"execution {e}: negative charge; clock not reliable")
+         sc = sup.get(e, {}).get("charge_s", 0.0)

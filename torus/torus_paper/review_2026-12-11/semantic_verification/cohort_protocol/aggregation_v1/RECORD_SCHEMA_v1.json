@@ -1,0 +1,64 @@
+{
+ "schema": "torus-cohort-record/1",
+ "specification": "AGGREGATION_SPECIFICATION_v0.2.md, section 3",
+ "common_fields": {
+  "schema": "the string torus-cohort-record/1",
+  "kind": "one of the kinds below",
+  "sha256": "hash of the SBML file (kind with key `file`) or of the source file (kind comparator)",
+  "producer": {"name": "as listed for the kind", "sha256": "the hash of record for that producer"},
+  "execution": {"status": ["completed", "time limit", "crash", "not run"], "seconds": "number or null", "error": "string or null"},
+  "payload": "object when execution.status is completed, otherwise null"
+ },
+ "producers": {
+  "cohort wrapper v0.3": "52dc5eceefa1a798f065392e756e90b08a5432c5daf62355cc0d9de8e9b2560b",
+  "frozen harness v3": "2e05529cc835c4dfae20bb65447241c1aff05cfe93d9b4a99b946cb5b69e0267",
+  "extraction script v3 with frozen harness v3": "72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976"
+ },
+ "engines": {"v4.3": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35", "v4.5": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52"},
+ "kinds": {
+  "endpoint": {
+   "key": ["engine", "file", "contract"], "producer": "cohort wrapper v0.3",
+   "expected": "every file of the engine's population (inventory in_engine) times contracts a and b",
+   "applicability": "always; a missing key is missing (execution not run) and stays in every denominator",
+   "payload": "the wrapper v0.3 output verbatim; validated as in specification section 4"
+  },
+  "steady": {
+   "key": ["engine", "file", "contract"], "producer": "frozen harness v3",
+   "expected": "as endpoint", "applicability": "always",
+   "payload": {"status": ["no initial assignment", "certified compatible", "demonstrated reduction", "unresolved"]}
+  },
+  "reconstruction": {
+   "key": ["engine", "file"], "producer": "frozen harness v3",
+   "expected": "every file of the engine's population", "applicability": "always",
+   "payload": {"E1": "V", "E2a": "V", "E2b": "V", "E3": "V; NOT APPLICABLE exactly where inventory e3_applicable is false"},
+   "V": ["PASS", "FAIL", "NOT APPLICABLE", "MISSING"]
+  },
+  "layer1": {
+   "key": ["engine", "file"], "producer": "frozen harness v3",
+   "expected": "every file of the engine's population", "applicability": "always; a block may be NOT APPLICABLE",
+   "payload": {"blocks": {"L1-A|L1-B|L1-C|L1-D|L1-E|L1-F|L1-H": {
+     "verdict": ["PASS", "FAIL", "UNRESOLVED", "PARTIAL", "NOT APPLICABLE"],
+     "outcomes": ["value_scaled", "band_rounding_value_scaled", "band_rounding_term_scaled", "term_scaled_only", "outside_qualified_regime", "not_formed", "reference_disagreement", "discrepancy"],
+     "largest_kappa": "number or null", "configs_tested": "integer", "configs_not_formed": "integer"}}}
+  },
+  "manifest": {
+   "key": ["engine", "file"], "producer": "frozen harness v3",
+   "expected": "every file of the engine's population", "applicability": "always",
+   "payload": {"CONFORMING": "integer", "UNDOCUMENTED": "integer", "INCONSISTENT": "integer", "domain_flags": "list of strings"}
+  },
+  "l1g": {
+   "key": ["file"], "producer": "frozen harness v3",
+   "expected": "every snapshot file", "applicability": "always",
+   "payload": {"scanner": "list", "verdicts": {"census|v4.3|v4.5": ["PASS", "FAIL", "UNRESOLVED", "PARTIAL", "NOT APPLICABLE"]}}
+  },
+  "comparator": {
+   "key": ["path"], "producer": "extraction script v3 with frozen harness v3",
+   "expected": "every comparator source file of the inventory (historical instances, local copies, runner)",
+   "applicability": "runner: provenance only (extraction and L3 null); a missing record is counted and stays in its denominator",
+   "payload": {"role": "equal to the inventory role", "extraction": "the extraction record as produced, or null for the runner",
+               "L3": "verdicts of L3-A to L3-H, or null when Layer 3 was not run", "domain_flag": "boolean"}
+  }
+ },
+ "duplicates": "identical records with one key are counted once and listed; records with one key and different content refuse the set",
+ "refusal_classes": ["schema", "producer", "engine", "population", "hash", "conflict", "payload"]
+}

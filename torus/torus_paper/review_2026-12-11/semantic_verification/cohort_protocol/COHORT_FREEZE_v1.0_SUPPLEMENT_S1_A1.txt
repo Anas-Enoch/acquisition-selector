@@ -1,0 +1,15 @@
+# TORUS cohort semantic audit: supplementary manifest S1-A1 (addendum A1 to safeguard clarification S1: three findings of the development of wrapper v0.3, their controls and probes). Written 2026-12-12T17:38:35Z.
+# It adds to freeze v1.0 and supplements E1, B1, D1, D2 and S1; it replaces nothing. Paths are relative to the repository root.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# Written during the development of wrapper v0.3 (development runs 1 to 4 had been made) and BEFORE its run of record. No cohort model was run. No git commit was made.
+#
+d194728d0b62945a54f359ccd4d0371d0a41282b459cc2c61cc13d9d71873296  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/PROBE_compartment_without_size_as_target_L3V1.xml
+94bc155b54829982afe2ff4d2dbaa7f7534dfb4513710d7a5d8b1ccdefce6d79  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/PROBE_known_compartment_defined_by_rule_L3V1.xml
+33835005ecabf808d87cf3c9f60fca444c5f734d1adfaf28ea0fd47722af722d  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/PROBE_root_degree_one_L3V1.xml
+b5387c23a8f9f8d8296e0ba6c33ab4c468720cd7958d64101afedc1239eefbcd  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/SAFEGUARD_CLARIFICATION_S1_ADDENDUM_A1_2026-12-12.md
+894648d9e8f6fcbe2cb4ce03f5459839aaa5317a800d948ac93fd66d72abecc8  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/SAFEGUARD_CONTROLS_S1_A1.json
+da60491b7433ce7be5f5577833144c28bc0ce21ad38e9ebe38b86612015f02fe  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/probe_known_variants.py
+0063d1606db6788951ba010b46f61de38e9aaae439828efa584c75198dd1f812  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/probe_output_known_variants.json
+efb9a348cfa62d7ece305deec0cdb82690b2770d999dbfc4a709fe70d59db30e  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/probe_output_root_form.json
+adf00d764763590ed82632742ec85701ac456995f9ee3eae487bbf2f89c42359  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/probe_root_form.py
+7786334d2e240b72ffdb689a7c7b2f6e2b7df90c2cae4d1123ff32fa65f7f9b0  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/addendum_A1/write_safeguard_controls_S1_A1.py

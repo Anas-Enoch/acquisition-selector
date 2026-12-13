@@ -1,0 +1,56 @@
+{
+ "gains": [
+  [
+   "C1",
+   "c_C1"
+  ],
+  [
+   "C2",
+   "c_C2"
+  ],
+  [
+   "C3",
+   "c_C3"
+  ]
+ ],
+ "parameters": [
+  [
+   "ModelValue_39",
+   "p_ModelValue_39"
+  ],
+  [
+   "alpha1",
+   "p_alpha1"
+  ],
+  [
+   "alpha2",
+   "p_alpha2"
+  ],
+  [
+   "alpha3",
+   "p_alpha3"
+  ],
+  [
+   "rho1",
+   "p_rho1"
+  ],
+  [
+   "rho2",
+   "p_rho2"
+  ]
+ ],
+ "states": [
+  [
+   "C1",
+   "x_C1"
+  ],
+  [
+   "C2",
+   "x_C2"
+  ],
+  [
+   "C3",
+   "x_C3"
+  ]
+ ]
+}

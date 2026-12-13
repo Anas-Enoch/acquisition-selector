@@ -1,0 +1,53 @@
+{
+ "bindings_mode": "qualification",
+ "bindings_sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+ "driver": {
+  "manifest_sha256": "44dbefd0bec1b4d3eab6dd04885712e7fe1c236fce19b22ad35c2f2eae440afa",
+  "name": "TORUS cohort driver",
+  "version": "v1"
+ },
+ "packages": {
+  "COPASI": "4.49.313",
+  "libsbml": "5.21.2",
+  "numpy": "2.4.4",
+  "python-flint": "0.9.0",
+  "roadrunner": "2.12.0",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0"
+ },
+ "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "seeds": {
+  "census": 20261011,
+  "l2c": "harness default 20261212",
+  "layer1": "harness points seeded by file name"
+ },
+ "verified": [
+  "aggregator_agg_ranks",
+  "aggregator_aggregate",
+  "aggregator_check_output",
+  "aggregator_inventory",
+  "case_table",
+  "engine_v43",
+  "engine_v44",
+  "engine_v45",
+  "exact_census",
+  "extraction_FIXTURE",
+  "harness_run_qualification_v3",
+  "harness_sv_contract",
+  "harness_sv_core",
+  "harness_sv_export",
+  "harness_sv_scan",
+  "inventory",
+  "item3_code",
+  "item3_results",
+  "reader_x",
+  "reason_table",
+  "saved_census",
+  "saved_v43",
+  "saved_v45",
+  "wrapper_cw_accept",
+  "wrapper_cw_endpoint",
+  "wrapper_cw_exact"
+ ]
+}

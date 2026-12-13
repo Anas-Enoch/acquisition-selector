@@ -1,0 +1,92 @@
+quotations: PASS
+Julia extraction: {'environment_record': True, 'records': 12, 'expected_files': 12, 'missing': [], 'not_ok': [], 'StructuralIdentifiability': '0.5.34', 'complete': True} ok: 12
+cancellation: largest kappa 2874.875755997879 | comparisons agreeing only under the term scale 0 | largest T_r/U_r 1.0000000000000002
+layer 1: 270 of 270 block results as expected over 45 files
+L1-G: 33 of 35 files as expected
+L2-C: 18 of 18
+manifest files with differences: []
+layer 3 FX1_S_abs    {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 FX1_S_panel  {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 FX1_S_rel    {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 FX2_S_abs    {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 FX3_S_abs    {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {'x_A': 'x_A + 1'} {'x_A': 'x_A + 1'} {}
+layer 3 m12          {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'FAIL'} flags {} {} {}
+layer 3 m13          {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'FAIL', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 m14          {'L3-A': 'FAIL', 'L3-B': 'PARTIAL', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PARTIAL', 'F-parser': 'PARTIAL', 'L3-G': 'FAIL', 'L3-H': 'PASS'} flags None {} None
+layer 3 m15a         {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'FAIL', 'L3-F': 'FAIL', 'E-parser': 'FAIL', 'F-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 m15b         {'L3-A': 'FAIL', 'L3-B': 'FAIL', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'FAIL', 'L3-F': 'FAIL', 'E-parser': 'FAIL', 'F-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 m15c         {'L3-A': 'FAIL', 'L3-B': 'FAIL', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'FAIL', 'L3-F': 'FAIL', 'E-parser': 'FAIL', 'F-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 m15d         {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PASS', 'L3-F': 'PASS', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags {} {} {}
+layer 3 m15e         {'L3-A': 'PASS', 'L3-B': 'FAIL', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PARTIAL', 'F-parser': 'PARTIAL', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags None {} None
+layer 3 m15f         {'L3-A': 'PASS', 'L3-B': 'PARTIAL', 'L3-C': 'PASS', 'L3-D': 'PASS', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PARTIAL', 'F-parser': 'PARTIAL', 'L3-G': 'PASS', 'L3-H': 'PASS'} flags None {} None
+       1 L1-D                         expected FAIL                   observed FAIL                                     matched
+       2 L1-D                         expected FAIL                   observed FAIL                                     matched
+       3 L1-E                         expected FAIL                   observed FAIL                                     matched
+       4 L1-B                         expected FAIL                   observed FAIL                                     matched
+       4 L1-C                         expected FAIL                   observed FAIL                                     matched
+       5 L1-C                         expected FAIL                   observed FAIL                                     matched
+       6 L1-D                         expected FAIL                   observed FAIL                                     matched
+       7 L1-C                         expected FAIL                   observed FAIL                                     matched
+       8 L1-B                         expected FAIL                   observed FAIL                                     matched
+       9 manifest:c1                  expected INCONSISTENT           observed INCONSISTENT                             matched
+      10 manifest:k1                  expected INCONSISTENT           observed INCONSISTENT                             matched
+      11 manifest:p2                  expected differs from the expected row observed differs from the expected row            matched
+      12 L3-C                         expected PASS                   observed PASS                                     matched
+      12 L3-H                         expected FAIL                   observed FAIL                                     matched
+      13 L3-C                         expected PASS                   observed PASS                                     matched
+      13 L3-G                         expected FAIL                   observed FAIL                                     matched
+      14 L3-C                         expected PASS                   observed PASS                                     matched
+      14 L3-G                         expected FAIL                   observed FAIL                                     matched
+     15a L3-A                         expected FAIL                   observed FAIL                                     matched
+     15a L3-C                         expected PASS                   observed PASS                                     matched
+     15a L3-D                         expected PASS                   observed PASS                                     matched
+     15a L3-E                         expected FAIL                   observed FAIL                                     matched
+     15a L3-F                         expected FAIL                   observed FAIL                                     matched
+     15b L3-B                         expected FAIL                   observed FAIL                                     matched
+     15b L3-C                         expected PASS                   observed PASS                                     matched
+     15b L3-D                         expected PASS                   observed PASS                                     matched
+     15b L3-E                         expected FAIL                   observed FAIL                                     matched
+     15b manifest:k2                  expected INCONSISTENT           observed INCONSISTENT                             matched
+     15c L3-B                         expected FAIL                   observed FAIL                                     matched
+     15c L3-C                         expected PASS                   observed PASS                                     matched
+     15c L3-D                         expected PASS                   observed PASS                                     matched
+     15c L3-E                         expected FAIL                   observed FAIL                                     matched
+     15c manifest:k3                  expected INCONSISTENT           observed INCONSISTENT                             matched
+     15d L3-A                         expected FAIL                   observed FAIL                                     matched
+     15d L3-B                         expected PASS                   observed PASS                                     matched
+     15d L3-C                         expected PASS                   observed PASS                                     matched
+     15d L3-D                         expected PASS                   observed PASS                                     matched
+     15d L3-E                         expected PASS                   observed PASS                                     matched
+     15d L3-F                         expected PASS                   observed PASS                                     matched
+     15d L3-G                         expected PASS                   observed PASS                                     matched
+     15d L3-H                         expected PASS                   observed PASS                                     matched
+     15d manifest:any                 expected no INCONSISTENT        observed no INCONSISTENT                          matched
+     15e L3-B                         expected FAIL                   observed FAIL                                     matched
+     15f L3-B                         expected PARTIAL                observed PARTIAL                                  matched
+     15f L3-E                         expected PARTIAL                observed PARTIAL                                  matched
+     15f L3-F                         expected PARTIAL                observed PARTIAL                                  matched
+      16 L2-C invariance              expected invariance check fails observed invariance check fails                   matched
+      17 L1-G                         expected FAIL                   observed FAIL                                     matched
+   C-O1a L1-C                         expected FAIL                   observed FAIL                                     matched
+   C-O1a R1-R2 (L1-C)                 expected agree                  observed agree                                    matched
+   C-O1a invariance of R1-R2          expected unchanged              observed unchanged                                matched
+   C-O1b L1-C                         expected UNRESOLVED             observed UNRESOLVED                               matched
+   C-O1b R1-R2 (L1-C)                 expected disagree               observed disagree                                 matched
+   C-O1b invariance of R1-R2          expected unchanged              observed unchanged                                matched
+   C-O1c L1-C                         expected FAIL                   observed FAIL                                     matched
+   C-O1c invariance of R1-R2          expected unchanged              observed unchanged                                matched
+   C-O1c block verdicts without the T_r inflation expected unchanged              observed unchanged                                matched
+    C-B1 L1-C                         expected PASS                   observed PASS                                     matched
+    C-B1 L1-D                         expected PASS                   observed PASS                                     matched
+    C-B1 rounding labels in L1-C      expected >= 1                   observed 24                                       matched
+    C-B1 rounding labels in L1-D      expected >= 1                   observed 44                                       matched
+    C-B2 L1-C                         expected FAIL                   observed FAIL                                     matched
+    C-B2 L1-D                         expected FAIL                   observed FAIL                                     matched
+    C-D1 E-parser flag                expected x_A + 1                observed x_A + 1                                  matched
+    C-D1 L3-D flag                    expected x_A + 1                observed x_A + 1                                  matched
+    C-D1 L3-E flag                    expected none                   observed none                                     matched
+QUALIFICATION: NOT PASSED {'matched': 66, 'mismatched': 0, 'unexecuted': 0} unexecuted rows (all): 0
+    L1-G FG14_dynamic_species_in_exponent_L2V4: scanner [['G14', 'reaction r1 exponent B']] engine ok None verdict FAIL
+    L1-G FG14_dynamic_species_in_exponent_L3V1: scanner [['G14', 'reaction r1 exponent B']] engine ok None verdict FAIL
+
+--- stderr ---

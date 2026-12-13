@@ -1,0 +1,35 @@
+{
+ "phase": "pre",
+ "clear": true,
+ "stop": [],
+ "ledger": {
+  "executions": 0,
+  "closed": 0,
+  "launches": 0,
+  "unended_launches": 0
+ },
+ "inactivity": {
+  "boot_id": "0259426d-44c1-4f59-8031-f27c6bdeca9f",
+  "btime": 1797125133,
+  "live_sessions": {},
+  "unidentified": []
+ },
+ "budget": {
+  "executions": [],
+  "used_conservative_s": 0,
+  "used_supervisor_s": 0,
+  "budget_s": 86400.0,
+  "remaining_s": 86400.0,
+  "problems": []
+ },
+ "checkpoint": {
+  "state": "no store",
+  "problems": []
+ },
+ "code_and_pin": {
+  "bindings_sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+  "verify_rc": 0,
+  "problems": []
+ },
+ "store": null
+}

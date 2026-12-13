@@ -1,0 +1,64 @@
+{
+ "gains": [
+  [
+   "A_dopa",
+   "c_A_dopa"
+  ],
+  [
+   "C_OMD",
+   "c_C_OMD"
+  ],
+  [
+   "C_dopa",
+   "c_C_dopa"
+  ]
+ ],
+ "parameters": [
+  [
+   "CL_OMD",
+   "p_CL_OMD"
+  ],
+  [
+   "CL_dopa0",
+   "p_CL_dopa0"
+  ],
+  [
+   "F_G",
+   "p_F_G"
+  ],
+  [
+   "Q",
+   "p_Q"
+  ],
+  [
+   "f_AADC",
+   "p_f_AADC"
+  ],
+  [
+   "f_COMT",
+   "p_f_COMT"
+  ],
+  [
+   "f_H",
+   "p_f_H"
+  ],
+  [
+   "ka_b",
+   "p_ka_b"
+  ]
+ ],
+ "states": [
+  [
+   "A_dopa",
+   "x_A_dopa"
+  ],
+  [
+   "C_OMD",
+   "x_C_OMD"
+  ],
+  [
+   "C_dopa",
+   "x_C_dopa"
+  ]
+ ]
+}

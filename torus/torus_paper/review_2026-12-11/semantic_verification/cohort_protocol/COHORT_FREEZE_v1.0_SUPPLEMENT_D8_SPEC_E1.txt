@@ -1,0 +1,3 @@
+# TORUS cohort freeze v1.0 — supplement D8_SPEC_E1, 2026-12-12T22:11:16Z: erratum E1 to the v1.1 qualification expectations, BEFORE any v1.1 qualification run. Paths relative to the repository root.
+abff0e07e1b586476f479fd6bd36ed235d799974028a97d3ea2fb7be5a25f75e  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/DRIVER_v1_1_ERRATUM_E1.md
+653d77a88b4768ce772c51602838ef5401777ed09e5e24404dc495ca398e6d0e  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/QUAL_EXPECTATIONS_DRIVER_v1_1_ERRATUM_E1.json

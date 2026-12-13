@@ -1,0 +1,7 @@
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T22:46:43Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T22:46:44Z"}
+{"deadline": null, "event": "run start", "max_seconds": null, "open_claims": 0, "pas": "C", "t": "2026-12-12T22:46:44Z", "tasks": 1, "terminal": 0}
+{"attempt": 1, "event": "claim", "key": "[\"comparator\",null,\"fixture_l3/FX1_S_rel\",null]", "t": "2026-12-12T22:46:44Z"}
+{"event": "terminal", "key": "[\"comparator\",null,\"fixture_l3/FX1_S_rel\",null]", "record_id": "800c7887c0c71cc4a974fc9a8ef40bc35ba77a6cefe6056fadbe054e8adc0627", "seconds": 0.132, "status": "completed", "t": "2026-12-12T22:46:44Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T22:46:44Z"}
+{"event": "run end", "open_claims": 0, "pas": "C", "ran": 1, "t": "2026-12-12T22:46:44Z", "terminal": 1}

@@ -1,0 +1,9 @@
+# TORUS production aggregation v1: implementation and decision script, hashed BEFORE the run of record. Written 2026-12-12T19:34:37Z.
+# Paths relative to the repository root. Verify with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+5e35e2b55bba114178779c18c12620f87d2c94170b944d5b1ef2f579c582d9b2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/agg_ranks.py
+476c89afb790c75acb12b93af29d8973c25d13be7d82cd63c5ff6a46c2ad1227  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/aggregate.py
+1d2c9fd4b7290d8fc2d9a683d555de1b435394ca3227618c142a4bac232c4802  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/check_output.py
+2b962c40ef5a978a72819cc63701c4f7b4755117cf7972da8ae345d63fa29505  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/inventory.py
+8521dad9a22c9c18c51f3aca9533cc92eaeb5979ee2cf7c34e96d040575971f9  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/qualify.py
+84db4763a2fa906930c721089f66e3a87bbae91e7c9688c1f7483a3b91cde373  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl/decide.py

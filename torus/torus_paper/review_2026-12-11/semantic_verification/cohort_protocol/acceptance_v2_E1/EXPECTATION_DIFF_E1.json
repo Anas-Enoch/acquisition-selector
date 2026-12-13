@@ -1,0 +1,177 @@
+{
+ "erratum": "E1 to acceptance expectations v2",
+ "date": "2026-12-12",
+ "frozen": {
+  "file": "acceptance_v2/ACCEPTANCE_EXPECTATIONS_v2.json",
+  "sha256": "98400b3d8df8ac1ab0c5988290afe2f3940f848de6c193d65e4bd90ecc54390f"
+ },
+ "corrected": {
+  "file": "acceptance_v2_E1/ACCEPTANCE_EXPECTATIONS_v2_E1.json",
+  "sha256": "534524a6021af5e539e7c12666c8a368f93b8f98d1d6484f34e0f45eafd371a6"
+ },
+ "authorised": {
+  "FIA6_nonrational": "null -> 1",
+  "NC08_witness_closure": "null -> 0",
+  "NC11_mixed_rational_nonrational": "null -> 1"
+ },
+ "checks": {
+  "stored_values_changed": 3,
+  "stored_values_expected": 3,
+  "expanded_entries_changed": 12,
+  "expanded_entries_expected": 12,
+  "text_lines_changed": 3,
+  "text_lines_expected": 3,
+  "every_change_is_O_abs_cap": true,
+  "every_frozen_value_is_null": true,
+  "changes_equal_the_authorised_table": true,
+  "expanded_entries_total": 7873,
+  "stored_values_total": 2349,
+  "file_metadata_unchanged": true,
+  "all_other_cases_identical": true,
+  "exactly_the_authorised_difference": true
+ },
+ "expanded_entries": [
+  {
+   "case": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "FIA6_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "FIA6_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 0
+  },
+  {
+   "case": "NC08_witness_closure",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 0
+  },
+  {
+   "case": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 0
+  },
+  {
+   "case": "NC08_witness_closure",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 0
+  },
+  {
+   "case": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "NC11_mixed_rational_nonrational",
+   "level": "L2V4",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "a",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "case": "NC11_mixed_rational_nonrational",
+   "level": "L3V1",
+   "contract": "b",
+   "field": "O-abs.cap",
+   "path": "/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  }
+ ],
+ "stored_values": [
+  {
+   "path": "/cases/FIA6_nonrational/contracts/a/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  },
+  {
+   "path": "/cases/NC08_witness_closure/contracts/a/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 0
+  },
+  {
+   "path": "/cases/NC11_mixed_rational_nonrational/contracts/a/regimes/O-abs/cap",
+   "frozen": null,
+   "corrected": 1
+  }
+ ],
+ "text_lines": [
+  {
+   "line": 1372,
+   "frozen": "\"cap\": null,",
+   "corrected": "\"cap\": 1,"
+  },
+  {
+   "line": 2998,
+   "frozen": "\"cap\": null,",
+   "corrected": "\"cap\": 0,"
+  },
+  {
+   "line": 3613,
+   "frozen": "\"cap\": null,",
+   "corrected": "\"cap\": 1,"
+  }
+ ]
+}

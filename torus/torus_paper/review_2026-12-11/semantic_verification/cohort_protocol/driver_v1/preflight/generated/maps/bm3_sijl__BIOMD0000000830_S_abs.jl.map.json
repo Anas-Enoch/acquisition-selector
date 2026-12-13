@@ -1,0 +1,63 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "k_deg::k8",
+   "p_k_deg__k8"
+  ],
+  [
+   "k_endo::k1",
+   "p_k_endo__k1"
+  ],
+  [
+   "k_exo::k2",
+   "p_k_exo__k2"
+  ],
+  [
+   "k_golgi::k3",
+   "p_k_golgi__k3"
+  ],
+  [
+   "k_le::k6",
+   "p_k_le__k6"
+  ],
+  [
+   "k_lys::k7",
+   "p_k_lys__k7"
+  ],
+  [
+   "k_shed::k4",
+   "p_k_shed__k4"
+  ],
+  [
+   "s6",
+   "p_s6"
+  ]
+ ],
+ "states": [
+  [
+   "release",
+   "x_release"
+  ],
+  [
+   "s1",
+   "x_s1"
+  ],
+  [
+   "s2",
+   "x_s2"
+  ],
+  [
+   "s3",
+   "x_s3"
+  ],
+  [
+   "s4",
+   "x_s4"
+  ],
+  [
+   "shedding",
+   "x_shedding"
+  ]
+ ]
+}

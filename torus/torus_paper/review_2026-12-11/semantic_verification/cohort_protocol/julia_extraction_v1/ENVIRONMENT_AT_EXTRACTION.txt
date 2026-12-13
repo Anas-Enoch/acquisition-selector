@@ -1,0 +1,22 @@
+environment recorded 2026-12-12T16:37:58Z, before the extraction
+--- system
+ProductName:		macOS
+ProductVersion:		14.5
+BuildVersion:		23F79
+arm64
+Apple M2
+memory bytes 8589934592
+cpus 8
+--- julia
+binary /Users/nour/.juliaup/bin/julia
+julia version 1.13.1
+JULIA_PROJECT=unset
+JULIA_LOAD_PATH=unset
+JULIA_DEPOT_PATH=unset
+--- default environment files (modification time, local time with offset)
+2026-10-13 03:37:37 +0100 /Users/nour/.julia/environments/v1.13/Manifest.toml
+2026-10-13 03:37:36 +0100 /Users/nour/.julia/environments/v1.13/Project.toml
+e6f3fd8b9246876d4b24506201f9922c461569fcb7a84743dfa982bd238625e1  /Users/nour/.julia/environments/v1.13/Manifest.toml
+8051cf63ef0a6c80e84d20083c66e143e02df2c901811f915722f4da8f1ff654  /Users/nour/.julia/environments/v1.13/Project.toml
+--- extraction script
+72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976  torus_paper/review_2026-12-11/semantic_verification/fixture_qualification_v3/julia/extract_models.jl

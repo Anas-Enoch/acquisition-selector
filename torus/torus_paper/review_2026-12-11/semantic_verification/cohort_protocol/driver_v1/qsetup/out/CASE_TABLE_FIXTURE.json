@@ -1,0 +1,107 @@
+{
+ "cases": {
+  "fixture_l3/FX1_S_abs": {
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/FX1_S_panel": {
+   "file": "FX1_S_panel.jl",
+   "intended": "FX1_S_panel.jl",
+   "map": "FX1_S_panel.map.json",
+   "model": "F01_assembly_volume",
+   "panel": [
+    "A"
+   ],
+   "scenario": "S_panel"
+  },
+  "fixture_l3/FX1_S_rel": {
+   "file": "FX1_S_rel.jl",
+   "intended": "FX1_S_rel.jl",
+   "map": "FX1_S_rel.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_rel"
+  },
+  "fixture_l3/FX2_S_abs": {
+   "file": "FX2_S_abs.jl",
+   "intended": "FX2_S_abs.jl",
+   "map": "FX2_S_abs.map.json",
+   "model": "F08_local_shadow",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/FX3_S_abs": {
+   "file": "FX3_S_abs.jl",
+   "intended": "FX3_S_abs.jl",
+   "map": "FX3_S_abs.map.json",
+   "model": "F11_mm_cancel",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m12": {
+   "file": "FX1_S_abs_m12.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m13": {
+   "file": "FX1_S_rel_m13.jl",
+   "intended": "FX1_S_rel.jl",
+   "map": "FX1_S_rel.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_rel"
+  },
+  "fixture_l3/m14": {
+   "file": "FX1_S_abs_m14.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15a": {
+   "file": "FX1_S_abs_m15a.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15b": {
+   "file": "FX1_S_abs_m15b.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15c": {
+   "file": "FX1_S_abs_m15c.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15d": {
+   "file": "FX1_S_abs_m15d.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15d.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15e": {
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15e.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "fixture_l3/m15f": {
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15f.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  }
+ },
+ "label": "fixture case table: the 14 Layer 3 cases of record (expected_v3.json, julia_cases)",
+ "source_dir": "/home/claude/semver/v3/fixtures/files"
+}

@@ -1,0 +1,63 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "T",
+   "p_T"
+  ],
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "delta",
+   "p_delta"
+  ],
+  [
+   "k",
+   "p_k"
+  ],
+  [
+   "p",
+   "p_p"
+  ],
+  [
+   "pi",
+   "p_pi"
+  ],
+  [
+   "sigma",
+   "p_sigma"
+  ],
+  [
+   "u",
+   "p_u"
+  ],
+  [
+   "z",
+   "p_z"
+  ]
+ ],
+ "states": [
+  [
+   "E",
+   "x_E"
+  ],
+  [
+   "L",
+   "x_L"
+  ],
+  [
+   "R",
+   "x_R"
+  ],
+  [
+   "V",
+   "x_V"
+  ]
+ ]
+}

@@ -1,0 +1,22 @@
+START=2026-12-12T22:49:19Z
+bindings sha256 11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2 (pin 11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2)
+{
+ "bindings": "/home/claude/torus_production/B_PROD.json",
+ "ok": true,
+ "problems": []
+}
+EXIT=0
+ "tasks": 3756,
+EXIT=0
+ "tasks": 626,
+EXIT=0
+ "tasks": 1553,
+EXIT=0
+ "tasks": 4375,
+EXIT=0
+{"refused": "mocks are refused outside qualification bindings"}
+EXIT=2
+ls: cannot access '/home/claude/torus_production/RUN': No such file or directory
+ls: cannot access '/home/claude/torus_production/RUN.exec': No such file or directory
+495
+END=2026-12-12T22:49:27Z

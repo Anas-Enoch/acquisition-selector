@@ -1,0 +1,17 @@
+{
+ "label": "erratum E2 to QUAL_EXPECTATIONS_DRIVER_v1_1.json (append-only; see DRIVER_v1_1_ERRATUM_E2.md)",
+ "corrections": [
+  {
+   "path": [
+    "V4",
+    "a"
+   ],
+   "frozen": {
+    "chunk": 20
+   },
+   "corrected": {
+    "chunk": 60
+   }
+  }
+ ]
+}

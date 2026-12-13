@@ -1,0 +1,175 @@
+{
+ "cases": {
+  "NC01_cancelled_factor_restricting_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (p1 - 1) / (p1 - 1)"
+   },
+   "warnings": 0
+  },
+  "NC01_cancelled_factor_restricting_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (p1 - 1) / (p1 - 1)"
+   },
+   "warnings": 0
+  },
+  "NC02_cancelled_factor_no_real_zero_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (p1^2 + 1) / (p1^2 + 1)"
+   },
+   "warnings": 0
+  },
+  "NC02_cancelled_factor_no_real_zero_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (p1^2 + 1) / (p1^2 + 1)"
+   },
+   "warnings": 0
+  },
+  "NC03_nested_denominator_harmless_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "1 / (1 / p1)"
+   },
+   "warnings": 0
+  },
+  "NC03_nested_denominator_harmless_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "1 / (1 / p1)"
+   },
+   "warnings": 0
+  },
+  "NC04_nested_denominator_restricting_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "1 / (1 / (p1 - 1)) + 1"
+   },
+   "warnings": 0
+  },
+  "NC04_nested_denominator_restricting_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "1 / (1 / (p1 - 1)) + 1"
+   },
+   "warnings": 0
+  },
+  "NC05_identically_zero_expression_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 - p1"
+   },
+   "warnings": 0
+  },
+  "NC05_identically_zero_expression_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 - p1"
+   },
+   "warnings": 0
+  },
+  "NC06_target_from_initial_state_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "x1"
+   },
+   "warnings": 0
+  },
+  "NC06_target_from_initial_state_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "x1"
+   },
+   "warnings": 0
+  },
+  "NC07_observation_restricted_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "k": "2 * x"
+   },
+   "warnings": 0
+  },
+  "NC07_observation_restricted_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "k": "2 * x"
+   },
+   "warnings": 0
+  },
+  "NC08_witness_closure_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "exp(k1)"
+   },
+   "warnings": 0
+  },
+  "NC08_witness_closure_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "exp(k1)"
+   },
+   "warnings": 0
+  },
+  "NC09_new_symmetry_zero_target_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p": "0 * c1"
+   },
+   "warnings": 0
+  },
+  "NC09_new_symmetry_zero_target_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p": "0 * c1"
+   },
+   "warnings": 0
+  },
+  "NC10_new_symmetry_dependency_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1"
+   },
+   "warnings": 0
+  },
+  "NC10_new_symmetry_dependency_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1"
+   },
+   "warnings": 0
+  },
+  "NC11_mixed_rational_nonrational_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "2 * p1",
+    "p3": "exp(p1)"
+   },
+   "warnings": 0
+  },
+  "NC11_mixed_rational_nonrational_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "2 * p1",
+    "p3": "exp(p1)"
+   },
+   "warnings": 0
+  },
+  "NC12_value_setting_with_restriction_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "3 * (p1 - 1) / (p1 - 1)"
+   },
+   "warnings": 0
+  },
+  "NC12_value_setting_with_restriction_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "3 * (p1 - 1) / (p1 - 1)"
+   },
+   "warnings": 0
+  }
+ },
+ "libsbml": "5.21.2"
+}

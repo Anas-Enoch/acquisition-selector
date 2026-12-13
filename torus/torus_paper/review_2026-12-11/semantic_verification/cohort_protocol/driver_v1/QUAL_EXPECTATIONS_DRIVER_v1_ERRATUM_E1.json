@@ -1,0 +1,9 @@
+{
+ "erratum": "E1 to QUAL_EXPECTATIONS_DRIVER_v1.json",
+ "date": "2026-12-12",
+ "status": "recorded and hashed before any driver code exists",
+ "corrections": [{"path": ["q11", "dry_run_entries"], "typed": 494, "corrected": 492,
+                  "source": "SYMBOL_MAPS_DRYRUN_v0.2.json: 450 BM3 and 42 BM2-B entries; the two local copies have none"}],
+ "additions": [{"path": ["q11", "local_copies_mapped_from_originals"], "value": 2,
+                "rule": "DRIVER_v1_ERRATUM_E1.md section 2; precondition COHORT_POPULATIONS_v0.2.json julia.bm2b.local863_model_block_identical_to_frozen all true"}]
+}

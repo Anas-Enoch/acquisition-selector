@@ -1,0 +1,48 @@
+{
+ "gains": [
+  [
+   "B_cells_healthy",
+   "c_B_cells_healthy"
+  ],
+  [
+   "CAR_T_cells",
+   "c_CAR_T_cells"
+  ],
+  [
+   "Leukaemic_B_cells",
+   "c_Leukaemic_B_cells"
+  ]
+ ],
+ "parameters": [
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "rho_L",
+   "p_rho_L"
+  ],
+  [
+   "tao_B",
+   "p_tao_B"
+  ],
+  [
+   "tao_C",
+   "p_tao_C"
+  ]
+ ],
+ "states": [
+  [
+   "B_cells_healthy",
+   "x_B_cells_healthy"
+  ],
+  [
+   "CAR_T_cells",
+   "x_CAR_T_cells"
+  ],
+  [
+   "Leukaemic_B_cells",
+   "x_Leukaemic_B_cells"
+  ]
+ ]
+}

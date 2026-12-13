@@ -1,0 +1,60 @@
+{
+ "gains": [
+  [
+   "T_i",
+   "c_T_i"
+  ],
+  [
+   "V_NI",
+   "c_V_NI"
+  ]
+ ],
+ "parameters": [
+  [
+   "N",
+   "p_N"
+  ],
+  [
+   "c",
+   "p_c"
+  ],
+  [
+   "delta",
+   "p_delta"
+  ],
+  [
+   "delta1",
+   "p_delta1"
+  ],
+  [
+   "k",
+   "p_k"
+  ],
+  [
+   "lambda",
+   "p_lambda"
+  ],
+  [
+   "np",
+   "p_np"
+  ]
+ ],
+ "states": [
+  [
+   "T",
+   "x_T"
+  ],
+  [
+   "T_i",
+   "x_T_i"
+  ],
+  [
+   "V_I",
+   "x_V_I"
+  ],
+  [
+   "V_NI",
+   "x_V_NI"
+  ]
+ ]
+}

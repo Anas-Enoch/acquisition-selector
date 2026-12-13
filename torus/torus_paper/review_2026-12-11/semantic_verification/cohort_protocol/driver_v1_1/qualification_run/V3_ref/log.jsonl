@@ -1,0 +1,77 @@
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T22:37:19Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T22:37:20Z"}
+{"deadline": null, "event": "run start", "max_seconds": null, "open_claims": 0, "pas": "A", "t": "2026-12-12T22:37:20Z", "tasks": 36, "terminal": 0}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",null]", "t": "2026-12-12T22:37:20Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",null]", "record_id": "ec7268a3eaf200ce6fba779aeb85827aa6a844fe9449a1684b660667b3ce4b78", "seconds": 1.439, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",null]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",null]", "record_id": "f65cd6e05a2ae07a13c5f94fef612a0ea2617bed886a1a1cfe1d7c5810ff0a22", "seconds": 0.043, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"a\"]", "record_id": "c68647394b4e2799b21dba3f5ae830367ef7144506498ca1dfeb48068955d8e8", "seconds": 0.051, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"b\"]", "record_id": "ea2dddbe6910bd743dbd6758638641954c026e68c68409489960b360264814d1", "seconds": 0.051, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"a\"]", "record_id": "6aed4bbd2d1d9961ccb2f053ef25fe30e847a2e238d2668dcc8b11c8394ef259", "seconds": 0.045, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L2V4.xml\",\"b\"]", "record_id": "1a7b35bfe60a0aff593519eea9549333652cb0ec29d35641ddee3ba6b5062f80", "seconds": 0.049, "status": "completed", "t": "2026-12-12T22:37:22Z"}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T22:37:22Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "500ea2807a8bd154be2494458850baad1e3804ede78eced1de0a25e158a861ad", "seconds": 1.438, "status": "completed", "t": "2026-12-12T22:37:23Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T22:37:23Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "30950372e331bcf5367b36cbf2dcfff2c11cd53f1cf6e219e9423a1dbe711d0d", "seconds": 0.043, "status": "completed", "t": "2026-12-12T22:37:23Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:23Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "272376896f3c1885732981ed1480b1b5c3b48438c4cc55abd2bb230b1d3e3ad5", "seconds": 0.054, "status": "completed", "t": "2026-12-12T22:37:23Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:23Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "c48bedc9e156cae2e4a99f939486e7ffed0dae24c1b72aed73f515e9c73ea287", "seconds": 0.056, "status": "completed", "t": "2026-12-12T22:37:23Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:23Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "01f3c454468e1d5597982774943a502c5eddcc455d9c1ab7ce727d735d9e21c9", "seconds": 0.049, "status": "completed", "t": "2026-12-12T22:37:24Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:24Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "f6a327cf0ddd3d4cf9a8f5e343fdeb9b0406720877c57dda4cb00926e7f13fbe", "seconds": 0.055, "status": "completed", "t": "2026-12-12T22:37:24Z"}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",null]", "t": "2026-12-12T22:37:24Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",null]", "record_id": "21d0a0f264edeebdb517954ddea990e1044a6f01d003baff06ed5478ea43fd9a", "seconds": 1.132, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",null]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",null]", "record_id": "7932b9bcc7b7572d13bd485283332fd654ba8805a858f1aec225914f0222b560", "seconds": 0.048, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"a\"]", "record_id": "eab99839e49facfe68ecc463966260c9177df03996086d07f35ac2112ad7ede1", "seconds": 0.054, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"b\"]", "record_id": "e38ab3002c54e34aa897008ae7570765285a61664d14e5f549360fd806d2eb84", "seconds": 0.058, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"a\"]", "record_id": "d0d3997fcadc3ccd7ff8419865829ffb496e8a78fc7a8259500d90b6d313dc33", "seconds": 0.051, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L2V4.xml\",\"b\"]", "record_id": "3b1f59b9d39c49d0256c3f097fec94086a3fa1bd932426f08e89c5ff8c7d4268", "seconds": 0.048, "status": "completed", "t": "2026-12-12T22:37:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",null]", "t": "2026-12-12T22:37:25Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",null]", "record_id": "f77d8e474bc1876d130c432a3d87db4c3820225b7fcc67cf074127be9fdd36a6", "seconds": 1.135, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",null]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",null]", "record_id": "0bbd30a1fa55d42d9bc7bfe96b51e98b104e998f2e0a30984f4453e40ca16fbf", "seconds": 0.045, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"a\"]", "record_id": "99b8bcbf818297dbb0505c2e8c8a62a6df97986befd580e1fc2712a4999ff37e", "seconds": 0.051, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"b\"]", "record_id": "8065fbc49df0668b6ab5e1bd5714454d4399db080dfcf4f92f3b309d21dd7d2c", "seconds": 0.055, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"a\"]", "record_id": "182e21fdb6b68e11eb9f83fa64d1c45b86cef121cb6dfcc95d17e0989f5bdafa", "seconds": 0.063, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F11_mm_cancel_L3V1.xml\",\"b\"]", "record_id": "301abd15c7b842b298da83d61d1a397ce34cfb6a147ddc64437e8ab4554a7168", "seconds": 0.047, "status": "completed", "t": "2026-12-12T22:37:26Z"}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L2V4.xml\",null]", "t": "2026-12-12T22:37:26Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L2V4.xml\",null]", "record_id": "1376b707e23636d424081a6d5c9a019c5a63710ab47f8605ea38a156320494ad", "seconds": 1.304, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L2V4.xml\",null]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L2V4.xml\",null]", "record_id": "205cbf562a1ac7a12815f00319208a1c35a031161033d57d64a5a6c82fe77360", "seconds": 0.019, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"a\"]", "record_id": "748367a52bba657dd7558e289be7c18106627c486e78baad00574c9db6983f12", "seconds": 0.064, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"b\"]", "record_id": "f454cf265af8cdaca42d03023f936fec9cb3770982ab021e279074c79dbd798f", "seconds": 0.065, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"a\"]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"a\"]", "record_id": "3d68a331846e80dbeee4507f918f5e3adbce2d7f0b25c237a4db240717995ec8", "seconds": 0.057, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"b\"]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L2V4.xml\",\"b\"]", "record_id": "cbb880a3ac59fa4a5f330d8d90563bca51571d180512be6b724b3a70fe2c56c6", "seconds": 0.058, "status": "completed", "t": "2026-12-12T22:37:28Z"}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "t": "2026-12-12T22:37:28Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "record_id": "da054d0e9f01ac0a98b86288e52b5221ff866abeaf0df2315d027157775a05cd", "seconds": 1.128, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "t": "2026-12-12T22:37:29Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "record_id": "5f94bfd813da6537ff0741e8c14ecbfdf3d5ec432baf86c20ea36435b843b157", "seconds": 0.013, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:29Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "record_id": "6504db1082387e28be4d1b7399cfe5ea916eb342374c0b26f2575efa619a653d", "seconds": 0.062, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:29Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "record_id": "87375ea7bb72e8d5ae3c406f0a4189074323081366c39bb61df04c4d9c68840e", "seconds": 0.068, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:37:29Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "record_id": "c0e2a6f11cc8f780c25658f4105f0e72bf3b4b81cdad05c94a751fab2cdc876a", "seconds": 0.058, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:37:29Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "record_id": "b751deaa2c406bb67a8571c598ccc2f035e24ca558aae3fd18a08fd5882703c5", "seconds": 0.064, "status": "completed", "t": "2026-12-12T22:37:29Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T22:37:29Z"}
+{"event": "run end", "open_claims": 0, "pas": "A", "ran": 36, "t": "2026-12-12T22:37:29Z", "terminal": 36}

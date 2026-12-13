@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "b",
+   "p_b"
+  ],
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "mu1",
+   "p_mu1"
+  ],
+  [
+   "mu2",
+   "p_mu2"
+  ],
+  [
+   "p1",
+   "p_p1"
+  ],
+  [
+   "p2",
+   "p_p2"
+  ],
+  [
+   "p3",
+   "p_p3"
+  ],
+  [
+   "p4",
+   "p_p4"
+  ],
+  [
+   "p5",
+   "p_p5"
+  ],
+  [
+   "r",
+   "p_r"
+  ]
+ ],
+ "states": [
+  [
+   "BCG",
+   "x_BCG"
+  ],
+  [
+   "Effector_cells",
+   "x_Effector_cells"
+  ],
+  [
+   "Tumor_infected_cells",
+   "x_Tumor_infected_cells"
+  ],
+  [
+   "Tumor_uninfected_cells",
+   "x_Tumor_uninfected_cells"
+  ]
+ ]
+}

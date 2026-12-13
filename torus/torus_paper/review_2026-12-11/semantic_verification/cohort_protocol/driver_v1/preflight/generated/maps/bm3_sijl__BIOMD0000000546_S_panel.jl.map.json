@@ -1,0 +1,44 @@
+{
+ "gains": [
+  [
+   "s2",
+   "c_s2"
+  ]
+ ],
+ "parameters": [
+  [
+   "beta_a",
+   "p_beta_a"
+  ],
+  [
+   "c_V",
+   "p_c_V"
+  ],
+  [
+   "delta_Es",
+   "p_delta_Es"
+  ],
+  [
+   "pi_a",
+   "p_pi_a"
+  ],
+  [
+   "rho_E",
+   "p_rho_E"
+  ]
+ ],
+ "states": [
+  [
+   "s1",
+   "x_s1"
+  ],
+  [
+   "s2",
+   "x_s2"
+  ],
+  [
+   "s3",
+   "x_s3"
+  ]
+ ]
+}

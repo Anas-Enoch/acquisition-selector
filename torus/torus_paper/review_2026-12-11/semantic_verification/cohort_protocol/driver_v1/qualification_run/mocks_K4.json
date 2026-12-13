@@ -1,0 +1,17 @@
+{
+ "label": "MOCK components of the driver qualification",
+ "mocks": [
+  {
+   "key": [
+    "endpoint",
+    "v4.3",
+    "F01_assembly_volume_L3V1.xml",
+    "a"
+   ],
+   "mock": "kill_driver",
+   "attempts": [
+    1
+   ]
+  }
+ ]
+}

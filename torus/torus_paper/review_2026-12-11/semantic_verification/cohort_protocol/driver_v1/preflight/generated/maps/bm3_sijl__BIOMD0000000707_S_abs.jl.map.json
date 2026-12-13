@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "a",
+   "p_a"
+  ],
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "b",
+   "p_b"
+  ],
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "c",
+   "p_c"
+  ],
+  [
+   "d",
+   "p_d"
+  ],
+  [
+   "k",
+   "p_k"
+  ],
+  [
+   "lamda",
+   "p_lamda"
+  ],
+  [
+   "q",
+   "p_q"
+  ],
+  [
+   "u",
+   "p_u"
+  ]
+ ],
+ "states": [
+  [
+   "Double_Infected_Th_Cells",
+   "x_Double_Infected_Th_Cells"
+  ],
+  [
+   "Normal_Th_cells",
+   "x_Normal_Th_cells"
+  ],
+  [
+   "Pathogen_Virus",
+   "x_Pathogen_Virus"
+  ],
+  [
+   "Recombinant_Virus",
+   "x_Recombinant_Virus"
+  ],
+  [
+   "Single_Infected_Th_Cells",
+   "x_Single_Infected_Th_Cells"
+  ]
+ ]
+}

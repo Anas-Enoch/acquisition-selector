@@ -1,0 +1,45 @@
+TORUS cohort wrapper v0.3: post-run integrity, cloud workspace, 2026-12-12T18:09:18Z
+== wrapper manifest (hashed before the run), working copy and mirror
+cw_endpoint.py: OK
+cw_exact.py: OK
+cw_controls.py: OK
+cw_accept.py: OK
+cw_targeted.py: OK
+cw_aggregate.py: OK
+cw_decide.py: OK
+mirror: cw_endpoint.py: OK
+mirror: cw_exact.py: OK
+mirror: cw_controls.py: OK
+mirror: cw_accept.py: OK
+mirror: cw_targeted.py: OK
+mirror: cw_aggregate.py: OK
+mirror: cw_decide.py: OK
+== wrapper v0.2 manifest of record
+cw_endpoint.py: OK
+cw_accept.py: OK
+cw_targeted.py: OK
+cw_aggregate.py: OK
+cw_decide.py: OK
+== freeze and supplementary manifests (entries verified / total)
+COHORT_FREEZE_v1.0.txt 328dc489e732526e8e8d812867c2525d7feb110d8b866cb78f265290fb6e2861
+COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt eec9fe7e50106af340aa447b19c618f92f1f42ef8b52ec1e578f4f166914a5f1 20/20
+COHORT_FREEZE_v1.0_SUPPLEMENT_B1.txt a556fbf78bf9e3a260f55848dff31734818228602b8bfeb26e03a6efdcf72844 45/45
+COHORT_FREEZE_v1.0_SUPPLEMENT_D2.txt fecb0fece6635afa8ab28c35c47ad6fff0b88118b191478e99688140fe39abc8 42/42
+COHORT_FREEZE_v1.0_SUPPLEMENT_S1.txt 192d3cfbdfafd172dc55b542fe26d600b7b7b1bcbe7439c179be286ff03bf1ea 9/9
+COHORT_FREEZE_v1.0_SUPPLEMENT_S1_A1.txt 8795c29e791770e41c642f4af3e7c2391110373cd588a609601e97c976a1df41 10/10
+== v0.2 run of record and v0.1 corrective run, unchanged
+2122ad1d8853dfc2305c85949006ec4f96b82b947c189a71f97a03abdded6712  wrapper_v0.2/qualification_run/acceptance_results.json
+87eb6d45af26ee393e2c05d57bd5cc1ec6e32eb0b8f1fa226b278ab3c8e9c962  wrapper_v0.1_E1/corrective_run/acceptance_results.json
+== run of record of v0.3
+96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746  wrapper_v0.3/qualification_run/acceptance_results.json
+6740afffe95a6863a03f328fe3ba9d763cc12f317266b619ec68c63149b7a6c4  wrapper_v0.3/qualification_run/QUALIFICATION_DECISION_v0.3.json
+started 2026-12-12T17:44:34Z
+exit 0
+finished 2026-12-12T17:45:21Z
+decision exit 0
+== engines
+f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35  /home/claude/torus_repro/torus/lie/biomodels_torus.py
+21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170  /home/claude/torus_repro/torus/biomodels_torus.py
+7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52  /home/claude/torus_v45/biomodels_torus_v4_5.py
+== frozen harness
+harness files OK: 8

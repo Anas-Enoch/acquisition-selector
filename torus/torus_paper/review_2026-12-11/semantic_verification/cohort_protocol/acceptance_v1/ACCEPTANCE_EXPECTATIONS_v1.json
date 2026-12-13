@@ -1,0 +1,4009 @@
+{
+ "adapter_v43": {
+  "affected_files": [
+   "FG14_dynamic_species_in_exponent_L2V4.xml",
+   "FG14_dynamic_species_in_exponent_L3V1.xml"
+  ],
+  "basis_for_all_other_files": "v4.3 and v4.4 differ by the guard alone; the function bodies load, fix_exponents and weight are identical in v4.4 and v4.5; no other fixture has a species in an exponent",
+  "confidence": "likely, not certain: analyze of v4.3 has not been run on these two files",
+  "derivation": "The model is A -> (modifier B), law c1*k1*A^B, and -> B, law c1*k2. v4.3 replaces the exponent symbol B by its model value 2 and continues. The weight constraints are then linear (w_k1 + w_A = 0, w_k2 = w_B), so no exclusion is raised.",
+  "expected_L1G_verdict": "FAIL",
+  "expected_engine_status": "ok",
+  "expected_scanner_classes": [
+   "G14"
+  ],
+  "hand_classes": [
+   "G14"
+  ],
+  "other_blocks_on_these_files": "not applicable: fixture set v3 enters the FG files in block L1-G only and holds no other expectation for them",
+  "statement": "With engine v4.3 in place of the qualified engine, every block verdict on fixture set v3 equals results_v3.json, except block L1-G on the two files below."
+ },
+ "cases": {
+  "FBD_basis": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2*p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "2*p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "p2"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 2,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA1_sum": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2*p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "2*p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "x": 1
+      }
+     ],
+     "U": [
+      {
+       "x": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "p2"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "x": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA2_certificate": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2*p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "2*p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1"
+       ],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "p2"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA3_state": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "x",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "x",
+     "restriction_polynomials": [],
+     "target": "p",
+     "written": "x"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p"
+     ],
+     "independent_parameters": [],
+     "movement": {
+      "p": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "x": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA4_chain_mixed": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1",
+     "auxiliary_target": true,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [],
+     "target": "q",
+     "written": "c1*p1"
+    },
+    {
+     "after_elimination_and_constants": "2*p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "q + p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "p2"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 2,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA5_value_setting": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2",
+     "auxiliary_target": false,
+     "content": "value-setting, nonzero",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2",
+     "restriction_polynomials": [],
+     "target": "p1",
+     "written": "2*c1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [],
+     "independent_parameters": [
+      "p1",
+      "k1"
+     ],
+     "movement": {},
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "p1"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [],
+     "U": [],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "independent_parameters": [
+      "k1"
+     ],
+     "movement": {
+      "p1": "fixed at a nonzero value"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1"
+       ],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    }
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1"
+    ],
+    "states": [
+     "x1"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA5z_value_zero": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "0",
+     "auxiliary_target": false,
+     "content": "value-setting, zero",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "0",
+     "restriction_polynomials": [],
+     "target": "p1",
+     "written": "0*c1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [],
+     "independent_parameters": [
+      "p1",
+      "k1"
+     ],
+     "movement": {},
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "p1"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "independent_parameters": [
+      "k1"
+     ],
+     "movement": {
+      "p1": "identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [
+        "p1"
+       ],
+       "retained_weight_not_moving": [
+        "p1"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    }
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1"
+    ],
+    "states": [
+     "x1"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA6_nonrational": {
+   "analytic": "h = 0: differentiating the relation gives w_p2 = p1*w_p1 for every admissible p1. Never an output of the wrapper.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "exp(p1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "non-rational",
+     "reduced_denominator": null,
+     "reduced_numerator": null,
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "exp(p1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "cap": 1,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "unresolved"
+     },
+     "reason": "non-rational",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": 1,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 2,
+        "g": 2,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": {
+      "p2": 1,
+      "x2": 1
+     }
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "FIA7_chain_elimination": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1 + 1",
+     "auxiliary_target": true,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1 + 1",
+     "restriction_polynomials": [],
+     "target": "q",
+     "written": "p1 + 1"
+    },
+    {
+     "after_elimination_and_constants": "p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "q - 1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "p2"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 2,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "fixture set v3"
+  },
+  "NC01_cancelled_factor_restricting": {
+   "analytic": "On a base domain where some admissible p1 can be scaled to 1 (for example p1 > 0), h = 0. Never an output of the wrapper.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1*(p1 - 1)/(p1 - 1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [
+      "p1 - 1"
+     ],
+     "target": "p2",
+     "written": "p1*(p1 - 1)/(p1 - 1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": "domain",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 1,
+        "g": 2,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC02_cancelled_factor_no_real_zero": {
+   "analytic": "Over real configurations the factor has no zero and h = U, dimension 1. The wrapper must give the same outputs as for NC01.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1*(p1^2 + 1)/(p1^2 + 1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [
+      "p1^2 + 1"
+     ],
+     "target": "p2",
+     "written": "p1*(p1^2 + 1)/(p1^2 + 1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": "domain",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 1,
+        "g": 2,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC03_nested_denominator_harmless": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "1/(1/p1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [
+      "p1"
+     ],
+     "target": "p2",
+     "written": "1/(1/p1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "p2"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 2,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC04_nested_denominator_restricting": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "1/(1/(p1 - 1)) + 1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [
+      "p1 - 1"
+     ],
+     "target": "p2",
+     "written": "1/(1/(p1 - 1)) + 1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": "domain",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 1,
+        "g": 2,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1",
+        "p2"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC05_identically_zero_expression": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1 - p1",
+     "auxiliary_target": false,
+     "content": "value-setting, zero",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "0",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "p1 - p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      2,
+      2
+     ],
+     "in_scope": [],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "p2",
+      "k2"
+     ],
+     "movement": {},
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        2,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 2,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        2,
+        2
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 2,
+        "U": 2,
+        "g": 2,
+        "h": [
+         2,
+         2
+        ]
+       },
+       "pi_independent": {
+        "L": 2,
+        "U": 2,
+        "g": 2,
+        "h": [
+         2,
+         2
+        ]
+       },
+       "pi_moving_h": [
+        2,
+        2
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      2,
+      2
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        2,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1"
+       ],
+       "dim_L": 2,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        2,
+        2
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 2,
+        "U": 2,
+        "g": 2,
+        "h": [
+         2,
+         2
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [
+        "p2"
+       ],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    }
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC06_target_from_initial_state": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "x1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "x1",
+     "restriction_polynomials": [],
+     "target": "p1",
+     "written": "x1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "p1"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "independent_parameters": [
+      "k1"
+     ],
+     "movement": {
+      "p1": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "p1"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "p1"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1"
+    ],
+    "states": [
+     "x1"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC07_observation_restricted": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2*x",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*x",
+     "restriction_polynomials": [],
+     "target": "k",
+     "written": "2*x"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "k": 1,
+       "u": -1,
+       "x": 1
+      }
+     ],
+     "U": [
+      {
+       "k": 1,
+       "u": -1,
+       "x": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [
+      "k"
+     ],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "k"
+     ],
+     "independent_parameters": [
+      "u"
+     ],
+     "movement": {
+      "k": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "k",
+        "u"
+       ],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "k",
+        "u"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "k",
+        "u"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "k",
+     "u"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "k": 1,
+     "u": -1
+    },
+    {
+     "x": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC08_witness_closure": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "exp(k1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "non-rational",
+     "reduced_denominator": null,
+     "reduced_numerator": null,
+     "restriction_polynomials": [],
+     "target": "p1",
+     "written": "exp(k1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": 0,
+     "closure": true,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      0
+     ],
+     "in_scope": [
+      "p1"
+     ],
+     "independent_parameters": [
+      "k1"
+     ],
+     "movement": {
+      "p1": "unresolved"
+     },
+     "reason": "witness closure",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        0,
+        1
+       ],
+       "cap": 0,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 1,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [
+        "p1"
+       ],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 1,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "demonstrated reduction",
+     "witness": {
+      "p1": 1,
+      "x1": 1
+     }
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1"
+    ],
+    "states": [
+     "x1"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC09_new_symmetry_zero_target": {
+   "analytic": "Under contract b the model is dx/dt = -k*u*x and has the further scaling {x: 1}, which is not in g. It must not appear in any output.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "0",
+     "auxiliary_target": false,
+     "content": "value-setting, zero",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "0",
+     "restriction_polynomials": [],
+     "target": "p",
+     "written": "0*c1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "k": 1,
+       "u": -1
+      }
+     ],
+     "U": [
+      {
+       "k": 1,
+       "u": -1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [],
+     "independent_parameters": [
+      "k",
+      "u",
+      "p"
+     ],
+     "movement": {},
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "k",
+        "u"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "k",
+        "u"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "k",
+        "u"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "k",
+        "u"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [
+      {
+       "k": 1,
+       "u": -1
+      }
+     ],
+     "U": [
+      {
+       "k": 1,
+       "u": -1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p"
+     ],
+     "independent_parameters": [
+      "k",
+      "u"
+     ],
+     "movement": {
+      "p": "identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "k",
+        "u"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "k",
+        "u"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        1,
+        1,
+        1
+       ],
+       "cap": null,
+       "certificates": [
+        "k",
+        "u"
+       ],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 1,
+        "U": 1,
+        "g": 1,
+        "h": [
+         1,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        1,
+        1
+       ],
+       "retained": [
+        "k",
+        "u"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    }
+   },
+   "coordinates": {
+    "parameters": [
+     "k",
+     "u",
+     "p"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "k": 1,
+     "u": -1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC10_new_symmetry_dependency": {
+   "analytic": "The constrained model is dx/dt = 0 and has the further scaling {p1: 1, p2: 1}, which is not in g. It must not appear in any output.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "p1"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "x": 1
+      }
+     ],
+     "U": [
+      {
+       "x": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      1,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero"
+     },
+     "reason": null,
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 1,
+       "dim_U": 1,
+       "dim_g": 1,
+       "dim_h": [
+        1,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "p2"
+    ],
+    "states": [
+     "x"
+    ]
+   },
+   "g": [
+    {
+     "x": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC11_mixed_rational_nonrational": {
+   "analytic": "h = 0. Never an output of the wrapper.",
+   "assignments": [
+    {
+     "after_elimination_and_constants": "2*p1",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "2*p1",
+     "restriction_polynomials": [],
+     "target": "p2",
+     "written": "2*p1"
+    },
+    {
+     "after_elimination_and_constants": "exp(p1)",
+     "auxiliary_target": false,
+     "content": "dependency",
+     "form": "non-rational",
+     "reduced_denominator": null,
+     "reduced_numerator": null,
+     "restriction_polynomials": [],
+     "target": "p3",
+     "written": "exp(p1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "p2": 1,
+       "x1": 1,
+       "x2": 1
+      },
+      {
+       "p3": 1,
+       "x3": 1
+      }
+     ],
+     "cap": 1,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2",
+      "p3"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2",
+      "k3"
+     ],
+     "movement": {
+      "p2": "dependent, rational, not identically zero",
+      "p3": "unresolved"
+     },
+     "reason": "non-rational",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        3
+       ],
+       "cap": 1,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 2,
+       "dim_g": 3,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 2,
+        "g": 3,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1",
+        "p2",
+        "p3"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": {
+      "p3": 1,
+      "x3": 1
+     }
+    },
+    "b": "same as a"
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2",
+     "p3",
+     "k3"
+    ],
+    "states": [
+     "x1",
+     "x2",
+     "x3"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    },
+    {
+     "p3": 1,
+     "x3": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  },
+  "NC12_value_setting_with_restriction": {
+   "assignments": [
+    {
+     "after_elimination_and_constants": "3*(p1 - 1)/(p1 - 1)",
+     "auxiliary_target": false,
+     "content": "value-setting, nonzero",
+     "form": "rational explicit",
+     "reduced_denominator": "1",
+     "reduced_numerator": "3",
+     "restriction_polynomials": [
+      "p1 - 1"
+     ],
+     "target": "p2",
+     "written": "3*(p1 - 1)/(p1 - 1)"
+    }
+   ],
+   "contracts": {
+    "a": {
+     "L": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      },
+      {
+       "p2": 1,
+       "x2": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      2,
+      2
+     ],
+     "in_scope": [],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "p2",
+      "k2"
+     ],
+     "movement": {},
+     "reason": "no assignment in scope",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        2,
+        2,
+        2
+       ],
+       "cap": null,
+       "certificates": [
+        "p1",
+        "p2"
+       ],
+       "dim_L": 2,
+       "dim_U": 2,
+       "dim_g": 2,
+       "dim_h": [
+        2,
+        2
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 2,
+        "U": 2,
+        "g": 2,
+        "h": [
+         2,
+         2
+        ]
+       },
+       "pi_independent": {
+        "L": 2,
+        "U": 2,
+        "g": 2,
+        "h": [
+         2,
+         2
+        ]
+       },
+       "pi_moving_h": [
+        2,
+        2
+       ],
+       "retained": [
+        "p1",
+        "p2"
+       ],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      }
+     },
+     "status": "certified compatible",
+     "witness": null
+    },
+    "b": {
+     "L": [],
+     "U": [
+      {
+       "p1": 1,
+       "x1": 1
+      }
+     ],
+     "cap": null,
+     "closure": false,
+     "dependent_targets_changing_along_L": [],
+     "dim_h": [
+      0,
+      1
+     ],
+     "in_scope": [
+      "p2"
+     ],
+     "independent_parameters": [
+      "p1",
+      "k1",
+      "k2"
+     ],
+     "movement": {
+      "p2": "fixed at a nonzero value"
+     },
+     "reason": "domain",
+     "regimes": {
+      "O-abs": {
+       "R": null,
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 0,
+       "dim_g": 0,
+       "dim_h": [
+        0,
+        0
+       ],
+       "lost": [],
+       "pi_common": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 0,
+        "g": 0,
+        "h": [
+         0,
+         0
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        0
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": []
+      },
+      "O-alg/O-rel": {
+       "R": [
+        0,
+        1,
+        2
+       ],
+       "cap": null,
+       "certificates": [],
+       "dim_L": 0,
+       "dim_U": 1,
+       "dim_g": 2,
+       "dim_h": [
+        0,
+        1
+       ],
+       "lost": [
+        "p2"
+       ],
+       "pi_common": {
+        "L": 0,
+        "U": 1,
+        "g": 2,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_independent": {
+        "L": 0,
+        "U": 1,
+        "g": 1,
+        "h": [
+         0,
+         1
+        ]
+       },
+       "pi_moving_h": [
+        0,
+        1
+       ],
+       "retained": [],
+       "retained_weight_not_moving": [],
+       "unresolved": [
+        "p1"
+       ]
+      }
+     },
+     "status": "unresolved",
+     "witness": null
+    }
+   },
+   "coordinates": {
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "g": [
+    {
+     "p1": 1,
+     "x1": 1
+    },
+    {
+     "p2": 1,
+     "x2": 1
+    }
+   ],
+   "source": "acceptance cases v1"
+  }
+ },
+ "contracts": {
+  "a": "K-IA(a): dependency-preserving, value-relaxed",
+  "b": "K-IA(b): initial-assignment-preserving"
+ },
+ "date": "2026-12-12",
+ "levels": [
+  "L2V4",
+  "L3V1"
+ ],
+ "scope": "quantities of protocol v0.2 with amendment A1 that the frozen harness does not output",
+ "status": "hand-derived; hashed before any wrapper code",
+ "version": "acceptance expectations v1"
+}

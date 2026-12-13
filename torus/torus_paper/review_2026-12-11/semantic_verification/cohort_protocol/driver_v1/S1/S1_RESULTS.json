@@ -1,0 +1,236 @@
+{
+ "run_dir": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run",
+ "watched_before": {
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/qualification_results.json": "3e9ed084c97c4217b62c8c2b2ac8efd8a09fe4062e36eafda2e82ce1646143e3",
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/DRIVER_QUALIFICATION_DECISION.json": "9035ddfc8f80322f4b46bffc9818b7e5798c7a55c964f41acef05427420c2bca",
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/run_of_record.log": "2c035f89d88fd7a367a9707aaa05b03e9774a6fd0928c48aa5d4fc60fca1982a"
+ },
+ "inputs": {
+  "results_v3": {
+   "sha256": "9254103a1da9be12e29c1ac7dce5b53c1cbf29dd252b68993f29bbcd0b7c49e7",
+   "ok": true
+  }
+ },
+ "S1-a": {
+  "cases": [
+   {
+    "path": "fixture_l3/FX1_S_abs",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/FX1_S_panel",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/FX1_S_rel",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/FX2_S_abs",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/FX3_S_abs",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m12",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m13",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m14",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15a",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15b",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15c",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15d",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15e",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   },
+   {
+    "path": "fixture_l3/m15f",
+    "call": "ok",
+    "equal": true,
+    "error": null
+   }
+  ],
+  "equal": 14,
+  "of": 14,
+  "ok": true
+ },
+ "S1-b": {
+  "cases": [
+   {
+    "path": "fixture_l3/FX1_S_abs",
+    "case": "FX1_S_abs",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/FX1_S_panel",
+    "case": "FX1_S_panel",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/FX1_S_rel",
+    "case": "FX1_S_rel",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/FX2_S_abs",
+    "case": "FX2_S_abs",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/FX3_S_abs",
+    "case": "FX3_S_abs",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m12",
+    "case": "m12",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m13",
+    "case": "m13",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m14",
+    "case": "m14",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15a",
+    "case": "m15a",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15b",
+    "case": "m15b",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15c",
+    "case": "m15c",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15d",
+    "case": "m15d",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15e",
+    "case": "m15e",
+    "equal": true
+   },
+   {
+    "path": "fixture_l3/m15f",
+    "case": "m15f",
+    "equal": true
+   }
+  ],
+  "equal": 14,
+  "of": 14,
+  "ok": true
+ },
+ "S1-c": {
+  "payload": {
+   "L3": null,
+   "domain_flag": false,
+   "extraction": null,
+   "role": "runner"
+  },
+  "record_sha256": "72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976",
+  "source_sha256": "72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976",
+  "harness_manifest": [
+   "72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976"
+  ],
+  "ok": true
+ },
+ "S1-d": {
+  "order": {
+   "production:l1g": {
+    "n": 1058,
+    "byte_order": true,
+    "grouped": true
+   },
+   "production:comparator": {
+    "n": 495,
+    "byte_order": true,
+    "grouped": true
+   },
+   "qualification:l1g": {
+    "n": 83,
+    "byte_order": true,
+    "grouped": true
+   },
+   "qualification:comparator": {
+    "n": 15,
+    "byte_order": true,
+    "grouped": true
+   }
+  },
+  "ok": true
+ },
+ "S1-e": {
+  "stores": 13,
+  "lines": 969,
+  "duplicates": {},
+  "ok": true
+ },
+ "watched_after": {
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/qualification_results.json": "3e9ed084c97c4217b62c8c2b2ac8efd8a09fe4062e36eafda2e82ce1646143e3",
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/DRIVER_QUALIFICATION_DECISION.json": "9035ddfc8f80322f4b46bffc9818b7e5798c7a55c964f41acef05427420c2bca",
+  "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/run_of_record.log": "2c035f89d88fd7a367a9707aaa05b03e9774a6fd0928c48aa5d4fc60fca1982a"
+ },
+ "run_unchanged": true,
+ "decision_of_record": "PASS",
+ "all_ok": true,
+ "frozen_criterion_met": true
+}

@@ -1,0 +1,312 @@
+{
+ "label": "TORUS cohort driver v1.1 \u2014 qualification expectations (frozen before implementation)",
+ "parameters": {
+  "heartbeat_s": 15,
+  "slack_s": 5,
+  "grace_s": 5,
+  "task_reserve_s": 900,
+  "shutdown_s": 60,
+  "min_window_s": 60,
+  "exit_previous_active": 5,
+  "exit_budget": 6,
+  "exit_pin": 7
+ },
+ "V1": {
+  "task": [
+   "endpoint",
+   "v4.3",
+   "F01_assembly_volume_L3V1.xml",
+   "a"
+  ],
+  "pass_": "A",
+  "mock": {
+   "mock": "sleep",
+   "seconds": 60,
+   "limit": 120,
+   "attempts": [
+    1
+   ]
+  },
+  "session_empty_within_s": 3,
+  "resume": {
+   "confirmed": "lost",
+   "attempt": 2,
+   "status": "completed"
+  }
+ },
+ "V2": {
+  "task": [
+   "endpoint",
+   "v4.3",
+   "F01_assembly_volume_L3V1.xml",
+   "a"
+  ],
+  "pass_": "A",
+  "mock": {
+   "mock": "spawn_grandchild",
+   "seconds": 120,
+   "attempts": [
+    1
+   ]
+  },
+  "grandchild_survives": true,
+  "run_rc": 5,
+  "new_claims": 0,
+  "cleanup_rc": 0,
+  "cleanup_killed_min": 1,
+  "resume": {
+   "attempt": 2,
+   "status": "completed"
+  }
+ },
+ "V3": {
+  "members": [
+   "F01_assembly_volume_L2V4.xml",
+   "F01_assembly_volume_L3V1.xml",
+   "F11_mm_cancel_L2V4.xml",
+   "F11_mm_cancel_L3V1.xml",
+   "FBD_basis_L2V4.xml",
+   "FBD_basis_L3V1.xml"
+  ],
+  "pass_": "A",
+  "ninth_task_index": 8,
+  "once": {
+   "records_after_kill": 8,
+   "open_claims": 1,
+   "attempt": 2,
+   "identities_equal_uninterrupted": true,
+   "duplicates": 0
+  },
+  "twice": {
+   "status": "crash",
+   "error": "lost process: no terminal record after 2 attempts",
+   "further_run_ran": 0
+  }
+ },
+ "V4": {
+  "a": {
+   "members": [
+    "F01_assembly_volume_L2V4.xml",
+    "F01_assembly_volume_L3V1.xml",
+    "F11_mm_cancel_L2V4.xml",
+    "F11_mm_cancel_L3V1.xml",
+    "FBD_basis_L2V4.xml",
+    "FBD_basis_L3V1.xml"
+   ],
+   "pass_": "A",
+   "chunk": 20,
+   "charge_equals_end_minus_start_within_s": 1,
+   "end_status": [
+    "clean stop",
+    "run end"
+   ]
+  },
+  "b": {
+   "mock": {
+    "mock": "sleep",
+    "seconds": 120,
+    "limit": 200,
+    "attempts": [
+     1
+    ]
+   },
+   "kill_after_min_s": 35,
+   "charge_minus_elapsed_min_s": 0,
+   "charge_minus_elapsed_max_s": 21,
+   "upper_bound": true
+  }
+ },
+ "V5": {
+  "refuse": {
+   "rc": 6,
+   "new_execution_lines": 0
+  },
+  "launch": {
+   "deadline_max": "launch + R - 960"
+  }
+ },
+ "V6": {
+  "mock": {
+   "task": [
+    "reconstruction",
+    "v4.5",
+    "F01_assembly_volume_L3V1.xml",
+    null
+   ],
+   "mock": "guard_timing",
+   "pre_s": 0,
+   "cmp_s": 0.2,
+   "post_s": 0.2,
+   "end": "result",
+   "observe": true
+  },
+  "seen_before_ack": true,
+  "real_pass_D": {
+   "reconstructions": 50,
+   "guard_then_ack": 50,
+   "receipt_le_ack": 50,
+   "ordered": 50
+  }
+ },
+ "V7": {
+  "a": {
+   "mock": {
+    "mock": "guard_timing",
+    "pre_s": 0,
+    "cmp_s": 0.2,
+    "post_s": 10,
+    "end": "result",
+    "rerun_s": 3
+   },
+   "status": "time limit",
+   "error": "engine analysis limit 3 s",
+   "guard_status": "completed",
+   "phase": "analysis"
+  },
+  "b": {
+   "mock": {
+    "mock": "guard_timing",
+    "pre_s": 0,
+    "cmp_s": 0.2,
+    "post_s": 0.2,
+    "end": "exit137"
+   },
+   "status": "crash",
+   "error": "worker died (exit code 137)",
+   "guard_status": "completed",
+   "phase": "analysis"
+  },
+  "c": {
+   "mock": {
+    "mock": "guard_timing",
+    "pre_s": 0,
+    "cmp_s": 0.2,
+    "post_s": 0.2,
+    "end": "kill_driver",
+    "attempts": [
+     1
+    ]
+   },
+   "guard_lines_attempts": [
+    1,
+    2
+   ],
+   "status": "completed",
+   "attempt": 2
+  },
+  "d": {
+   "mock": {
+    "mock": "guard_timing",
+    "pre_s": 0,
+    "cmp_s": 0.2,
+    "post_s": 0.2,
+    "end": "kill_driver",
+    "attempts": [
+     1,
+     2
+    ]
+   },
+   "status": "crash",
+   "error": "lost process: no terminal record after 2 attempts",
+   "guard_status": "completed",
+   "phase": "lost process"
+  }
+ },
+ "V8": {
+  "limits": {
+   "preflight_s": 2,
+   "rerun_s": 3
+  },
+  "V8-1": {
+   "pre_s": 0,
+   "cmp_s": 1.0,
+   "post_s": 0.3,
+   "status": "completed"
+  },
+  "V8-2": {
+   "pre_s": 0,
+   "cmp_s": 2.8,
+   "post_s": 0.3,
+   "status": "time limit",
+   "error": "preflight limit 2 s",
+   "guard_status": "not_completed",
+   "phase": "preflight",
+   "guard_line": false
+  },
+  "V8-3": {
+   "pre_s": 2.0,
+   "cmp_s": 0.2,
+   "post_s": 1.6,
+   "status": "time limit",
+   "error": "engine analysis limit 3 s"
+  },
+  "V8-4": {
+   "pre_s": 1.0,
+   "cmp_s": 0.2,
+   "post_s": 1.0,
+   "status": "completed"
+  },
+  "V8-5": {
+   "pre_s": 0,
+   "cmp_s": 3.0,
+   "post_s": 2.0,
+   "preflight_s": 5,
+   "status": "completed"
+  }
+ },
+ "V9": {
+  "members": [
+   "F01_assembly_volume_L2V4.xml",
+   "F01_assembly_volume_L3V1.xml",
+   "F11_mm_cancel_L2V4.xml",
+   "F11_mm_cancel_L3V1.xml",
+   "FBD_basis_L2V4.xml",
+   "FBD_basis_L3V1.xml"
+  ],
+  "pass_": "D",
+  "stores": 2,
+  "identical_record_ids": true,
+  "identical_payloads": true
+ },
+ "V10": {
+  "wrong_pin_rc": 7,
+  "mock_variable_production_rc": 2,
+  "mock_refusal_text": "mocks are refused outside qualification bindings"
+ },
+ "V11": {
+  "report_splits": [
+   "lost process",
+   "component crash"
+  ]
+ },
+ "V12": {
+  "covers": [
+   "records/",
+   "claims/",
+   "log.jsonl",
+   "environment.json",
+   ".exec/executions.jsonl",
+   ".exec/heartbeat/"
+  ],
+  "all_hashes_equal": true
+ },
+ "V13": {
+  "decide_driver": "PASS",
+  "criteria": 26,
+  "s1_ok": 5
+ },
+ "V14": {
+  "payload_differences_only": [
+   "v4.5 reconstruction: payload.detail.rerun.guard.t_compare_start_ns absent"
+  ],
+  "added_fields": [
+   "execution.guard on the 50 v4.5 reconstruction records"
+  ],
+  "version_fields": [
+   "driver",
+   "record_id"
+  ],
+  "aggregation_output_equal": true
+ },
+ "decision": "PASS only if V1-V14 all meet their expectations; no partial pass"
+}

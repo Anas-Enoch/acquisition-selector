@@ -1,0 +1,52 @@
+{
+ "gains": [
+  [
+   "Confirmed",
+   "c_Confirmed"
+  ],
+  [
+   "Infected",
+   "c_Infected"
+  ],
+  [
+   "Recovered",
+   "c_Recovered"
+  ],
+  [
+   "Susceptible",
+   "c_Susceptible"
+  ]
+ ],
+ "parameters": [
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "mu",
+   "p_mu"
+  ],
+  [
+   "rho",
+   "p_rho"
+  ]
+ ],
+ "states": [
+  [
+   "Confirmed",
+   "x_Confirmed"
+  ],
+  [
+   "Infected",
+   "x_Infected"
+  ],
+  [
+   "Recovered",
+   "x_Recovered"
+  ],
+  [
+   "Susceptible",
+   "x_Susceptible"
+  ]
+ ]
+}

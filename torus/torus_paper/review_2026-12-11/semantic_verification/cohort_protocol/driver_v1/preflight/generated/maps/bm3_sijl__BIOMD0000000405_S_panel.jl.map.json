@@ -1,0 +1,64 @@
+{
+ "gains": [
+  [
+   "species_2",
+   "c_species_2"
+  ],
+  [
+   "species_3",
+   "c_species_3"
+  ],
+  [
+   "species_4",
+   "c_species_4"
+  ],
+  [
+   "species_5",
+   "c_species_5"
+  ]
+ ],
+ "parameters": [
+  [
+   "parameter_1",
+   "p_parameter_1"
+  ],
+  [
+   "parameter_2",
+   "p_parameter_2"
+  ],
+  [
+   "parameter_3",
+   "p_parameter_3"
+  ],
+  [
+   "parameter_4",
+   "p_parameter_4"
+  ],
+  [
+   "parameter_5",
+   "p_parameter_5"
+  ]
+ ],
+ "states": [
+  [
+   "species_1",
+   "x_species_1"
+  ],
+  [
+   "species_2",
+   "x_species_2"
+  ],
+  [
+   "species_3",
+   "x_species_3"
+  ],
+  [
+   "species_4",
+   "x_species_4"
+  ],
+  [
+   "species_5",
+   "x_species_5"
+  ]
+ ]
+}

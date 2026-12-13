@@ -1,0 +1,11 @@
+corrective: compared 3228 mismatched 0 errors 0
+controls: 125 not as expected: 0
+against v0.2 outputs: blocks 344 differences 8 | tags gained: {'literals:exact': 344, 'known:argument-substituted': 16}
+DIFF ['v4.3|NC13_mixed_domain_collapse_L2V4|a', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.3|NC13_mixed_domain_collapse_L2V4|b', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.3|NC13_mixed_domain_collapse_L3V1|a', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.3|NC13_mixed_domain_collapse_L3V1|b', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.5|NC13_mixed_domain_collapse_L2V4|a', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.5|NC13_mixed_domain_collapse_L2V4|b', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.5|NC13_mixed_domain_collapse_L3V1|a', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']
+DIFF ['v4.5|NC13_mixed_domain_collapse_L3V1|b', '/assignments/0/after_elimination_and_constants', 'I*Abs(p1 - p2) + 1', '1 + 2**(-1/(p1 - p2)**2)']

@@ -1,0 +1,142 @@
+{
+ "arguments": {
+  "BM3": {
+   "arguments": 450,
+   "frozen_inventory_paths": 450,
+   "same_set": true,
+   "in_arguments_not_in_inventory": [],
+   "in_inventory_not_in_arguments": [],
+   "duplicates_in_arguments": [],
+   "every_path_exactly_once": true,
+   "order_is_the_inventory_order": true,
+   "order_is_main_files_sorted_then_local_sorted": true,
+   "args_sha256": "7e4df8b8c10921275f61284c9770bf3cdffd5b90bd7b4ff644406f5aec4b3704"
+  },
+  "BM2-B+local": {
+   "arguments": 44,
+   "frozen_inventory_paths": 44,
+   "same_set": true,
+   "in_arguments_not_in_inventory": [],
+   "in_inventory_not_in_arguments": [],
+   "duplicates_in_arguments": [],
+   "every_path_exactly_once": true,
+   "order_is_the_inventory_order": true,
+   "order_is_main_files_sorted_then_local_sorted": true,
+   "args_sha256": "b654ec025f483f3ad222e92575207e5bb64a2cda17ab9f5456731f75f9f5fb2d"
+  }
+ },
+ "instances": {
+  "historical": 492,
+  "historical_ok": 490,
+  "historical_failed": 2,
+  "historical_missing": 0,
+  "historical_partial": 0,
+  "local": 2,
+  "local_ok": 2
+ },
+ "distinct_historical_source_contents": {
+  "in_frozen_inventory": 460,
+  "every_instance_ok": 458,
+  "every_instance_failed": 2,
+  "mixed": 0,
+  "contents_with_two_instances": 32,
+  "contents_with_more": 0
+ },
+ "local_control_contents": {
+  "distinct": 2,
+  "also_a_historical_content": 0
+ },
+ "source_hash": {
+  "ok_records": 492,
+  "extracted_equals_frozen": 492,
+  "failed_records_carry_no_hash": 2
+ },
+ "blocks": {
+  "distinct_blocks_among_ok_records": 449,
+  "blocks_shared_by_more_than_one_instance": 38,
+  "instances_in_shared_blocks": 81,
+  "shared_block_kinds": {
+   "bm2b_sijl+bm3_sijl: same file name": 30,
+   "bm2b_sijl+bm3_sijl+local: same file name": 2,
+   "bm3_sijl: different file names": 6
+  },
+  "identical_block_but_different_extraction": [],
+  "identical_source_bytes_but_different_extraction": []
+ },
+ "structure": {
+  "ok_records": 492,
+  "equations_for_every_state": 492,
+  "equations_for_every_output": 492,
+  "generators_consistent": 492,
+  "records_with_inputs": 0,
+  "states_min_max": [
+   1,
+   8
+  ],
+  "parameters_min_max": [
+   1,
+   28
+  ]
+ },
+ "symbol_maps": {
+  "historical_ok_with_declared_map": 490,
+  "historical_ok": 490,
+  "mismatches": [],
+  "without_map": [],
+  "symbols_extracted_total": 8699,
+  "symbols_declared_total": 8699,
+  "outputs_equal_declared": 490,
+  "map_source_hash_equals_extracted": 490,
+  "local_copies_against_the_map_of_their_original": [
+   [
+    "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl",
+    "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+    "covered"
+   ],
+   [
+    "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl",
+    "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+    "covered"
+   ]
+  ],
+  "failed_instances_not_assessed": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl"
+  ]
+ },
+ "biomd12": {
+  "instances_in_arguments": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl"
+  ],
+  "records": [
+   {
+    "instance": "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+    "record": "failed",
+    "status": "error"
+   },
+   {
+    "instance": "bm2b_sijl/BIOMD0000000012_S_rel.jl",
+    "record": "failed",
+    "status": "error"
+   }
+  ],
+  "in_bm3_arguments": false,
+  "full_error": [
+   "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.\nMore precisely: function log is nonarithmetic one.\nFor the moment, such systems cannot be handled directly. We advise to try a variable transformation,\nfor an example and some guidelines, we refer to pages 4-5 of https://doi.org/10.3390/v17040496\n(in particular the discussion after Proposition 1). Further examples of transformations can be found\nin Sections A.2 and A.3 of the Supplementary Material of https://doi.org/10.1093/bioinformatics/bty1069\n\nin expression starting at none:1",
+   "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.\nMore precisely: function log is nonarithmetic one.\nFor the moment, such systems cannot be handled directly. We advise to try a variable transformation,\nfor an example and some guidelines, we refer to pages 4-5 of https://doi.org/10.3390/v17040496\n(in particular the discussion after Proposition 1). Further examples of transformations can be found\nin Sections A.2 and A.3 of the Supplementary Material of https://doi.org/10.1093/bioinformatics/bty1069\n\nin expression starting at none:1"
+  ],
+  "fields_in_failed_record": [
+   [
+    "error",
+    "file",
+    "status"
+   ],
+   [
+    "error",
+    "file",
+    "status"
+   ]
+  ]
+ }
+}

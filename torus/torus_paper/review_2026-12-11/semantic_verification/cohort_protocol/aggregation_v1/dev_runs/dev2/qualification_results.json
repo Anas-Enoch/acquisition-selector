@@ -1,0 +1,692 @@
+{
+ "started": "2026-12-12T19:33:49Z",
+ "inputs": {
+  "expectations": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/aggregation_v1/AGGREGATION_EXPECTATIONS_v1.json",
+   "sha256": "70756d8b2ff823cd27287cfee3b1831adce76e591cacf5b81b9c6fc62635eeec",
+   "frozen": "70756d8b2ff823cd27287cfee3b1831adce76e591cacf5b81b9c6fc62635eeec",
+   "ok": true
+  },
+  "erratum": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/aggregation_v1/AGGREGATION_EXPECTATIONS_v1_ERRATUM_E1.json",
+   "sha256": "482e8b58ff1ed972a27d0c591bbcd28f46c6b2477a422342c3a726cdad5226ec",
+   "frozen": "482e8b58ff1ed972a27d0c591bbcd28f46c6b2477a422342c3a726cdad5226ec",
+   "ok": true
+  },
+  "syn_inventory": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/aggregation_v1/synthetic_v1/SYNTHETIC_INVENTORY_v1.json",
+   "sha256": "7f323222897771f5b07fdc84a8308c0b07fc55e7e8ebe5bf31e4e0bf507e4cdc",
+   "frozen": "7f323222897771f5b07fdc84a8308c0b07fc55e7e8ebe5bf31e4e0bf507e4cdc",
+   "ok": true
+  },
+  "syn_records": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/aggregation_v1/synthetic_v1/SYNTHETIC_RECORDS_v1.jsonl",
+   "sha256": "b0024520d331c8c4b6f496816b54509a5054b57ad83b715f08bd410e1b8d1c89",
+   "frozen": "b0024520d331c8c4b6f496816b54509a5054b57ad83b715f08bd410e1b8d1c89",
+   "ok": true
+  },
+  "run_of_record": {
+   "path": "/home/claude/semver/cohort_wrapper_v0.3/qualification_run/acceptance_results.json",
+   "sha256": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+   "frozen": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+   "ok": true
+  },
+  "noia": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/aggregation_v1/NOIA_PAYLOADS_v1.json",
+   "sha256": "72fc1ed8768b9500f3dc9742c0082538540ede48110f7cd1f5c026d3be77eaec",
+   "frozen": "72fc1ed8768b9500f3dc9742c0082538540ede48110f7cd1f5c026d3be77eaec",
+   "ok": true
+  }
+ },
+ "inventory": {
+  "compared": 19,
+  "mismatches": [],
+  "counts": {
+   "snapshot": 1058,
+   "population v4.3 (census of record)": 626,
+   "population v4.5": 625,
+   "census minus v4.5": [
+    "BIOMD0000000579.xml"
+   ],
+   "census files with an initial assignment": 76,
+   "census initialAssignment elements": 471,
+   "census saved parameter-acting dimension above 0": 582,
+   "census sum of saved parameter-acting dimension": 2717,
+   "census with initial assignment and saved parameter-acting dimension above 0": 71,
+   "E3 applicable (item-3 algebras equal)": 470,
+   "E3 applicable with initial assignment": 49,
+   "comparator historical instances": 492,
+   "comparator BM3": 450,
+   "comparator BM2-B": 42,
+   "comparator local copies": 2,
+   "comparator runner": 1,
+   "comparator distinct historical contents": 460,
+   "BM2-B historical errors": {
+    "bm2b_sijl/BIOMD0000000012_S_abs.jl": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "bm2b_sijl/BIOMD0000000012_S_rel.jl": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "bm2b_sijl/BIOMD0000000076_S_abs.jl": "timeout after 900 s (see logs/BIOMD0000000076_S_abs.jl.log)",
+    "bm2b_sijl/BIOMD0000000863_S_abs.jl": "timeout after 900 s (see logs/BIOMD0000000863_S_abs.jl.log)",
+    "bm2b_sijl/BIOMD0000000863_S_rel.jl": "timeout after 10800 s (see logs/BIOMD0000000863_S_rel.jl.log)"
+   },
+   "BM3 historical errors": {
+    "bm3_sijl/BIOMD0000000863_S_abs.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_abs.jl.log)",
+    "bm3_sijl/BIOMD0000000863_S_panel.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_panel.jl.log)",
+    "bm3_sijl/BIOMD0000000863_S_rel.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_rel.jl.log)"
+   }
+  },
+  "original_typed_cells": {
+   "BM2-B historical errors": false
+  },
+  "unexpected_keys": []
+ },
+ "ranks": {
+  "blocks": {
+   "endpoint_acceptance": 176,
+   "targeted": 128,
+   "corrective": 88,
+   "input_building": 8
+  },
+  "compared": {
+   "endpoint_acceptance": 176,
+   "targeted": 116,
+   "corrective": 80,
+   "input_building": 8
+  },
+  "mismatches": [],
+  "empty_domain": {
+   "targeted|v4.3|B3a_identically_zero_restriction_L3V1|a": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "targeted|v4.3|B3a_identically_zero_restriction_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "targeted|v4.3|B6c_fixed_target_denominator_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "targeted|v4.5|B3a_identically_zero_restriction_L3V1|a": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "targeted|v4.5|B3a_identically_zero_restriction_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "targeted|v4.5|B6c_fixed_target_denominator_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "corrective|v4.3|C2b_decimal_zero_denominator_L3V1|a": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "corrective|v4.3|C2b_decimal_zero_denominator_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "corrective|v4.5|C2b_decimal_zero_denominator_L3V1|a": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   },
+   "corrective|v4.5|C2b_decimal_zero_denominator_L3V1|b": {
+    "hand": [
+     2,
+     0
+    ],
+    "computed": [
+     2,
+     0
+    ],
+    "ok": true
+   }
+  },
+  "empty_domain_missing": [],
+  "empty_domain_unlisted": {
+   "targeted|v4.3|B3a_identically_zero_restriction_L2V4|a": [
+    2,
+    0
+   ],
+   "targeted|v4.3|B3a_identically_zero_restriction_L2V4|b": [
+    2,
+    0
+   ],
+   "targeted|v4.3|B6c_fixed_target_denominator_L2V4|b": [
+    2,
+    0
+   ],
+   "targeted|v4.5|B3a_identically_zero_restriction_L2V4|a": [
+    2,
+    0
+   ],
+   "targeted|v4.5|B3a_identically_zero_restriction_L2V4|b": [
+    2,
+    0
+   ],
+   "targeted|v4.5|B6c_fixed_target_denominator_L2V4|b": [
+    2,
+    0
+   ],
+   "corrective|v4.3|C2b_decimal_zero_denominator_L2V4|a": [
+    2,
+    0
+   ],
+   "corrective|v4.3|C2b_decimal_zero_denominator_L2V4|b": [
+    2,
+    0
+   ],
+   "corrective|v4.5|C2b_decimal_zero_denominator_L2V4|a": [
+    2,
+    0
+   ],
+   "corrective|v4.5|C2b_decimal_zero_denominator_L2V4|b": [
+    2,
+    0
+   ]
+  }
+ },
+ "synthetic": {
+  "accepted": true,
+  "cells": 82,
+  "per_model_rows": 31,
+  "problems": []
+ },
+ "input_mutations": [
+  {
+   "id": "IM01",
+   "what": "an endpoint record removed (v4.3, FBD_basis, a)",
+   "expected": {
+    "accepted": true
+   },
+   "observed": {
+    "accepted": true,
+    "cell_mismatches": [],
+    "output_identical": null,
+    "invariant_problems": []
+   },
+   "ok": true
+  },
+  {
+   "id": "IM02",
+   "what": "a record duplicated with one value changed",
+   "expected": {
+    "refused": "conflict"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "conflict"
+    ],
+    "problems": [
+     "conflict: key ('endpoint', 'v4.3', 'FBD_basis_L3V1.xml', 'a'): two records with different content"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM03",
+   "what": "a record for a file outside the engine's population",
+   "expected": {
+    "refused": "population"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "population"
+    ],
+    "problems": [
+     "population: record 243 (endpoint): FG01_event_L3V1.xml outside the population"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM04",
+   "what": "a record with another SBML hash",
+   "expected": {
+    "refused": "hash"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "hash"
+    ],
+    "problems": [
+     "hash: record 0 (endpoint): sha256 differs from the inventory"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM05",
+   "what": "an unresolved block relabelled certified compatible",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'NC01_cancelled_factor_restricting_L3V1.xml', 'a'): certified compatible with interval [0, 1] and dim g 2"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM06",
+   "what": "the cap stripped from an upper end",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'FIA6_nonrational_L3V1.xml', 'a'): O-alg/O-rel: upper end 2 differs from min(dim_U, cap) = 1",
+     "payload: ('endpoint', 'v4.3', 'FIA6_nonrational_L3V1.xml', 'a'): top-level dim_h [0, 1] differs from the O-alg/O-rel interval [0, 2]"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM07",
+   "what": "an interval with its lower end above its upper end",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'FBD_basis_L3V1.xml', 'a'): O-alg/O-rel: dim_L = dim_h[0] <= dim_h[1] <= dim_U <= dim_g fails (1, [2, 1], 1, 2)",
+     "payload: ('endpoint', 'v4.3', 'FBD_basis_L3V1.xml', 'a'): top-level dim_h [1, 1] differs from the O-alg/O-rel interval [2, 1]"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM08",
+   "what": "a no-admissible-configuration block given regimes",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'B3a_identically_zero_restriction_L3V1.xml', 'a'): no admissible configuration carries ['regimes']"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM09",
+   "what": "the frozen L2-C field changed",
+   "expected": {
+    "accepted": true
+   },
+   "observed": {
+    "accepted": true,
+    "cell_mismatches": [],
+    "output_identical": true,
+    "invariant_problems": []
+   },
+   "ok": true
+  },
+  {
+   "id": "IM10",
+   "what": "a v4.5 record keyed as v4.3",
+   "expected": {
+    "refused": "engine"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "engine"
+    ],
+    "problems": [
+     "engine: record 38 (endpoint): engine {'name': 'v4.3', 'sha256': '7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52'}"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM11",
+   "what": "a local copy presented as a historical instance",
+   "expected": {
+    "refused": "population"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "population"
+    ],
+    "problems": [
+     "population: record 240: comparator path bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl or its role"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM12",
+   "what": "a BIOMD 12 comparator record removed",
+   "expected": {
+    "accepted": true
+   },
+   "observed": {
+    "accepted": true,
+    "cell_mismatches": [],
+    "output_identical": null,
+    "invariant_problems": []
+   },
+   "ok": true
+  },
+  {
+   "id": "IM13",
+   "what": "an unknown record schema",
+   "expected": {
+    "refused": "schema"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "schema"
+    ],
+    "problems": [
+     "schema: record 188: schema 'torus-cohort-record/2', kind 'manifest'"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM14",
+   "what": "E3 reported where the inventory says it does not apply",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('reconstruction', 'v4.3', 'F11_mm_cancel_L3V1.xml'): E3 'PASS' where the inventory says E3 applicable = False"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM15",
+   "what": "the inventory counts an initial assignment the record does not show",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'F01_assembly_volume_L3V1.xml', 'a'): provenance 'no initial assignment' disagrees with the inventory count of initialAssignment elements (1)",
+     "payload: ('endpoint', 'v4.3', 'F01_assembly_volume_L3V1.xml', 'b'): provenance 'no initial assignment' disagrees with the inventory count of initialAssignment elements (1)",
+     "payload: ('endpoint', 'v4.5', 'F01_assembly_volume_L3V1.xml', 'a'): provenance 'no initial assignment' disagrees with the inventory count of initialAssignment elements (1)",
+     "payload: ('endpoint', 'v4.5', 'F01_assembly_volume_L3V1.xml', 'b'): provenance 'no initial assignment' disagrees with the inventory count of initialAssignment elements (1)"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM16",
+   "what": "g differs between the two contracts",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: v4.3 FBD_basis_L3V1.xml: g or coordinates differ between contracts"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM17",
+   "what": "a producer hash that is not of record",
+   "expected": {
+    "refused": "producer"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "producer"
+    ],
+    "problems": [
+     "producer: record 9 (endpoint): producer {'name': 'cohort wrapper v0.3', 'sha256': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'}"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM18",
+   "what": "cap removed everywhere and the upper end raised to dim U",
+   "expected": {
+    "refused": "payload"
+   },
+   "observed": {
+    "accepted": false,
+    "classes": [
+     "payload"
+    ],
+    "problems": [
+     "payload: ('endpoint', 'v4.3', 'FIA6_nonrational_L3V1.xml', 'a'): top-level dim_h [0, 1] differs from the O-alg/O-rel interval [0, 2]",
+     "payload: ('endpoint', 'v4.3', 'FIA6_nonrational_L3V1.xml', 'a'): a witness in the subspace without a cap"
+    ]
+   },
+   "ok": true
+  },
+  {
+   "id": "IM19",
+   "what": "a second identical duplicate",
+   "expected": {
+    "accepted": true
+   },
+   "observed": {
+    "accepted": true,
+    "cell_mismatches": [],
+    "output_identical": null,
+    "invariant_problems": []
+   },
+   "ok": true
+  }
+ ],
+ "output_mutations": [
+  {
+   "id": "OM01",
+   "what": "P1 reduced (a missing model dropped)",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I1 v4.3/a/O-alg/O-rel",
+    "I2 v4.3/a/O-alg/O-rel",
+    "I2 v4.3/a/O-alg/O-rel",
+    "I2 v4.3/a/O-alg/O-rel"
+   ]
+  },
+  {
+   "id": "OM02",
+   "what": "missing model entered as [0, 0] in the pooled ratio",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I6 v4.3/a/O-alg/O-rel"
+   ]
+  },
+  {
+   "id": "OM03",
+   "what": "cap applied twice to one block",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I6 v4.3/a/O-alg/O-rel"
+   ]
+  },
+  {
+   "id": "OM04",
+   "what": "percentage over P2 removed beside P1",
+   "rejected": true,
+   "caught_by_cells": 2,
+   "caught_by_invariants_or_structure": [
+    "S1 v4.3/a/O-alg/O-rel"
+   ]
+  },
+  {
+   "id": "OM05",
+   "what": "a PARTIAL model promoted to row 8",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I8 v4.3"
+   ]
+  },
+  {
+   "id": "OM06",
+   "what": "an unresolved block dropped from a stratum not typed by hand",
+   "rejected": true,
+   "caught_by_cells": 0,
+   "caught_by_invariants_or_structure": [
+    "I3 v4.5/b/O-abs"
+   ]
+  },
+  {
+   "id": "OM07",
+   "what": "R1 stamp removed from the v4.5 tables",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "S2"
+   ]
+  },
+  {
+   "id": "OM08",
+   "what": "local copies counted as historical instances",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I11"
+   ]
+  },
+  {
+   "id": "OM09",
+   "what": "conflicting instance verdicts suppressed",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I11"
+   ]
+  },
+  {
+   "id": "OM10",
+   "what": "P2 not established folded into P2",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "I2 v4.3/a/O-alg/O-rel"
+   ]
+  },
+  {
+   "id": "OM11",
+   "what": "frozen L2-C value written into the output",
+   "rejected": true,
+   "caught_by_cells": 1,
+   "caught_by_invariants_or_structure": [
+    "S3"
+   ]
+  },
+  {
+   "id": "OM12",
+   "what": "a pooled interval inconsistent with its sums, in a table not typed by hand",
+   "rejected": true,
+   "caught_by_cells": 0,
+   "caught_by_invariants_or_structure": [
+    "I6 v4.5/b/O-alg/O-rel"
+   ]
+  }
+ ],
+ "unmutated_output_passes": true,
+ "seconds": 2.6
+}

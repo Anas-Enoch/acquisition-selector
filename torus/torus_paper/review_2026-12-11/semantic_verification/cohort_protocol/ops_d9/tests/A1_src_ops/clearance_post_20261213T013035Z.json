@@ -1,0 +1,60 @@
+{
+ "phase": "post",
+ "clear": true,
+ "stop": [],
+ "ledger": {
+  "executions": 1,
+  "closed": 1,
+  "launches": 1,
+  "unended_launches": 0
+ },
+ "inactivity": {
+  "boot_id": "0259426d-44c1-4f59-8031-f27c6bdeca9f",
+  "btime": 1797125133,
+  "live_sessions": {},
+  "unidentified": []
+ },
+ "budget": {
+  "executions": [
+   {
+    "exec_id": "0af94fbfb2154ac689437c4f4c5e1ea4",
+    "pas": "A",
+    "start": "2026-12-13T01:30:29Z",
+    "conservative_s": 6.0,
+    "supervisor_s": 6.0,
+    "charged_s": 6.0,
+    "kind": "exact"
+   }
+  ],
+  "used_conservative_s": 6.0,
+  "used_supervisor_s": 6.0,
+  "budget_s": 86400.0,
+  "remaining_s": 86394.0,
+  "problems": []
+ },
+ "checkpoint": {
+  "state": "matches last checkpoint",
+  "last_checkpoint": "2026-12-13T01:30:35Z",
+  "changed": [],
+  "n_changed": 0,
+  "problems": []
+ },
+ "code_and_pin": {
+  "bindings_sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+  "verify_rc": 0,
+  "problems": []
+ },
+ "store": {
+  "A": {
+   "terminal": 12,
+   "by_kind_status": {
+    "reconstruction | completed": 2,
+    "manifest | completed": 2,
+    "endpoint | completed": 4,
+    "steady | completed": 4
+   },
+   "open_claims": 0,
+   "quarantined": 0
+  }
+ }
+}

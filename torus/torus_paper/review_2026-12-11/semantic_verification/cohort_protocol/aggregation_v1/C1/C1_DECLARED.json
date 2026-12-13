@@ -1,0 +1,511 @@
+{
+ "correction": "C1 to production aggregation v1",
+ "date": "2026-12-12",
+ "status": "declared and hashed before any code is changed",
+ "r1_label": "diagnostic; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)",
+ "added_paths": [
+  [
+   "per_model",
+   "v4.5",
+   "label"
+  ],
+  [
+   "summary_rows",
+   "v4.5",
+   "label"
+  ],
+  [
+   "evidence",
+   "v4.5",
+   "label"
+  ],
+  [
+   "layer1",
+   "v4.5",
+   "label"
+  ],
+  [
+   "manifest",
+   "v4.5",
+   "label"
+  ],
+  [
+   "steady",
+   "v4.5",
+   "label"
+  ],
+  [
+   "l1g",
+   "v4.5_column_label"
+  ]
+ ],
+ "amended_cells": [
+  {
+   "path": [
+    "summary_rows",
+    "v4.5"
+   ],
+   "value": {
+    "1": 2,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 3,
+    "7": 1,
+    "8": 4,
+    "label": "diagnostic; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)"
+   }
+  },
+  {
+   "path": [
+    "l1g"
+   ],
+   "value": {
+    "missing": 0,
+    "partial": {
+     "census": [],
+     "v4.3": [],
+     "v4.5": [
+      "FBD_basis_L3V1.xml"
+     ]
+    },
+    "unresolved": {
+     "census": [
+      "B7b_restricted_cap_without_closure_L3V1.xml"
+     ],
+     "v4.3": [
+      "B7b_restricted_cap_without_closure_L3V1.xml"
+     ],
+     "v4.5": [
+      "B7b_restricted_cap_without_closure_L3V1.xml"
+     ]
+    },
+    "verdicts": {
+     "census": {
+      "FAIL": 0,
+      "NOT APPLICABLE": 0,
+      "PARTIAL": 0,
+      "PASS": 17,
+      "UNRESOLVED": 1
+     },
+     "v4.3": {
+      "FAIL": 0,
+      "NOT APPLICABLE": 0,
+      "PARTIAL": 0,
+      "PASS": 17,
+      "UNRESOLVED": 1
+     },
+     "v4.5": {
+      "FAIL": 0,
+      "NOT APPLICABLE": 0,
+      "PARTIAL": 1,
+      "PASS": 16,
+      "UNRESOLVED": 1
+     }
+    },
+    "v4.5_column_label": "diagnostic; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)"
+   }
+  }
+ ],
+ "output_mutation_added": {
+  "id": "OM-C1",
+  "what": "a per-model row without a summary row and not listed (silent omission)",
+  "op": "set",
+  "path": [
+   "per_model",
+   "v4.3",
+   "F01_assembly_volume_L3V1.xml",
+   "summary_row"
+  ],
+  "value": null
+ },
+ "controls": [
+  {
+   "id": "K1",
+   "what": "missing required provenance: a constructed historical instance whose extraction record has no sha256",
+   "ops": [
+    {
+     "op": "delete_key",
+     "match": {
+      "kind": "comparator",
+      "path": "bm3_sijl/BIOMD0000000003_S_rel.jl"
+     },
+     "path": [
+      "payload",
+      "extraction",
+      "sha256"
+     ]
+    }
+   ],
+   "expect": {
+    "accepted": true,
+    "cells": [
+     {
+      "path": [
+       "comparator",
+       "historical",
+       "provenance"
+      ],
+      "value": {
+       "matches": 6,
+       "differs": 0,
+       "not recorded": 1
+      }
+     },
+     {
+      "path": [
+       "comparator",
+       "historical",
+       "math_status",
+       "equal as rational functions"
+      ],
+      "value": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "K2",
+   "what": "no applicable summary row: Layer 1 FAIL with the two references disagreeing (v4.3, F01, L1-C)",
+   "ops": [
+    {
+     "op": "set",
+     "match": {
+      "kind": "layer1",
+      "engine": "v4.3",
+      "file": "F01_assembly_volume_L3V1.xml"
+     },
+     "path": [
+      "payload",
+      "blocks",
+      "L1-C",
+      "verdict"
+     ],
+     "value": "FAIL"
+    },
+    {
+     "op": "set",
+     "match": {
+      "kind": "layer1",
+      "engine": "v4.3",
+      "file": "F01_assembly_volume_L3V1.xml"
+     },
+     "path": [
+      "payload",
+      "blocks",
+      "L1-C",
+      "outcomes",
+      "reference_disagreement"
+     ],
+     "value": 1
+    },
+    {
+     "op": "set",
+     "match": {
+      "kind": "layer1",
+      "engine": "v4.3",
+      "file": "F01_assembly_volume_L3V1.xml"
+     },
+     "path": [
+      "payload",
+      "blocks",
+      "L1-C",
+      "outcomes",
+      "value_scaled"
+     ],
+     "value": 7
+    }
+   ],
+   "expect": {
+    "accepted": true,
+    "cells": [
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "F01_assembly_volume_L3V1.xml",
+       "summary_row"
+      ],
+      "value": null
+     },
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "F01_assembly_volume_L3V1.xml",
+       "no_row_applies"
+      ],
+      "value": {
+       "reason": "a Layer 1 block FAILs with the two references disagreeing (L1-C); no row of the frozen §8.2 table applies",
+       "columns": {
+        "A": {
+         "status": "completed",
+         "incomplete": []
+        },
+        "B": "E3",
+        "C": {
+         "L1-A": "PASS",
+         "L1-B": "NOT APPLICABLE",
+         "L1-C": "FAIL",
+         "L1-D": "PASS",
+         "L1-E": "PASS",
+         "L1-F": "PASS",
+         "L1-H": "PASS"
+        },
+        "D": {
+         "CONFORMING": 5,
+         "UNDOCUMENTED": 0,
+         "INCONSISTENT": 0,
+         "domain_flags": []
+        },
+        "E": {
+         "a": "certified compatible",
+         "b": "certified compatible"
+        },
+        "F": []
+       }
+      }
+     },
+     {
+      "path": [
+       "summary_rows",
+       "v4.3"
+      ],
+      "value": {
+       "1": 2,
+       "2": 1,
+       "3": 1,
+       "4": 2,
+       "5": 1,
+       "6": 4,
+       "7": 2,
+       "8": 2,
+       "no row applies": [
+        {
+         "file": "F01_assembly_volume_L3V1.xml",
+         "reason": "a Layer 1 block FAILs with the two references disagreeing (L1-C); no row of the frozen §8.2 table applies"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "K3",
+   "what": "missing reconstruction evidence: v4.3 C2d reconstruction record crashed after forming E1 and E3",
+   "ops": [
+    {
+     "op": "set",
+     "match": {
+      "kind": "reconstruction",
+      "engine": "v4.3",
+      "file": "C2d_W2_rational_decimal_argument_L3V1.xml"
+     },
+     "path": [
+      "execution"
+     ],
+     "value": {
+      "status": "crash",
+      "seconds": null,
+      "error": "synthetic crash",
+      "available": {
+       "E1": "PASS",
+       "E3": "PASS"
+      }
+     }
+    },
+    {
+     "op": "set",
+     "match": {
+      "kind": "reconstruction",
+      "engine": "v4.3",
+      "file": "C2d_W2_rational_decimal_argument_L3V1.xml"
+     },
+     "path": [
+      "payload"
+     ],
+     "value": null
+    }
+   ],
+   "expect": {
+    "accepted": true,
+    "cells": [
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "C2d_W2_rational_decimal_argument_L3V1.xml",
+       "evidence_level"
+      ],
+      "value": "not computed"
+     },
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "C2d_W2_rational_decimal_argument_L3V1.xml",
+       "evidence_available"
+      ],
+      "value": {
+       "E1": "PASS",
+       "E3": "PASS"
+      }
+     },
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "C2d_W2_rational_decimal_argument_L3V1.xml",
+       "summary_row"
+      ],
+      "value": 1
+     },
+     {
+      "path": [
+       "per_model",
+       "v4.3",
+       "C2d_W2_rational_decimal_argument_L3V1.xml",
+       "incomplete"
+      ],
+      "value": [
+       "reconstruction: crash"
+      ]
+     },
+     {
+      "path": [
+       "evidence",
+       "v4.3",
+       "levels",
+       "not computed"
+      ],
+      "value": 1
+     },
+     {
+      "path": [
+       "evidence",
+       "v4.3",
+       "levels",
+       "E3"
+      ],
+      "value": 8
+     },
+     {
+      "path": [
+       "summary_rows",
+       "v4.3",
+       "1"
+      ],
+      "value": 3
+     },
+     {
+      "path": [
+       "summary_rows",
+       "v4.3",
+       "8"
+      ],
+      "value": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "K4",
+   "what": "comparator outside R5: Layer 3 with L3-E NOT APPLICABLE and nothing failing (bm2b 003 rel)",
+   "ops": [
+    {
+     "op": "set",
+     "match": {
+      "kind": "comparator",
+      "path": "bm2b_sijl/BIOMD0000000003_S_rel.jl"
+     },
+     "path": [
+      "payload",
+      "L3",
+      "L3-E"
+     ],
+     "value": "NOT APPLICABLE"
+    }
+   ],
+   "expect": {
+    "accepted": true,
+    "cells": [
+     {
+      "path": [
+       "comparator",
+       "historical",
+       "math_status"
+      ],
+      "value": {
+       "equal as rational functions": 2,
+       "inconsistent: equations": 1,
+       "not assessed": 1,
+       "not constructible": 2,
+       "status not determined by R5": 1
+      }
+     },
+     {
+      "path": [
+       "comparator",
+       "not_determined_by_R5"
+      ],
+      "value": [
+       {
+        "path": "bm2b_sijl/BIOMD0000000003_S_rel.jl",
+        "construction": "constructed",
+        "L3": {
+         "L3-A": "PASS",
+         "L3-B": "PASS",
+         "L3-C": "PASS",
+         "L3-D": "PASS",
+         "L3-E": "NOT APPLICABLE",
+         "L3-F": "PASS",
+         "L3-G": "PASS",
+         "L3-H": "PASS"
+        },
+        "domain_flag": false
+       }
+      ]
+     },
+     {
+      "path": [
+       "comparator",
+       "distinct_contents",
+       "count"
+      ],
+      "value": 5
+     }
+    ]
+   }
+  }
+ ],
+ "historical_error_accounting": {
+  "BM2-B": {
+   "error_rows": 5,
+   "instances_with_error": 5,
+   "models_with_error": [
+    "BIOMD0000000012",
+    "BIOMD0000000076",
+    "BIOMD0000000863"
+   ]
+  },
+  "BM3": {
+   "error_rows": 3,
+   "instances_with_error": 3,
+   "models_with_error": [
+    "BIOMD0000000863"
+   ]
+  }
+ },
+ "criterion": [
+  "Synthetic output differs from the v1 output of record by exactly added_paths, each holding r1_label.",
+  "Check with the two amended cells: no problem.",
+  "Input mutations: same outcome as the v1 run of record.",
+  "Output mutations and OM-C1: all rejected; unmutated passes.",
+  "Controls K1–K4: as typed, accepted, invariants hold.",
+  "historical_error_accounting as typed.",
+  "Inventory counts and ranks: as in the v1 run of record.",
+  "No partial pass."
+ ]
+}

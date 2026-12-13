@@ -1,0 +1,4 @@
+first launch 2026-12-12T03:44:09Z: exit 127 before start (no /usr/bin/time); nothing ran
+started 2026-12-12T03:44:18Z
+exit 0
+finished 2026-12-12T03:44:55Z

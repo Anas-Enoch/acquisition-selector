@@ -1,0 +1,14 @@
+TORUS cohort wrapper v0.1, erratum E1: integrity verification on the owner's Mac after the corrective run. Written 2026-12-12T04:12:34Z from the repository root. This file is written after DELIVERABLES_E1.sha256 and is not listed in it.
+git HEAD 5f0123b; no commit made
+328dc489e732526e8e8d812867c2525d7feb110d8b866cb78f265290fb6e2861  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0.txt
+eec9fe7e50106af340aa447b19c618f92f1f42ef8b52ec1e578f4f166914a5f1  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt
+279824fdc3a9b0121739c2646897d64862553371c937b489b381ca0baec46e77  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_E1/DELIVERABLES_E1.sha256
+6c642297fba23e6a7e738370e9be41676c99ec09ad6c83f1f7536be1c66cd7f6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/DELIVERABLES_v0.1.sha256
+044aee918a02990bf5f0adfc3457b4684dd1879af4f51a0d872294dc56b9687d  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1/WRAPPER_v0.1.sha256
+COHORT_FREEZE_v1.0.txt entries OK 57
+COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt entries OK 20
+DELIVERABLES_E1.sha256 entries OK 15
+DELIVERABLES_v0.1.sha256 (failed run) entries OK 26
+WRAPPER_v0.1.sha256 entries OK 3
+ACCEPTANCE_v1.sha256 entries OK 29
+ACCEPTANCE_v2.sha256 entries OK 34

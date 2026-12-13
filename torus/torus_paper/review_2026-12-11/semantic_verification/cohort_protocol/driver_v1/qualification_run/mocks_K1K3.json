@@ -1,0 +1,34 @@
+{
+ "label": "MOCK components of the driver qualification",
+ "mocks": [
+  {
+   "key": [
+    "endpoint",
+    "v4.3",
+    "FBD_basis_L3V1.xml",
+    "a"
+   ],
+   "mock": "sleep",
+   "seconds": 60,
+   "limit": 2
+  },
+  {
+   "key": [
+    "steady",
+    "v4.3",
+    "FBD_basis_L3V1.xml",
+    "a"
+   ],
+   "mock": "raise"
+  },
+  {
+   "key": [
+    "manifest",
+    "v4.3",
+    "FBD_basis_L3V1.xml",
+    null
+   ],
+   "mock": "exit137"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "comparator": {
+  "bm2b_sijl/BIOMD0000000003_S_abs.jl": {
+   "content_id": "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": null,
+    "status": "result"
+   },
+   "role": "historical",
+   "sha256": "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c"
+  },
+  "bm2b_sijl/BIOMD0000000003_S_rel.jl": {
+   "content_id": "cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": null,
+    "status": "result"
+   },
+   "role": "historical",
+   "sha256": "cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836"
+  },
+  "bm2b_sijl/BIOMD0000000012_S_abs.jl": {
+   "content_id": "f1bf19f310fe2ca0cf78a69afa1eb315ff064f1d2ac400b8a79b2d91ee066a70",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "status": "error"
+   },
+   "role": "historical",
+   "sha256": "f1bf19f310fe2ca0cf78a69afa1eb315ff064f1d2ac400b8a79b2d91ee066a70"
+  },
+  "bm2b_sijl/BIOMD0000000012_S_rel.jl": {
+   "content_id": "6d9361c69d77cd39e230a075f05416e69e453e52df44a26cf682e1d49c7797f3",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "status": "error"
+   },
+   "role": "historical",
+   "sha256": "6d9361c69d77cd39e230a075f05416e69e453e52df44a26cf682e1d49c7797f3"
+  },
+  "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl": {
+   "content_id": "e7297766342dc56b30f6964f9fe812b6bc5c91fd2227dfccbeec413aec21133a",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": null,
+    "status": "absent"
+   },
+   "role": "local_copy",
+   "sha256": "e7297766342dc56b30f6964f9fe812b6bc5c91fd2227dfccbeec413aec21133a"
+  },
+  "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl": {
+   "content_id": "d4734301e23be48dc8646368d204651cede4d14019bcbac978cdec7ae7d4bf25",
+   "family": "BM2-B",
+   "historical_record": {
+    "first_line": null,
+    "status": "absent"
+   },
+   "role": "local_copy",
+   "sha256": "d4734301e23be48dc8646368d204651cede4d14019bcbac978cdec7ae7d4bf25"
+  },
+  "bm2b_sijl/run_bm2b.jl": {
+   "content_id": "3eb45d830d218f6c12ce3e1744972f6bf5b8659fc35c5cb212eed7dabd123bc3",
+   "family": null,
+   "historical_record": {
+    "first_line": null,
+    "status": "absent"
+   },
+   "role": "runner",
+   "sha256": "3eb45d830d218f6c12ce3e1744972f6bf5b8659fc35c5cb212eed7dabd123bc3"
+  },
+  "bm3_sijl/BIOMD0000000003_S_abs.jl": {
+   "content_id": "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c",
+   "family": "BM3",
+   "historical_record": {
+    "first_line": null,
+    "status": "result"
+   },
+   "role": "historical",
+   "sha256": "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c"
+  },
+  "bm3_sijl/BIOMD0000000003_S_panel.jl": {
+   "content_id": "c4d44b31d3224a1569831498f8acf7645b6018cf104e78967cc2c949ea065597",
+   "family": "BM3",
+   "historical_record": {
+    "first_line": null,
+    "status": "result"
+   },
+   "role": "historical",
+   "sha256": "c4d44b31d3224a1569831498f8acf7645b6018cf104e78967cc2c949ea065597"
+  },
+  "bm3_sijl/BIOMD0000000003_S_rel.jl": {
+   "content_id": "cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836",
+   "family": "BM3",
+   "historical_record": {
+    "first_line": null,
+    "status": "result"
+   },
+   "role": "historical",
+   "sha256": "cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836"
+  }
+ },
+ "engines": {
+  "v4.3": {
+   "sha256": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35"
+  },
+  "v4.5": {
+   "sha256": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52"
+  }
+ },
+ "extraction_script_sha256": "72d3cdc5b5483b6601a5e55b475791b2e822f0684b96bee2e29074115c032976",
+ "harness_manifest_sha256": "2e05529cc835c4dfae20bb65447241c1aff05cfe93d9b4a99b946cb5b69e0267",
+ "inventory_version": "torus-aggregation-inventory/1",
+ "label": "SYNTHETIC inventory for the aggregation qualification; describes no cohort model",
+ "models": {
+  "B2a_rule_defined_symbol_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "e576e177eefab822c0b8805be18c25b60ca6a64d0c9b326aa9f4aedf7e54ab50",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "B3a_identically_zero_restriction_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "388663f87dbc9fb93edbbfdd3a5b7a10e9e66fd62c32f579edc041f44b45a1bd",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "B6c_fixed_target_denominator_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 2,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "a696eec1e8e716b5552f45f3f4164cd2fa5b43d6010c43a3313e4f4241d5747c",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "B7b_restricted_cap_without_closure_L3V1.xml": {
+   "e3_applicable": false,
+   "ia_elements": 2,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "4dc596163e0d9cbed19ccf68e74a574e0e8cfef8298a63ecc355a11c0313b915",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "C1a_known_exponent_dependency_target_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "3c66e5bcf98bbf5be72b08aec98470011be294116c44e507cff71bbecf0850d6",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "C2d_W2_rational_decimal_argument_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "0397f417e9d5fc632e734b87f2869dfb5057f5e65a0ed8d1f667c597ba3ad93f",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "C2f_literal_without_exact_value_L3V1.xml": {
+   "e3_applicable": false,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "a22eb7121c1514bbc72d34548a7ea06b0cdbed18f85f7c20bb9e821ba9bef43b",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "F01_assembly_volume_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 0,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "d9f018600c6177230a52e1677db90374dc790e08dd1e1cfa252509526afc1364",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "F11_mm_cancel_L3V1.xml": {
+   "e3_applicable": false,
+   "ia_elements": 0,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "b0f2231971800cbff406cb1932cf3178747bde968509e28dc83417b0dd524e58",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "FBD_basis_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": false
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": null
+   },
+   "sha256": "7b9d0269169a56c9270d386ef6bff3f1a25a37ec7eff67c62aa1636d447992c9",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "timeout 240s"
+   }
+  },
+  "FG01_event_L3V1.xml": {
+   "e3_applicable": false,
+   "ia_elements": 0,
+   "in_engine": {
+    "v4.3": false,
+    "v4.5": false
+   },
+   "saved_param_acting_dim": {
+    "v4.3": null,
+    "v4.5": null
+   },
+   "sha256": "86749eb642d45900361b7ef17bdd0100103a004625274d257f76fa936002779d",
+   "snapshot": true,
+   "status_source": {
+    "census": "skipped: synthetic",
+    "v4.3": "skipped: synthetic",
+    "v4.5": "skipped: synthetic"
+   }
+  },
+  "FG02_rate_rule_L3V1.xml": {
+   "e3_applicable": false,
+   "ia_elements": 0,
+   "in_engine": {
+    "v4.3": false,
+    "v4.5": false
+   },
+   "saved_param_acting_dim": {
+    "v4.3": null,
+    "v4.5": null
+   },
+   "sha256": "0928bb4f05d9eeaead973f723623874504953b0ab3c9a1f485477dc1d2bdf678",
+   "snapshot": true,
+   "status_source": {
+    "census": "skipped: synthetic",
+    "v4.3": "skipped: synthetic",
+    "v4.5": "skipped: synthetic"
+   }
+  },
+  "FIA1_sum_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "588e1152c43f9a27bebd4beb52a791b8dcb3788b72a851ea1309c9580851359f",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "FIA5_value_setting_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "c309c9494ae6ea5e0e3194adae8d213232f44fa680ae2629f750a24907e4cf98",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "FIA6_nonrational_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "e977f6c8527b319beeef68348b4e923b03f577a333728fb32364224d1207dce2",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "NC01_cancelled_factor_restricting_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 2,
+    "v4.5": 2
+   },
+   "sha256": "163ccdad2a75264bdfde61832b80ebd937525a04eac84cdb66d188154879b847",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "NC07_observation_restricted_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "e2ff1097db1c868f5e9a26980fe367c97094ad58f047809b2e39146f37b0500c",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  },
+  "NC08_witness_closure_L3V1.xml": {
+   "e3_applicable": true,
+   "ia_elements": 1,
+   "in_engine": {
+    "v4.3": true,
+    "v4.5": true
+   },
+   "saved_param_acting_dim": {
+    "v4.3": 1,
+    "v4.5": 1
+   },
+   "sha256": "296efa8275bac038d9148c2dc279b14b6c95e394c4bc0092a9148737bc07c8bd",
+   "snapshot": true,
+   "status_source": {
+    "census": "ok",
+    "v4.3": "ok",
+    "v4.5": "ok"
+   }
+  }
+ },
+ "wrapper_manifest_sha256": "52dc5eceefa1a798f065392e756e90b08a5432c5daf62355cc0d9de8e9b2560b"
+}

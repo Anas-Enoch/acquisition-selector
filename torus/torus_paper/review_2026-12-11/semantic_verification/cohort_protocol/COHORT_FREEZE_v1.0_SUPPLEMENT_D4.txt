@@ -1,0 +1,9 @@
+# TORUS cohort semantic audit: supplementary manifest D4 (reviewer ruling on wrapper v0.3, forwarded without the owner's own adoption sentence; aggregation specification DRAFT for approval). Written 2026-12-12T18:26:50Z.
+# It adds to freeze v1.0 and supplements E1, B1, D1, D2, S1 and S1-A1; it replaces nothing. Paths are relative to the repository root.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# The aggregation specification listed here is a DRAFT returned for approval: it is hashed to fix what was sent, not frozen as a contract. No aggregation code exists. No cohort model was run. No git commit was made.
+#
+d2150f9ef7305dba91df8243a15f103359f5ffb0868b3373d673b1a210ef8f33  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D4_2026-12-12.md
+b4c62e50607a5e5235057398a10d7955811dc3af9f50e4f195696e7793203e91  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ruling_D4/check_l2c_subspace_root_probe.py
+8f2bcd935c0e05ff982438a6ada17dc4630df49e01b7257ee0a490edc2cecab9  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ruling_D4/CHECK_l2c_subspace_root_probe.json
+0ba0508f0f06c4b7d93bf5c9affe8f5836716331cb54c97d928f72ca07cd9665  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/AGGREGATION_SPECIFICATION_DRAFT_v0.1.md

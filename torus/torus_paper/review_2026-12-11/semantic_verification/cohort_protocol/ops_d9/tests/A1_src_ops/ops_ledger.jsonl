@@ -1,0 +1,6 @@
+{"event": "chunk begin", "pas": "A", "pid": 600, "t": 1797125428.5496364, "utc": "2026-12-13T01:30:28Z"}
+{"clear": true, "event": "clearance pre", "remaining_s": 86400.0, "stop": [], "t": 1797125429.2725563, "used_conservative_s": 0, "utc": "2026-12-13T01:30:29Z"}
+{"chunk": 2400.0, "conservative_remaining_s": 86400.0, "event": "supervisor launch", "supervisor_budget_arg": 86400.0, "t": 1797125429.274784, "utc": "2026-12-13T01:30:29Z"}
+{"event": "supervisor end", "out": "{\"rc\": 0, \"remaining_before_s\": 86400.0, \"window_s\": 2400.0, \"deadline\": 1797127829.346821, \"checkpoint_files\": 8}", "rc": 0, "t": 1797125435.8113885, "utc": "2026-12-13T01:30:35Z"}
+{"clear": true, "event": "clearance post", "remaining_s": 86394.0, "stop": [], "t": 1797125435.915202, "used_conservative_s": 6.0, "utc": "2026-12-13T01:30:35Z"}
+{"event": "chunk end", "post_clear": true, "remaining_s": 86394.0, "stop": [], "supervisor": "{\"rc\": 0, \"remaining_before_s\": 86400.0, \"window_s\": 2400.0, \"deadline\": 1797127829.346821, \"checkpoint_files\": 8}", "supervisor_rc": 0, "t": 1797125435.9164581, "used_conservative_s": 6.0, "utc": "2026-12-13T01:30:35Z"}

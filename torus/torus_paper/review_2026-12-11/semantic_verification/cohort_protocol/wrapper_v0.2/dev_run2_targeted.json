@@ -1,0 +1,62 @@
+{
+ "compared": 1804,
+ "mismatched": [],
+ "errors": [
+  {
+   "model": "B7a_restricted_cap_with_closure",
+   "level": "L2V4",
+   "contract": "a",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7a_restricted_cap_with_closure",
+   "level": "L2V4",
+   "contract": "b",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7a_restricted_cap_with_closure",
+   "level": "L3V1",
+   "contract": "a",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7a_restricted_cap_with_closure",
+   "level": "L3V1",
+   "contract": "b",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7b_restricted_cap_without_closure",
+   "level": "L2V4",
+   "contract": "a",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7b_restricted_cap_without_closure",
+   "level": "L2V4",
+   "contract": "b",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7b_restricted_cap_without_closure",
+   "level": "L3V1",
+   "contract": "a",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  },
+  {
+   "model": "B7b_restricted_cap_without_closure",
+   "level": "L3V1",
+   "contract": "b",
+   "error": "TypeError: ilcm() takes at least 2 arguments (1 given)",
+   "where": "File \"/home/claude/semver/venv/lib/python3.13/site-packages/sympy/core/intfunc.py\", line 358, in ilcm"
+  }
+ ]
+}

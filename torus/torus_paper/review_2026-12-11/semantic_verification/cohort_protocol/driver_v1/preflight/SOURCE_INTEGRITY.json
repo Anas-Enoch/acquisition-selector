@@ -1,0 +1,91 @@
+{
+ "inventory_tsv": {
+  "path": "/mnt/user-data/uploads/github.pathway/torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/frozen_v1/COHORT_SOURCE_INVENTORY_v0.2.tsv",
+  "sha256": "41b0638f4ebabfcc16edd2675f3a419b1fd0d3446a95605e4956af69b9915634",
+  "rows": 1572,
+  "populations": {
+   "SBML snapshot": 1058,
+   "BM3 Julia source (original, frozen)": 450,
+   "BM2-B Julia source (original, frozen)": 42,
+   "BM2-B runner script (not a model)": 1,
+   "BM2-B amendment 3 local-identifiability copy": 2,
+   "record": 19
+  }
+ },
+ "snapshot": {
+  "inventory": 1058,
+  "on_disk": 1058,
+  "extra_on_disk": [],
+  "missing": [],
+  "hash_or_size_differs": []
+ },
+ "comparator_sources": {
+  "inventory": 495,
+  "by_population": {
+   "BM2-B Julia source (original, frozen)": 42,
+   "BM2-B amendment 3 local-identifiability copy": 2,
+   "BM2-B runner script (not a model)": 1,
+   "BM3 Julia source (original, frozen)": 450
+  },
+  "jl_on_disk": 495,
+  "extra_jl_on_disk": [],
+  "hash_differs_or_missing": []
+ },
+ "records": {
+  "bm3_sijl/predictions.json": {
+   "sha256": "b1c705bc78ffca5cf9960412c12b0f8a723958f68fec5f33e2455d397e6beb82",
+   "inventory": "b1c705bc78ffca5cf9960412c12b0f8a723958f68fec5f33e2455d397e6beb82",
+   "equal": true
+  },
+  "bm2b_sijl/predictions.json": {
+   "sha256": "171247be2cba8be8d30394f5cc2fe35bff85a089c0b9493d69ddf432ce25c3e6",
+   "inventory": "171247be2cba8be8d30394f5cc2fe35bff85a089c0b9493d69ddf432ce25c3e6",
+   "equal": true
+  },
+  "lie/runs/ebi_user_full_v43/torus_summary.json": {
+   "sha256": "fb04967e72328c1b965cf2deab38785b3821370915fe0f99e7a96d1debd24aa5",
+   "bound": "fb04967e72328c1b965cf2deab38785b3821370915fe0f99e7a96d1debd24aa5",
+   "equal": true
+  }
+ },
+ "transfer": {
+  "mac_manifest_entries": 1556,
+  "equal_in_cloud": 1556
+ },
+ "historical_accounting": {
+  "originals": 492,
+  "bm3_originals": 450,
+  "bm2b_originals": 42,
+  "local_copies": [
+   "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl",
+   "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl"
+  ],
+  "runner": [
+   "bm2b_sijl/run_bm2b.jl"
+  ],
+  "biomd12": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl"
+  ],
+  "biomd863": [
+   "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl",
+   "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl",
+   "bm3_sijl/BIOMD0000000863_S_abs.jl",
+   "bm3_sijl/BIOMD0000000863_S_panel.jl",
+   "bm3_sijl/BIOMD0000000863_S_rel.jl"
+  ],
+  "biomd863_identical_content": {
+   "e163f51e94fb": [
+    "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+    "bm3_sijl/BIOMD0000000863_S_abs.jl"
+   ],
+   "70451972ccfc": [
+    "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+    "bm3_sijl/BIOMD0000000863_S_rel.jl"
+   ]
+  }
+ },
+ "ok": true
+}

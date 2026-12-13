@@ -1,0 +1,39 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "a1",
+   "p_a1"
+  ],
+  [
+   "a2",
+   "p_a2"
+  ],
+  [
+   "b1",
+   "p_b1"
+  ],
+  [
+   "b2",
+   "p_b2"
+  ],
+  [
+   "k1",
+   "p_k1"
+  ],
+  [
+   "k2",
+   "p_k2"
+  ]
+ ],
+ "states": [
+  [
+   "APC_active",
+   "x_APC_active"
+  ],
+  [
+   "CDK1_active",
+   "x_CDK1_active"
+  ]
+ ]
+}

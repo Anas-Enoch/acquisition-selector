@@ -1,0 +1,476 @@
+{
+ "started": "2026-12-12T22:37:02Z",
+ "inputs": {
+  "expectations": {
+   "sha256": "027ce05ee0c73d57bdfe5bd02d6f2976f920020a01d2433c4e09043723bf1e31",
+   "frozen": "027ce05ee0c73d57bdfe5bd02d6f2976f920020a01d2433c4e09043723bf1e31",
+   "ok": true
+  },
+  "erratum_E1": {
+   "sha256": "653d77a88b4768ce772c51602838ef5401777ed09e5e24404dc495ca398e6d0e",
+   "frozen": "653d77a88b4768ce772c51602838ef5401777ed09e5e24404dc495ca398e6d0e",
+   "ok": true
+  },
+  "erratum_E2": {
+   "sha256": "f58879fe8e88944e8d9eb81484e657227071723579a517032d601e958e7e781d",
+   "frozen": "f58879fe8e88944e8d9eb81484e657227071723579a517032d601e958e7e781d",
+   "ok": true
+  },
+  "bindings_qual": {
+   "sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+   "frozen": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+   "ok": true
+  },
+  "bindings_prod": {
+   "sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+   "frozen": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+   "ok": true
+  },
+  "v1_run_of_record_main_D": {
+   "sha256": "28e767f25a885802762a33ad095622199314fd3eebb2f7112c33de2f1b26e641",
+   "frozen": null,
+   "ok": true
+  }
+ },
+ "V1": {
+  "session_empty": true,
+  "seconds_to_empty": 0.05,
+  "left": [],
+  "resume_rc": 0,
+  "confirmed": [
+   "lost"
+  ],
+  "attempt": 2,
+  "status": "completed",
+  "ok": true
+ },
+ "V2": {
+  "members_before_kill": 4,
+  "members_after_kill": 1,
+  "run_rc": 5,
+  "run_out": {
+   "refused": "previous execution a80fb4d6ea2848a4952b6879340f1d52 active: 1 processes in session 3569"
+  },
+  "new_claims": 0,
+  "cleanup_rc": 0,
+  "cleanup": {
+   "cleanup": [
+    {
+     "exec_id": "a80fb4d6ea2848a4952b6879340f1d52",
+     "confirmed": true,
+     "killed": 1
+    }
+   ]
+  },
+  "killed": 1,
+  "after_cleanup": [],
+  "resume_rc": 0,
+  "attempt": 2,
+  "status": "completed",
+  "ok": true
+ },
+ "V3": {
+  "records_after_kill": 8,
+  "open_claims": [
+   "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]"
+  ],
+  "resume_rc": 0,
+  "attempt": 2,
+  "identities_equal": true,
+  "duplicates": 0,
+  "twice": {
+   "record": {
+    "attempt": 2,
+    "error": "lost process: no terminal record after 2 attempts",
+    "seconds": 0.0,
+    "status": "crash"
+   },
+   "further": {
+    "ran": 0,
+    "stopped": false,
+    "terminal": 36,
+    "open_claims": []
+   },
+   "rc3": 0
+  },
+  "ok": true
+ },
+ "V4": {
+  "a": {
+   "rc": 0,
+   "out": {
+    "rc": 0,
+    "remaining_before_s": 86400.0,
+    "window_s": 60.0,
+    "deadline": 1797115135.996476,
+    "checkpoint_files": 8
+   },
+   "row": {
+    "exec_id": "c8d8ee2758df43ecab1cfc6dc15bb429",
+    "pas": "A",
+    "start": "2026-12-12T22:37:56Z",
+    "charge_s": 10.533,
+    "kind": "exact",
+    "last_heartbeat": 1797115076.226037
+   },
+   "end": {
+    "event": "end",
+    "exec_id": "c8d8ee2758df43ecab1cfc6dc15bb429",
+    "status": "run end",
+    "t": 1797115086.7521935,
+    "utc": "2026-12-12T22:38:06Z"
+   },
+   "ok": true
+  },
+  "b": {
+   "elapsed": 36.12,
+   "charge": 50.051,
+   "diff": 13.93,
+   "kind": "upper bound",
+   "ok": true
+  },
+  "ok": true
+ },
+ "V5": {
+  "refuse_rc": 6,
+  "refuse_out": {
+   "refused": "budget: remaining 1000 s cannot accommodate a task",
+   "remaining_s": 1000.0
+  },
+  "starts_after_refusal": 0,
+  "launch_rc": 0,
+  "launch": {
+   "chunk_log": "A_20261212T223843Z.txt",
+   "deadline": 1797115263.9014032,
+   "event": "launch",
+   "launch": 1797115123.9014032,
+   "pas": "A",
+   "pin": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa",
+   "remaining_s": 1100.0,
+   "t": 1797115123.9549048,
+   "utc": "2026-12-12T22:38:43Z",
+   "window_s": 140.0
+  },
+  "ok": true
+ },
+ "V6": {
+  "mock": {
+   "rc": 0,
+   "seen": true,
+   "status": "completed"
+  },
+  "real": {
+   "reconstructions": 50,
+   "good": 50
+  },
+  "ok": true
+ },
+ "V7": {
+  "a": {
+   "rcs": [
+    0
+   ],
+   "status": "time limit",
+   "error": "engine analysis limit 3 s",
+   "attempt": 1,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_line_attempts": [
+    1
+   ],
+   "ok": true
+  },
+  "b": {
+   "rcs": [
+    0
+   ],
+   "status": "crash",
+   "error": "worker died (exit code 137)",
+   "attempt": 1,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_line_attempts": [
+    1
+   ],
+   "ok": true
+  },
+  "c": {
+   "rcs": [
+    -9,
+    0
+   ],
+   "status": "completed",
+   "error": null,
+   "attempt": 2,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 5,
+     "guard_status": "completed",
+     "guard_uncomparable": []
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_line_attempts": [
+    1,
+    2
+   ],
+   "ok": true
+  },
+  "d": {
+   "rcs": [
+    -9,
+    -9,
+    0
+   ],
+   "status": "crash",
+   "error": "lost process: no terminal record after 2 attempts",
+   "attempt": 2,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "lost process",
+    "reason": null
+   },
+   "guard_line_attempts": [
+    1,
+    2
+   ],
+   "ok": true
+  },
+  "ok": true
+ },
+ "V8": {
+  "V8-1": {
+   "rc": 0,
+   "status": "completed",
+   "error": null,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_lines": 1,
+   "ok": true
+  },
+  "V8-2": {
+   "rc": 0,
+   "status": "time limit",
+   "error": "preflight limit 2 s",
+   "guard": {
+    "content": null,
+    "guard_status": "not_completed",
+    "phase": "preflight",
+    "reason": "preflight time limit reached with no stored result"
+   },
+   "guard_lines": 0,
+   "ok": true
+  },
+  "V8-3": {
+   "rc": 0,
+   "status": "time limit",
+   "error": "engine analysis limit 3 s",
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_lines": 1,
+   "ok": true
+  },
+  "V8-4": {
+   "rc": 0,
+   "status": "completed",
+   "error": null,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_lines": 1,
+   "ok": true
+  },
+  "V8-5": {
+   "rc": 0,
+   "status": "completed",
+   "error": null,
+   "guard": {
+    "content": {
+     "exact_zero_float_nonzero": [],
+     "float_zero_exact_nonzero": [],
+     "guard_pairs": 0,
+     "guard_status": "completed",
+     "guard_uncomparable": [],
+     "mock": true
+    },
+    "guard_status": "completed",
+    "phase": "analysis",
+    "reason": null
+   },
+   "guard_lines": 1,
+   "ok": true
+  },
+  "ok": true
+ },
+ "V9": {
+  "records": 42,
+  "reconstructions": 6,
+  "equal": true,
+  "ok": true
+ },
+ "V10": {
+  "pin_rc": 7,
+  "pin_out": {
+   "refused": "bindings hash differs from the pin",
+   "sha256": "fc6104c5ae3a1b474e4fe0337219e6f3ea567de36cce7894485642dda781befa"
+  },
+  "launched": false,
+  "mock_rc": 2,
+  "mock_out": "{\"refused\": \"mocks are refused outside qualification bindings\"}",
+  "ok": true
+ },
+ "V11": {
+  "stores": {
+   "V3b": {
+    "report": {
+     "lost": 1,
+     "component": 0,
+     "time_limit": {}
+    },
+    "direct": {
+     "lost": 1,
+     "component": 0
+    },
+    "ok": true
+   },
+   "V7a": {
+    "report": {
+     "lost": 0,
+     "component": 0,
+     "time_limit": {
+      "engine analysis limit": 1
+     }
+    },
+    "direct": {
+     "lost": 0,
+     "component": 0
+    },
+    "ok": true
+   },
+   "V7b": {
+    "report": {
+     "lost": 0,
+     "component": 1,
+     "time_limit": {}
+    },
+    "direct": {
+     "lost": 0,
+     "component": 1
+    },
+    "ok": true
+   },
+   "V7d": {
+    "report": {
+     "lost": 1,
+     "component": 0,
+     "time_limit": {}
+    },
+    "direct": {
+     "lost": 1,
+     "component": 0
+    },
+    "ok": true
+   }
+  },
+  "ok": true
+ },
+ "V12": {
+  "files": 8,
+  "mismatches": [],
+  "covers": {
+   "records/": true,
+   "claims/": true,
+   "log.jsonl": true,
+   "environment.json": true,
+   ".exec/executions.jsonl": true,
+   ".exec/heartbeat/": true
+  },
+  "ok": true
+ },
+ "V13": {
+  "qualify_tail": "{\"Q1\": true, \"Q2\": true, \"Q3\": true, \"Q4\": true, \"Q5\": true, \"Q6\": true, \"Q7\": true, \"Q8\": true, \"Q9\": true, \"Q10\": true, \"Q11\": true} {\"K1\": true, \"K2\": true, \"K3\": true, \"K4\": true, \"K5\": true, \"K6\": true, \"K7\": true, \"K8\": true, \"K9\": true, \"K10\": true, \"K11\": true, \"K12\": true, \"K13\": true, \"K14\": true} 424.4\n",
+  "decision": "PASS",
+  "failed": [],
+  "criteria": 26,
+  "s1_ok": 5,
+  "s1_frozen_criterion_met": true,
+  "s1_tail": "{\"S1-a\": true, \"S1-b\": true, \"S1-c\": true, \"S1-d\": true, \"S1-e\": true} run_unchanged True decision_of_record PASS frozen_criterion_met True\n",
+  "ok": true
+ },
+ "V14": {
+  "records": 798,
+  "unexplained": [],
+  "guards_added": 50,
+  "timestamps_removed": 50,
+  "aggregation_equal": true,
+  "ok": true
+ },
+ "left_processes": [],
+ "seconds": 604.5
+}

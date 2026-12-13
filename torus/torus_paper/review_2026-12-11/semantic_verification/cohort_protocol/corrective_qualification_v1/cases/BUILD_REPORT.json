@@ -1,0 +1,191 @@
+{
+ "cases": {
+  "C1a_known_exponent_dependency_target_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "n": "p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1a_known_exponent_dependency_target_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "n": "p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1b_known_compartment_dependency_target_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "c1": "2 * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1b_known_compartment_dependency_target_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "c1": "2 * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1c_known_quantities_as_arguments_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "4 * n * c1 * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1c_known_quantities_as_arguments_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "4 * n * c1 * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1d_known_compartment_value_set_target_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "c1": "3",
+    "p2": "(c1 - 3) * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C1d_known_compartment_value_set_target_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "c1": "3",
+    "p2": "(c1 - 3) * p1"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2a_decimal_cancellation_to_zero_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + (0.1 + 0.2 - 0.3)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2a_decimal_cancellation_to_zero_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + (0.1 + 0.2 - 0.3)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2b_decimal_zero_denominator_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (0.1 + 0.2 - 0.3) / (0.1 + 0.2 - 0.3)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2b_decimal_zero_denominator_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 * (0.1 + 0.2 - 0.3) / (0.1 + 0.2 - 0.3)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2c_scientific_notation_and_coefficient_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "1e-1",
+    "p2": "3 * p1 - 0.3"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2c_scientific_notation_and_coefficient_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p1": "1e-1",
+    "p2": "3 * p1 - 0.3"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2d_W2_rational_decimal_argument_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "exp(0.5 * p1)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2d_W2_rational_decimal_argument_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "exp(0.5 * p1)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2e_W2_irrational_argument_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "exp(pi * p1)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2e_W2_irrational_argument_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "exp(pi * p1)"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2f_literal_without_exact_value_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + NaN"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2f_literal_without_exact_value_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + NaN"
+   },
+   "text_edit_after_writing": null,
+   "warnings": 0
+  },
+  "C2g_literal_longer_than_a_double_L2V4": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + (0.1 - 0.1)"
+   },
+   "text_edit_after_writing": [
+    "0.4375",
+    "0.1000000000000000000001"
+   ],
+   "warnings": 0
+  },
+  "C2g_literal_longer_than_a_double_L3V1": {
+   "errors": [],
+   "initial_assignments_read_back": {
+    "p2": "p1 + (0.1 - 0.1)"
+   },
+   "text_edit_after_writing": [
+    "0.4375",
+    "0.1000000000000000000001"
+   ],
+   "warnings": 0
+  }
+ },
+ "libsbml": "5.21.2"
+}

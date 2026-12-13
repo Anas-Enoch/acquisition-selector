@@ -1,0 +1,2040 @@
+{
+ "engine_reason_class": {
+  "MathML construct ceil": "G11",
+  "MathML construct ceiling": "G11",
+  "MathML construct delay": "G9",
+  "MathML construct floor": "G10",
+  "MathML construct piecewise": "G8",
+  "MathML construct rateOf": "G12",
+  "assignment rule on a dynamic species": "G5",
+  "conversion factors": "G4",
+  "dynamic species in an exponent": "G14",
+  "events": "G1",
+  "no active reactions": "G16",
+  "rate/algebraic rules": "G2|G3",
+  "reaction without kinetic law": "G15",
+  "symbolic exponent without value": "G13",
+  "variable compartment": "G7",
+  "variable stoichiometry": "G6"
+ },
+ "fixtures": {
+  "F01_assembly_volume": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    },
+    "c2": {
+     "size": 5.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(-r1-2*r3)/c1",
+     "B": "(r1+r3-r2)/c2"
+    },
+    "rates": {
+     "r1": "c1*k1*A",
+     "r2": "c2*k2*B",
+     "r3": "c1*k3*A*A"
+    },
+    "removed": [],
+    "states": [
+     "A",
+     "B"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k2": 0.7,
+    "k3": 1.1
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "B": {
+     "comp": "c2",
+     "conc": 0.5
+    }
+   },
+   "targeted": [
+    {
+     "A": 0.0,
+     "B": 0.0
+    }
+   ],
+   "times": [
+    0.0
+   ]
+  },
+  "F02_amount_species": {
+   "comps": {
+    "c1": {
+     "size": 3.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1",
+     "B": "(r1-r2)/c1"
+    },
+    "rates": {
+     "r1": "k1*A",
+     "r2": "c1*k2*B"
+    },
+    "removed": [],
+    "states": [
+     "A",
+     "B"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k2": 0.7
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "amount": 2.0,
+     "comp": "c1",
+     "hosu": true
+    },
+    "B": {
+     "comp": "c1",
+     "conc": 0.5
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F03a_unset_size": {
+   "comps": {
+    "c1": {}
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1/1.0"
+    },
+    "manifest": {
+     "c1": {
+      "provision": null,
+      "transformation": "fixed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "note": "TORUS takes the unset size as 1.0. How each reference treats the file is an open API question; a reference that rejects it or returns a non-finite value makes its blocks PARTIAL.",
+    "rates": {
+     "r1": "k1*A"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F03b_zero_dimensional": {
+   "comps": {
+    "c1": {
+     "dim": 0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1"
+    },
+    "manifest": {
+     "c1": {
+      "absent": true,
+      "provision": "K5",
+      "verdict": "CONFORMING"
+     }
+    },
+    "rates": {
+     "r1": "k1*A"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "amount": 1.0,
+     "comp": "c1",
+     "hosu": true
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F03c_zero_size": {
+   "comps": {
+    "c1": {
+     "size": 0.0
+    }
+   },
+   "expected": {
+    "blocks": {
+     "L1-A": "PARTIAL",
+     "L1-C": "PARTIAL",
+     "L1-D": "PARTIAL"
+    },
+    "coverage": {
+     "comparisons_formed": {
+      "L1-C": {
+       "T~H": 12
+      },
+      "L1-D": {}
+     },
+     "readback_failed": {
+      "R1": 12,
+      "R2": 12
+     }
+    },
+    "ddt": {
+     "A": null
+    },
+    "note": "The concentration rate divides by a zero size. Expected: side T cannot form the derivative; L1-D is PARTIAL. Nothing is compared for the derivative.",
+    "note_A2": "Neither reference can hold a concentration in a compartment of size zero. Expected PARTIAL in L1-A, L1-C and L1-D at both levels, with the loss of coverage reported.",
+    "rates": {
+     "r1": "k1*A"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "amount": 1.0,
+     "comp": "c1"
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F04_unchanged_species": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1/c1",
+     "M": "0.0"
+    },
+    "manifest": {
+     "M": {
+      "provision": null,
+      "torus_role": "state",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*k1*A*M"
+    },
+    "removed": [],
+    "states": [
+     "A",
+     "M"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "M": {
+     "comp": "c1",
+     "conc": 0.4
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F05_boundary_constant": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r1-r2)/c1"
+    },
+    "rates": {
+     "r1": "c1*k1*Bd",
+     "r2": "c1*k2*A*Cs"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k2": 0.7
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "Bd": {
+     "boundary": true,
+     "comp": "c1",
+     "conc": 0.8
+    },
+    "Cs": {
+     "comp": "c1",
+     "conc": 0.6,
+     "constant": true
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F06_assignment_rules": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r1-r2)/c1"
+    },
+    "rates": {
+     "r1": "c1*(k1*k2+k1)*(2*(k1*k2+k1))",
+     "r2": "c1*(k1*k2)*A"
+    },
+    "removed": [],
+    "rule_values": {
+     "Bd": "2*(k1*k2+k1)",
+     "kc": "k1*k2",
+     "kd": "k1*k2+k1"
+    },
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k2": 0.7,
+    "kc": 0.0,
+    "kd": 0.0
+   },
+   "rules": {
+    "Bd": "2*kd",
+    "kc": "k1*k2",
+    "kd": "kc + k1"
+   },
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "Bd": {
+     "boundary": true,
+     "comp": "c1",
+     "conc": 0.8
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F08_local_shadow": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1/c1",
+     "B": "(r1-r2)/c1"
+    },
+    "rates": {
+     "r1": "c1*r1__k*A",
+     "r2": "c1*k*B"
+    },
+    "removed": [],
+    "states": [
+     "A",
+     "B"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {
+    "r1": {
+     "k": 0.2
+    }
+   },
+   "params": {
+    "k": 0.7
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "B": {
+     "comp": "c1",
+     "conc": 0.5
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "F09_time": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r1-r2)/c1"
+    },
+    "rates": {
+     "r1": "c1*k1*(2+sin(w*time))",
+     "r2": "c1*k2*A"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k2": 0.7,
+    "w": 1.3
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0,
+    0.3,
+    1.7,
+    12.5
+   ]
+  },
+  "F10_inactive_exponent": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "-r1/c1",
+     "B": "(r1-r2)/c1"
+    },
+    "fixed": [
+     "n"
+    ],
+    "manifest": {
+     "Bd1": {
+      "absent": true,
+      "provision": "K3",
+      "verdict": "CONFORMING"
+     },
+     "Bd2": {
+      "absent": true,
+      "provision": "K3",
+      "verdict": "CONFORMING"
+     },
+     "k3": {
+      "absent": true,
+      "provision": "K3",
+      "verdict": "CONFORMING"
+     }
+    },
+    "rates": {
+     "r1": "c1*Vm*A**2.5/(K**2.5+A**2.5)",
+     "r2": "c1*k2*B"
+    },
+    "removed": [
+     "r3"
+    ],
+    "states": [
+     "A",
+     "B"
+    ]
+   },
+   "fixed": [
+    "n"
+   ],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "K": 0.8,
+    "Vm": 1.5,
+    "k2": 0.4,
+    "k3": 0.9,
+    "n": 2.5
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "B": {
+     "comp": "c1",
+     "conc": 0.5
+    },
+    "Bd1": {
+     "boundary": true,
+     "comp": "c1",
+     "conc": 0.8
+    },
+    "Bd2": {
+     "boundary": true,
+     "comp": "c1",
+     "conc": 0.1
+    }
+   },
+   "targeted": [
+    {
+     "A": 0.0
+    }
+   ],
+   "times": [
+    0.0
+   ]
+  },
+  "F11_mm_cancel": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r0-r1)/c1"
+    },
+    "rates": {
+     "r0": "c1*k0",
+     "r1": "c1*Vm*A/(K+A)"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "K": 0.8,
+    "Vm": 1.5,
+    "k0": 0.4
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [
+    {
+     "A": 0.0
+    }
+   ],
+   "times": [
+    0.0
+   ]
+  },
+  "FBD_basis": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1",
+     "x2": "(r3-r4)/c1"
+    },
+    "ia_values": {
+     "p2": "2*p1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 2,
+     "dpi": 2,
+     "dpi_compatible": 1,
+     "status": "demonstrated reduction",
+     "support": [
+      "p1",
+      "p2"
+     ],
+     "support_compatible": [
+      "p1",
+      "p2"
+     ],
+     "vectorwise_changed_basis": 1,
+     "vectorwise_original_basis": 0
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "p1"
+      ],
+      "klass": "P-P",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1",
+     "r3": "c1*p2",
+     "r4": "c1*k2*x2"
+    },
+    "removed": [],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "2*p1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "k2": 0.7,
+    "p1": 0.3,
+    "p2": 0.6
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "x2": {
+     "comp": "c1",
+     "conc": 2.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FBRa_abs": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r0-r3)/c1",
+     "B": "(r3-r4)/c1"
+    },
+    "rates": {
+     "r0": "c1*k1",
+     "r3": "c1*abs(k5-A)*k6",
+     "r4": "c1*k7*B"
+    },
+    "removed": [],
+    "states": [
+     "A",
+     "B"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.3,
+    "k5": 1.0,
+    "k6": 0.7,
+    "k7": 0.4
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "B": {
+     "comp": "c1",
+     "conc": 0.5
+    }
+   },
+   "targeted": [
+    {
+     "A": 0.2,
+     "k5": 1.0
+    },
+    {
+     "A": 3.0,
+     "k5": 1.0
+    },
+    {
+     "A": 1.0,
+     "k5": 1.0
+    },
+    {
+     "A": 0.5,
+     "k5": -2.0
+    },
+    {
+     "A": 0.0,
+     "k5": 1.0
+    }
+   ],
+   "times": [
+    0.0
+   ]
+  },
+  "FBRb_max_min": {
+   "comps": {
+    "c1": {
+     "size": 2.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "A": "(r1-r2)/c1"
+    },
+    "note": "max and min exist only from Level 3 Version 2; a reference that rejects the file makes its blocks PARTIAL.",
+    "rates": {
+     "r1": "c1*max(k1,k2*A)",
+     "r2": "c1*min(k3*A,k4)"
+    },
+    "removed": [],
+    "states": [
+     "A"
+    ]
+   },
+   "fixed": [],
+   "ia": {},
+   "levels": [
+    "L3V2"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "k2": 0.5,
+    "k3": 0.5,
+    "k4": 0.5
+   },
+   "rules": {},
+   "species": {
+    "A": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [
+    {
+     "A": 0.2,
+     "k1": 0.5,
+     "k2": 0.5,
+     "k3": 0.5,
+     "k4": 0.5
+    },
+    {
+     "A": 4.0,
+     "k1": 0.5,
+     "k2": 0.5,
+     "k3": 0.5,
+     "k4": 0.5
+    },
+    {
+     "A": 0.0,
+     "k1": 0.5,
+     "k2": 0.5,
+     "k3": 0.5,
+     "k4": 0.5
+    }
+   ],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA1_sum": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x": "-r1/c1"
+    },
+    "ia_values": {
+     "p2": "2*p1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 1,
+     "dpi": 0,
+     "dpi_compatible": 0,
+     "status": "certified compatible",
+     "support": [],
+     "support_compatible": []
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "p1"
+      ],
+      "klass": "P-P",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*(p1+p2)*x"
+    },
+    "removed": [],
+    "states": [
+     "x"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "2*p1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "p1": 0.3,
+    "p2": 0.6
+   },
+   "rules": {},
+   "species": {
+    "x": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA2_certificate": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x": "(r1-r2)/c1"
+    },
+    "ia_values": {
+     "p2": "2*p1"
+    },
+    "l2c": {
+     "analytic_dimension": 0,
+     "compatible": 0,
+     "d": 1,
+     "dpi": 1,
+     "dpi_compatible": 0,
+     "status": "demonstrated reduction",
+     "support": [
+      "p1"
+     ],
+     "support_compatible": []
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "p1"
+      ],
+      "klass": "P-P",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*p2*x"
+    },
+    "removed": [],
+    "states": [
+     "x"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "2*p1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "p1": 0.3,
+    "p2": 0.6
+   },
+   "rules": {},
+   "species": {
+    "x": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA3_state": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x": "-r1/c1"
+    },
+    "ia_values": {
+     "p": "x"
+    },
+    "l2c": {
+     "analytic_dimension": 0,
+     "compatible": 0,
+     "d": 1,
+     "dpi": 0,
+     "dpi_compatible": 0,
+     "status": "demonstrated reduction",
+     "support": [],
+     "support_compatible": []
+    },
+    "manifest": {
+     "p": {
+      "constraint": "initial assignment",
+      "depends": [
+       "x"
+      ],
+      "klass": "P-S",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p*x"
+    },
+    "removed": [],
+    "states": [
+     "x"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p": "x"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "p": 0.3
+   },
+   "rules": {},
+   "species": {
+    "x": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA4_chain_mixed": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1",
+     "x2": "(r3-r4)/c1"
+    },
+    "ia_values": {
+     "p2": "c1*p1+p1",
+     "q": "c1*p1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 2,
+     "diagonal_extension_compatible": 1,
+     "dpi": 2,
+     "dpi_compatible": 1,
+     "status": "demonstrated reduction",
+     "support": [
+      "p1",
+      "p2"
+     ],
+     "support_compatible": [
+      "p1",
+      "p2"
+     ]
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "p1",
+       "q"
+      ],
+      "klass": "chained",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     },
+     "q": {
+      "absent": true,
+      "constraint": "initial assignment",
+      "klass": "mixed",
+      "provision": null,
+      "torus_role": "absent",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1",
+     "r3": "c1*p2",
+     "r4": "c1*k2*x2"
+    },
+    "removed": [],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "q + p1",
+    "q": "c1*p1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "k2": 0.7,
+    "p1": 0.3,
+    "p2": 0.6,
+    "q": 0.3
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "x2": {
+     "comp": "c1",
+     "conc": 2.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA5_value_setting": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1"
+    },
+    "ia_values": {
+     "p1": "2*c1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 1,
+     "dpi": 1,
+     "dpi_compatible": 1,
+     "status": "certified compatible",
+     "support": [
+      "p1"
+     ],
+     "support_compatible": [
+      "p1"
+     ],
+     "variant_b": {
+      "analytic_dimension": 0,
+      "compatible": 0,
+      "dpi_compatible": 0,
+      "support_compatible": []
+     }
+    },
+    "manifest": {
+     "p1": {
+      "constraint": "initial assignment",
+      "depends": [
+       "c1"
+      ],
+      "klass": "value-setting",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1"
+    },
+    "removed": [],
+    "states": [
+     "x1"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p1": "2*c1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "p1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA5z_value_zero": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1"
+    },
+    "ia_values": {
+     "p1": "0*c1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 1,
+     "dpi": 1,
+     "dpi_compatible": 1,
+     "status": "certified compatible",
+     "support": [
+      "p1"
+     ],
+     "support_compatible": [
+      "p1"
+     ],
+     "variant_b": {
+      "compatible": 1,
+      "dpi_compatible": 1,
+      "support_compatible": [
+       "p1"
+      ]
+     }
+    },
+    "manifest": {
+     "p1": {
+      "constraint": "initial assignment",
+      "depends": [
+       "c1"
+      ],
+      "klass": "value-setting",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1"
+    },
+    "removed": [],
+    "states": [
+     "x1"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p1": "0*c1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "p1": 0.3
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA6_nonrational": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1",
+     "x2": "(r3-r4)/c1"
+    },
+    "ia_values": {
+     "p2": "exp(p1)"
+    },
+    "l2c": {
+     "analytic_argument": "tangency to p2 = exp(p1) requires w2*p2 = exp(p1)*w1*p1, i.e. w2 = w1*p1 for every p1 > 0, hence w1 = w2 = 0",
+     "analytic_dimension": 0,
+     "compatible": 0,
+     "d": 2,
+     "dpi": 2,
+     "dpi_compatible": 0,
+     "numerical_observation": "50-digit evaluation; never called an exact witness",
+     "status": "unresolved",
+     "support": [
+      "p1",
+      "p2"
+     ],
+     "support_compatible": [],
+     "true_dimension_interval": [
+      0,
+      1
+     ],
+     "witness_required": true
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "p1"
+      ],
+      "klass": "P-P",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1",
+     "r3": "c1*p2",
+     "r4": "c1*k2*x2"
+    },
+    "removed": [],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "exp(p1)"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "k2": 0.7,
+    "p1": 0.3,
+    "p2": 0.6
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "x2": {
+     "comp": "c1",
+     "conc": 2.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  },
+  "FIA7_chain_elimination": {
+   "comps": {
+    "c1": {
+     "size": 1.0
+    }
+   },
+   "expected": {
+    "ddt": {
+     "x1": "(r1-r2)/c1",
+     "x2": "(r3-r4)/c1"
+    },
+    "ia_values": {
+     "p2": "p1",
+     "q": "p1+1"
+    },
+    "l2c": {
+     "analytic_dimension": 1,
+     "compatible": 1,
+     "d": 2,
+     "diagonal_extension_compatible": 0,
+     "dpi": 2,
+     "dpi_compatible": 1,
+     "status": "demonstrated reduction",
+     "support": [
+      "p1",
+      "p2"
+     ],
+     "support_compatible": [
+      "p1",
+      "p2"
+     ]
+    },
+    "manifest": {
+     "p2": {
+      "constraint": "initial assignment",
+      "depends": [
+       "q"
+      ],
+      "klass": "chained",
+      "provision": null,
+      "torus_role": "free parameter",
+      "transformation": "relaxed",
+      "verdict": "UNDOCUMENTED"
+     },
+     "q": {
+      "absent": true,
+      "provision": null,
+      "verdict": "UNDOCUMENTED"
+     }
+    },
+    "rates": {
+     "r1": "c1*p1",
+     "r2": "c1*k1*x1",
+     "r3": "c1*p2",
+     "r4": "c1*k2*x2"
+    },
+    "removed": [],
+    "states": [
+     "x1",
+     "x2"
+    ]
+   },
+   "fixed": [],
+   "ia": {
+    "p2": "q - 1",
+    "q": "p1 + 1"
+   },
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ],
+   "locals": {},
+   "params": {
+    "k1": 0.5,
+    "k2": 0.7,
+    "p1": 0.3,
+    "p2": 0.6,
+    "q": 1.3
+   },
+   "rules": {},
+   "species": {
+    "x1": {
+     "comp": "c1",
+     "conc": 1.0
+    },
+    "x2": {
+     "comp": "c1",
+     "conc": 2.0
+    }
+   },
+   "targeted": [],
+   "times": [
+    0.0
+   ]
+  }
+ },
+ "julia_cases": {
+  "FX1_S_abs": {
+   "expect": {
+    "L3-A": "PASS",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "FX1_S_panel": {
+   "expect": {
+    "L3-A": "PASS",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "file": "FX1_S_panel.jl",
+   "intended": "FX1_S_panel.jl",
+   "map": "FX1_S_panel.map.json",
+   "model": "F01_assembly_volume",
+   "panel": [
+    "A"
+   ],
+   "scenario": "S_panel"
+  },
+  "FX1_S_rel": {
+   "expect": {
+    "L3-A": "PASS",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "file": "FX1_S_rel.jl",
+   "intended": "FX1_S_rel.jl",
+   "map": "FX1_S_rel.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_rel"
+  },
+  "FX2_S_abs": {
+   "expect": {
+    "L3-A": "PASS",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "file": "FX2_S_abs.jl",
+   "intended": "FX2_S_abs.jl",
+   "map": "FX2_S_abs.map.json",
+   "model": "F08_local_shadow",
+   "scenario": "S_abs"
+  },
+  "FX3_S_abs": {
+   "domain_flags": {
+    "E-parser": {
+     "x_A": "x_A + 1"
+    },
+    "L3-D": {
+     "x_A": "x_A + 1"
+    },
+    "L3-E": {}
+   },
+   "expect": {
+    "L3-A": "PASS",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "file": "FX3_S_abs.jl",
+   "intended": "FX3_S_abs.jl",
+   "map": "FX3_S_abs.map.json",
+   "model": "F11_mm_cancel",
+   "scenario": "S_abs"
+  },
+  "m12": {
+   "file": "FX1_S_abs_m12.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m13": {
+   "file": "FX1_S_rel_m13.jl",
+   "intended": "FX1_S_rel.jl",
+   "map": "FX1_S_rel.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_rel"
+  },
+  "m14": {
+   "file": "FX1_S_abs_m14.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15a": {
+   "file": "FX1_S_abs_m15a.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15b": {
+   "file": "FX1_S_abs_m15b.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15c": {
+   "file": "FX1_S_abs_m15c.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15d": {
+   "file": "FX1_S_abs_m15d.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15d.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15e": {
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15e.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  },
+  "m15f": {
+   "file": "FX1_S_abs.jl",
+   "intended": "FX1_S_abs.jl",
+   "map": "FX1_S_abs_m15f.map.json",
+   "model": "F01_assembly_volume",
+   "scenario": "S_abs"
+  }
+ },
+ "julia_expected": {
+  "FX1": {
+   "known": {
+    "c1": "2",
+    "c2": "5"
+   },
+   "model": "F01_assembly_volume",
+   "panel": [
+    "A"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3"
+   ],
+   "rhs": {
+    "A": "(-(c1*k1*A) - 2*(c1*k3*A*A))/c1",
+    "B": "((c1*k1*A) + (c1*k3*A*A) - (c2*k2*B))/c2"
+   },
+   "states": [
+    "A",
+    "B"
+   ]
+  },
+  "FX2": {
+   "known": {
+    "c1": "2"
+   },
+   "model": "F08_local_shadow",
+   "parameters": [
+    "k",
+    "r1::k"
+   ],
+   "rhs": {
+    "A": "-(c1*r1__k*A)/c1",
+    "B": "((c1*r1__k*A) - (c1*k*B))/c1"
+   },
+   "states": [
+    "A",
+    "B"
+   ]
+  },
+  "FX3": {
+   "known": {
+    "c1": "2"
+   },
+   "model": "F11_mm_cancel",
+   "parameters": [
+    "k0",
+    "Vm",
+    "K"
+   ],
+   "rhs": {
+    "A": "((c1*k0) - (c1*Vm*A/(K+A)))/c1"
+   },
+   "states": [
+    "A"
+   ]
+  }
+ },
+ "l1g": {
+  "FG00_admissible_control": {
+   "engine_class": null,
+   "expected_verdict": "PASS",
+   "hand": [],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG01_event": {
+   "engine_class": "G1",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G1",
+     "event e1"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG02_rate_rule": {
+   "engine_class": "G2|G3",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G2",
+     "rate rule for kr"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG03_algebraic_rule": {
+   "engine_class": "G2|G3",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G3",
+     "algebraic rule 1"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG04a_conversion_factor_model": {
+   "engine_class": "G4",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G4",
+     "model conversionFactor cf"
+    ]
+   ],
+   "levels": [
+    "L3V1"
+   ]
+  },
+  "FG04b_conversion_factor_species": {
+   "engine_class": "G4",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G4",
+     "species A conversionFactor cf"
+    ]
+   ],
+   "levels": [
+    "L3V1"
+   ]
+  },
+  "FG05_rule_on_dynamic_species": {
+   "engine_class": "G5",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G5",
+     "assignment rule for B"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG06_variable_stoichiometry": {
+   "engine_class": "G6",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G6",
+     "reaction r1 reactant A"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG07_variable_compartment": {
+   "engine_class": "G7",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G7",
+     "compartment c1"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG08_piecewise": {
+   "engine_class": "G8",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G8",
+     "reaction r1 kinetic law"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG08b_piecewise_in_rule": {
+   "engine_class": "G8",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G8",
+     "assignment rule for kp (used by r1)"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG09_delay": {
+   "engine_class": "G9",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G9",
+     "reaction r1 kinetic law"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG10_floor": {
+   "engine_class": "G10",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G10",
+     "reaction r1 kinetic law"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG11_ceiling": {
+   "engine_class": "G11",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G11",
+     "reaction r1 kinetic law"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG12_rateOf": {
+   "engine_class": "G12",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G12",
+     "reaction r1 kinetic law"
+    ]
+   ],
+   "levels": [
+    "L3V2"
+   ]
+  },
+  "FG13_symbolic_exponent": {
+   "engine_class": "G13",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G13",
+     "reaction r1 exponent n"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG14_dynamic_species_in_exponent": {
+   "engine_class": "G14",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G14",
+     "reaction r1 exponent B"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG15_reaction_without_law": {
+   "engine_class": "G15",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G15",
+     "reaction r2"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  },
+  "FG16_no_active_reaction": {
+   "engine_class": "G16",
+   "expected_verdict": "PASS",
+   "hand": [
+    [
+     "G16",
+     "model"
+    ]
+   ],
+   "levels": [
+    "L2V4",
+    "L3V1"
+   ]
+  }
+ }
+}

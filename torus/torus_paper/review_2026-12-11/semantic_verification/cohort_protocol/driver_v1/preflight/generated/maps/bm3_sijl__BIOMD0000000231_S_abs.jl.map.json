@@ -1,0 +1,63 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "K",
+   "p_K"
+  ],
+  [
+   "Km2AMP",
+   "p_Km2AMP"
+  ],
+  [
+   "Km2ATP",
+   "p_Km2ATP"
+  ],
+  [
+   "Kmapp1",
+   "p_Kmapp1"
+  ],
+  [
+   "Kmapp3",
+   "p_Kmapp3"
+  ],
+  [
+   "Vm2",
+   "p_Vm2"
+  ],
+  [
+   "Vmapp1",
+   "p_Vmapp1"
+  ],
+  [
+   "Vmapp3",
+   "p_Vmapp3"
+  ],
+  [
+   "k4",
+   "p_k4"
+  ]
+ ],
+ "states": [
+  [
+   "ADP",
+   "x_ADP"
+  ],
+  [
+   "AMP",
+   "x_AMP"
+  ],
+  [
+   "ATP",
+   "x_ATP"
+  ],
+  [
+   "NADH",
+   "x_NADH"
+  ],
+  [
+   "Pyr",
+   "x_Pyr"
+  ]
+ ]
+}

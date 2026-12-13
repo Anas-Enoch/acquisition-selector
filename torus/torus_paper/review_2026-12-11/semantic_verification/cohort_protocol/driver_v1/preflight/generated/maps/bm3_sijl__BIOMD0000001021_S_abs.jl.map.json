@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "Beta",
+   "p_Beta"
+  ],
+  [
+   "Delta",
+   "p_Delta"
+  ],
+  [
+   "Phi",
+   "p_Phi"
+  ],
+  [
+   "Pi",
+   "p_Pi"
+  ],
+  [
+   "Rho",
+   "p_Rho"
+  ],
+  [
+   "c",
+   "p_c"
+  ],
+  [
+   "f",
+   "p_f"
+  ],
+  [
+   "k",
+   "p_k"
+  ],
+  [
+   "p",
+   "p_p"
+  ]
+ ],
+ "states": [
+  [
+   "IFN",
+   "x_IFN"
+  ],
+  [
+   "Infected_cells",
+   "x_Infected_cells"
+  ],
+  [
+   "Infected_cells_antiviral",
+   "x_Infected_cells_antiviral"
+  ],
+  [
+   "Refractory_cells",
+   "x_Refractory_cells"
+  ],
+  [
+   "Target_cells",
+   "x_Target_cells"
+  ],
+  [
+   "Virions",
+   "x_Virions"
+  ]
+ ]
+}

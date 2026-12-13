@@ -1,0 +1,19 @@
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T22:39:14Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T22:39:15Z"}
+{"deadline": null, "event": "run start", "max_seconds": null, "open_claims": 0, "pas": "D", "t": "2026-12-12T22:39:15Z", "tasks": 7, "terminal": 0}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T22:39:15Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "5a4bf3d9ec46464696d52a9e47340ef5c8524614e5dfdef9c3867b1c17a15229", "seconds": 3.276, "status": "time limit", "t": "2026-12-12T22:39:18Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T22:39:18Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "cc35027d0f86af8a7b10e57b2eca48253edf1245149e625ed25f176defe2dc09", "seconds": 0.058, "status": "completed", "t": "2026-12-12T22:39:18Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:39:18Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "53f6e15036119c8f6d3e67aa19cc562197f1a50102aa7e059741b6a44b07f1d0", "seconds": 0.056, "status": "completed", "t": "2026-12-12T22:39:18Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:39:18Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "15f2dc9d418e2f41f741becc30470c58af9dfdd2a227ad93c797949572fab56c", "seconds": 0.059, "status": "completed", "t": "2026-12-12T22:39:18Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:39:18Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "e342af8d8d708e5226e3e63ef5728c079e73fec05cd86ba7b0bfadddf04cc5b3", "seconds": 0.055, "status": "completed", "t": "2026-12-12T22:39:19Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:39:19Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "72b7266aca91d3a951a65e12a5515863a3754b70617c62485db6a7059a2412d0", "seconds": 0.053, "status": "completed", "t": "2026-12-12T22:39:19Z"}
+{"attempt": 1, "event": "claim", "key": "[\"layer1\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T22:39:19Z"}
+{"event": "terminal", "key": "[\"layer1\",\"v4.5\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "6b060af2df0713f5dfbbfe6f7c0f94cb134cafd9b64dc119ee9315aa009e8460", "seconds": 0.094, "status": "completed", "t": "2026-12-12T22:39:19Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T22:39:19Z"}
+{"event": "run end", "open_claims": 0, "pas": "D", "ran": 7, "t": "2026-12-12T22:39:19Z", "terminal": 7}

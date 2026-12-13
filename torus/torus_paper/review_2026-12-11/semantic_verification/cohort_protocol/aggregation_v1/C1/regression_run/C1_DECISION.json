@@ -1,0 +1,41 @@
+{
+ "decision": "PASS",
+ "criteria": [
+  {
+   "criterion": "inputs frozen",
+   "met": true
+  },
+  {
+   "criterion": "differences exactly as declared",
+   "met": true
+  },
+  {
+   "criterion": "check with amended cells: no problem",
+   "met": true
+  },
+  {
+   "criterion": "input mutations as in v1",
+   "met": true
+  },
+  {
+   "criterion": "output mutations and OM-C1 rejected; unmutated passes",
+   "met": true
+  },
+  {
+   "criterion": "controls K1-K4 as typed",
+   "met": true
+  },
+  {
+   "criterion": "historical error accounting as typed",
+   "met": true
+  },
+  {
+   "criterion": "inventory counts as v1",
+   "met": true
+  },
+  {
+   "criterion": "ranks code unchanged",
+   "met": true
+  }
+ ]
+}

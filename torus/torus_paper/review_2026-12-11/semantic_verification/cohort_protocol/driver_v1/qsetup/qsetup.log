@@ -1,0 +1,5 @@
+snapshot 83
+census_v44 {'ok': 50, 'skipped': 33, 'timeout': 0, 'crash': 0, 'error': 0}
+v43 {'ok': 52, 'skipped': 31, 'timeout': 0, 'crash': 0, 'error': 0}
+v45 {'ok': 50, 'skipped': 33, 'timeout': 0, 'crash': 0, 'error': 0}
+models 83 census 50 v4.5 50 e3 48 ia 46 comparator 15

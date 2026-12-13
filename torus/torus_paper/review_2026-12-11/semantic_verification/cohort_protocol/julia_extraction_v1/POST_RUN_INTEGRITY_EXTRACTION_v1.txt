@@ -1,0 +1,35 @@
+TORUS historical Julia extraction: integrity verification on the owner's Mac after the run. Written 2026-12-12T16:43:13Z from the repository root.
+git HEAD 5f0123b; no commit made
+--- outputs
+7154e742edc327efe6d379d90b840c2291f462f2d061a47f206e68e7319cf361  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/julia_extraction_bm3.jsonl
+20a6172cced8c6ec6abbacc523d27daedd4807860e7a9ca2e07b00bec167418b  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/julia_extraction_bm2b.jsonl
+--- manifests
+328dc489e732526e8e8d812867c2525d7feb110d8b866cb78f265290fb6e2861  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0.txt
+eec9fe7e50106af340aa447b19c618f92f1f42ef8b52ec1e578f4f166914a5f1  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt
+a556fbf78bf9e3a260f55848dff31734818228602b8bfeb26e03a6efdcf72844  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_B1.txt
+81aa7137b62da30deb7c946175afe89e9087e954f2eb56883515a3ea3ba2a740  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_FREEZE_v1.0_SUPPLEMENT_D1.txt
+COHORT_FREEZE_v1.0.txt entries OK 57
+COHORT_FREEZE_v1.0_SUPPLEMENT_E1.txt entries OK 20
+COHORT_FREEZE_v1.0_SUPPLEMENT_B1.txt entries OK 45
+COHORT_FREEZE_v1.0_SUPPLEMENT_D1.txt entries OK 17
+--- the 495 Julia source files of the frozen inventory (450 BM3, 42 BM2-B, 2 local copies, 1 runner), after the run
+Julia sources entries OK 495
+--- source folders: files newer than the run script (none expected)
+0
+--- wrapper records
+WRAPPER_v0.2.sha256 entries OK 5
+DELIVERABLES_v0.2.sha256 entries OK 24
+DELIVERABLES_v0.1.sha256 entries OK 26
+DELIVERABLES_E1.sha256 entries OK 15
+--- run records written by the run script
+7e4df8b8c10921275f61284c9770bf3cdffd5b90bd7b4ff644406f5aec4b3704  ARGS_bm3.txt
+b654ec025f483f3ad222e92575207e5bb64a2cda17ab9f5456731f75f9f5fb2d  ARGS_bm2b.txt
+983d2002538e8e11688e35feb9b2f890daaca6a49883c657cbff1217f63f07bd  ENVIRONMENT_AT_EXTRACTION.txt
+63a2a20ca106c59103705887a833f2382566cabdbbd6595518f32998303f6a58  RUN_TIMES.txt
+26febb0277acb0d4e2419a86a9974e8c09e5acdd9b75b7221ae5dd096e932652  OUTPUT_HASHES.txt
+ca6b7e26b05faa295da0caa7d88a0e5c09f643b7772f1cac8deeed25da228ef8  stdout_bm3.txt
+f87c389580709f58c8d3c81e5810df52eb321456cbf10e5b5259ec82323bcfd5  stdout_bm2b.txt
+966a260e8ae1c3cc184014986d27ca2fdf830f674f49f1be32ae0eedd2373136  stderr_bm3.txt
+f18c7bd1c2c725b3060b6a6aa7f8df376d974002a1d63e5085d44e680cd0d501  stderr_bm2b.txt
+e6f3fd8b9246876d4b24506201f9922c461569fcb7a84743dfa982bd238625e1  Manifest_v1.13_at_extraction.toml
+8051cf63ef0a6c80e84d20083c66e143e02df2c901811f915722f4da8f1ff654  Project_v1.13_at_extraction.toml

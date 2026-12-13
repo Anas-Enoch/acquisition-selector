@@ -1,0 +1,9 @@
+# TORUS cohort freeze v1.0 — supplement D9_OPS, 2026-12-13T01:15:57Z: D9 record (received, not adopted), operational supplement D9 v1, its tools, pre-run hashes and test results. Paths relative to the repository root.
+dfb69601ebe5f46afb09583bd27828c138bf2ff43bd545ef050b1dc9fd69e3d6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D9_2026-12-13.md
+25969f7c2258bff4b9720a009d58c05dbd7c13b9788ae3f16b8fecb11aff1799  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/OPS_SUPPLEMENT_D9_v1.md
+8565edfc8c981dae03db16f88284291c8e85ca97d560197c2a8065ae66b8c6cc  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/clearance.py
+052bb38df87943cf08e51b425a18a944a2210269e05b2141dbd13fb8ee12e9ea  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/run_chunk.py
+191fabce00db6452a85df7af751aa19b34717994365cdaf8d902ceb768d5c761  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/test_ops.py
+5ebb3eaca8875d43c8664247b6d8a20c73748297413759ee77d52aaed343ca96  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/OPS_D9_PRE_RUN.sha256
+148f1cdaf470684ed760b3f6f2c6a938791f82f041a99033c7441a21987e0380  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/tests/run1/OPS_TESTS_D9.json
+b8fc33dd70f01b52eb1ba2480422bf2f0c6188adf76d04dda5d75627f690087b  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/tests/run1.log

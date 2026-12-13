@@ -1,0 +1,153 @@
+{
+ "bindings_version": "torus-driver-bindings/1",
+ "derived_from": {
+  "erratum": "DRIVER_v1_ERRATUM_E2.md",
+  "file": "B_QUAL.json",
+  "sha256": "c8d33afb5d7153c74789c2290867e8dcfc2c0fd8c24467aba59fc349256f1e8d"
+ },
+ "dirs": {
+  "comparator_sources": "/home/claude/semver/v3/fixtures/files",
+  "maps": "/home/claude/semver/v3/fixtures/files",
+  "models": "/home/claude/semver/v3/fixtures/files",
+  "runner_sources": "/home/claude/semver/v3/julia",
+  "snapshot": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/snapshot"
+ },
+ "engines": {
+  "v4.3": "engine_v43",
+  "v4.4": "engine_v44",
+  "v4.5": "engine_v45"
+ },
+ "files": {
+  "aggregator_agg_ranks": {
+   "path": "/mnt/user-data/outputs/torus_cohort_protocol/aggregation_v1/impl_c1/agg_ranks.py",
+   "sha256": "5e35e2b55bba114178779c18c12620f87d2c94170b944d5b1ef2f579c582d9b2"
+  },
+  "aggregator_aggregate": {
+   "path": "/mnt/user-data/outputs/torus_cohort_protocol/aggregation_v1/impl_c1/aggregate.py",
+   "sha256": "c0d3a38d45b95b8932ba799c7d92d4c3f2c2f50c7665c2e75a50a20a8ec700e0"
+  },
+  "aggregator_check_output": {
+   "path": "/mnt/user-data/outputs/torus_cohort_protocol/aggregation_v1/impl_c1/check_output.py",
+   "sha256": "6a88b598d6193b809b1c3ed337099d910e6c1295b51305835923456ffa18eccc"
+  },
+  "aggregator_inventory": {
+   "path": "/mnt/user-data/outputs/torus_cohort_protocol/aggregation_v1/impl_c1/inventory.py",
+   "sha256": "0d948e158b5c28d83244123d9298c1a515ef186bfeb4830037cc79d9e436f8e7"
+  },
+  "case_table": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/CASE_TABLE_FIXTURE.json",
+   "sha256": "4708e8e2efcac00fe772ba4f403f022ba57da0315e9fd3e3d7c5c418cb1c112f"
+  },
+  "engine_v43": {
+   "path": "/home/claude/torus_repro/torus/lie/biomodels_torus.py",
+   "sha256": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35"
+  },
+  "engine_v44": {
+   "path": "/home/claude/torus_repro/torus/biomodels_torus.py",
+   "sha256": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170"
+  },
+  "engine_v45": {
+   "path": "/home/claude/torus_v45/biomodels_torus_v4_5.py",
+   "sha256": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52"
+  },
+  "exact_census": {
+   "path": "/home/claude/torus_repro/torus/torus_paper/review_2026-11-30/exact_census.py",
+   "sha256": "857983e2a783af9d1a21395d263496a04200d05a44ae7850b167072621a8e470"
+  },
+  "extraction_FIXTURE": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qualification_run/MOCK_julia_extraction_v3.jsonl",
+   "sha256": "cdcfefe8d11909494bb77af8b225ba508f3e76afffd7c83c9c2ac9fff000b938",
+   "mock": true
+  },
+  "harness_run_qualification_v3": {
+   "path": "/home/claude/semver/v3/harness/run_qualification_v3.py",
+   "sha256": "0d01b8b42efbf414a57e88f7476a57f9fe34c71dd2280d18889e9ce4841f40b7"
+  },
+  "harness_sv_contract": {
+   "path": "/home/claude/semver/v3/harness/sv_contract.py",
+   "sha256": "f6c7bc0fb2708ced4bcd9120926c18358eca2d99023e85b5dd91fb78f7700df3"
+  },
+  "harness_sv_core": {
+   "path": "/home/claude/semver/v3/harness/sv_core.py",
+   "sha256": "9fdf534f4d96dc3dc404eacf1967ba49611ecae388af28d9c3f6b5df858fe2a7"
+  },
+  "harness_sv_export": {
+   "path": "/home/claude/semver/v3/harness/sv_export.py",
+   "sha256": "4e27d98bf8e7dccdeb0eaaaaee94c20f9f2df00a031b4f2456cc4a286b444df4"
+  },
+  "harness_sv_scan": {
+   "path": "/home/claude/semver/v3/harness/sv_scan.py",
+   "sha256": "cf33d8a6c8a6be170ae3187f297a32ac59b8c55bd95975421e305eb629462a55"
+  },
+  "inventory": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/QINV.json",
+   "sha256": "69ec39ab791417c938375b9e613bade8a7b0f7f88b953e2a3b0fa336d9d1b3c7"
+  },
+  "item3_code": {
+   "path": "/home/claude/torus_repro/torus/torus_paper/review_2026-12-01/ode_scaling.py",
+   "sha256": "94003284d48bbd424ceca37b6375b02c5513293498e8c23413814d179b88709d"
+  },
+  "item3_results": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/ITEM3_FIXTURE.jsonl",
+   "sha256": "3bbcaff69ebf2d93751252a3fdb66e5ec42e6690744ae1c4a2825fc3e314c39d"
+  },
+  "reader_x": {
+   "path": "/mnt/attach/outputs/exact_census_v0_2/exact_census_v0_2_r3.py",
+   "sha256": "b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68"
+  },
+  "reason_table": {
+   "path": "/home/claude/semver/v3/fixtures/files/expected_v3.json",
+   "sha256": "9940ea2d0b9cf810abbee10d6037ab9a08053d6f9f9e9fb4877a268d055ff688"
+  },
+  "saved_census": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/reference_runs/census_v44/torus_results.jsonl",
+   "sha256": "8b35a92a291fd2a7ac57240075944c548164dec6f1b6dcdde2ad77e4465c3d36"
+  },
+  "saved_v43": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/reference_runs/v43/torus_results.jsonl",
+   "sha256": "f8375de1c330baae553b29cee498ec91c5c45c9d50fbf4cb52755f4f84b487c1"
+  },
+  "saved_v45": {
+   "path": "/mnt/attach/outputs/torus_cohort_protocol/driver_v1/qsetup/out/reference_runs/v45/torus_results.jsonl",
+   "sha256": "24caaf7b190f4359f4fa3492fb7af830e044553eb283675554176dfadeae4e41"
+  },
+  "wrapper_cw_accept": {
+   "path": "/home/claude/semver/cohort_wrapper_v0.3/cw_accept.py",
+   "sha256": "695a0655070f865074f516417f27609212bbb3e232fb64f4d7ab8b4d21a6c44c"
+  },
+  "wrapper_cw_endpoint": {
+   "path": "/home/claude/semver/cohort_wrapper_v0.3/cw_endpoint.py",
+   "sha256": "f20fd4ba188b41e4b5912b490e3110bc57c8c5f4d39709d7f2e544d97888fda5"
+  },
+  "wrapper_cw_exact": {
+   "path": "/home/claude/semver/cohort_wrapper_v0.3/cw_exact.py",
+   "sha256": "afdb5c7091ce7209c0315788ccee95d78a8bf6203d16fa58c03d3076ab9be0a4"
+  }
+ },
+ "limits": {
+  "comparator_s": 900,
+  "l1g_s": 900,
+  "model_s": 900,
+  "preflight_s": 60,
+  "rerun_s": 240,
+  "task_s": 900
+ },
+ "mode": "qualification",
+ "model_name_rule": "fixture: model + '_L2V4.xml' in dirs.models",
+ "runner_rule": "a runner path resolves to dirs.runner_sources/basename(path) when runner_sources is set, otherwise to dirs.comparator_sources/path (production)",
+ "saved_runs": {
+  "A": "saved_census",
+  "D": "saved_v45"
+ },
+ "seed": 20261011,
+ "side_t": {
+  "BM2-B": "v4.3",
+  "BM3": "v4.4",
+  "FIXTURE": "v4.5"
+ },
+ "status_sources": {
+  "census": "saved_census",
+  "v4.3": "saved_v43",
+  "v4.5": "saved_v45"
+ }
+}

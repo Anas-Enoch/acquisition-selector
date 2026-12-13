@@ -1,0 +1,17 @@
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T22:46:41Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T22:46:42Z"}
+{"deadline": null, "event": "run start", "max_seconds": null, "open_claims": 0, "pas": "A", "t": "2026-12-12T22:46:42Z", "tasks": 6, "terminal": 0}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "record_id": "91bae85487513685ea079d2cdec7e89b5af1d9386171da4b70054de905400b8c", "seconds": 0.055, "status": "crash", "t": "2026-12-12T22:46:42Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"FBD_basis_L3V1.xml\",null]", "record_id": "5f94bfd813da6537ff0741e8c14ecbfdf3d5ec432baf86c20ea36435b843b157", "seconds": 0.015, "status": "completed", "t": "2026-12-12T22:46:42Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "record_id": "6504db1082387e28be4d1b7399cfe5ea916eb342374c0b26f2575efa619a653d", "seconds": 0.07, "status": "completed", "t": "2026-12-12T22:46:42Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "record_id": "87375ea7bb72e8d5ae3c406f0a4189074323081366c39bb61df04c4d9c68840e", "seconds": 0.068, "status": "completed", "t": "2026-12-12T22:46:42Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"a\"]", "record_id": "c0e2a6f11cc8f780c25658f4105f0e72bf3b4b81cdad05c94a751fab2cdc876a", "seconds": 0.072, "status": "completed", "t": "2026-12-12T22:46:42Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "t": "2026-12-12T22:46:42Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"FBD_basis_L3V1.xml\",\"b\"]", "record_id": "b751deaa2c406bb67a8571c598ccc2f035e24ca558aae3fd18a08fd5882703c5", "seconds": 0.058, "status": "completed", "t": "2026-12-12T22:46:42Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T22:46:42Z"}
+{"event": "run end", "open_claims": 0, "pas": "A", "ran": 6, "t": "2026-12-12T22:46:42Z", "terminal": 6}

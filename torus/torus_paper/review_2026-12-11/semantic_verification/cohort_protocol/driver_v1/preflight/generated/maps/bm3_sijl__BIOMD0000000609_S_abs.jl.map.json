@@ -1,0 +1,67 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "bG",
+   "p_bG"
+  ],
+  [
+   "bS",
+   "p_bS"
+  ],
+  [
+   "dG",
+   "p_dG"
+  ],
+  [
+   "dS",
+   "p_dS"
+  ],
+  [
+   "k450",
+   "p_k450"
+  ],
+  [
+   "kG",
+   "p_kG"
+  ],
+  [
+   "kGSH",
+   "p_kGSH"
+  ],
+  [
+   "kN",
+   "p_kN"
+  ],
+  [
+   "kPSH",
+   "p_kPSH"
+  ],
+  [
+   "kS",
+   "p_kS"
+  ]
+ ],
+ "states": [
+  [
+   "GSH",
+   "x_GSH"
+  ],
+  [
+   "NAPQI",
+   "x_NAPQI"
+  ],
+  [
+   "Paracetamol_APAP",
+   "x_Paracetamol_APAP"
+  ],
+  [
+   "Protein_adducts",
+   "x_Protein_adducts"
+  ],
+  [
+   "Sulphate__PAPS",
+   "x_Sulphate__PAPS"
+  ]
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "what": "Read-only check of one sentence of addendum A1, section 2: \"Frozen L2-C, contract b: demonstrated reduction [1, 1], on\nthe wrong subspace (it holds p2 fixed)\". That sentence was derived by hand, not read from L2-C's output. This script calls\nthe frozen L2-C block, unchanged, on the frozen probe file and records the parameters its compatible subspace moves\n(support_compatible). The true algebra is span(m1 + m2), which moves p1 and p2. No wrapper is run.\nusage: check_l2c_subspace_root_probe.py OUT_JSON",
+ "results": {
+  "v4.3|a": {
+   "d": 2,
+   "compatible": 2,
+   "dpi": 2,
+   "dpi_compatible": 2,
+   "support": [
+    "p1",
+    "p2"
+   ],
+   "support_compatible": [
+    "p1",
+    "p2"
+   ],
+   "status": "certified compatible",
+   "true_dimension_interval": [
+    2,
+    2
+   ]
+  },
+  "v4.3|b": {
+   "d": 2,
+   "compatible": 1,
+   "dpi": 2,
+   "dpi_compatible": 1,
+   "support": [
+    "p1",
+    "p2"
+   ],
+   "support_compatible": [
+    "p1"
+   ],
+   "status": "demonstrated reduction",
+   "true_dimension_interval": [
+    1,
+    1
+   ]
+  },
+  "v4.5|a": {
+   "d": 2,
+   "compatible": 2,
+   "dpi": 2,
+   "dpi_compatible": 2,
+   "support": [
+    "p1",
+    "p2"
+   ],
+   "support_compatible": [
+    "p1",
+    "p2"
+   ],
+   "status": "certified compatible",
+   "true_dimension_interval": [
+    2,
+    2
+   ]
+  },
+  "v4.5|b": {
+   "d": 2,
+   "compatible": 1,
+   "dpi": 2,
+   "dpi_compatible": 1,
+   "support": [
+    "p1",
+    "p2"
+   ],
+   "support_compatible": [
+    "p1"
+   ],
+   "status": "demonstrated reduction",
+   "true_dimension_interval": [
+    1,
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# TORUS production audit — amendment A1 to operational supplement D9 v1, hashed BEFORE test T11 and before any production execution (2026-12-13T01:26:06Z). Paths relative to the repository root.
+c51a4c9950f47c174ef14b9028a022cd5bcfa562de80c0300c8b10964a722483  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D9_ADOPTION_2026-12-13.md
+73ff9de6afa59eb6a15496046c7f8feba70d4f32ffbab8634987c654aa141fba  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/OPS_SUPPLEMENT_D9_v1_A1.md
+f0601608f9a22f130301966e3e462d660321923799587aa51314f1ac8f2e37a8  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/clearance.py
+da8f3d4e1be0be5c6a3300dd32afd3cbc48f3a27bc96d8ac94cd3dbf6041dae2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/DIFF_clearance_v1_to_A1.diff
+3a51ffa1dc0811a4ee5812ed13b65ff431bc305046f4a3adf5f31f955271d71a  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/test_ops_A1.py

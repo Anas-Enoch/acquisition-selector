@@ -1,0 +1,164 @@
+{
+ "bindings": {
+  "path": "/home/claude/torus_production/B_PROD.json",
+  "sha256": "11e9abfba12c5923526d3fc424e3b19849767cdfa329a887fcbbd8f35868b2f2",
+  "mode": "production",
+  "files": 529,
+  "maps": 494,
+  "all_absolute": true,
+  "mock_flags": [],
+  "limits": {
+   "comparator_s": 900,
+   "l1g_s": 900,
+   "model_s": 900,
+   "preflight_s": 60,
+   "rerun_s": 240,
+   "task_s": 900
+  },
+  "seed": 20261011
+ },
+ "plan": {
+  "tasks": {
+   "A": 3756,
+   "B": 626,
+   "C": 1553,
+   "D": 4375
+  },
+  "total": 10310,
+  "kinds": {
+   "A": {
+    "reconstruction": 626,
+    "manifest": 626,
+    "endpoint": 1252,
+    "steady": 1252
+   },
+   "B": {
+    "layer1": 626
+   },
+   "C": {
+    "l1g": 1058,
+    "comparator": 495
+   },
+   "D": {
+    "reconstruction": 625,
+    "manifest": 625,
+    "endpoint": 1250,
+    "steady": 1250,
+    "layer1": 625
+   }
+  },
+  "biomd579": {
+   "A": true,
+   "B": true,
+   "C": true,
+   "D": false
+  },
+  "biomd12_in_C": [
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl"
+  ],
+  "biomd12_historical": {
+   "bm2b_sijl/BIOMD0000000012_S_abs.jl": {
+    "status": "error",
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side."
+   },
+   "bm2b_sijl/BIOMD0000000012_S_rel.jl": {
+    "status": "error",
+    "first_line": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side."
+   }
+  },
+  "byte_order": true
+ },
+ "applicability": {
+  "v4.3": {
+   "members": 626,
+   "e3_applicable": 470,
+   "initialAssignment": 76
+  },
+  "v4.5": {
+   "members": 625,
+   "e3_applicable": 470,
+   "initialAssignment": 76
+  }
+ },
+ "comparator_roles": {
+  "historical": 492,
+  "runner": 1,
+  "local_copy": 2
+ },
+ "comparator_families": {
+  "BM3": 450,
+  "BM2-B": 44,
+  "null": 1
+ },
+ "driver_data_check": {
+  "bad": {
+   "A": [],
+   "B": [],
+   "C": [],
+   "D": []
+  },
+  "ok": true
+ },
+ "extraction": {
+  "BM3": {
+   "of_record": true,
+   "julia": "1.13.1",
+   "records": 450,
+   "cases": 450,
+   "cases_without_record": [],
+   "n_without_record": 0,
+   "side_t": "v4.4"
+  },
+  "BM2-B": {
+   "of_record": true,
+   "julia": "1.13.1",
+   "records": 44,
+   "cases": 44,
+   "cases_without_record": [],
+   "n_without_record": 0,
+   "side_t": "v4.3"
+  }
+ },
+ "mock_exclusion": {
+  "plan_with_mock_variable_rc": 2,
+  "output": "{\"refused\": \"mocks are refused outside qualification bindings\"}",
+  "refused": true,
+  "bindings_mock_flags": []
+ },
+ "environment": {
+  "production": {
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+   "packages": {
+    "sympy": "1.14.0",
+    "numpy": "2.4.4",
+    "scipy": "1.18.1",
+    "libsbml": "5.21.2",
+    "roadrunner": "2.12.0",
+    "COPASI": "4.49.313",
+    "python-flint": "0.9.0"
+   },
+   "executable": "/home/claude/semver/venv/bin/python",
+   "cpus": 2
+  },
+  "qualified": {
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+   "packages": {
+    "COPASI": "4.49.313",
+    "libsbml": "5.21.2",
+    "numpy": "2.4.4",
+    "python-flint": "0.9.0",
+    "roadrunner": "2.12.0",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0"
+   }
+  },
+  "same_python": true,
+  "same_packages": true,
+  "same_platform": true
+ },
+ "disk_free_gb": 27.0,
+ "ok": true
+}

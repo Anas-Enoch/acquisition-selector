@@ -1,0 +1,44 @@
+scale rule: v0.3
+quotations: PASS  {'K1': 1, 'K2': 1, 'K3': 1, 'K4': 1, 'K5': 1, 'K6': 1, 'K7a': 1, 'K7b': 1, 'K8': 1, 'K9a': 1, 'K9b': 1}
+layer 1, pass P1: 254 of 258 block results as expected over 43 files; hand disagreements in 0 files
+   NOT AS EXPECTED: F03c_zero_size_L2V4 L1-A {'verdict': 'PARTIAL', 'expected': 'PASS', 'as_expected': False, 'expectation_written': False}
+   NOT AS EXPECTED: F03c_zero_size_L2V4 L1-C {'verdict': 'PARTIAL', 'expected': 'PASS', 'as_expected': False, 'expectation_written': False}
+   NOT AS EXPECTED: F03c_zero_size_L3V1 L1-A {'verdict': 'PARTIAL', 'expected': 'PASS', 'as_expected': False, 'expectation_written': False}
+   NOT AS EXPECTED: F03c_zero_size_L3V1 L1-C {'verdict': 'PARTIAL', 'expected': 'PASS', 'as_expected': False, 'expectation_written': False}
+loaders v4.4 = v4.5: 43 of 43 []
+P3: 78 of 78 perturbed copies pass; not perturbed: {'F03a_unset_size_L2V4|not perturbed': ['c1'], 'F03a_unset_size_L3V1|not perturbed': ['c1'], 'F03b_zero_dimensional_L2V4|not perturbed': ['c1'], 'F03b_zero_dimensional_L3V1|not perturbed': ['c1'], 'F03c_zero_size_L2V4|not perturbed': ['c1'], 'F03c_zero_size_L3V1|not perturbed': ['c1']}
+P2: {'F08_local_shadow_L2V4': ('PASS', {'ok': 96, 'bad': 0}), 'F08_local_shadow_L3V1': ('PASS', {'ok': 96, 'bad': 0})}
+L1-H: {'FBD_basis_L2V4': 'PASS', 'FBD_basis_L3V1': 'PASS', 'FIA1_sum_L2V4': 'PASS', 'FIA1_sum_L3V1': 'PASS', 'FIA2_certificate_L2V4': 'PASS', 'FIA2_certificate_L3V1': 'PASS', 'FIA3_state_L2V4': 'PASS', 'FIA3_state_L3V1': 'PASS', 'FIA4_chain_mixed_L2V4': 'PASS', 'FIA4_chain_mixed_L3V1': 'PASS', 'FIA5_value_setting_L2V4': 'PASS', 'FIA5_value_setting_L3V1': 'PASS', 'FIA5z_value_zero_L2V4': 'PASS', 'FIA5z_value_zero_L3V1': 'PASS', 'FIA6_nonrational_L2V4': 'PASS', 'FIA6_nonrational_L3V1': 'PASS', 'FIA7_chain_elimination_L2V4': 'PASS', 'FIA7_chain_elimination_L3V1': 'PASS'}
+   L1-H notes: []
+manifest: files with differences from expected rows: {}
+L2-C: {'FBD_basis_L2V4': True, 'FBD_basis_L3V1': True, 'FIA1_sum_L2V4': True, 'FIA1_sum_L3V1': True, 'FIA2_certificate_L2V4': True, 'FIA2_certificate_L3V1': True, 'FIA3_state_L2V4': True, 'FIA3_state_L3V1': True, 'FIA4_chain_mixed_L2V4': True, 'FIA4_chain_mixed_L3V1': True, 'FIA5_value_setting_L2V4': True, 'FIA5_value_setting_L3V1': True, 'FIA5z_value_zero_L2V4': True, 'FIA5z_value_zero_L3V1': True, 'FIA6_nonrational_L2V4': True, 'FIA6_nonrational_L3V1': True, 'FIA7_chain_elimination_L2V4': True, 'FIA7_chain_elimination_L3V1': True}
+L1-H supplementary stale control: {'FBD_basis_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FBD_basis_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA1_sum_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA1_sum_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA2_certificate_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA2_certificate_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA3_state_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA3_state_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA4_chain_mixed_L2V4': {'targets_that_moved': 12, 'stale_value_rejected': 12}, 'FIA4_chain_mixed_L3V1': {'targets_that_moved': 12, 'stale_value_rejected': 12}, 'FIA5_value_setting_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA5_value_setting_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA5z_value_zero_L2V4': {'targets_that_moved': 0, 'stale_value_rejected': 0}, 'FIA5z_value_zero_L3V1': {'targets_that_moved': 0, 'stale_value_rejected': 0}, 'FIA6_nonrational_L2V4': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA6_nonrational_L3V1': {'targets_that_moved': 6, 'stale_value_rejected': 6}, 'FIA7_chain_elimination_L2V4': {'targets_that_moved': 12, 'stale_value_rejected': 12}, 'FIA7_chain_elimination_L3V1': {'targets_that_moved': 12, 'stale_value_rejected': 12}}
+reader X equals libSBML reader: 43 of 43
+layer 3: {'FX1_S_abs.jl': {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PARTIAL', 'L3-D': 'PARTIAL', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS', 'hand=T': True, 'hand=parser': True}, 'FX1_S_panel.jl': {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PARTIAL', 'L3-D': 'PARTIAL', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS', 'hand=T': True, 'hand=parser': True}, 'FX1_S_rel.jl': {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PARTIAL', 'L3-D': 'PARTIAL', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS', 'hand=T': True, 'hand=parser': True}, 'FX2_S_abs.jl': {'L3-A': 'PASS', 'L3-B': 'PASS', 'L3-C': 'PARTIAL', 'L3-D': 'PARTIAL', 'L3-E': 'PARTIAL', 'L3-F': 'PARTIAL', 'E-parser': 'PASS', 'F-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'PASS', 'hand=T': True, 'hand=parser': True}}
+mutation   1: as expected | expected FAIL | got FAIL
+mutation   2: as expected | expected FAIL | got FAIL
+mutation   3: as expected | expected FAIL | got FAIL
+mutation   4: NOT AS EXPECTED | expected FAIL | got UNRESOLVED
+              specification also names {'block': 'L1-B', 'expect': 'FAIL', 'got': 'FAIL', 'as_expected': True}
+mutation   5: as expected | expected FAIL | got FAIL
+mutation   6: as expected | expected FAIL | got FAIL
+mutation   7: as expected | expected FAIL | got FAIL
+mutation   8: as expected | expected FAIL | got FAIL
+mutation   9: as expected | expected INCONSISTENT | got INCONSISTENT
+mutation  10: as expected | expected INCONSISTENT | got INCONSISTENT
+mutation  11: as expected | expected differs from the expected manifest | got differs from the expected manifest
+mutation  12: as expected | expected FAIL | got {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-D': 'PARTIAL', 'E-parser': 'PASS', 'L3-G': 'PASS', 'L3-H': 'FAIL'}
+mutation  13: as expected | expected FAIL | got {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-D': 'PARTIAL', 'E-parser': 'PASS', 'L3-G': 'FAIL', 'L3-H': 'PASS'}
+mutation  14: as expected | expected FAIL | got {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-D': 'PARTIAL', 'E-parser': 'PASS', 'L3-G': 'FAIL', 'L3-H': 'PASS'}
+mutation 15a: as expected | expected L3-A FAIL; L3-D PASS (needs Julia); L3-E FAIL | got {'L3-A': 'FAIL', 'L3-B': 'PASS', 'L3-D': 'PARTIAL', 'E-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'}
+mutation 15b: as expected | expected FAIL | got {'L3-A': 'FAIL', 'L3-B': 'FAIL', 'L3-D': 'PARTIAL', 'E-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'}
+mutation 15c: as expected | expected FAIL | got {'L3-A': 'FAIL', 'L3-B': 'FAIL', 'L3-D': 'PARTIAL', 'E-parser': 'FAIL', 'L3-G': 'PASS', 'L3-H': 'PASS'}
+mutation 15d: as expected | expected PASS | got {'L3-A': 'FAIL', 'L3-B': 'FAIL', 'L3-D': 'PARTIAL', 'E-parser': 'PASS', 'L3-G': 'PARTIAL', 'L3-H': 'PASS'}
+mutation  16: as expected | expected invariance check fails | got invariance check fails
+QUALIFICATION: NOT PASSED
+    layer 1 F03c_zero_size_L2V4 L1-A: PARTIAL (expected PASS; no expectation was written for this block)
+    layer 1 F03c_zero_size_L2V4 L1-C: PARTIAL (expected PASS; no expectation was written for this block)
+    layer 1 F03c_zero_size_L3V1 L1-A: PARTIAL (expected PASS; no expectation was written for this block)
+    layer 1 F03c_zero_size_L3V1 L1-C: PARTIAL (expected PASS; no expectation was written for this block)
+    mutation 4: expected FAIL, got UNRESOLVED
+    blocks not run as specified: ['L1-G', 'L3-C', 'L3-D', 'L3-E', 'L3-F']

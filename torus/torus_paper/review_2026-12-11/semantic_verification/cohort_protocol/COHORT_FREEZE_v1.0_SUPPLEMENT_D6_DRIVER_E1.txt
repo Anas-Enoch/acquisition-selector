@@ -1,0 +1,4 @@
+# Supplementary manifest D6-DRIVER-E1 (erratum E1 to the driver specification and qualification expectations). Written 2026-12-12T20:12:26Z, before any driver code exists. Verify with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+731e41b4ecf44615afac334954ce42f049ae9c252c9f6673bad2c5a78cc7e490  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/DRIVER_v1_ERRATUM_E1.md
+1fee2967ad2a300f85b56e2463fd98442fc528c9b96390e5d2859efab8335905  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/QUAL_EXPECTATIONS_DRIVER_v1_ERRATUM_E1.json

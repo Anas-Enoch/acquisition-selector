@@ -1,0 +1,410 @@
+{
+ "build": [
+  {
+   "expression": "sqrt(x)",
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><degree><cn type=\"integer\"> 2 </cn></degree><ci> x </ci></apply></math>",
+   "name": "square root, integer degree 2: libSBML prints sqrt(x)",
+   "outcome": "exact"
+  },
+  {
+   "expression": "sqrt(x)",
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><ci> x </ci></apply></math>",
+   "name": "square root without degree",
+   "outcome": "exact"
+  },
+  {
+   "leaves": [
+    "3"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><degree><cn type=\"integer\"> 3 </cn></degree><ci> x </ci></apply></math>",
+   "name": "cube root: libSBML prints root(3, x), which sympy reads as 3**(1/x)",
+   "outcome": "unavailable"
+  },
+  {
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><root/><degree><cn> 2 </cn></degree><ci> x </ci></apply></math>",
+   "name": "square root with a degree written as a real: libSBML prints root(2, x)",
+   "outcome": "unavailable"
+  },
+  {
+   "expression": "log10(x)",
+   "leaves": [
+    "10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><log/><ci> x </ci></apply></math>",
+   "name": "logarithm without base: libSBML prints log10(x), an undefined function for sympy",
+   "outcome": "exact"
+  },
+  {
+   "leaves": [
+    "2"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><log/><logbase><cn type=\"integer\"> 2 </cn></logbase><ci> x </ci></apply></math>",
+   "name": "logarithm base 2: libSBML prints log(2, x), which sympy reads as log(2)/log(x)",
+   "outcome": "unavailable"
+  },
+  {
+   "leaves": [
+    "10"
+   ],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><log/><logbase><cn> 10 </cn></logbase><ci> x </ci></apply></math>",
+   "name": "logarithm base 10 written as a real: libSBML prints log(10, x)",
+   "outcome": "unavailable"
+  },
+  {
+   "expression": "log(x)",
+   "leaves": [],
+   "math": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><ln/><ci> x </ci></apply></math>",
+   "name": "natural logarithm",
+   "outcome": "exact"
+  }
+ ],
+ "criterion": [
+  "Every control gives the expected outcome; each probe gives the expected block for both engines and both contracts.",
+  "Part of safeguard S1: S1 is qualified only with zero mismatches here as well."
+ ],
+ "date": "2026-12-12",
+ "known_targets": [
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> p1 </ci></apply></math>"
+   },
+   "attributes": {},
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "compartment without size attribute, targeted by a dependency",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><cn type=\"integer\"> 3 </cn></math>"
+   },
+   "attributes": {},
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment"
+   },
+   "name": "compartment without size attribute, targeted by a constant",
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "assignments": {
+    "c1": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><apply><times/><cn type=\"integer\"> 2 </cn><ci> c2 </ci></apply></math>"
+   },
+   "attributes": {
+    "c1": "1",
+    "c2": "0.5"
+   },
+   "engine_exponents": {},
+   "expect": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "free_parameters": [],
+   "kinds": {
+    "c1": "compartment",
+    "c2": "compartment"
+   },
+   "name": "argument that is a compartment defined by a rule",
+   "rules": [
+    "c2"
+   ],
+   "unknowns": [
+    "p1",
+    "p2"
+   ]
+  }
+ ],
+ "known_value": [
+  {
+   "expect": {
+    "value": "1/2",
+    "why": null
+   },
+   "kind": "compartment",
+   "name": "compartment, size 0.5",
+   "text": "0.5"
+  },
+  {
+   "expect": {
+    "value": null,
+    "why": "rule"
+   },
+   "kind": "compartment",
+   "name": "compartment defined by a rule",
+   "rule_defined": true,
+   "text": "0.5"
+  },
+  {
+   "engine_exponent": "2",
+   "expect": {
+    "value": "2",
+    "why": null
+   },
+   "kind": "exponent",
+   "name": "fixed exponent, attribute equal to the engine's exponent",
+   "text": "2"
+  },
+  {
+   "engine_exponent": "3/10",
+   "expect": {
+    "value": null,
+    "why": "exponent"
+   },
+   "kind": "exponent",
+   "name": "fixed exponent, attribute text not the engine's exponent",
+   "text": "0.30000000000000004"
+  },
+  {
+   "expect": {
+    "value": null,
+    "why": "exact value"
+   },
+   "kind": "compartment",
+   "name": "attribute without exact value",
+   "text": "NaN"
+  },
+  {
+   "engine_exponent": "2",
+   "expect": {
+    "value": null,
+    "why": "rule"
+   },
+   "kind": "exponent",
+   "name": "fixed exponent defined by a rule",
+   "rule_defined": true,
+   "text": "2"
+  }
+ ],
+ "probes": [
+  {
+   "case": {
+    "analytic": "root(1, p1) is p1: h = span(m1 + m2), dimension 1. The form is not read: required fallback, [0, 2], no certificate.",
+    "branch": "S1-A1",
+    "contracts": {
+     "a": {
+      "L": [],
+      "U": [
+       {
+        "p1": 1,
+        "x1": 1
+       },
+       {
+        "p2": 1,
+        "x2": 1
+       }
+      ],
+      "branches_forbidden": [
+       "literals:exact"
+      ],
+      "branches_required": [
+       "literals:unavailable",
+       "fallback"
+      ],
+      "cap": null,
+      "closure": false,
+      "dim_h": [
+       0,
+       2
+      ],
+      "in_scope": [],
+      "joint_domain": "not established",
+      "movement": {
+       "k1": "unresolved",
+       "k2": "unresolved",
+       "p1": "unresolved",
+       "p2": "unresolved"
+      },
+      "reason_contains": [
+       "exact reading"
+      ],
+      "regimes": {
+       "O-abs": {
+        "R": null,
+        "cap": null,
+        "certificates": [],
+        "dim_L": 0,
+        "dim_U": 0,
+        "dim_g": 0,
+        "dim_h": [
+         0,
+         0
+        ],
+        "lost": [],
+        "retained": [],
+        "unresolved": []
+       },
+       "O-alg/O-rel": {
+        "R": [
+         0,
+         2,
+         2
+        ],
+        "cap": null,
+        "certificates": [],
+        "dim_L": 0,
+        "dim_U": 2,
+        "dim_g": 2,
+        "dim_h": [
+         0,
+         2
+        ],
+        "lost": [],
+        "retained": [],
+        "unresolved": [
+         "p1",
+         "p2"
+        ]
+       }
+      },
+      "status": "unresolved",
+      "witness": null
+     },
+     "b": "same as a"
+    },
+    "g": [
+     {
+      "p1": 1,
+      "x1": 1
+     },
+     {
+      "p2": 1,
+      "x2": 1
+     }
+    ],
+    "model": "MOD; p2 := root(1, p1)",
+    "parameters": [
+     "p1",
+     "k1",
+     "p2",
+     "k2"
+    ]
+   },
+   "file": "PROBE_root_degree_one_L3V1.xml",
+   "sha256": "33835005ecabf808d87cf3c9f60fca444c5f734d1adfaf28ea0fd47722af722d"
+  },
+  {
+   "case": {
+    "analytic": "As case C1b. The engine gives every compartment weight zero, with or without a size attribute, so the assignment pins p1 when c1 is held: required fallback, [0, 1], no certificate.",
+    "branch": "S1-A1",
+    "contracts": {
+     "a": {
+      "L": [],
+      "U": [
+       {
+        "p1": 1,
+        "x1": 1
+       }
+      ],
+      "branches_forbidden": [],
+      "branches_required": [
+       "known-target:dependency",
+       "fallback"
+      ],
+      "cap": null,
+      "closure": false,
+      "dim_h": [
+       0,
+       1
+      ],
+      "in_scope": [],
+      "joint_domain": "not established",
+      "movement": {
+       "k1": "unresolved",
+       "p1": "unresolved"
+      },
+      "reason_contains": [
+       "known quantity"
+      ],
+      "regimes": {
+       "O-abs": {
+        "R": null,
+        "cap": null,
+        "certificates": [],
+        "dim_L": 0,
+        "dim_U": 0,
+        "dim_g": 0,
+        "dim_h": [
+         0,
+         0
+        ],
+        "lost": [],
+        "retained": [],
+        "unresolved": []
+       },
+       "O-alg/O-rel": {
+        "R": [
+         0,
+         1,
+         1
+        ],
+        "cap": null,
+        "certificates": [],
+        "dim_L": 0,
+        "dim_U": 1,
+        "dim_g": 1,
+        "dim_h": [
+         0,
+         1
+        ],
+        "lost": [],
+        "retained": [],
+        "unresolved": [
+         "p1"
+        ]
+       }
+      },
+      "status": "unresolved",
+      "witness": null
+     },
+     "b": "same as a"
+    },
+    "g": [
+     {
+      "p1": 1,
+      "x1": 1
+     }
+    ],
+    "model": "ONE; compartment c1 without size attribute; c1 := 2*p1",
+    "parameters": [
+     "p1",
+     "k1"
+    ]
+   },
+   "file": "PROBE_compartment_without_size_as_target_L3V1.xml",
+   "sha256": "d194728d0b62945a54f359ccd4d0371d0a41282b459cc2c61cc13d9d71873296"
+  }
+ ],
+ "status": "hand-typed; hashed before the run of record of wrapper v0.3",
+ "version": "safeguard controls S1, addendum A1"
+}

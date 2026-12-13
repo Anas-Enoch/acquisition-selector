@@ -1,0 +1,1458 @@
+{
+ "B1a_auxiliary_free_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B1a_auxiliary_free_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B1b_auxiliary_fixed_by_assignment_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B1b_auxiliary_fixed_by_assignment_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B1c_auxiliary_unresolved_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B1c_auxiliary_unresolved_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1"
+   ],
+   "parameters": [
+    "k1",
+    "p1"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "p1",
+    "x1"
+   ]
+  }
+ },
+ "B2a_rule_defined_symbol_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B2a_rule_defined_symbol_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B2b_function_call_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B2b_function_call_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B3a_identically_zero_restriction_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B3a_identically_zero_restriction_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B4a_exp_denominator_retained_direction_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B4a_exp_denominator_retained_direction_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B4b_exp_denominator_binding_restriction_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B4b_exp_denominator_binding_restriction_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B5a_local_parameters_shared_name_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B5a_local_parameters_shared_name_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "k",
+    "r1::k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B5b_local_parameter_collision_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ]
+  }
+ },
+ "B5b_local_parameter_collision_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "parameters": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "k",
+    "r1::k",
+    "r1__k",
+    "r2::k",
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ]
+  }
+ },
+ "B6a_fixed_target_downstream_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B6a_fixed_target_downstream_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B6b_fixed_target_chain_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B6b_fixed_target_chain_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "k3",
+    "p1",
+    "p2",
+    "p3",
+    "x1",
+    "x2",
+    "x3"
+   ]
+  }
+ },
+ "B6c_fixed_target_denominator_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B6c_fixed_target_denominator_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B6d_fixed_zero_target_downstream_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B6d_fixed_zero_target_downstream_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "k1",
+    "k2",
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B7a_restricted_cap_with_closure_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x"
+   ],
+   "parameters": [
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "x"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x"
+   ],
+   "parameters": [
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "x"
+   ]
+  }
+ },
+ "B7a_restricted_cap_with_closure_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x"
+   ],
+   "parameters": [
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "x"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x"
+   ],
+   "parameters": [
+    "p1",
+    "p2"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "x"
+   ]
+  }
+ },
+ "B7b_restricted_cap_without_closure_L2V4.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "x1",
+    "x2"
+   ]
+  }
+ },
+ "B7b_restricted_cap_without_closure_L3V1.xml": {
+  "v4.3": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "x1",
+    "x2"
+   ]
+  },
+  "v4.5": {
+   "dynamic_species": [
+    "x1",
+    "x2"
+   ],
+   "parameters": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "status": "ok",
+   "unknown_names": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "x1",
+    "x2"
+   ]
+  }
+ }
+}

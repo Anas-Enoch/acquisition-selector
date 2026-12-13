@@ -1,0 +1,33 @@
+{
+ "schema": "torus-cohort-record/1",
+ "schema_document_version": "1.1",
+ "relation_to_v1": "v1.1 = RECORD_SCHEMA_v1.json (aggregation v1, frozen in supplement D5) with the driver fields below added. The value of the field `schema` stays torus-cohort-record/1, so the qualified aggregation reads v1.1 records unchanged; it ignores the added fields except execution.available (shown, never counted, after correction C1).",
+ "common_fields_v1": {
+  "schema": "the string torus-cohort-record/1",
+  "kind": "endpoint | steady | reconstruction | layer1 | manifest | l1g | comparator",
+  "key": "endpoint, steady: engine, file, contract; reconstruction, layer1, manifest: engine, file; l1g: file; comparator: path",
+  "sha256": "SHA-256 of the file the record was computed from (SBML file; comparator source)",
+  "producer": "the component-family label of v1, validated by the aggregation: cohort wrapper v0.3 (endpoint); frozen harness v3 (steady, reconstruction, layer1, manifest, l1g); extraction script v3 with frozen harness v3 (comparator)",
+  "engine": "{name, sha256}, engine kinds only",
+  "execution": "{status: completed | time limit | crash | not run, seconds, error}",
+  "payload": "present exactly when execution.status is completed; content per kind as in driver specification v1, section 4"
+ },
+ "added_fields_v1_1": {
+  "execution.available": "reconstruction only: the E-levels formed before a failure, e.g. {E1: PASS, E3: PASS}; absent otherwise",
+  "execution.attempt": "1, or 2 after one lost process",
+  "driver": "{name: 'TORUS cohort driver', version: 'v1', manifest_sha256}",
+  "components": "{role: sha256} of every code file the record depends on; a MOCK component appears as {MOCK: description} and never in a production record",
+  "inputs": "{role: sha256} of every data file read besides the record's own file (saved run, item-3 results, extraction output, case table, map)",
+  "record_id": "SHA-256 of the canonical JSON (sorted keys, separators ',' ':') of the record without execution.seconds, execution.error, execution.attempt and record_id"
+ },
+ "payload_by_kind": {
+  "endpoint": "cw_endpoint.endpoint output, unchanged",
+  "steady": "sv_contract.l2c(mode='steady', variant) output, unchanged; status in {no initial assignment, certified compatible, demonstrated reduction, unresolved}",
+  "reconstruction": "{E1, E2a, E2b, E3} each PASS | FAIL | NOT APPLICABLE | MISSING; detail {compared values on both sides, hashes, rerun status, v4.5 guard message}",
+  "layer1": "{blocks: {L1-A..L1-F, L1-H: {verdict, outcomes{8 classes}, largest_kappa, configs_tested, configs_not_formed}}, harness: run_layer1 output, L1-H note}",
+  "manifest": "{CONFORMING, UNDOCUMENTED, INCONSISTENT, domain_flags: [], rows}",
+  "l1g": "{scanner, verdicts {census, v4.3, v4.5}, statuses {source: {status, reason, class}}}",
+  "comparator": "{role, extraction (bound record or null), L3 {L3-A..L3-H} or null, domain_flag, layer3_detail}; runner: {role, extraction: null, L3: null, domain_flag: false}"
+ },
+ "store_line": "{record_id, record}; one per line in records/<pass>.jsonl"
+}

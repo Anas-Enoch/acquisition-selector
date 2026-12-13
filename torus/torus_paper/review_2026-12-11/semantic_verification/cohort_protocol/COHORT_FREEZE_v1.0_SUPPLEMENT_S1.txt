@@ -1,0 +1,19 @@
+# TORUS cohort semantic audit: supplementary manifest S1 (owner directive "D2 Corrective Specification Approval"; baseline of v0.2; safeguard clarification and controls). Written 2026-12-12T17:23:53Z.
+# It adds to freeze v1.0 and supplements E1, B1, D1 and D2; it replaces nothing. Paths are relative to the repository root.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# No file of wrapper v0.3 exists at this time. The baseline ran unchanged wrapper v0.2. No cohort model was run. No git commit was made.
+#
+# A. Owner-decision supplement D3
+b25fc6d2c07eed80253439ca736029aa07d1a5369c02672fe7e0a9e5a7875e9d  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D3_2026-12-12.md
+#
+# B. Baseline of unchanged wrapper v0.2 on the frozen corrective cases, and the read-only probe
+03fbe92dbcfef910d7b9d3dc886f40744fff5af54f4207aef8c4c4dcf662fc3c  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/baseline_v0.2/BASELINE_REPORT_v0.2_on_corrective_cases.md
+e0b70a052204c9d0dc76f9c759b0d6ce1da334cce53abf88af0f28c86f4a4dd5  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/baseline_v0.2/BASELINE_v02_on_corrective_cases.json
+8d10de6f309a43b714bce7d4349e4a74870361c6b29cede8732b1ed6663abba7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/baseline_v0.2/PROBE_before_safeguard.json
+3727d0642ff2c271784785b0d85036b4c98c592a3c47622e5a6e6a0300754741  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/baseline_v0.2/baseline_v02_on_corrective_cases.py
+6312a75a1ec8572cb755bf6693bcc03bf8fdfb22e58d6e5e51f3eab47ce7a011  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/baseline_v0.2/probe_before_safeguard.py
+#
+# C. Safeguard clarification S1 and its function-level controls (hand-typed), frozen before implementation
+a2ac81551771fb2cdce09076780d11e74de62641f19fe45acc372012e8a0e810  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/SAFEGUARD_CLARIFICATION_S1_2026-12-12.md
+0293c9b7a4985c85cdd2d81dc18cb471c4efac9b96ddc6dc3303c191596ec703  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/SAFEGUARD_CONTROLS_S1.json
+e6133f2b94730756ce4d11eb49c6630246088aa41ca9bf87f6ec10910382dbb1  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/corrective_qualification_v1_S1/write_safeguard_controls_S1.py

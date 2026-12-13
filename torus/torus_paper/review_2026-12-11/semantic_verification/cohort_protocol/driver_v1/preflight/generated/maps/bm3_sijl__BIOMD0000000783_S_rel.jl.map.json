@@ -1,0 +1,64 @@
+{
+ "gains": [
+  [
+   "x_Tumor_Cells",
+   "c_x_Tumor_Cells"
+  ],
+  [
+   "y_Effector_Cells",
+   "c_y_Effector_Cells"
+  ],
+  [
+   "z_Helper_T_Cells",
+   "c_z_Helper_T_Cells"
+  ]
+ ],
+ "parameters": [
+  [
+   "alpha",
+   "p_alpha"
+  ],
+  [
+   "beta",
+   "p_beta"
+  ],
+  [
+   "delta_1",
+   "p_delta_1"
+  ],
+  [
+   "delta_2",
+   "p_delta_2"
+  ],
+  [
+   "omega_1",
+   "p_omega_1"
+  ],
+  [
+   "omega_2",
+   "p_omega_2"
+  ],
+  [
+   "rho",
+   "p_rho"
+  ],
+  [
+   "sigma_2",
+   "p_sigma_2"
+  ]
+ ],
+ "states": [
+  [
+   "x_Tumor_Cells",
+   "x_x_Tumor_Cells"
+  ],
+  [
+   "y_Effector_Cells",
+   "x_y_Effector_Cells"
+  ],
+  [
+   "z_Helper_T_Cells",
+   "x_z_Helper_T_Cells"
+  ]
+ ]
+}

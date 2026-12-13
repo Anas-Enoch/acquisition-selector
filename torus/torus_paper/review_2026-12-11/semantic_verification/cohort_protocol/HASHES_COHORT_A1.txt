@@ -1,0 +1,3 @@
+TORUS cohort protocol v0.2 amendment A1 and acceptance expectations v1, hashed 2026-12-12T03:07:28Z. Not frozen. Nothing executed.
+eaf18f2154ce1439ae21d84e1f69ee5b733a71953684e226af0e1ee336688b20  COHORT_SEMANTIC_AUDIT_PROTOCOL_v0.2_AMENDMENT_A1.md
+3e05dbe2436a635634fc79edf6bc02e05a6bd4cfe5295d5dddb92fb005d3a2bf  acceptance_v1/ACCEPTANCE_v1.sha256

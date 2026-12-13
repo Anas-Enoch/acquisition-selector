@@ -1,0 +1,2268 @@
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: c_M, c_X, p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: c_C, c_M, c_X, p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X, x_MI, x_XI
+[ Info: Parameters: p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X, x_MI, x_XI
+[ Info: Parameters: c_MI, c_XI, p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X, x_MI, x_XI
+[ Info: Parameters: c_C, c_M, c_MI, c_X, c_XI, p_Kc, p_VM1, p_VM3, p_reaction1__vi, p_reaction2__kd, p_reaction3__Kd, p_reaction3__vd, p_reaction4__K1, p_reaction5__K2, p_reaction5__V2, p_reaction6__K3, p_reaction7__K4, p_reaction7__V4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_C2, x_CP, x_M, x_pM, x_Y, x_YP
+[ Info: Parameters: p_Reaction1__k6, p_Reaction2__k8notP, p_Reaction3__k9, p_Reaction4__k3, p_Reaction5__k5notP, p_Reaction6__k1aa, p_Reaction7__k2, p_Reaction8__k7, p_Reaction9__k4, p_Reaction9__k4prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_C2, x_CP, x_M, x_pM, x_Y, x_YP
+[ Info: Parameters: c_CP, c_M, c_Y, c_YP, c_pM, p_Reaction1__k6, p_Reaction2__k8notP, p_Reaction3__k9, p_Reaction4__k3, p_Reaction5__k5notP, p_Reaction6__k1aa, p_Reaction7__k2, p_Reaction8__k7, p_Reaction9__k4, p_Reaction9__k4prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_C2, x_CP, x_M, x_pM, x_Y, x_YP
+[ Info: Parameters: c_C2, c_CP, c_M, c_Y, c_YP, c_pM, p_Reaction1__k6, p_Reaction2__k8notP, p_Reaction3__k9, p_Reaction4__k3, p_Reaction5__k5notP, p_Reaction6__k1aa, p_Reaction7__k2, p_Reaction8__k7, p_Reaction9__k4, p_Reaction9__k4prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: c_Mp, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: c_M, c_Mp, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_MpY, x_MpT, x_Mpp
+[ Info: Parameters: p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_Km6, p_Km7, p_Km8, p_MEK, p_MKP3, p_kcat1, p_kcat2, p_kcat3, p_kcat4, p_kcat5, p_kcat6, p_kcat7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_MpY, x_MpT, x_Mpp
+[ Info: Parameters: c_MpT, c_MpY, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_Km6, p_Km7, p_Km8, p_MEK, p_MKP3, p_kcat1, p_kcat2, p_kcat3, p_kcat4, p_kcat5, p_kcat6, p_kcat7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_MpY, x_MpT, x_Mpp
+[ Info: Parameters: c_M, c_MpT, c_MpY, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_Km6, p_Km7, p_Km8, p_MEK, p_MKP3, p_kcat1, p_kcat2, p_kcat3, p_kcat4, p_kcat5, p_kcat6, p_kcat7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK1, p_MAPKK2, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: c_Mp, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK1, p_MAPKK2, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_Mp, x_Mpp
+[ Info: Parameters: c_M, c_Mp, c_Mpp, p_Km1, p_Km2, p_Km3, p_Km4, p_Km5, p_MAPKK1, p_MAPKK2, p_MKP3, p_k1cat, p_k2cat, p_k3cat, p_k4cat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Ca_cyt, x_CaER, x_CaM, x_CaPr, x_Pr
+[ Info: Parameters: p_v11__Kminus, p_v12__Kplus, p_v1__K1, p_v1__Kch, p_v3__Kleak, p_v5__Kpump, p_v7__K3, p_v7__Km, p_v7__Kout, p_v9__K2, p_v9__Kin
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Ca_cyt, x_CaER, x_CaM, x_CaPr, x_Pr
+[ Info: Parameters: c_CaER, c_CaM, c_CaPr, c_Pr, p_v11__Kminus, p_v12__Kplus, p_v1__K1, p_v1__Kch, p_v3__Kleak, p_v5__Kpump, p_v7__K3, p_v7__Km, p_v7__Kout, p_v9__K2, p_v9__Kin
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Ca_cyt, x_CaER, x_CaM, x_CaPr, x_Pr
+[ Info: Parameters: c_CaER, c_CaM, c_CaPr, c_Ca_cyt, c_Pr, p_v11__Kminus, p_v12__Kplus, p_v1__K1, p_v1__Kch, p_v3__Kleak, p_v5__Kpump, p_v7__K3, p_v7__Km, p_v7__Kout, p_v9__K2, p_v9__Kin
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Rho, x_Y, x_Fraction_Inactive_Channels
+[ Info: Parameters: p_a, p_beta, p_d, p_v2__K2, p_v2__Vm2, p_v3__Ky, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Kd, p_v7__Kr, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Rho, x_Y, x_Fraction_Inactive_Channels
+[ Info: Parameters: c_Fraction_Inactive_Channels, c_Rho, c_Y, c_Z, p_a, p_beta, p_d, p_v2__K2, p_v2__Vm2, p_v3__Ky, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Kd, p_v7__Kr, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Rho, x_Y, x_Fraction_Inactive_Channels
+[ Info: Parameters: c_EC, c_Fraction_Inactive_Channels, c_Rho, c_Y, c_Z, p_a, p_beta, p_d, p_v2__K2, p_v2__Vm2, p_v3__Ky, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Kd, p_v7__Kr, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_A, x_Y
+[ Info: Parameters: p_beta, p_v2__K2, p_v2__Vm2, p_v3__Ka, p_v3__Ky, p_v3__Kz, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Vp, p_v7__Kd, p_v7__Kp, p_v7__Vd, p_v8__epsilon, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_A, x_Y
+[ Info: Parameters: c_Y, c_Z, p_beta, p_v2__K2, p_v2__Vm2, p_v3__Ka, p_v3__Ky, p_v3__Kz, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Vp, p_v7__Kd, p_v7__Kp, p_v7__Vd, p_v8__epsilon, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_A, x_Y
+[ Info: Parameters: c_A, c_EC, c_Y, c_Z, p_beta, p_v2__K2, p_v2__Vm2, p_v3__Ka, p_v3__Ky, p_v3__Kz, p_v3__Vm3, p_v4__Kf, p_v5__K, p_v6__Vp, p_v7__Kd, p_v7__Kp, p_v7__Vd, p_v8__epsilon, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Y, x_X
+[ Info: Parameters: p_beta, p_v2i__K2i, p_v2i__Vm2i, p_v2s__K2s, p_v2s__Vm2s, p_v3i__K3y, p_v3i__K3z, p_v3i__Vm3i, p_v3s__K3s, p_v3s__Vm3s, p_v4__Kf, p_v5__K, p_v6__Kf, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Y, x_X
+[ Info: Parameters: c_X, c_Y, c_Z, p_beta, p_v2i__K2i, p_v2i__Vm2i, p_v2s__K2s, p_v2s__Vm2s, p_v3i__K3y, p_v3i__K3z, p_v3i__Vm3i, p_v3s__K3s, p_v3s__Vm3s, p_v4__Kf, p_v5__K, p_v6__Kf, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_EC, x_Z, x_Y, x_X
+[ Info: Parameters: c_EC, c_X, c_Y, c_Z, p_beta, p_v2i__K2i, p_v2i__Vm2i, p_v2s__K2s, p_v2s__Vm2s, p_v3i__K3y, p_v3i__K3z, p_v3i__Vm3i, p_v3s__K3s, p_v3s__Vm3s, p_v4__Kf, p_v5__K, p_v6__Kf, p_vin__v0, p_vin__v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_R, x_G, x_Gbg, x_Gd, x_Ga, x_RL
+[ Info: Parameters: p_reaction_0__k1, p_reaction_0__k2, p_reaction_1__v, p_reaction_2__k1, p_reaction_3__k1, p_reaction_4__k1, p_reaction_5__k1, p_reaction_6__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_R, x_G, x_Gbg, x_Gd, x_Ga, x_RL
+[ Info: Parameters: c_Ga, c_Gbg, c_Gd, c_R, c_RL, p_reaction_0__k1, p_reaction_0__k2, p_reaction_1__v, p_reaction_2__k1, p_reaction_3__k1, p_reaction_4__k1, p_reaction_5__k1, p_reaction_6__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_R, x_G, x_Gbg, x_Gd, x_Ga, x_RL
+[ Info: Parameters: c_G, c_Ga, c_Gbg, c_Gd, c_L, c_R, c_RL, p_reaction_0__k1, p_reaction_0__k2, p_reaction_1__v, p_reaction_2__k1, p_reaction_3__k1, p_reaction_4__k1, p_reaction_5__k1, p_reaction_6__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_Q, x_R
+[ Info: Parameters: p_reaction_0__a, p_reaction_1__Km, p_reaction_1__V, p_reaction_2__K1, p_reaction_2__V1, p_reaction_3__K2, p_reaction_3__V2, p_reaction_4__V3, p_reaction_4__k3, p_reaction_5__Km, p_reaction_5__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_Q, x_R
+[ Info: Parameters: c_Q, c_R, p_reaction_0__a, p_reaction_1__Km, p_reaction_1__V, p_reaction_2__K1, p_reaction_2__V1, p_reaction_3__K2, p_reaction_3__V2, p_reaction_4__V3, p_reaction_4__k3, p_reaction_5__Km, p_reaction_5__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_Q, x_R
+[ Info: Parameters: c_P, c_Q, c_R, p_reaction_0__a, p_reaction_1__Km, p_reaction_1__V, p_reaction_2__K1, p_reaction_2__V1, p_reaction_3__K2, p_reaction_3__V2, p_reaction_4__V3, p_reaction_4__k3, p_reaction_5__Km, p_reaction_5__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_Rin, x_x1, x_x1p, x_x2, x_x2p, x_x3, x_x3p
+[ Info: Parameters: p_v1__Km1, p_v1__Vm1, p_v2__Km2, p_v2__Vm2, p_v3__Km3, p_v3__k3, p_v4__Km4, p_v4__Vm4, p_v5__Km5, p_v5__k5, p_v6__Km6, p_v6__Vm6, p_v7__Km7, p_v7__k7, p_v8__Inh, p_v8__Ki8, p_v8__Km8, p_v8__Vm8
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_Rin, x_x1, x_x1p, x_x2, x_x2p, x_x3, x_x3p
+[ Info: Parameters: c_Rin, c_x1p, c_x2p, c_x3p, p_v1__Km1, p_v1__Vm1, p_v2__Km2, p_v2__Vm2, p_v3__Km3, p_v3__k3, p_v4__Km4, p_v4__Vm4, p_v5__Km5, p_v5__k5, p_v6__Km6, p_v6__Vm6, p_v7__Km7, p_v7__k7, p_v8__Inh, p_v8__Ki8, p_v8__Km8, p_v8__Vm8
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_Rin, x_x1, x_x1p, x_x2, x_x2p, x_x3, x_x3p
+[ Info: Parameters: c_R, c_Rin, c_x1, c_x1p, c_x2, c_x2p, c_x3, c_x3p, p_v1__Km1, p_v1__Vm1, p_v2__Km2, p_v2__Vm2, p_v3__Km3, p_v3__k3, p_v4__Km4, p_v4__Vm4, p_v5__Km5, p_v5__k5, p_v6__Km6, p_v6__Vm6, p_v7__Km7, p_v7__k7, p_v8__Inh, p_v8__Ki8, p_v8__Km8, p_v8__Vm8
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_z, x_e, x_w, x_ez
+[ Info: Parameters: p_v1__k1, p_v2__k21, p_v2__k22, p_v3__k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_z, x_e, x_w, x_ez
+[ Info: Parameters: c_e, c_ez, c_w, p_v1__k1, p_v2__k21, p_v2__k22, p_v3__k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_z, x_e, x_w, x_ez
+[ Info: Parameters: c_e, c_ez, c_w, c_z, p_v1__k1, p_v2__k21, p_v2__k22, p_v3__k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y
+[ Info: Parameters: p_K2, p_Ka, p_Kr, p_Vm2, p_Vm3, p_beta, p_k, p_kf, p_v0, p_v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y
+[ Info: Parameters: c_Y, p_K2, p_Ka, p_Kr, p_Vm2, p_Vm3, p_beta, p_k, p_kf, p_v0, p_v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y
+[ Info: Parameters: c_Y, c_Z, p_K2, p_Ka, p_Kr, p_Vm2, p_Vm3, p_beta, p_k, p_kf, p_v0, p_v1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0000001, x_species_0000002, x_species_0000006, x_species_0000007, x_species_0000008, x_species_0000009, x_species_0000011
+[ Info: Parameters: p_k1, p_k10, p_k11, p_k12, p_k13a, p_k13b, p_k17, p_k18, p_k19, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k9, p_species_0000016, p_species_0000017
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0000001, x_species_0000002, x_species_0000006, x_species_0000007, x_species_0000008, x_species_0000009, x_species_0000011
+[ Info: Parameters: c_species_0000002, c_species_0000006, c_species_0000007, c_species_0000008, c_species_0000009, c_species_0000011, p_k1, p_k10, p_k11, p_k12, p_k13a, p_k13b, p_k17, p_k18, p_k19, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k9, p_species_0000016, p_species_0000017
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0000001, x_species_0000002, x_species_0000006, x_species_0000007, x_species_0000008, x_species_0000009, x_species_0000011
+[ Info: Parameters: c_species_0000001, c_species_0000002, c_species_0000006, c_species_0000007, c_species_0000008, c_species_0000009, c_species_0000011, p_k1, p_k10, p_k11, p_k12, p_k13a, p_k13b, p_k17, p_k18, p_k19, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k9, p_species_0000016, p_species_0000017
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y, x_Wt, x_W_star
+[ Info: Parameters: p_K1, p_K2, p_K_A, p_Ka, p_Kp, p_Kr, p_Vm2, p_Vm3, p_k, p_kf, p_v0, p_v1_beta, p_vMK, p_vp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y, x_Wt, x_W_star
+[ Info: Parameters: c_W_star, c_Y, p_K1, p_K2, p_K_A, p_Ka, p_Kp, p_Kr, p_Vm2, p_Vm3, p_k, p_kf, p_v0, p_v1_beta, p_vMK, p_vp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Z, x_Y, x_Wt, x_W_star
+[ Info: Parameters: c_W_star, c_Wt, c_Y, c_Z, p_K1, p_K2, p_K_A, p_Ka, p_Kp, p_Kr, p_Vm2, p_Vm3, p_k, p_kf, p_v0, p_v1_beta, p_vMK, p_vp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: c_y, p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: c_x, c_y, p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: c_y, p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y
+[ Info: Parameters: c_x, c_y, p_a, p_alpha, p_beta, p_gamma, p_k, p_k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0, x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: p_parameter_0, p_parameter_1, p_parameter_10, p_parameter_11, p_parameter_12, p_parameter_13, p_parameter_14, p_parameter_15, p_parameter_16, p_parameter_17, p_parameter_18, p_parameter_19, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5, p_parameter_6, p_parameter_7, p_parameter_8, p_parameter_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0, x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: c_species_1, c_species_2, c_species_3, c_species_4, c_species_5, p_parameter_0, p_parameter_1, p_parameter_10, p_parameter_11, p_parameter_12, p_parameter_13, p_parameter_14, p_parameter_15, p_parameter_16, p_parameter_17, p_parameter_18, p_parameter_19, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5, p_parameter_6, p_parameter_7, p_parameter_8, p_parameter_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_species_0, x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: c_species_0, c_species_1, c_species_2, c_species_3, c_species_4, c_species_5, p_parameter_0, p_parameter_1, p_parameter_10, p_parameter_11, p_parameter_12, p_parameter_13, p_parameter_14, p_parameter_15, p_parameter_16, p_parameter_17, p_parameter_18, p_parameter_19, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5, p_parameter_6, p_parameter_7, p_parameter_8, p_parameter_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK2cycA, x_CyclinA, x_Cdk2, x_CDK2cycA_star_
+[ Info: Parameters: p_Activation__kb, p_Activation__kf, p_Binding__kb, p_Binding__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK2cycA, x_CyclinA, x_Cdk2, x_CDK2cycA_star_
+[ Info: Parameters: c_CDK2cycA_star_, c_Cdk2, c_CyclinA, p_Activation__kb, p_Activation__kf, p_Binding__kb, p_Binding__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK2cycA, x_CyclinA, x_Cdk2, x_CDK2cycA_star_
+[ Info: Parameters: c_CDK2cycA, c_CDK2cycA_star_, c_Cdk2, c_CyclinA, p_Activation__kb, p_Activation__kf, p_Binding__kb, p_Binding__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: p_Theta, p_alpha_0, p_alpha_xy, p_alpha_y, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_y0, p_Theta, p_alpha_0, p_alpha_xy, p_alpha_y, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_x, c_y, c_y0, p_Theta, p_alpha_0, p_alpha_xy, p_alpha_y, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: p_alpha_0, p_alpha_k, p_alpha_x, p_alpha_y, p_beta_x, p_beta_y, p_k, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_y0, p_alpha_0, p_alpha_k, p_alpha_x, p_alpha_y, p_beta_x, p_beta_y, p_k, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_x, c_y, c_y0, p_alpha_0, p_alpha_k, p_alpha_x, p_alpha_y, p_beta_x, p_beta_y, p_k, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: p_alpha_0, p_alpha_x, p_alpha_xy, p_alpha_y, p_beta_x, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_y0, p_alpha_0, p_alpha_x, p_alpha_xy, p_alpha_y, p_beta_x, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_y0
+[ Info: Parameters: c_x, c_y, c_y0, p_alpha_0, p_alpha_x, p_alpha_xy, p_alpha_y, p_beta_x, p_beta_y, p_psi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y, x_Z
+[ Info: Parameters: p_Calcium_Influx__v0, p_Calcium_Influx_stimulation__beta, p_Calcium_Influx_stimulation__v1, p_Calcium_into_cytoplasm__K_A, p_Calcium_into_cytoplasm__Kr, p_Calcium_into_cytoplasm__Vm3, p_Calcium_into_store__K2, p_Calcium_into_store__Vm2, p_Ka, p_Kb, p_Kd0, p_Leakage__k1, p_Leakage_from_cytoplasm__k, p_TF_degradation__kd, p_TF_synthesis_basal__Rbas, p_gamma, p_kf0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y, x_Z
+[ Info: Parameters: c_Z, p_Calcium_Influx__v0, p_Calcium_Influx_stimulation__beta, p_Calcium_Influx_stimulation__v1, p_Calcium_into_cytoplasm__K_A, p_Calcium_into_cytoplasm__Kr, p_Calcium_into_cytoplasm__Vm3, p_Calcium_into_store__K2, p_Calcium_into_store__Vm2, p_Ka, p_Kb, p_Kd0, p_Leakage__k1, p_Leakage_from_cytoplasm__k, p_TF_degradation__kd, p_TF_synthesis_basal__Rbas, p_gamma, p_kf0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y, x_Z
+[ Info: Parameters: c_X, c_Y, c_Z, p_Calcium_Influx__v0, p_Calcium_Influx_stimulation__beta, p_Calcium_Influx_stimulation__v1, p_Calcium_into_cytoplasm__K_A, p_Calcium_into_cytoplasm__Kr, p_Calcium_into_cytoplasm__Vm3, p_Calcium_into_store__K2, p_Calcium_into_store__Vm2, p_Ka, p_Kb, p_Kd0, p_Leakage__k1, p_Leakage_from_cytoplasm__k, p_TF_degradation__kd, p_TF_synthesis_basal__Rbas, p_gamma, p_kf0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_ORN, x_ARGin
+[ Info: Parameters: p_ARGex, p_Arginase__Kioarg, p_Arginase__Kmarg, p_Arginase__Vmaxarg, p_Arginine_transport__Kiornhat, p_Arginine_transport__Kmhat, p_Arginine_transport__Kmlat, p_Arginine_transport__Vmaxhat, p_Arginine_transport__Vmaxlat, p_NOS__Kmnos1, p_NOS__Vmaxnos1, p_ODC__Kmodc, p_ODC__Vmaxodc, p_Ornithine_efflux__Kiornhat, p_Ornithine_efflux__Kmeffllat, p_Ornithine_efflux__Kmhat, p_Ornithine_efflux__Kmlat, p_Ornithine_efflux__Vmaxefflhat, p_Ornithine_efflux__Vmaxeffllat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_ORN, x_ARGin
+[ Info: Parameters: c_ARGin, p_ARGex, p_Arginase__Kioarg, p_Arginase__Kmarg, p_Arginase__Vmaxarg, p_Arginine_transport__Kiornhat, p_Arginine_transport__Kmhat, p_Arginine_transport__Kmlat, p_Arginine_transport__Vmaxhat, p_Arginine_transport__Vmaxlat, p_NOS__Kmnos1, p_NOS__Vmaxnos1, p_ODC__Kmodc, p_ODC__Vmaxodc, p_Ornithine_efflux__Kiornhat, p_Ornithine_efflux__Kmeffllat, p_Ornithine_efflux__Kmhat, p_Ornithine_efflux__Kmlat, p_Ornithine_efflux__Vmaxefflhat, p_Ornithine_efflux__Vmaxeffllat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_ORN, x_ARGin
+[ Info: Parameters: c_ARGin, c_ORN, p_ARGex, p_Arginase__Kioarg, p_Arginase__Kmarg, p_Arginase__Vmaxarg, p_Arginine_transport__Kiornhat, p_Arginine_transport__Kmhat, p_Arginine_transport__Kmlat, p_Arginine_transport__Vmaxhat, p_Arginine_transport__Vmaxlat, p_NOS__Kmnos1, p_NOS__Vmaxnos1, p_ODC__Kmodc, p_ODC__Vmaxodc, p_Ornithine_efflux__Kiornhat, p_Ornithine_efflux__Kmeffllat, p_Ornithine_efflux__Kmhat, p_Ornithine_efflux__Kmlat, p_Ornithine_efflux__Vmaxefflhat, p_Ornithine_efflux__Vmaxeffllat
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4, x_x5
+[ Info: Parameters: p_p1, p_p10, p_p11, p_p12, p_p2, p_p3, p_p4, p_p5, p_p6, p_p7, p_p8, p_p9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4, x_x5
+[ Info: Parameters: c_x2, c_x3, c_x4, c_x5, p_p1, p_p10, p_p11, p_p12, p_p2, p_p3, p_p4, p_p5, p_p6, p_p7, p_p8, p_p9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4, x_x5
+[ Info: Parameters: c_x1, c_x2, c_x3, c_x4, c_x5, p_p1, p_p10, p_p11, p_p12, p_p2, p_p3, p_p4, p_p5, p_p6, p_p7, p_p8, p_p9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_TF, x_CP, x_CP2, x_IC
+[ Info: Parameters: p_Dex, p_J, p_Jp, p_chk2, p_chk2c, p_ka, p_kcp2d, p_kcpd, p_kcps, p_kd, p_kica, p_kicd, p_kmd, p_kms, p_kp1, p_kp2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_TF, x_CP, x_CP2, x_IC
+[ Info: Parameters: c_CP, c_CP2, c_IC, p_Dex, p_J, p_Jp, p_chk2, p_chk2c, p_ka, p_kcp2d, p_kcpd, p_kcps, p_kd, p_kica, p_kicd, p_kmd, p_kms, p_kp1, p_kp2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_TF, x_CP, x_CP2, x_IC
+[ Info: Parameters: c_CP, c_CP2, c_IC, c_M, c_TF, p_Dex, p_J, p_Jp, p_chk2, p_chk2c, p_ka, p_kcp2d, p_kcpd, p_kcps, p_kd, p_kica, p_kicd, p_kmd, p_kms, p_kp1, p_kp2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_CaI, x_IP3, x_CaS, x_g
+[ Info: Parameters: p_A, p_B, p_C, p_D, p_E, p_F, p_L, p_R, p_k1, p_k2, p_k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CaI, x_IP3, x_CaS, x_g
+[ Info: Parameters: c_CaS, c_g, p_A, p_B, p_C, p_D, p_E, p_F, p_L, p_R, p_k1, p_k2, p_k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CaI, x_IP3, x_CaS, x_g
+[ Info: Parameters: c_CaI, c_CaS, c_IP3, c_g, p_A, p_B, p_C, p_D, p_E, p_F, p_L, p_R, p_k1, p_k2, p_k3
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_ATP, x_AMP, x_ADP, x_Pyr, x_NADH
+[ Info: Parameters: p_K, p_Km2AMP, p_Km2ATP, p_Kmapp1, p_Kmapp3, p_Vm2, p_Vmapp1, p_Vmapp3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_ATP, x_AMP, x_ADP, x_Pyr, x_NADH
+[ Info: Parameters: c_ADP, c_AMP, c_NADH, c_Pyr, p_K, p_Km2AMP, p_Km2ATP, p_Kmapp1, p_Kmapp3, p_Vm2, p_Vmapp1, p_Vmapp3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_ATP, x_AMP, x_ADP, x_Pyr, x_NADH
+[ Info: Parameters: c_ADP, c_AMP, c_ATP, c_NADH, c_Pyr, p_K, p_Km2AMP, p_Km2ATP, p_Kmapp1, p_Kmapp3, p_Vm2, p_Vmapp1, p_Vmapp3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y
+[ Info: Parameters: p_S, p_r1__k1, p_r2__k2, p_r3__k3, p_r4__k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y
+[ Info: Parameters: c_Y, p_S, p_r1__k1, p_r2__k2, p_r3__k3, p_r4__k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_X, x_Y
+[ Info: Parameters: c_X, c_Y, p_S, p_r1__k1, p_r2__k2, p_r3__k3, p_r4__k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_AprE, x_DegU, x_DegUP, x_Dim, x_mAprE, x_mDegU
+[ Info: Parameters: p_Imax, p_Io, p_Irmax, p_Iro, p_K, p_Kdim, p_Kr, p_Kr1, p_R, p_ka, p_kd, p_kdeg, p_kdegm, p_ksyn, p_ksyn1, p_p, p_q, p_ratio
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_AprE, x_DegU, x_DegUP, x_Dim, x_mAprE, x_mDegU
+[ Info: Parameters: c_DegUP, c_Dim, p_Imax, p_Io, p_Irmax, p_Iro, p_K, p_Kdim, p_Kr, p_Kr1, p_R, p_ka, p_kd, p_kdeg, p_kdegm, p_ksyn, p_ksyn1, p_p, p_q, p_ratio
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_AprE, x_DegU, x_DegUP, x_Dim, x_mAprE, x_mDegU
+[ Info: Parameters: c_AprE, c_DegU, c_DegUP, c_Dim, c_mAprE, c_mDegU, p_Imax, p_Io, p_Irmax, p_Iro, p_K, p_Kdim, p_Kr, p_Kr1, p_R, p_ka, p_kd, p_kdeg, p_kdegm, p_ksyn, p_ksyn1, p_p, p_q, p_ratio
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_STU, x_STUS, x_STUST, x_STUSU, x_SU, x_ST, x_SUST, x_SUSTU
+[ Info: Parameters: p_S, p_T, p_U, p_k1, p_k10, p_k10r, p_k1r, p_k2, p_k2r, p_k3, p_k3r, p_k4, p_k5, p_k5r, p_k6, p_k6r, p_k7, p_k7r, p_k9, p_k9r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_STU, x_STUS, x_STUST, x_STUSU, x_SU, x_ST, x_SUST, x_SUSTU
+[ Info: Parameters: c_ST, c_STUS, c_STUST, c_STUSU, c_SU, c_SUST, c_SUSTU, p_S, p_T, p_U, p_k1, p_k10, p_k10r, p_k1r, p_k2, p_k2r, p_k3, p_k3r, p_k4, p_k5, p_k5r, p_k6, p_k6r, p_k7, p_k7r, p_k9, p_k9r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_STU, x_STUS, x_STUST, x_STUSU, x_SU, x_ST, x_SUST, x_SUSTU
+[ Info: Parameters: c_ST, c_STU, c_STUS, c_STUST, c_STUSU, c_SU, c_SUST, c_SUSTU, p_S, p_T, p_U, p_k1, p_k10, p_k10r, p_k1r, p_k2, p_k2r, p_k3, p_k3r, p_k4, p_k5, p_k5r, p_k6, p_k6r, p_k7, p_k7r, p_k9, p_k9r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_alpha, x_beta, x_gamma
+[ Info: Parameters: p_Chi14, p_Ks1, p_Ks2, p_Ks3, p_Ks4, p_Vm1, p_r24, p_r31
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_alpha, x_beta, x_gamma
+[ Info: Parameters: c_beta, c_gamma, p_Chi14, p_Ks1, p_Ks2, p_Ks3, p_Ks4, p_Vm1, p_r24, p_r31
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_alpha, x_beta, x_gamma
+[ Info: Parameters: c_alpha, c_beta, c_gamma, p_Chi14, p_Ks1, p_Ks2, p_Ks3, p_Ks4, p_Vm1, p_r24, p_r31
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_Epo, x_Epo_EpoR, x_Epo_EpoRi, x_dEpoi, x_dEpoe
+[ Info: Parameters: p_Bmax, p_kde, p_kdi, p_ke, p_kex, p_koff, p_kon, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_Epo, x_Epo_EpoR, x_Epo_EpoRi, x_dEpoi, x_dEpoe
+[ Info: Parameters: c_Epo, c_Epo_EpoR, c_Epo_EpoRi, c_dEpoe, c_dEpoi, p_Bmax, p_kde, p_kdi, p_ke, p_kex, p_koff, p_kon, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_Epo, x_Epo_EpoR, x_Epo_EpoRi, x_dEpoi, x_dEpoe
+[ Info: Parameters: c_Epo, c_EpoR, c_Epo_EpoR, c_Epo_EpoRi, c_dEpoe, c_dEpoi, p_Bmax, p_kde, p_kdi, p_ke, p_kex, p_koff, p_kon, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_SAv, x_SAv_EpoR, x_SAv_EpoRi, x_dSAvi, x_dSAve
+[ Info: Parameters: p_Bmax_SAv, p_kde, p_kdi, p_kex_SAv, p_koff_SAv, p_kon_SAv, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_SAv, x_SAv_EpoR, x_SAv_EpoRi, x_dSAvi, x_dSAve
+[ Info: Parameters: c_SAv, c_SAv_EpoR, c_SAv_EpoRi, c_dSAve, c_dSAvi, p_Bmax_SAv, p_kde, p_kdi, p_kex_SAv, p_koff_SAv, p_kon_SAv, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_EpoR, x_SAv, x_SAv_EpoR, x_SAv_EpoRi, x_dSAvi, x_dSAve
+[ Info: Parameters: c_EpoR, c_SAv, c_SAv_EpoR, c_SAv_EpoRi, c_dSAve, c_dSAvi, p_Bmax_SAv, p_kde, p_kdi, p_kex_SAv, p_koff_SAv, p_kon_SAv, p_kt
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_e, x_x, x_p, x_p1, x_p2
+[ Info: Parameters: p_a, p_k1, p_k2, p_k4, p_k4_prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_e, x_x, x_p, x_p1, x_p2
+[ Info: Parameters: c_p, c_p1, c_p2, c_x, p_a, p_k1, p_k2, p_k4, p_k4_prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_e, x_x, x_p, x_p1, x_p2
+[ Info: Parameters: c_e, c_p, c_p1, c_p2, c_x, p_a, p_k1, p_k2, p_k4, p_k4_prime
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_NADPH, x_ATP, x_X
+[ Info: Parameters: p_A0, p_N0, p_k1, p_k2, p_k3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_NADPH, x_ATP, x_X
+[ Info: Parameters: c_ATP, c_X, p_A0, p_N0, p_k1, p_k2, p_k3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_NADPH, x_ATP, x_X
+[ Info: Parameters: c_ATP, c_NADPH, c_X, p_A0, p_N0, p_k1, p_k2, p_k3, p_k4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_A1, x_A2
+[ Info: Parameters: p_Cm, p_D, p_IPTG, p_K1, p_K2, p_d2, p_dAA1, p_dAA2, p_kA1, p_kc1, p_kc2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_A1, x_A2
+[ Info: Parameters: c_A2, c_C2, p_Cm, p_D, p_IPTG, p_K1, p_K2, p_d2, p_dAA1, p_dAA2, p_kA1, p_kc1, p_kc2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_A1, x_A2
+[ Info: Parameters: c_A1, c_A2, c_C1, c_C2, p_Cm, p_D, p_IPTG, p_K1, p_K2, p_d2, p_dAA1, p_dAA2, p_kA1, p_kc1, p_kc2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_C, x_I, x_X, x_A
+[ Info: Parameters: p_BI, p_BR, p_KD, p_L, p_Rs, p_TFs, p_k1, p_k2, p_k3, p_kdegA, p_kdegC, p_kdegI, p_kdegR, p_kdegX, p_koff, p_kon
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_C, x_I, x_X, x_A
+[ Info: Parameters: c_A, c_C, c_I, c_X, p_BI, p_BR, p_KD, p_L, p_Rs, p_TFs, p_k1, p_k2, p_k3, p_kdegA, p_kdegC, p_kdegI, p_kdegR, p_kdegX, p_koff, p_kon
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_C, x_I, x_X, x_A
+[ Info: Parameters: c_A, c_C, c_I, c_R, c_X, p_BI, p_BR, p_KD, p_L, p_Rs, p_TFs, p_k1, p_k2, p_k3, p_kdegA, p_kdegC, p_kdegI, p_kdegR, p_kdegX, p_koff, p_kon
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_VIIa_TF, x_X, x_VIIa_TF_X, x_VIIa_TF_Xa, x_Xa, x_TFPI, x_Xa_TFPI, x_Xa_TFPI_VIIa_TF
+[ Info: Parameters: p_reaction_1__k1, p_reaction_1__k2, p_reaction_2__k1, p_reaction_3__k1, p_reaction_3__k2, p_reaction_4__k1, p_reaction_4__k2, p_reaction_5__k1, p_reaction_5__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_VIIa_TF, x_X, x_VIIa_TF_X, x_VIIa_TF_Xa, x_Xa, x_TFPI, x_Xa_TFPI, x_Xa_TFPI_VIIa_TF
+[ Info: Parameters: c_TFPI, c_VIIa_TF_X, c_VIIa_TF_Xa, c_X, c_Xa, c_Xa_TFPI, c_Xa_TFPI_VIIa_TF, p_reaction_1__k1, p_reaction_1__k2, p_reaction_2__k1, p_reaction_3__k1, p_reaction_3__k2, p_reaction_4__k1, p_reaction_4__k2, p_reaction_5__k1, p_reaction_5__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_VIIa_TF, x_X, x_VIIa_TF_X, x_VIIa_TF_Xa, x_Xa, x_TFPI, x_Xa_TFPI, x_Xa_TFPI_VIIa_TF
+[ Info: Parameters: c_TFPI, c_VIIa_TF, c_VIIa_TF_X, c_VIIa_TF_Xa, c_X, c_Xa, c_Xa_TFPI, c_Xa_TFPI_VIIa_TF, p_reaction_1__k1, p_reaction_1__k2, p_reaction_2__k1, p_reaction_3__k1, p_reaction_3__k2, p_reaction_4__k1, p_reaction_4__k2, p_reaction_5__k1, p_reaction_5__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_RuBP, x_PGA, x_DPGA, x_GAP, x_Ru5P
+[ Info: Parameters: p_ATP, p_GAP2Ru5P__Km, p_GAP2Ru5P__V, p_GAP2sink__Km, p_GAP2sink__V, p_GAP_DH__Km, p_GAP_DH__V, p_PGA2sink__Km, p_PGA2sink__V, p_PGA_K__K1, p_PGA_K__K2, p_PGA_K__Vm, p_Ru5P_K__K1, p_Ru5P_K__K2, p_Ru5P_K__Vm, p_RuBisCO__Km, p_RuBisCO__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_RuBP, x_PGA, x_DPGA, x_GAP, x_Ru5P
+[ Info: Parameters: c_DPGA, c_GAP, c_PGA, c_Ru5P, p_ATP, p_GAP2Ru5P__Km, p_GAP2Ru5P__V, p_GAP2sink__Km, p_GAP2sink__V, p_GAP_DH__Km, p_GAP_DH__V, p_PGA2sink__Km, p_PGA2sink__V, p_PGA_K__K1, p_PGA_K__K2, p_PGA_K__Vm, p_Ru5P_K__K1, p_Ru5P_K__K2, p_Ru5P_K__Vm, p_RuBisCO__Km, p_RuBisCO__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_RuBP, x_PGA, x_DPGA, x_GAP, x_Ru5P
+[ Info: Parameters: c_DPGA, c_GAP, c_PGA, c_Ru5P, c_RuBP, p_ATP, p_GAP2Ru5P__Km, p_GAP2Ru5P__V, p_GAP2sink__Km, p_GAP2sink__V, p_GAP_DH__Km, p_GAP_DH__V, p_PGA2sink__Km, p_PGA2sink__V, p_PGA_K__K1, p_PGA_K__K2, p_PGA_K__Vm, p_Ru5P_K__K1, p_Ru5P_K__K2, p_Ru5P_K__Vm, p_RuBisCO__Km, p_RuBisCO__V
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: p_parameter_1, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: c_species_2, c_species_3, c_species_4, c_species_5, p_parameter_1, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4, x_species_5
+[ Info: Parameters: c_species_1, c_species_2, c_species_3, c_species_4, c_species_5, p_parameter_1, p_parameter_2, p_parameter_3, p_parameter_4, p_parameter_5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_auxin, x_TIR1, x_auxinTIR1, x_auxinTIR1VENUS, x_VENUS
+[ Info: Parameters: p_alpha_tr, p_delta, p_ka, p_kd, p_la, p_lambda, p_ld, p_lm, p_mu
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_auxin, x_TIR1, x_auxinTIR1, x_auxinTIR1VENUS, x_VENUS
+[ Info: Parameters: c_TIR1, c_VENUS, c_auxinTIR1, c_auxinTIR1VENUS, p_alpha_tr, p_delta, p_ka, p_kd, p_la, p_lambda, p_ld, p_lm, p_mu
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_auxin, x_TIR1, x_auxinTIR1, x_auxinTIR1VENUS, x_VENUS
+[ Info: Parameters: c_TIR1, c_VENUS, c_auxin, c_auxinTIR1, c_auxinTIR1VENUS, p_alpha_tr, p_delta, p_ka, p_kd, p_la, p_lambda, p_ld, p_lm, p_mu
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4
+[ Info: Parameters: p_v1__e1, p_v1__p1, p_v2__e2, p_v2__p2, p_v3__e3, p_v3__p3, p_v4__e4, p_v4__p4, p_v6__e6, p_v6__p6, p_v7__e7, p_v7__p7, p_y1, p_y2, p_y3, p_y4, p_y5, p_y7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4
+[ Info: Parameters: c_x1, c_x2, c_x3, p_v1__e1, p_v1__p1, p_v2__e2, p_v2__p2, p_v3__e3, p_v3__p3, p_v4__e4, p_v4__p4, p_v6__e6, p_v6__p6, p_v7__e7, p_v7__p7, p_y1, p_y2, p_y3, p_y4, p_y5, p_y7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x1, x_x2, x_x3, x_x4
+[ Info: Parameters: c_x1, c_x2, c_x3, c_x4, p_v1__e1, p_v1__p1, p_v2__e2, p_v2__p2, p_v3__e3, p_v3__p3, p_v4__e4, p_v4__p4, p_v6__e6, p_v6__p6, p_v7__e7, p_v7__p7, p_y1, p_y2, p_y3, p_y4, p_y5, p_y7
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_php, x_pser
+[ Info: Parameters: p_PDH__KAp3g, p_PDH__KAphp, p_PDH__KiAser, p_PDH__kcatA, p_PSA__KCphp, p_PSA__KCpser, p_PSA__kcatC, p_PSP__KBpser, p_PSP__KBser, p_PSP__kcatB, p_p3g, p_ser, p_serA, p_serB, p_serC
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_php, x_pser
+[ Info: Parameters: c_pser, p_PDH__KAp3g, p_PDH__KAphp, p_PDH__KiAser, p_PDH__kcatA, p_PSA__KCphp, p_PSA__KCpser, p_PSA__kcatC, p_PSP__KBpser, p_PSP__KBser, p_PSP__kcatB, p_p3g, p_ser, p_serA, p_serB, p_serC
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_php, x_pser
+[ Info: Parameters: c_php, c_pser, p_PDH__KAp3g, p_PDH__KAphp, p_PDH__KiAser, p_PDH__kcatA, p_PSA__KCphp, p_PSA__KCpser, p_PSA__kcatC, p_PSP__KBpser, p_PSP__KBser, p_PSP__kcatB, p_p3g, p_ser, p_serA, p_serB, p_serC
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: p_IPTG, p_kbd, p_kbs, p_kxd, p_kxs, p_kzd, p_kzs, p_kzx
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: c_lacz, c_x, p_IPTG, p_kbd, p_kbs, p_kxd, p_kxs, p_kzd, p_kzs, p_kzx
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: c_lacz, c_sigb, c_x, p_IPTG, p_kbd, p_kbs, p_kxd, p_kxs, p_kzd, p_kzs, p_kzx
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: p_IPTG, p_kbd, p_kbs, p_kbx, p_kxd, p_kxs, p_kzd, p_kzs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: c_lacz, c_x, p_IPTG, p_kbd, p_kbs, p_kbx, p_kxd, p_kxs, p_kzd, p_kzs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_sigb, x_lacz, x_x
+[ Info: Parameters: c_lacz, c_sigb, c_x, p_IPTG, p_kbd, p_kbs, p_kbx, p_kxd, p_kxs, p_kzd, p_kzs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Abeta, x_AbDim, x_AbP, x_Nep
+[ Info: Parameters: p_Source, p_kdedimer, p_kdeg, p_kdegNep, p_kdimer, p_kdisagg, p_kpf, p_kpg, p_kpghalf, p_kprod
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Abeta, x_AbDim, x_AbP, x_Nep
+[ Info: Parameters: c_AbDim, c_AbP, c_Abeta, p_Source, p_kdedimer, p_kdeg, p_kdegNep, p_kdimer, p_kdisagg, p_kpf, p_kpg, p_kpghalf, p_kprod
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Abeta, x_AbDim, x_AbP, x_Nep
+[ Info: Parameters: c_AbDim, c_AbP, c_Abeta, c_Nep, p_Source, p_kdedimer, p_kdeg, p_kdegNep, p_kdimer, p_kdisagg, p_kpf, p_kpg, p_kpghalf, p_kprod
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_ES
+[ Info: Parameters: p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_ES
+[ Info: Parameters: c_ES, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_ES
+[ Info: Parameters: c_ES, c_S, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_S1, x_S2, x_S3, x_S4, x_S5, x_S6
+[ Info: Parameters: p_k1, p_k2, p_k3, p_k4, p_k5, p_k6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_S1, x_S2, x_S3, x_S4, x_S5, x_S6
+[ Info: Parameters: c_S2, c_S3, c_S4, c_S5, c_S6, p_k1, p_k2, p_k3, p_k4, p_k5, p_k6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_S1, x_S2, x_S3, x_S4, x_S5, x_S6
+[ Info: Parameters: c_S1, c_S2, c_S3, c_S4, c_S5, c_S6, p_k1, p_k2, p_k3, p_k4, p_k5, p_k6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: c_N1, c_N2, c_N3, p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: c_N0, c_N1, c_N2, c_N3, p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: c_N1, c_N2, c_N3, p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2, x_N3
+[ Info: Parameters: c_N0, c_N1, c_N2, c_N3, p_K, p_K03, p_K0X, p_K1X, p_K2X, p_d0, p_d1, p_d2, p_d3, p_p01, p_p12, p_q03, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2
+[ Info: Parameters: p_K, p_d0, p_d1, p_d2, p_p01, p_p12, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2
+[ Info: Parameters: c_N1, c_N2, p_K, p_d0, p_d1, p_d2, p_p01, p_p12, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_N0, x_N1, x_N2
+[ Info: Parameters: c_N0, c_N1, c_N2, p_K, p_d0, p_d1, p_d2, p_p01, p_p12, p_r0, p_r1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_AgB, x_gB, x_rB, x_B, x_AB
+[ Info: Parameters: p_alpha, p_beta, p_deltaA, p_deltaAB, p_deltaB, p_deltar, p_gamma, p_rhoA, p_rhob, p_rhof, p_theta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_AgB, x_gB, x_rB, x_B, x_AB
+[ Info: Parameters: c_AB, c_AgB, c_B, c_gB, p_alpha, p_beta, p_deltaA, p_deltaAB, p_deltaB, p_deltar, p_gamma, p_rhoA, p_rhob, p_rhof, p_theta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_AgB, x_gB, x_rB, x_B, x_AB
+[ Info: Parameters: c_A, c_AB, c_AgB, c_B, c_gB, c_rB, p_alpha, p_beta, p_deltaA, p_deltaAB, p_deltaB, p_deltar, p_gamma, p_rhoA, p_rhob, p_rhof, p_theta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3
+[ Info: Parameters: p_beta_a, p_c_V, p_delta_Es, p_pi_a, p_rho_E
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3
+[ Info: Parameters: c_s2, p_beta_a, p_c_V, p_delta_Es, p_pi_a, p_rho_E
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3
+[ Info: Parameters: c_s1, c_s2, c_s3, p_beta_a, p_c_V, p_delta_Es, p_pi_a, p_rho_E
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Sulphate__PAPS, x_GSH, x_NAPQI, x_Paracetamol_APAP, x_Protein_adducts
+[ Info: Parameters: p_bG, p_bS, p_dG, p_dS, p_k450, p_kG, p_kGSH, p_kN, p_kPSH, p_kS
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Sulphate__PAPS, x_GSH, x_NAPQI, x_Paracetamol_APAP, x_Protein_adducts
+[ Info: Parameters: c_GSH, c_NAPQI, c_Paracetamol_APAP, c_Protein_adducts, p_bG, p_bS, p_dG, p_dS, p_k450, p_kG, p_kGSH, p_kN, p_kPSH, p_kS
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Sulphate__PAPS, x_GSH, x_NAPQI, x_Paracetamol_APAP, x_Protein_adducts
+[ Info: Parameters: c_GSH, c_NAPQI, c_Paracetamol_APAP, c_Protein_adducts, c_Sulphate__PAPS, p_bG, p_bS, p_dG, p_dS, p_k450, p_kG, p_kGSH, p_kN, p_kPSH, p_kS
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_APAP, x_NAPQI, x_GSH, x_NAPQIGSH, x_APAPconj_Glu, x_APAPconj_Sul
+[ Info: Parameters: p_GSHmax, p_Km_2E1_APAP, p_Km_PhaseIIEnzGlu_APAP, p_Km_PhaseIIEnzSul_APAP, p_Vmax_2E1_APAP, p_Vmax_PhaseIIEnzGlu_APAP, p_Vmax_PhaseIIEnzSul_APAP, p_kGsh, p_kNapqiGsh
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_APAP, x_NAPQI, x_GSH, x_NAPQIGSH, x_APAPconj_Glu, x_APAPconj_Sul
+[ Info: Parameters: c_APAPconj_Glu, c_APAPconj_Sul, c_GSH, c_NAPQI, c_NAPQIGSH, p_GSHmax, p_Km_2E1_APAP, p_Km_PhaseIIEnzGlu_APAP, p_Km_PhaseIIEnzSul_APAP, p_Vmax_2E1_APAP, p_Vmax_PhaseIIEnzGlu_APAP, p_Vmax_PhaseIIEnzSul_APAP, p_kGsh, p_kNapqiGsh
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_APAP, x_NAPQI, x_GSH, x_NAPQIGSH, x_APAPconj_Glu, x_APAPconj_Sul
+[ Info: Parameters: c_APAP, c_APAPconj_Glu, c_APAPconj_Sul, c_GSH, c_NAPQI, c_NAPQIGSH, p_GSHmax, p_Km_2E1_APAP, p_Km_PhaseIIEnzGlu_APAP, p_Km_PhaseIIEnzSul_APAP, p_Vmax_2E1_APAP, p_Vmax_PhaseIIEnzGlu_APAP, p_Vmax_PhaseIIEnzSul_APAP, p_kGsh, p_kNapqiGsh
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Rim11, x_pUme6, x_pSok2, x_Ime1, x_pIme1, x_Ime2
+[ Info: Parameters: p_ime1_1__c_1, p_ime1_1__cime_1, p_ime1_1__dime_1, p_ime1_1__dprimeime_1, p_ime1_1__pime_1, p_ime1_1__sime_1, p_ime2_1__c_2, p_ime2_1__c_3, p_ime2_1__dime_2, p_ime2_1__sime_2, p_ime2_1__sprimeime_2, p_pime1_1__dpime_1, p_pime1_1__pime_1, p_pume6_1__pume_6, p_pume6_1__uume_6, p_rim11_1__prim_11, p_rim11_1__urim_11, p_sok2_1__csok_2, p_sok2_1__psok_2, p_sok2_1__usok_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Rim11, x_pUme6, x_pSok2, x_Ime1, x_pIme1, x_Ime2
+[ Info: Parameters: c_Rim11, c_pSok2, c_pUme6, p_ime1_1__c_1, p_ime1_1__cime_1, p_ime1_1__dime_1, p_ime1_1__dprimeime_1, p_ime1_1__pime_1, p_ime1_1__sime_1, p_ime2_1__c_2, p_ime2_1__c_3, p_ime2_1__dime_2, p_ime2_1__sime_2, p_ime2_1__sprimeime_2, p_pime1_1__dpime_1, p_pime1_1__pime_1, p_pume6_1__pume_6, p_pume6_1__uume_6, p_rim11_1__prim_11, p_rim11_1__urim_11, p_sok2_1__csok_2, p_sok2_1__psok_2, p_sok2_1__usok_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Rim11, x_pUme6, x_pSok2, x_Ime1, x_pIme1, x_Ime2
+[ Info: Parameters: c_Ime1, c_Ime2, c_Rim11, c_pIme1, c_pSok2, c_pUme6, p_ime1_1__c_1, p_ime1_1__cime_1, p_ime1_1__dime_1, p_ime1_1__dprimeime_1, p_ime1_1__pime_1, p_ime1_1__sime_1, p_ime2_1__c_2, p_ime2_1__c_3, p_ime2_1__dime_2, p_ime2_1__sime_2, p_ime2_1__sprimeime_2, p_pime1_1__dpime_1, p_pime1_1__pime_1, p_pume6_1__pume_6, p_pume6_1__uume_6, p_rim11_1__prim_11, p_rim11_1__urim_11, p_sok2_1__csok_2, p_sok2_1__psok_2, p_sok2_1__usok_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_LR, x_R, x_CA, x_LRCA
+[ Info: Parameters: p_LRCA_complx__k1, p_LRCA_complx__k2, p_LR_complx__k1, p_LR_complx__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_LR, x_R, x_CA, x_LRCA
+[ Info: Parameters: c_CA, c_LR, c_LRCA, c_R, p_LRCA_complx__k1, p_LRCA_complx__k2, p_LR_complx__k1, p_LR_complx__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_LR, x_R, x_CA, x_LRCA
+[ Info: Parameters: c_CA, c_L, c_LR, c_LRCA, c_R, p_LRCA_complx__k1, p_LRCA_complx__k2, p_LR_complx__k1, p_LR_complx__k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4
+[ Info: Parameters: p_parameter_1, p_parameter_2, p_reaction_12__v, p_reaction_13__v, p_reaction_1__k1, p_reaction_2__parameter_8, p_reaction_3__k1, p_reaction_8__k1, p_reaction_8__k2, p_reaction_9__k1, p_species_5, p_species_6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4
+[ Info: Parameters: c_species_2, c_species_4, p_parameter_1, p_parameter_2, p_reaction_12__v, p_reaction_13__v, p_reaction_1__k1, p_reaction_2__parameter_8, p_reaction_3__k1, p_reaction_8__k1, p_reaction_8__k2, p_reaction_9__k1, p_species_5, p_species_6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_species_1, x_species_2, x_species_3, x_species_4
+[ Info: Parameters: c_species_1, c_species_2, c_species_3, c_species_4, p_parameter_1, p_parameter_2, p_reaction_12__v, p_reaction_13__v, p_reaction_1__k1, p_reaction_2__parameter_8, p_reaction_3__k1, p_reaction_8__k1, p_reaction_8__k2, p_reaction_9__k1, p_species_5, p_species_6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPt, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Cdk1CycB, x_APC, x_CycB
+[ Info: Parameters: p_AK, p_AP, p_Acdc, p_Adeg, p_Awee, p_BK, p_BP, p_Bcdc, p_Bdeg, p_Bwee, p_EC50K, p_EC50P, p_EC50apc, p_EC50cdc, p_EC50wee, p_Ks
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Cdk1CycB, x_APC, x_CycB
+[ Info: Parameters: c_APC, c_CycB, p_AK, p_AP, p_Acdc, p_Adeg, p_Awee, p_BK, p_BP, p_Bcdc, p_Bdeg, p_Bwee, p_EC50K, p_EC50P, p_EC50apc, p_EC50cdc, p_EC50wee, p_Ks
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Cdk1CycB, x_APC, x_CycB
+[ Info: Parameters: c_APC, c_Cdk1CycB, c_CycB, p_AK, p_AP, p_Acdc, p_Adeg, p_Awee, p_BK, p_BP, p_Bcdc, p_Bdeg, p_Bwee, p_EC50K, p_EC50P, p_EC50apc, p_EC50cdc, p_EC50wee, p_Ks
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_LT, x_RT, x_m, x_Lm, x_Rm, x_SL
+[ Info: Parameters: p_k1, p_k10, p_k11, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_LT, x_RT, x_m, x_Lm, x_Rm, x_SL
+[ Info: Parameters: c_Lm, c_Rm, c_SL, c_m, p_k1, p_k10, p_k11, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_LT, x_RT, x_m, x_Lm, x_Rm, x_SL
+[ Info: Parameters: c_LT, c_Lm, c_RT, c_Rm, c_SL, c_T, c_m, p_k1, p_k10, p_k11, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v
+[ Info: Parameters: p_Beta, p_a, p_d, p_eta, p_k, p_r, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v
+[ Info: Parameters: c_y, p_Beta, p_a, p_d, p_eta, p_k, p_r, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v
+[ Info: Parameters: c_v, c_x, c_y, p_Beta, p_a, p_d, p_eta, p_k, p_r, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPt, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_H2_HMPt, x_H2_HMPterinPP, x_p_ABA, x_H2_Pteroate, x_DHF, x_THF, x_CH2_THF
+[ Info: Parameters: c_CH2_THF, c_DHF, c_H2_HMPt, c_H2_HMPterinPP, c_H2_Pteroate, c_THF, c_p_ABA, p_ATP, p_CH2_THF_drain__Km, p_CH2_THF_drain__V, p_FolA__k1, p_FolC__k1, p_FolK__k1, p_FolP__k1, p_GlyA__k1, p_GlyA__k2, p_Glycine, p_H2_HMPt_production__v, p_L_Glutamate, p_L_serine, p_NADPH, p_PanB__k1, p_THF_drain__Km, p_THF_drain__V, p_p_ABA_production__v
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Pi, x_RasGTP, x_RasGTP_minus_NF1, x_RasGTP_minus_NF1_star_, x_RasGDP_minus_NF1_Pi, x_RasGDP_NF1, x_RasGDP, x_NF1
+[ Info: Parameters: p_GAP_dissociation__kb, p_GAP_dissociation__kf, p_GTP_hydrolysis_sbo_1_sbc___kb, p_GTP_hydrolysis_sbo_1_sbc___kf, p_GTP_hydrolysis_sbo_2_sbc___kb, p_GTP_hydrolysis_sbo_2_sbc___kf, p_NF1_binding__kb, p_NF1_binding__kf, p_Ras_activation__kb, p_Ras_activation__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Pi, x_RasGTP, x_RasGTP_minus_NF1, x_RasGTP_minus_NF1_star_, x_RasGDP_minus_NF1_Pi, x_RasGDP_NF1, x_RasGDP, x_NF1
+[ Info: Parameters: c_NF1, c_RasGDP, c_RasGDP_NF1, c_RasGDP_minus_NF1_Pi, c_RasGTP, c_RasGTP_minus_NF1, c_RasGTP_minus_NF1_star_, p_GAP_dissociation__kb, p_GAP_dissociation__kf, p_GTP_hydrolysis_sbo_1_sbc___kb, p_GTP_hydrolysis_sbo_1_sbc___kf, p_GTP_hydrolysis_sbo_2_sbc___kb, p_GTP_hydrolysis_sbo_2_sbc___kf, p_NF1_binding__kb, p_NF1_binding__kf, p_Ras_activation__kb, p_Ras_activation__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Pi, x_RasGTP, x_RasGTP_minus_NF1, x_RasGTP_minus_NF1_star_, x_RasGDP_minus_NF1_Pi, x_RasGDP_NF1, x_RasGDP, x_NF1
+[ Info: Parameters: c_NF1, c_Pi, c_RasGDP, c_RasGDP_NF1, c_RasGDP_minus_NF1_Pi, c_RasGTP, c_RasGTP_minus_NF1, c_RasGTP_minus_NF1_star_, p_GAP_dissociation__kb, p_GAP_dissociation__kf, p_GTP_hydrolysis_sbo_1_sbc___kb, p_GTP_hydrolysis_sbo_1_sbc___kf, p_GTP_hydrolysis_sbo_2_sbc___kb, p_GTP_hydrolysis_sbo_2_sbc___kf, p_NF1_binding__kb, p_NF1_binding__kf, p_Ras_activation__kb, p_Ras_activation__kf
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Normal_Th_cells, x_Pathogen_Virus, x_Single_Infected_Th_Cells, x_Recombinant_Virus, x_Double_Infected_Th_Cells
+[ Info: Parameters: p_a, p_alpha, p_b, p_beta, p_c, p_d, p_k, p_lamda, p_q, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Normal_Th_cells, x_Pathogen_Virus, x_Single_Infected_Th_Cells, x_Recombinant_Virus, x_Double_Infected_Th_Cells
+[ Info: Parameters: c_Double_Infected_Th_Cells, c_Single_Infected_Th_Cells, p_a, p_alpha, p_b, p_beta, p_c, p_d, p_k, p_lamda, p_q, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Normal_Th_cells, x_Pathogen_Virus, x_Single_Infected_Th_Cells, x_Recombinant_Virus, x_Double_Infected_Th_Cells
+[ Info: Parameters: c_Double_Infected_Th_Cells, c_Normal_Th_cells, c_Pathogen_Virus, c_Recombinant_Virus, c_Single_Infected_Th_Cells, p_a, p_alpha, p_b, p_beta, p_c, p_d, p_k, p_lamda, p_q, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: p_K_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: c_I_a, c_I_h, c_R_h, p_K_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: c_I_a, c_I_h, c_R_h, c_S_a, c_S_h, p_K_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: p_M_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_m_a, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: c_I_a, c_I_h, c_R_h, p_M_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_m_a, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_a, x_I_a, x_S_h, x_I_h, x_R_h
+[ Info: Parameters: c_I_a, c_I_h, c_R_h, c_S_a, c_S_h, p_M_a, p_beta_a, p_beta_h, p_delta_a, p_delta_h, p_gamma, p_m_a, p_mu_a, p_mu_h, p_pi_h, p_r_a
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_U_H, x_U_E, x_U_I, x_U_R, x_V, x_IFN, x_K
+[ Info: Parameters: p_Metabolite_0_0, p_Metabolite_6_0, p_a_I, p_delta_H, p_delta_I, p_delta_IFN, p_delta_K, p_delta_R, p_delta_V, p_k_E, p_k_I, p_k_R, p_p_V, p_phi_K, p_q_K
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_U_H, x_U_E, x_U_I, x_U_R, x_V, x_IFN, x_K
+[ Info: Parameters: c_U_E, c_U_I, c_U_R, p_Metabolite_0_0, p_Metabolite_6_0, p_a_I, p_delta_H, p_delta_I, p_delta_IFN, p_delta_K, p_delta_R, p_delta_V, p_k_E, p_k_I, p_k_R, p_p_V, p_phi_K, p_q_K
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_U_H, x_U_E, x_U_I, x_U_R, x_V, x_IFN, x_K
+[ Info: Parameters: c_IFN, c_K, c_U_E, c_U_H, c_U_I, c_U_R, c_V, p_Metabolite_0_0, p_Metabolite_6_0, p_a_I, p_delta_H, p_delta_I, p_delta_IFN, p_delta_K, p_delta_R, p_delta_V, p_k_E, p_k_I, p_k_R, p_p_V, p_phi_K, p_q_K
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V
+[ Info: Parameters: p_D, p_R, p_beta, p_c, p_pstar, p_r_T_Tmax, p_r_T_d, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V
+[ Info: Parameters: c_I, c_V, p_D, p_R, p_beta, p_c, p_pstar, p_r_T_Tmax, p_r_T_d, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V
+[ Info: Parameters: c_I, c_T, c_V, p_D, p_R, p_beta, p_c, p_pstar, p_r_T_Tmax, p_r_T_d, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: c_I_a, c_I_b, c_S_b, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: c_I_a, c_I_b, c_S_b, c_S_h, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: p_H_b, p_H_bh, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: c_I_a, c_I_b, c_S_b, p_H_b, p_H_bh, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S_b, x_I_b, x_S_h, x_I_a
+[ Info: Parameters: c_I_a, c_I_b, c_S_b, c_S_h, p_H_b, p_H_bh, p_ModelValue_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Osteocytes__S, x_Pre_Osteoblasts__P, x_Osteoblasts__B, x_Osteoclasts__C, x_Bone_volume__z
+[ Info: Parameters: p_K_S, p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_beta_1, p_beta_2, p_beta_3, p_delta, p_epsilon, p_g_22, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Osteocytes__S, x_Pre_Osteoblasts__P, x_Osteoblasts__B, x_Osteoclasts__C, x_Bone_volume__z
+[ Info: Parameters: c_Osteoblasts__B, c_Pre_Osteoblasts__P, p_K_S, p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_beta_1, p_beta_2, p_beta_3, p_delta, p_epsilon, p_g_22, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Osteocytes__S, x_Pre_Osteoblasts__P, x_Osteoblasts__B, x_Osteoclasts__C, x_Bone_volume__z
+[ Info: Parameters: c_Bone_volume__z, c_Osteoblasts__B, c_Osteoclasts__C, c_Osteocytes__S, c_Pre_Osteoblasts__P, p_K_S, p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_beta_1, p_beta_2, p_beta_3, p_delta, p_epsilon, p_g_22, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S_d, x_E_d, x_I_d, x_R_d, x_S_h, x_E_h, x_I_h, x_R_h
+[ Info: Parameters: p_A, p_B, p_beta, p_beta_dh, p_gamma, p_gamma_h, p_k, p_k_h, p_lambda, p_lambda_h, p_m, p_m_h, p_mu, p_mu_h, p_sigma, p_sigma_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_S_d, x_E_d, x_I_d, x_R_d, x_S_h, x_E_h, x_I_h, x_R_h
+[ Info: Parameters: c_E_d, c_E_h, c_I_d, c_I_h, c_R_d, c_R_h, p_A, p_B, p_beta, p_beta_dh, p_gamma, p_gamma_h, p_k, p_k_h, p_lambda, p_lambda_h, p_m, p_m_h, p_mu, p_mu_h, p_sigma, p_sigma_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_S_d, x_E_d, x_I_d, x_R_d, x_S_h, x_E_h, x_I_h, x_R_h
+[ Info: Parameters: c_E_d, c_E_h, c_I_d, c_I_h, c_R_d, c_R_h, c_S_d, c_S_h, p_A, p_B, p_beta, p_beta_dh, p_gamma, p_gamma_h, p_k, p_k_h, p_lambda, p_lambda_h, p_m, p_m_h, p_mu, p_mu_h, p_sigma, p_sigma_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: p_K1, p_K2, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_VM1, p_VM3, p_kd, p_vd, p_vi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: c_M, c_X, p_K1, p_K2, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_VM1, p_VM3, p_kd, p_vd, p_vi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_M, x_X
+[ Info: Parameters: c_C, c_M, c_X, p_K1, p_K2, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_VM1, p_VM3, p_kd, p_vd, p_vi
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V, x_N, x_H
+[ Info: Parameters: p_ai, p_an, p_at, p_av, p_beta, p_delta, p_g, p_gamma, p_rho, p_ui, p_un, p_ut, p_uv
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V, x_N, x_H
+[ Info: Parameters: c_H, c_I, c_N, c_V, p_ai, p_an, p_at, p_av, p_beta, p_delta, p_g, p_gamma, p_rho, p_ui, p_un, p_ut, p_uv
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_V, x_N, x_H
+[ Info: Parameters: c_H, c_I, c_N, c_T, c_V, p_ai, p_an, p_at, p_av, p_beta, p_delta, p_g, p_gamma, p_rho, p_ui, p_un, p_ut, p_uv
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v, x_z
+[ Info: Parameters: p_a, p_b, p_c, p_d, p_e, p_m, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v, x_z
+[ Info: Parameters: c_v, c_x, c_y, p_a, p_b, p_c, p_d, p_e, p_m, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_v, x_z
+[ Info: Parameters: c_v, c_x, c_y, c_z, p_a, p_b, p_c, p_d, p_e, p_m, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_I, x_R
+[ Info: Parameters: p_Ie, p_K, p_a, p_a0, p_b, p_f, p_u, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_I, x_R
+[ Info: Parameters: c_R, p_Ie, p_K, p_a, p_a0, p_b, p_f, p_u, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_I, x_R
+[ Info: Parameters: c_C, c_I, c_R, p_Ie, p_K, p_a, p_a0, p_b, p_f, p_u, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_A_T, x_R, x_RC
+[ Info: Parameters: p_V_c, p_k_deg, p_k_el, p_k_int, p_k_off, p_k_on, p_k_pt, p_k_syn, p_k_tp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_A_T, x_R, x_RC
+[ Info: Parameters: c_R, c_RC, p_V_c, p_k_deg, p_k_el, p_k_int, p_k_off, p_k_on, p_k_pt, p_k_syn, p_k_tp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_A_T, x_R, x_RC
+[ Info: Parameters: c_A_T, c_C, c_R, c_RC, p_V_c, p_k_deg, p_k_el, p_k_int, p_k_off, p_k_on, p_k_pt, p_k_syn, p_k_tp
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_U, x_I, x_M, x_E, x_V
+[ Info: Parameters: p_K, p_b, p_de, p_delta, p_dt, p_du, p_dv, p_he, p_hu, p_hv, p_m, p_pe, p_pm, p_r, p_w
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_U, x_I, x_M, x_E, x_V
+[ Info: Parameters: c_I, c_V, p_K, p_b, p_de, p_delta, p_dt, p_du, p_dv, p_he, p_hu, p_hv, p_m, p_pe, p_pm, p_r, p_w
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_U, x_I, x_M, x_E, x_V
+[ Info: Parameters: c_E, c_I, c_M, c_U, c_V, p_K, p_b, p_de, p_delta, p_dt, p_du, p_dv, p_he, p_hu, p_hv, p_m, p_pe, p_pm, p_r, p_w
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_H1, x_H2, x_M1, x_M2
+[ Info: Parameters: p_ah1, p_ah2, p_am1, p_am2, p_eh1, p_eh2, p_em1, p_em2, p_m1, p_m2, p_ph1, p_ph2, p_pm1, p_pm2, p_rm1, p_rm2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_H1, x_H2, x_M1, x_M2
+[ Info: Parameters: c_H2, c_M2, p_ah1, p_ah2, p_am1, p_am2, p_eh1, p_eh2, p_em1, p_em2, p_m1, p_m2, p_ph1, p_ph2, p_pm1, p_pm2, p_rm1, p_rm2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_H1, x_H2, x_M1, x_M2
+[ Info: Parameters: c_H1, c_H2, c_M1, c_M2, p_ah1, p_ah2, p_am1, p_am2, p_eh1, p_eh2, p_em1, p_em2, p_m1, p_m2, p_ph1, p_ph2, p_pm1, p_pm2, p_rm1, p_rm2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_T, x_D
+[ Info: Parameters: p_a, p_h1, p_h2, p_h3, p_h4, p_h5, p_p1, p_p2, p_q, p_r1, p_r2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_T, x_D
+[ Info: Parameters: c_D, c_T, p_a, p_h1, p_h2, p_h3, p_h4, p_h5, p_p1, p_p2, p_q, p_r1, p_r2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_T, x_D
+[ Info: Parameters: c_D, c_S, c_T, p_a, p_h1, p_h2, p_h3, p_h4, p_h5, p_p1, p_p2, p_q, p_r1, p_r2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_D
+[ Info: Parameters: p_a, p_g_0, p_h1, p_h2, p_h3, p_p_0, p_r_0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_D
+[ Info: Parameters: c_D, p_a, p_g_0, p_h1, p_h2, p_h3, p_p_0, p_r_0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_D
+[ Info: Parameters: c_D, c_S, p_a, p_g_0, p_h1, p_h2, p_h3, p_p_0, p_r_0
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_M_Tumor_Cells, x_N_CTL, x_Z_THL
+[ Info: Parameters: p_alpha_1, p_alpha_2, p_d_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M_Tumor_Cells, x_N_CTL, x_Z_THL
+[ Info: Parameters: c_Z_THL, p_alpha_1, p_alpha_2, p_d_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M_Tumor_Cells, x_N_CTL, x_Z_THL
+[ Info: Parameters: c_M_Tumor_Cells, c_N_CTL, c_Z_THL, p_alpha_1, p_alpha_2, p_d_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Tumor_Cells, x_y_Effector_Cells, x_z_Helper_T_Cells
+[ Info: Parameters: p_alpha, p_beta, p_delta_1, p_delta_2, p_omega_1, p_omega_2, p_rho, p_sigma_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Tumor_Cells, x_y_Effector_Cells, x_z_Helper_T_Cells
+[ Info: Parameters: c_y_Effector_Cells, p_alpha, p_beta, p_delta_1, p_delta_2, p_omega_1, p_omega_2, p_rho, p_sigma_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Tumor_Cells, x_y_Effector_Cells, x_z_Helper_T_Cells
+[ Info: Parameters: c_x_Tumor_Cells, c_y_Effector_Cells, c_z_Helper_T_Cells, p_alpha, p_beta, p_delta_1, p_delta_2, p_omega_1, p_omega_2, p_rho, p_sigma_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C_free, x_R_A, x_R_B, x_RC_A, x_RC_B, x_RC_AB, x_AP, x_AD
+[ Info: Parameters: p_V, p_k_12, p_k_21, p_k_a, p_k_deg_A, p_k_deg_B, p_k_el, p_k_int_A, p_k_int_AB, p_k_int_B, p_k_off_1, p_k_off_2, p_k_off_3, p_k_off_4, p_k_on_1, p_k_on_2, p_k_on_3, p_k_on_4, p_k_syn_A, p_k_syn_B
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_C_free, x_R_A, x_R_B, x_RC_A, x_RC_B, x_RC_AB, x_AP, x_AD
+[ Info: Parameters: c_AD, c_RC_A, c_RC_AB, c_RC_B, c_R_A, c_R_B, p_V, p_k_12, p_k_21, p_k_a, p_k_deg_A, p_k_deg_B, p_k_el, p_k_int_A, p_k_int_AB, p_k_int_B, p_k_off_1, p_k_off_2, p_k_off_3, p_k_off_4, p_k_on_1, p_k_on_2, p_k_on_3, p_k_on_4, p_k_syn_A, p_k_syn_B
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_C_free, x_R_A, x_R_B, x_RC_A, x_RC_B, x_RC_AB, x_AP, x_AD
+[ Info: Parameters: c_AD, c_AP, c_C_free, c_RC_A, c_RC_AB, c_RC_B, c_R_A, c_R_B, p_V, p_k_12, p_k_21, p_k_a, p_k_deg_A, p_k_deg_B, p_k_el, p_k_int_A, p_k_int_AB, p_k_int_B, p_k_off_1, p_k_off_2, p_k_off_3, p_k_off_4, p_k_on_1, p_k_on_2, p_k_on_3, p_k_on_4, p_k_syn_A, p_k_syn_B
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_T_1, x_T_2, x_E_1_Innate, x_E_2_Adaptive
+[ Info: Parameters: p_a, p_b, p_beta, p_c_1, p_c_2, p_c_3, p_c_4, p_c_5, p_d_1, p_d_2, p_d_3, p_mu, p_nu, p_p, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T_1, x_T_2, x_E_1_Innate, x_E_2_Adaptive
+[ Info: Parameters: c_T_2, p_a, p_b, p_beta, p_c_1, p_c_2, p_c_3, p_c_4, p_c_5, p_d_1, p_d_2, p_d_3, p_mu, p_nu, p_p, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T_1, x_T_2, x_E_1_Innate, x_E_2_Adaptive
+[ Info: Parameters: c_E_1_Innate, c_E_2_Adaptive, c_T_1, c_T_2, p_a, p_b, p_beta, p_c_1, p_c_2, p_c_3, p_c_4, p_c_5, p_d_1, p_d_2, p_d_3, p_mu, p_nu, p_p, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_E, x_T, x_P, x_A
+[ Info: Parameters: p_a1, p_a2, p_a3, p_b1, p_b2, p_d, p_e, p_k1, p_k2, p_k3, p_k4, p_u1, p_u2, p_u3, p_u4, p_u5, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_E, x_T, x_P, x_A
+[ Info: Parameters: c_A, c_P, p_a1, p_a2, p_a3, p_b1, p_b2, p_d, p_e, p_k1, p_k2, p_k3, p_k4, p_u1, p_u2, p_u3, p_u4, p_u5, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_C, x_E, x_T, x_P, x_A
+[ Info: Parameters: c_A, c_C, c_E, c_P, c_T, p_a1, p_a2, p_a3, p_b1, p_b2, p_d, p_e, p_k1, p_k2, p_k3, p_k4, p_u1, p_u2, p_u3, p_u4, p_u5, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_A, x_D, x_L, x_T
+[ Info: Parameters: p_a, p_da, p_dl, p_ds, p_k1, p_k2, p_pa, p_pl, p_ps, p_ud, p_ut, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_A, x_D, x_L, x_T
+[ Info: Parameters: c_A, c_D, c_L, c_T, p_a, p_da, p_dl, p_ds, p_k1, p_k2, p_pa, p_pl, p_ps, p_ud, p_ut, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_A, x_D, x_L, x_T
+[ Info: Parameters: c_A, c_D, c_L, c_S, c_T, p_a, p_da, p_dl, p_ds, p_k1, p_k2, p_pa, p_pl, p_ps, p_ud, p_ut, p_y
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Normal_Hematopoietic_Stem_Cell, x_y_Leukemic_Cell
+[ Info: Parameters: p_A, p_B, p_C, p_a, p_b, p_c
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Normal_Hematopoietic_Stem_Cell, x_y_Leukemic_Cell
+[ Info: Parameters: c_y_Leukemic_Cell, p_A, p_B, p_C, p_a, p_b, p_c
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x_Normal_Hematopoietic_Stem_Cell, x_y_Leukemic_Cell
+[ Info: Parameters: c_x_Normal_Hematopoietic_Stem_Cell, c_y_Leukemic_Cell, p_A, p_B, p_C, p_a, p_b, p_c
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_z
+[ Info: Parameters: p_A, p_B, p_C, p_G, p_a, p_b, p_c, p_epsilon, p_g, p_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_z
+[ Info: Parameters: c_y, c_z, p_A, p_B, p_C, p_G, p_a, p_b, p_c, p_epsilon, p_g, p_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_y, x_z
+[ Info: Parameters: c_x, c_y, c_z, p_A, p_B, p_C, p_G, p_a, p_b, p_c, p_epsilon, p_g, p_h
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_R, x_S, x_C
+[ Info: Parameters: p_a1, p_a2, p_fk, p_rk, p_u, p_v1, p_v2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_R, x_S, x_C
+[ Info: Parameters: c_C, c_R, c_S, p_a1, p_a2, p_fk, p_rk, p_u, p_v1, p_v2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_A, x_R, x_S, x_C
+[ Info: Parameters: c_A, c_C, c_R, c_S, p_a1, p_a2, p_fk, p_rk, p_u, p_v1, p_v2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_normalized_normal_cell_n, x_normalized_pre_cancer_cell_g, x_normalized_cancer_cell_a
+[ Info: Parameters: p_K, p_K_A, p_beta_1, p_beta_2, p_beta_3, p_beta_4, p_beta_5, p_beta_6, p_delta, p_mu_A, p_mu_G, p_mu_N, p_r_A, p_r_G, p_r_N, p_xi, p_xi_A, p_xi_G
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_normalized_normal_cell_n, x_normalized_pre_cancer_cell_g, x_normalized_cancer_cell_a
+[ Info: Parameters: c_normalized_cancer_cell_a, p_K, p_K_A, p_beta_1, p_beta_2, p_beta_3, p_beta_4, p_beta_5, p_beta_6, p_delta, p_mu_A, p_mu_G, p_mu_N, p_r_A, p_r_G, p_r_N, p_xi, p_xi_A, p_xi_G
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_normalized_normal_cell_n, x_normalized_pre_cancer_cell_g, x_normalized_cancer_cell_a
+[ Info: Parameters: c_normalized_cancer_cell_a, c_normalized_normal_cell_n, c_normalized_pre_cancer_cell_g, p_K, p_K_A, p_beta_1, p_beta_2, p_beta_3, p_beta_4, p_beta_5, p_beta_6, p_delta, p_mu_A, p_mu_G, p_mu_N, p_r_A, p_r_G, p_r_N, p_xi, p_xi_A, p_xi_G
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_X_Complex, x_P_Perforin, x_C_Cancer_Uncomplexed, x_T_ast
+[ Info: Parameters: p_ModelValue_11, p_k, p_k_1, p_k_2, p_k_3, p_k_4, p_k_5, p_k_m_1, p_k_m_2, p_k_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_X_Complex, x_P_Perforin, x_C_Cancer_Uncomplexed, x_T_ast
+[ Info: Parameters: c_C_Cancer_Uncomplexed, c_P_Perforin, c_T_ast, p_ModelValue_11, p_k, p_k_1, p_k_2, p_k_3, p_k_4, p_k_5, p_k_m_1, p_k_m_2, p_k_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_X_Complex, x_P_Perforin, x_C_Cancer_Uncomplexed, x_T_ast
+[ Info: Parameters: c_C_Cancer_Uncomplexed, c_P_Perforin, c_T_ast, c_X_Complex, p_ModelValue_11, p_k, p_k_1, p_k_2, p_k_3, p_k_4, p_k_5, p_k_m_1, p_k_m_2, p_k_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3, x_s4, x_release, x_shedding
+[ Info: Parameters: p_k_deg__k8, p_k_endo__k1, p_k_exo__k2, p_k_golgi__k3, p_k_le__k6, p_k_lys__k7, p_k_shed__k4, p_s6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3, x_s4, x_release, x_shedding
+[ Info: Parameters: c_release, c_s2, c_s3, c_s4, c_shedding, p_k_deg__k8, p_k_endo__k1, p_k_exo__k2, p_k_golgi__k3, p_k_le__k6, p_k_lys__k7, p_k_shed__k4, p_s6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_s1, x_s2, x_s3, x_s4, x_release, x_shedding
+[ Info: Parameters: c_release, c_s1, c_s2, c_s3, c_s4, c_shedding, p_k_deg__k8, p_k_endo__k1, p_k_exo__k2, p_k_golgi__k3, p_k_le__k6, p_k_lys__k7, p_k_shed__k4, p_s6
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_BMAL1, x_ROR, x_REV, x_DBP, x_E4BP4, x_CRY, x_PER, x_PERCRY
+[ Info: Parameters: p_ModelValue_0, p_ModelValue_1, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_8, p_gamma_E4, p_gamma_bp, p_gamma_c, p_gamma_cp, p_gamma_db, p_gamma_p, p_gamma_pc, p_gamma_rev, p_gamma_ror, p_k_D
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_BMAL1, x_ROR, x_REV, x_DBP, x_E4BP4, x_CRY, x_PER, x_PERCRY
+[ Info: Parameters: c_CRY, c_DBP, c_E4BP4, c_PER, c_PERCRY, c_REV, c_ROR, p_ModelValue_0, p_ModelValue_1, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_8, p_gamma_E4, p_gamma_bp, p_gamma_c, p_gamma_cp, p_gamma_db, p_gamma_p, p_gamma_pc, p_gamma_rev, p_gamma_ror, p_k_D
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_BMAL1, x_ROR, x_REV, x_DBP, x_E4BP4, x_CRY, x_PER, x_PERCRY
+[ Info: Parameters: c_BMAL1, c_CRY, c_DBP, c_E4BP4, c_PER, c_PERCRY, c_REV, c_ROR, p_ModelValue_0, p_ModelValue_1, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_8, p_gamma_E4, p_gamma_bp, p_gamma_c, p_gamma_cp, p_gamma_db, p_gamma_p, p_gamma_pc, p_gamma_rev, p_gamma_ror, p_k_D
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_C1, x_C2, x_A, x_T
+[ Info: Parameters: p_alpha_1, p_alpha_2, p_beta, p_delta, p_epsilon, p_gamma_1, p_gamma_2, p_gamma_3, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_C1, x_C2, x_A, x_T
+[ Info: Parameters: c_A, c_C1, c_C2, c_T, p_alpha_1, p_alpha_2, p_beta, p_delta, p_epsilon, p_gamma_1, p_gamma_2, p_gamma_3, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_C1, x_C2, x_A, x_T
+[ Info: Parameters: c_A, c_C1, c_C2, c_M, c_T, p_alpha_1, p_alpha_2, p_beta, p_delta, p_epsilon, p_gamma_1, p_gamma_2, p_gamma_3, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_C, x_V_C
+[ Info: Parameters: p_K, p_alpha, p_mu, p_phi_tilde, p_r, p_r_tilde
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_C, x_V_C
+[ Info: Parameters: c_C, c_V_C, p_K, p_alpha, p_mu, p_phi_tilde, p_r, p_r_tilde
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_C, x_V_C
+[ Info: Parameters: c_C, c_S, c_V_C, p_K, p_alpha, p_mu, p_phi_tilde, p_r, p_r_tilde
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_X_1, x_X_2, x_X_3, x_X_4
+[ Info: Parameters: p_K_1, p_K_2_minus, p_K_2_plus, p_K_3_2, p_K_3_3, p_K_4, p_K_5, p_a_0, p_a_1, p_a_2_minus, p_a_2_plus, p_a_3, p_a_4, p_a_5, p_b, p_b2f, p_b2r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_X_1, x_X_2, x_X_3, x_X_4
+[ Info: Parameters: c_X_2, c_X_3, c_X_4, p_K_1, p_K_2_minus, p_K_2_plus, p_K_3_2, p_K_3_3, p_K_4, p_K_5, p_a_0, p_a_1, p_a_2_minus, p_a_2_plus, p_a_3, p_a_4, p_a_5, p_b, p_b2f, p_b2r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_X_1, x_X_2, x_X_3, x_X_4
+[ Info: Parameters: c_X_1, c_X_2, c_X_3, c_X_4, p_K_1, p_K_2_minus, p_K_2_plus, p_K_3_2, p_K_3_3, p_K_4, p_K_5, p_a_0, p_a_1, p_a_2_minus, p_a_2_plus, p_a_3, p_a_4, p_a_5, p_b, p_b2f, p_b2r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_V, x_V_e, x_I, x_R
+[ Info: Parameters: p_A, p_ModelValue_3, p_ModelValue_5, p_beta, p_gamma, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_V, x_V_e, x_I, x_R
+[ Info: Parameters: c_I, c_R, c_V, c_V_e, p_A, p_ModelValue_3, p_ModelValue_5, p_beta, p_gamma, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_S, x_V, x_V_e, x_I, x_R
+[ Info: Parameters: c_I, c_R, c_S, c_V, c_V_e, p_A, p_ModelValue_3, p_ModelValue_5, p_beta, p_gamma, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_x0, x_x1, x_y0, x_y1, x_a, x_s
+[ Info: Parameters: p_Ax, p_ModelValue_1, p_ModelValue_15, p_ModelValue_16, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ax, p_dx0, p_dx1, p_ea, p_es, p_inflammation, p_rm, p_rs, p_rx, p_ry
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_x0, x_x1, x_y0, x_y1, x_a, x_s
+[ Info: Parameters: c_a, c_x1, c_y0, c_y1, p_Ax, p_ModelValue_1, p_ModelValue_15, p_ModelValue_16, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ax, p_dx0, p_dx1, p_ea, p_es, p_inflammation, p_rm, p_rs, p_rx, p_ry
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_x0, x_x1, x_y0, x_y1, x_a, x_s
+[ Info: Parameters: c_a, c_s, c_x0, c_x1, c_y0, c_y1, p_Ax, p_ModelValue_1, p_ModelValue_15, p_ModelValue_16, p_ModelValue_2, p_ModelValue_3, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ax, p_dx0, p_dx1, p_ea, p_es, p_inflammation, p_rm, p_rs, p_rx, p_ry
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_TV, x_U, x_nTeff, x_dTeff, x_PDL1, x_TVd
+[ Info: Parameters: p_K_D, p_Kpdl, p_Ktcd, p_S_L, p_S_R, p_TVmax, p_alpha, p_d0, p_delta, p_kLN, p_k_el, p_kapo, p_kdif, p_kpdl, p_kpro, p_mAb, p_mu, p_n_e, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_TV, x_U, x_nTeff, x_dTeff, x_PDL1, x_TVd
+[ Info: Parameters: c_PDL1, c_TVd, c_U, c_dTeff, p_K_D, p_Kpdl, p_Ktcd, p_S_L, p_S_R, p_TVmax, p_alpha, p_d0, p_delta, p_kLN, p_k_el, p_kapo, p_kdif, p_kpdl, p_kpro, p_mAb, p_mu, p_n_e, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_TV, x_U, x_nTeff, x_dTeff, x_PDL1, x_TVd
+[ Info: Parameters: c_PDL1, c_TV, c_TVd, c_U, c_dTeff, c_nTeff, p_K_D, p_Kpdl, p_Ktcd, p_S_L, p_S_R, p_TVmax, p_alpha, p_d0, p_delta, p_kLN, p_k_el, p_kapo, p_kdif, p_kpdl, p_kpro, p_mAb, p_mu, p_n_e, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK
+[ Info: Parameters: p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK
+[ Info: Parameters: c_p52, p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK
+[ Info: Parameters: c_NIK, c_p100, c_p52, p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_p100_NIK
+[ Info: Parameters: p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_p100_NIK
+[ Info: Parameters: c_NIK, c_p100_NIK, c_p52, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_p100_NIK
+[ Info: Parameters: c_NIK, c_p100, c_p100_NIK, c_p52, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd
+[ Info: Parameters: p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__Km, p_IkBd_degradation_by_NIK__kcat, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd
+[ Info: Parameters: c_IkBd, c_p52, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__Km, p_IkBd_degradation_by_NIK__kcat, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd
+[ Info: Parameters: c_IkBd, c_NIK, c_p100, c_p52, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__Km, p_IkBd_degradation_by_NIK__kcat, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__Km, p_p100_processing__kcat, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK
+[ Info: Parameters: p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK
+[ Info: Parameters: c_IkBd, c_IkBd_NIK, c_NIK, c_p100_NIK, c_p52, p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK
+[ Info: Parameters: c_IkBd, c_IkBd_NIK, c_NIK, c_p100, c_p100_NIK, c_p52, p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__k1, p_p100_processing__k1, p_p100t, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK, x_RelB, x_RelB_p52
+[ Info: Parameters: p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_RelB_Expression__Kd, p_RelB_Expression__k, p_RelB_degradation__k1, p_RelB_p52_Binding__k1, p_RelB_p52_Binding__k2, p_RelB_p52_degradation__k1, p_canon, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__Kd, p_p100_mRNA_Expressions__k, p_p100_processing__k1, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK, x_RelB, x_RelB_p52
+[ Info: Parameters: c_IkBd, c_IkBd_NIK, c_NIK, c_RelB, c_RelB_p52, c_p100_NIK, c_p52, p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_RelB_Expression__Kd, p_RelB_Expression__k, p_RelB_degradation__k1, p_RelB_p52_Binding__k1, p_RelB_p52_Binding__k2, p_RelB_p52_degradation__k1, p_canon, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__Kd, p_p100_mRNA_Expressions__k, p_p100_processing__k1, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_p100, x_p52, x_NIK, x_IkBd, x_IkBd_NIK, x_p100_NIK, x_RelB, x_RelB_p52
+[ Info: Parameters: c_IkBd, c_IkBd_NIK, c_NIK, c_RelB, c_RelB_p52, c_p100, c_p100_NIK, c_p52, p_IkBd_NIK_binding__k1, p_IkBd_NIK_binding__k2, p_IkBd_degradation__k1, p_IkBd_degradation_by_NIK__k1, p_RelB_Expression__Kd, p_RelB_Expression__k, p_RelB_degradation__k1, p_RelB_p52_Binding__k1, p_RelB_p52_Binding__k2, p_RelB_p52_degradation__k1, p_canon, p_p100_NIK_binding__k1, p_p100_NIK_binding__k2, p_p100_degradation__k1, p_p100_dimerization__k1, p_p100_dimerization__k2, p_p100_mRNA_Expressions__Kd, p_p100_mRNA_Expressions__k, p_p100_processing__k1, p_p52_degradation__k1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_1, x_T_2, x_V
+[ Info: Parameters: p_N, p_T_max, p_k_1, p_k_2, p_mu_T, p_mu_V, p_mu_b, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_1, x_T_2, x_V
+[ Info: Parameters: c_T_1, c_T_2, c_V, p_N, p_T_max, p_k_1, p_k_2, p_mu_T, p_mu_V, p_mu_b, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_1, x_T_2, x_V
+[ Info: Parameters: c_T, c_T_1, c_T_2, c_V, p_N, p_T_max, p_k_1, p_k_2, p_mu_T, p_mu_V, p_mu_b, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_i, x_V_I, x_V_NI
+[ Info: Parameters: p_N, p_c, p_delta, p_delta1, p_k, p_lambda, p_np
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_i, x_V_I, x_V_NI
+[ Info: Parameters: c_T_i, c_V_NI, p_N, p_c, p_delta, p_delta1, p_k, p_lambda, p_np
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_T_i, x_V_I, x_V_NI
+[ Info: Parameters: c_T, c_T_i, c_V_I, c_V_NI, p_N, p_c, p_delta, p_delta1, p_k, p_lambda, p_np
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C_Uninfected_CD4, x_I_Infected_CD4, x_F_CTL, x_V_Virus
+[ Info: Parameters: p_C_ast, p_N, p_a, p_b, p_beta, p_e, p_k, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C_Uninfected_CD4, x_I_Infected_CD4, x_F_CTL, x_V_Virus
+[ Info: Parameters: c_F_CTL, c_I_Infected_CD4, p_C_ast, p_N, p_a, p_b, p_beta, p_e, p_k, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C_Uninfected_CD4, x_I_Infected_CD4, x_F_CTL, x_V_Virus
+[ Info: Parameters: c_C_Uninfected_CD4, c_F_CTL, c_I_Infected_CD4, c_V_Virus, p_C_ast, p_N, p_a, p_b, p_beta, p_e, p_k, p_lambda, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T_Tumor_Cells, x_L_CD8_T_Cells, x_D_Dendritic_Cells, x_H_CD4_T_Cells
+[ Info: Parameters: p_a_1, p_a_2, p_a_3, p_alpha_1, p_alpha_2, p_b_1__1, p_b_2__1, p_b_3__1, p_beta_1, p_beta_2, p_beta_3, p_e, p_u_1, p_u_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T_Tumor_Cells, x_L_CD8_T_Cells, x_D_Dendritic_Cells, x_H_CD4_T_Cells
+[ Info: Parameters: c_H_CD4_T_Cells, p_a_1, p_a_2, p_a_3, p_alpha_1, p_alpha_2, p_b_1__1, p_b_2__1, p_b_3__1, p_beta_1, p_beta_2, p_beta_3, p_e, p_u_1, p_u_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T_Tumor_Cells, x_L_CD8_T_Cells, x_D_Dendritic_Cells, x_H_CD4_T_Cells
+[ Info: Parameters: c_D_Dendritic_Cells, c_H_CD4_T_Cells, c_L_CD8_T_Cells, c_T_Tumor_Cells, p_a_1, p_a_2, p_a_3, p_alpha_1, p_alpha_2, p_b_1__1, p_b_2__1, p_b_3__1, p_beta_1, p_beta_2, p_beta_3, p_e, p_u_1, p_u_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Zombie, x_Removal
+[ Info: Parameters: p_alpha, p_beta, p_delta, p_p, p_zeta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Zombie, x_Removal
+[ Info: Parameters: c_Removal, c_Zombie, p_alpha, p_beta, p_delta, p_p, p_zeta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Zombie, x_Removal
+[ Info: Parameters: c_Removal, c_Susceptible, c_Zombie, p_alpha, p_beta, p_delta, p_p, p_zeta
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_U, x_V
+[ Info: Parameters: p_alpha, p_b, p_delta, p_g, p_gamma, p_p, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_U, x_V
+[ Info: Parameters: c_U, c_V, p_alpha, p_b, p_delta, p_g, p_gamma, p_p, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_L, x_U, x_V
+[ Info: Parameters: c_L, c_U, c_V, p_alpha, p_b, p_delta, p_g, p_gamma, p_p, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_B, x_P, x_A, x_T
+[ Info: Parameters: p_a, p_b, p_beta_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r, p_r_1, p_r_2, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_B, x_P, x_A, x_T
+[ Info: Parameters: c_P, p_a, p_b, p_beta_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r, p_r_1, p_r_2, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_B, x_P, x_A, x_T
+[ Info: Parameters: c_A, c_B, c_P, c_T, p_a, p_b, p_beta_1, p_k_1, p_k_2, p_mu_1, p_mu_2, p_r, p_r_1, p_r_2, p_u
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_u, x_y, x_z
+[ Info: Parameters: p_beta, p_gamma, p_lambda, p_mu_1, p_mu_2, p_mu_3, p_mu_4, p_nu, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_u, x_y, x_z
+[ Info: Parameters: c_u, c_y, p_beta, p_gamma, p_lambda, p_mu_1, p_mu_2, p_mu_3, p_mu_4, p_nu, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_x, x_u, x_y, x_z
+[ Info: Parameters: c_u, c_x, c_y, c_z, p_beta, p_gamma, p_lambda, p_mu_1, p_mu_2, p_mu_3, p_mu_4, p_nu, p_r, p_tau
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_m, x_h, x_c
+[ Info: Parameters: p_delta_c, p_delta_h, p_delta_m, p_kappa_c, p_kappa_m, p_mu_c, p_mu_m
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_m, x_h, x_c
+[ Info: Parameters: c_h, p_delta_c, p_delta_h, p_delta_m, p_kappa_c, p_kappa_m, p_mu_c, p_mu_m
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_m, x_h, x_c
+[ Info: Parameters: c_c, c_h, c_m, p_delta_c, p_delta_h, p_delta_m, p_kappa_c, p_kappa_m, p_mu_c, p_mu_m
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_u, x_v, x_w
+[ Info: Parameters: p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_gamma_1, p_k_1, p_k_2, p_k_3, p_k_4, p_mu_1, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_u, x_v, x_w
+[ Info: Parameters: c_u, c_v, p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_gamma_1, p_k_1, p_k_2, p_k_3, p_k_4, p_mu_1, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_u, x_v, x_w
+[ Info: Parameters: c_u, c_v, c_w, p_alpha_1, p_alpha_2, p_alpha_3, p_alpha_4, p_gamma_1, p_k_1, p_k_2, p_k_3, p_k_4, p_mu_1, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_VI, x_VNI
+[ Info: Parameters: p_alpha, p_beta, p_c, p_d1, p_d2, p_d3, p_k, p_n1, p_nr, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_VI, x_VNI
+[ Info: Parameters: c_I, c_T, c_VNI, p_alpha, p_beta, p_c, p_d1, p_d2, p_d3, p_k, p_n1, p_nr, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_T, x_I, x_VI, x_VNI
+[ Info: Parameters: c_I, c_T, c_VI, c_VNI, p_alpha, p_beta, p_c, p_d1, p_d2, p_d3, p_k, p_n1, p_nr, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_N, x_Z
+[ Info: Parameters: p_alpha, p_beta, p_d1, p_d2, p_k1, p_k2, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_N, x_Z
+[ Info: Parameters: c_Z, p_alpha, p_beta, p_d1, p_d2, p_k1, p_k2, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_M, x_N, x_Z
+[ Info: Parameters: c_M, c_N, c_Z, p_alpha, p_beta, p_d1, p_d2, p_k1, p_k2, p_q, p_r, p_s
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Population_of_Eggs, x_Population_of_Larvae, x_Population_of_Pupae
+[ Info: Parameters: p_Ar, p_K0, p_Me, p_Ml, p_Mp, p_Te, p_Tl, p_Tp, p_ep
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Population_of_Eggs, x_Population_of_Larvae, x_Population_of_Pupae
+[ Info: Parameters: c_Population_of_Larvae, c_Population_of_Pupae, p_Ar, p_K0, p_Me, p_Ml, p_Mp, p_Te, p_Tl, p_Tp, p_ep
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Population_of_Eggs, x_Population_of_Larvae, x_Population_of_Pupae
+[ Info: Parameters: c_Population_of_Eggs, c_Population_of_Larvae, c_Population_of_Pupae, p_Ar, p_K0, p_Me, p_Ml, p_Mp, p_Te, p_Tl, p_Tp, p_ep
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Gi, x_A, x_B
+[ Info: Parameters: p_GE, p_b, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Gi, x_A, x_B
+[ Info: Parameters: c_A, c_B, c_Gi, p_GE, p_b, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Gi, x_A, x_B
+[ Info: Parameters: c_A, c_B, c_Gi, c_Gp, p_GE, p_b, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK1_active, x_APC_active
+[ Info: Parameters: p_a1, p_a2, p_b1, p_b2, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK1_active, x_APC_active
+[ Info: Parameters: c_APC_active, p_a1, p_a2, p_b1, p_b2, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_CDK1_active, x_APC_active
+[ Info: Parameters: c_APC_active, c_CDK1_active, p_a1, p_a2, p_b1, p_b2, p_k1, p_k2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_Cyclin, x_Active_Cdc2_kinase, x_Active_APC
+[ Info: Parameters: p_K1, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_Vm1, p_Vm3, p_kd, p_vd, p_vs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Cyclin, x_Active_Cdc2_kinase, x_Active_APC
+[ Info: Parameters: c_Active_APC, c_Active_Cdc2_kinase, p_K1, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_Vm1, p_Vm3, p_kd, p_vd, p_vs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Cyclin, x_Active_Cdc2_kinase, x_Active_APC
+[ Info: Parameters: c_Active_APC, c_Active_Cdc2_kinase, c_Cyclin, p_K1, p_K3, p_K4, p_Kc, p_Kd, p_V2, p_V4, p_Vm1, p_Vm3, p_kd, p_vd, p_vs
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Infected, x_Recovered, x_Confirmed
+[ Info: Parameters: p_beta, p_mu, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Infected, x_Recovered, x_Confirmed
+[ Info: Parameters: c_Confirmed, c_Infected, c_Recovered, p_beta, p_mu, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Infected, x_Recovered, x_Confirmed
+[ Info: Parameters: c_Confirmed, c_Infected, c_Recovered, c_Susceptible, p_beta, p_mu, p_rho
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infectious, x_Super_spreaders, x_Asymptomatic, x_Hospitalised, x_Recovered, x_Fatalities
+[ Info: Parameters: p_N, p_beta, p_beta_prime, p_delta_h, p_delta_i, p_delta_p, p_gamma_a, p_gamma_i, p_gamma_r, p_kappa, p_l, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infectious, x_Super_spreaders, x_Asymptomatic, x_Hospitalised, x_Recovered, x_Fatalities
+[ Info: Parameters: c_Asymptomatic, c_Exposed, c_Fatalities, c_Hospitalised, c_Infectious, c_Recovered, c_Super_spreaders, p_N, p_beta, p_beta_prime, p_delta_h, p_delta_i, p_delta_p, p_gamma_a, p_gamma_i, p_gamma_r, p_kappa, p_l, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infectious, x_Super_spreaders, x_Asymptomatic, x_Hospitalised, x_Recovered, x_Fatalities
+[ Info: Parameters: c_Asymptomatic, c_Exposed, c_Fatalities, c_Hospitalised, c_Infectious, c_Recovered, c_Super_spreaders, c_Susceptible, p_N, p_beta, p_beta_prime, p_delta_h, p_delta_i, p_delta_p, p_gamma_a, p_gamma_i, p_gamma_r, p_kappa, p_l, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Unquarantined_Infected, x_Quarantined_Infected, x_Confirmed_Infected
+[ Info: Parameters: p_ModelValue_0, p_ModelValue_1, p_ModelValue_13, p_ModelValue_14, p_ModelValue_15, p_ModelValue_17, p_ModelValue_2, p_ModelValue_20, p_ModelValue_23, p_ModelValue_26, p_ModelValue_29, p_ModelValue_3, p_ModelValue_32, p_ModelValue_35, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_7, p_ModelValue_8, p_ModelValue_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Unquarantined_Infected, x_Quarantined_Infected, x_Confirmed_Infected
+[ Info: Parameters: c_Confirmed_Infected, c_Quarantined_Infected, c_Unquarantined_Infected, p_ModelValue_0, p_ModelValue_1, p_ModelValue_13, p_ModelValue_14, p_ModelValue_15, p_ModelValue_17, p_ModelValue_2, p_ModelValue_20, p_ModelValue_23, p_ModelValue_26, p_ModelValue_29, p_ModelValue_3, p_ModelValue_32, p_ModelValue_35, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_7, p_ModelValue_8, p_ModelValue_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Unquarantined_Infected, x_Quarantined_Infected, x_Confirmed_Infected
+[ Info: Parameters: c_Confirmed_Infected, c_Quarantined_Infected, c_Susceptible, c_Unquarantined_Infected, p_ModelValue_0, p_ModelValue_1, p_ModelValue_13, p_ModelValue_14, p_ModelValue_15, p_ModelValue_17, p_ModelValue_2, p_ModelValue_20, p_ModelValue_23, p_ModelValue_26, p_ModelValue_29, p_ModelValue_3, p_ModelValue_32, p_ModelValue_35, p_ModelValue_4, p_ModelValue_5, p_ModelValue_6, p_ModelValue_7, p_ModelValue_8, p_ModelValue_9
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected_Symptomatic, x_Infected_Asymptomatic, x_Recovered, x_Pathogen_0
+[ Info: Parameters: p_alpha_1, p_alpha_2, p_b, p_beta_1, p_beta_2, p_delta, p_eta_A, p_eta_S, p_gamma_A, p_gamma_S, p_mu, p_mu_p, p_omega, p_psi, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected_Symptomatic, x_Infected_Asymptomatic, x_Recovered, x_Pathogen_0
+[ Info: Parameters: c_Exposed, c_Infected_Asymptomatic, c_Infected_Symptomatic, c_Recovered, p_alpha_1, p_alpha_2, p_b, p_beta_1, p_beta_2, p_delta, p_eta_A, p_eta_S, p_gamma_A, p_gamma_S, p_mu, p_mu_p, p_omega, p_psi, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected_Symptomatic, x_Infected_Asymptomatic, x_Recovered, x_Pathogen_0
+[ Info: Parameters: c_Exposed, c_Infected_Asymptomatic, c_Infected_Symptomatic, c_Pathogen_0, c_Recovered, c_Susceptible, p_alpha_1, p_alpha_2, p_b, p_beta_1, p_beta_2, p_delta, p_eta_A, p_eta_S, p_gamma_A, p_gamma_S, p_mu, p_mu_p, p_omega, p_psi, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Py, x_Py1, x_Dw, x_Rw, x_Qw1, x_Qw2, x_Zn_2
+[ Info: Parameters: p_Zn, p_k1a, p_k2, p_k_1, p_k_2, p_r3, p_r4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Py, x_Py1, x_Dw, x_Rw, x_Qw1, x_Qw2, x_Zn_2
+[ Info: Parameters: c_Dw, c_Py1, c_Qw1, c_Qw2, c_Rw, c_Zn_2, p_Zn, p_k1a, p_k2, p_k_1, p_k_2, p_r3, p_r4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Py, x_Py1, x_Dw, x_Rw, x_Qw1, x_Qw2, x_Zn_2
+[ Info: Parameters: c_Dw, c_Py, c_Py1, c_Qw1, c_Qw2, c_Rw, c_Zn_2, p_Zn, p_k1a, p_k2, p_k_1, p_k_2, p_r3, p_r4
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_L, x_E, x_V
+[ Info: Parameters: p_T, p_alpha, p_beta, p_delta, p_k, p_p, p_pi, p_sigma, p_u, p_z
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_L, x_E, x_V
+[ Info: Parameters: c_E, c_L, p_T, p_alpha, p_beta, p_delta, p_k, p_p, p_pi, p_sigma, p_u, p_z
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_R, x_L, x_E, x_V
+[ Info: Parameters: c_E, c_L, c_R, c_V, p_T, p_alpha, p_beta, p_delta, p_k, p_p, p_pi, p_sigma, p_u, p_z
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered
+[ Info: Parameters: p_Total_Population, p_alpha, p_beta_1, p_beta_2, p_gamma, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, p_Total_Population, p_alpha, p_beta_1, p_beta_2, p_gamma, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, c_Susceptible, p_Total_Population, p_alpha, p_beta_1, p_beta_2, p_gamma, p_r_1, p_r_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_N
+[ Info: Parameters: p_k1, p_k2, p_k3, p_k_1, p_k_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_N
+[ Info: Parameters: c_N, p_k1, p_k2, p_k3, p_k_1, p_k_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_P, x_N
+[ Info: Parameters: c_N, c_P, p_k1, p_k2, p_k3, p_k_1, p_k_2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Deceased, x_Total_population
+[ Info: Parameters: p_alpha, p_beta, p_epsilon, p_gamma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Deceased, x_Total_population
+[ Info: Parameters: c_Deceased, c_Exposed, c_Infected, c_Recovered, p_alpha, p_beta, p_epsilon, p_gamma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Deceased, x_Total_population
+[ Info: Parameters: c_Deceased, c_Exposed, c_Infected, c_Recovered, c_Susceptible, c_Total_population, p_alpha, p_beta, p_epsilon, p_gamma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: p_R_fixed, p_gamma, p_omega, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, p_R_fixed, p_gamma, p_omega, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, c_Susceptible, c_Total_population, p_R_fixed, p_gamma, p_omega, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: p_beta_o, p_gamma, p_k, p_omega
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, p_beta_o, p_gamma, p_k, p_omega
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_Susceptible, x_Exposed, x_Infected, x_Recovered, x_Total_population
+[ Info: Parameters: c_Exposed, c_Infected, c_Recovered, c_Susceptible, c_Total_population, p_beta_o, p_gamma, p_k, p_omega
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy
+[ Info: Parameters: p_alpha, p_rho_L, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy
+[ Info: Parameters: c_B_cells_healthy, c_Leukaemic_B_cells, p_alpha, p_rho_L, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy
+[ Info: Parameters: c_B_cells_healthy, c_CAR_T_cells, c_Leukaemic_B_cells, p_alpha, p_rho_L, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy, x_B_cell_progenitors
+[ Info: Parameters: p_C_50, p_I_0, p_alpha, p_beta, p_rho_L, p_tao_B, p_tao_C, p_tao_I
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy, x_B_cell_progenitors
+[ Info: Parameters: c_B_cell_progenitors, c_B_cells_healthy, c_Leukaemic_B_cells, p_C_50, p_I_0, p_alpha, p_beta, p_rho_L, p_tao_B, p_tao_C, p_tao_I
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells, x_Leukaemic_B_cells, x_B_cells_healthy, x_B_cell_progenitors
+[ Info: Parameters: c_B_cell_progenitors, c_B_cells_healthy, c_CAR_T_cells, c_Leukaemic_B_cells, p_C_50, p_I_0, p_alpha, p_beta, p_rho_L, p_tao_B, p_tao_C, p_tao_I
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells_on_tumour, x_Tumour_cells, x_CAR_T_cells_off_tumour, x_B_cells
+[ Info: Parameters: p_alpha_1, p_alpha_2, p_alpha_B, p_g_B, p_g_C, p_g_T, p_k, p_rho_C, p_rho_C_bar, p_rho_T, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells_on_tumour, x_Tumour_cells, x_CAR_T_cells_off_tumour, x_B_cells
+[ Info: Parameters: c_CAR_T_cells_off_tumour, p_alpha_1, p_alpha_2, p_alpha_B, p_g_B, p_g_C, p_g_T, p_k, p_rho_C, p_rho_C_bar, p_rho_T, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_CAR_T_cells_on_tumour, x_Tumour_cells, x_CAR_T_cells_off_tumour, x_B_cells
+[ Info: Parameters: c_B_cells, c_CAR_T_cells_off_tumour, c_CAR_T_cells_on_tumour, c_Tumour_cells, p_alpha_1, p_alpha_2, p_alpha_B, p_g_B, p_g_C, p_g_T, p_k, p_rho_C, p_rho_C_bar, p_rho_T, p_tao_B, p_tao_C
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_C3, x_C3b, x_C3bB_closed, x_C3bB_open, x_C3bBb, x_Bb, x_Factor_B, x_Factor_D
+[ Info: Parameters: p_d1, p_d2, p_k1, p_k10, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9, p_ks1, p_ks2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_C3, x_C3b, x_C3bB_closed, x_C3bB_open, x_C3bBb, x_Bb, x_Factor_B, x_Factor_D
+[ Info: Parameters: c_Bb, c_C3b, c_C3bB_closed, c_C3bB_open, c_C3bBb, c_Factor_B, p_d1, p_d2, p_k1, p_k10, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9, p_ks1, p_ks2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_C3, x_C3b, x_C3bB_closed, x_C3bB_open, x_C3bBb, x_Bb, x_Factor_B, x_Factor_D
+[ Info: Parameters: c_Bb, c_C3, c_C3b, c_C3bB_closed, c_C3bB_open, c_C3bBb, c_Factor_B, c_Factor_D, p_d1, p_d2, p_k1, p_k10, p_k2, p_k3, p_k4, p_k5, p_k6, p_k7, p_k8, p_k9, p_ks1, p_ks2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7, y8
+[ Info: Summary of the model:
+[ Info: State variables: x_Target_cells, x_Infected_cells, x_Infected_cells_antiviral, x_Refractory_cells, x_Virions, x_IFN
+[ Info: Parameters: p_Beta, p_Delta, p_Phi, p_Pi, p_Rho, p_c, p_f, p_k, p_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Target_cells, x_Infected_cells, x_Infected_cells_antiviral, x_Refractory_cells, x_Virions, x_IFN
+[ Info: Parameters: c_Infected_cells, c_Infected_cells_antiviral, c_Refractory_cells, p_Beta, p_Delta, p_Phi, p_Pi, p_Rho, p_c, p_f, p_k, p_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Target_cells, x_Infected_cells, x_Infected_cells_antiviral, x_Refractory_cells, x_Virions, x_IFN
+[ Info: Parameters: c_IFN, c_Infected_cells, c_Infected_cells_antiviral, c_Refractory_cells, c_Target_cells, c_Virions, p_Beta, p_Delta, p_Phi, p_Pi, p_Rho, p_c, p_f, p_k, p_p
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_BCG, x_Effector_cells, x_Tumor_infected_cells, x_Tumor_uninfected_cells
+[ Info: Parameters: p_alpha, p_b, p_beta, p_mu1, p_mu2, p_p1, p_p2, p_p3, p_p4, p_p5, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_BCG, x_Effector_cells, x_Tumor_infected_cells, x_Tumor_uninfected_cells
+[ Info: Parameters: c_Tumor_infected_cells, c_Tumor_uninfected_cells, p_alpha, p_b, p_beta, p_mu1, p_mu2, p_p1, p_p2, p_p3, p_p4, p_p5, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_BCG, x_Effector_cells, x_Tumor_infected_cells, x_Tumor_uninfected_cells
+[ Info: Parameters: c_BCG, c_Effector_cells, c_Tumor_infected_cells, c_Tumor_uninfected_cells, p_alpha, p_b, p_beta, p_mu1, p_mu2, p_p1, p_p2, p_p3, p_p4, p_p5, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_uninfected_cancer_cells, x_infected_cancer_cells, x_free_virus, x_immune_cells
+[ Info: Parameters: p_a, p_b, p_c, p_d_1, p_e, p_h_1, p_h_2, p_m_1, p_m_2, p_n, p_r_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_uninfected_cancer_cells, x_infected_cancer_cells, x_free_virus, x_immune_cells
+[ Info: Parameters: c_free_virus, c_infected_cancer_cells, c_uninfected_cancer_cells, p_a, p_b, p_c, p_d_1, p_e, p_h_1, p_h_2, p_m_1, p_m_2, p_n, p_r_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_uninfected_cancer_cells, x_infected_cancer_cells, x_free_virus, x_immune_cells
+[ Info: Parameters: c_free_virus, c_immune_cells, c_infected_cancer_cells, c_uninfected_cancer_cells, p_a, p_b, p_c, p_d_1, p_e, p_h_1, p_h_2, p_m_1, p_m_2, p_n, p_r_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4
+[ Info: Summary of the model:
+[ Info: State variables: x_Infected, x_Recovered, x_Susceptible
+[ Info: Parameters: p_beta, p_k
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Infected, x_Recovered, x_Susceptible
+[ Info: Parameters: c_Recovered, c_Susceptible, p_beta, p_k
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Infected, x_Recovered, x_Susceptible
+[ Info: Parameters: c_Infected, c_Recovered, c_Susceptible, p_beta, p_k
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Ttum, x_Tplas, x_Tnew
+[ Info: Parameters: p_T0, p_a, p_b, p_c, p_d, p_kf1, p_kf2, p_kr1, p_kr2, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Ttum, x_Tplas, x_Tnew
+[ Info: Parameters: c_Tnew, c_Tplas, p_T0, p_a, p_b, p_c, p_d, p_kf1, p_kf2, p_kr1, p_kr2, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Ttum, x_Tplas, x_Tnew
+[ Info: Parameters: c_Tnew, c_Tplas, c_Ttum, p_T0, p_a, p_b, p_c, p_d, p_kf1, p_kf2, p_kr1, p_kr2, p_n, p_r
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_I, x_N, x_T
+[ Info: Parameters: p_alpha1, p_alpha2, p_alpha3, p_beta1, p_beta2, p_delta, p_gamma, p_m, p_m1, p_mu, p_mu1, p_r, p_rho, p_rho1, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_I, x_N, x_T
+[ Info: Parameters: c_I, p_alpha1, p_alpha2, p_alpha3, p_beta1, p_beta2, p_delta, p_gamma, p_m, p_m1, p_mu, p_mu1, p_r, p_rho, p_rho1, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_I, x_N, x_T
+[ Info: Parameters: c_I, c_N, c_T, p_alpha1, p_alpha2, p_alpha3, p_beta1, p_beta2, p_delta, p_gamma, p_m, p_m1, p_mu, p_mu1, p_r, p_rho, p_rho1, p_sigma
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Ai, x_Am, x_Ap, x_Gm, x_Gi
+[ Info: Parameters: p_Ge, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Ai, x_Am, x_Ap, x_Gm, x_Gi
+[ Info: Parameters: c_Ai, c_Am, c_Ap, c_Gi, c_Gm, p_Ge, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Gp, x_Ai, x_Am, x_Ap, x_Gm, x_Gi
+[ Info: Parameters: c_Ai, c_Am, c_Ap, c_Gi, c_Gm, c_Gp, p_Ge, p_k1, p_k2, p_k3, p_k4, p_k5
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6
+[ Info: Summary of the model:
+[ Info: State variables: x_Fbna, x_FM, x_Thb, x_Fbni, x_C0, x_C1, x_C2
+[ Info: Parameters: p_k, p_k1, p_k1_0, p_k2, p_k2_0, p_k3, p_k3_0, p_k4, p_k4_0, p_k_0, p_k_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Fbna, x_FM, x_Thb, x_Fbni, x_C0, x_C1, x_C2
+[ Info: Parameters: c_C0, c_C1, c_C2, c_FM, c_Fbni, c_Thb, p_k, p_k1, p_k1_0, p_k2, p_k2_0, p_k3, p_k3_0, p_k4, p_k4_0, p_k_0, p_k_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_Fbna, x_FM, x_Thb, x_Fbni, x_C0, x_C1, x_C2
+[ Info: Parameters: c_C0, c_C1, c_C2, c_FM, c_Fbna, c_Fbni, c_Thb, p_k, p_k1, p_k1_0, p_k2, p_k2_0, p_k3, p_k3_0, p_k4, p_k4_0, p_k_0, p_k_1
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3, y4, y5, y6, y7
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_C3
+[ Info: Parameters: p_ModelValue_39, p_alpha1, p_alpha2, p_alpha3, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_C3
+[ Info: Parameters: c_C2, c_C3, p_ModelValue_39, p_alpha1, p_alpha2, p_alpha3, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+[ Info: Summary of the model:
+[ Info: State variables: x_C1, x_C2, x_C3
+[ Info: Parameters: c_C1, c_C2, c_C3, p_ModelValue_39, p_alpha1, p_alpha2, p_alpha3, p_rho1, p_rho2
+[ Info: Inputs: 
+[ Info: Outputs: y1, y2, y3
+       19.27 real        17.37 user         0.81 sys
+           640466944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              115507  page reclaims
+               13008  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2090  voluntary context switches
+               25706  involuntary context switches
+        187378236048  instructions retired
+         60996249623  cycles elapsed
+           711102144  peak memory footprint

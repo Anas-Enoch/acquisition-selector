@@ -1,0 +1,10755 @@
+{
+ "scale_rule": "A2-proposed",
+ "inputs": {
+  "fixture_manifest_sha256": "a89a379153722197cafcb293c265b714f480989432464e5064f33fb692d1d316",
+  "fixture_files_changed": [],
+  "engine45": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52",
+  "engine44": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+  "exact_census": "857983e2a783af9d1a21395d263496a04200d05a44ae7850b167072621a8e470",
+  "reader_X": "b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68",
+  "harness": {
+   "sv_core.py": "7b8080463a52d53ba9c9f37dba0d769d2171193914c60a5ef55845f3acbd3dd9",
+   "sv_contract.py": "b6d3408b350b874e84f2b8f846616e9ed8772aa04373959b746b1136565ef62f",
+   "sv_export.py": "1448c707f423972da63182bd9fd8d523a388a10a21f2a943ac70694274cd718c",
+   "run_qualification.py": "e39374f97797b0cb1eee2b1330befb7d44646184347df378a8f01cdc0db1f069"
+  }
+ },
+ "quotations": {
+  "file_sha256": "77bf5c17400885fef5e5a031f7e20208ac045992465d143e9afa76efdccc1ed3",
+  "hash_as_specified": true,
+  "occurrences": {
+   "K1": 1,
+   "K2": 1,
+   "K3": 1,
+   "K4": 1,
+   "K5": 1,
+   "K6": 1,
+   "K7a": 1,
+   "K7b": 1,
+   "K8": 1,
+   "K9a": 1,
+   "K9b": 1
+  },
+  "pass": true
+ },
+ "layer1": {
+  "F01_assembly_volume_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 13,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 13,
+     "mismatch": 0
+    }
+   },
+   "n_points": 13,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0,
+     "c2": 5.0
+    },
+    "R2": {
+     "c1": 2.0,
+     "c2": 5.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 13,
+    "R2": 13
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F01_assembly_volume_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 13,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 13,
+     "mismatch": 0
+    }
+   },
+   "n_points": 13,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0,
+     "c2": 5.0
+    },
+    "R2": {
+     "c1": 2.0,
+     "c2": 5.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 39,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 13,
+    "R2": 13
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F02_amount_species_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 3.0
+    },
+    "R2": {
+     "c1": 3.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F02_amount_species_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 3.0
+    },
+    "R2": {
+     "c1": 3.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03a_unset_size_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03a_unset_size_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03b_zero_dimensional_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03b_zero_dimensional_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03c_zero_size_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-A": {
+     "verdict": "PARTIAL",
+     "expected": "PASS",
+     "as_expected": false,
+     "expectation_written": false
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-C": {
+     "verdict": "PARTIAL",
+     "expected": "PASS",
+     "as_expected": false,
+     "expectation_written": false
+    },
+    "L1-D": {
+     "verdict": "PARTIAL",
+     "expected": "PARTIAL",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 0,
+     "mismatch": 12
+    },
+    "R2": {
+     "ok": 0,
+     "mismatch": 12
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 0.0
+    },
+    "R2": {
+     "c1": 0.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~H": {
+      "ok": 0,
+      "band": 0,
+      "bad": 0,
+      "skipped": 12
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 0,
+    "R2": 0
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F03c_zero_size_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-A": {
+     "verdict": "PARTIAL",
+     "expected": "PASS",
+     "as_expected": false,
+     "expectation_written": false
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": false
+    },
+    "L1-C": {
+     "verdict": "PARTIAL",
+     "expected": "PASS",
+     "as_expected": false,
+     "expectation_written": false
+    },
+    "L1-D": {
+     "verdict": "PARTIAL",
+     "expected": "PARTIAL",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 0,
+     "mismatch": 12
+    },
+    "R2": {
+     "ok": 0,
+     "mismatch": 12
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 0.0
+    },
+    "R2": {
+     "c1": 0.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~H": {
+      "ok": 0,
+      "band": 0,
+      "bad": 0,
+      "skipped": 12
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 0,
+    "R2": 0
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F04_unchanged_species_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "M"
+    ],
+    "reader_floating": [
+     "A",
+     "M"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "M"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "M"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F04_unchanged_species_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "M"
+    ],
+    "reader_floating": [
+     "A",
+     "M"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "M"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "M"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F05_boundary_constant_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd",
+       "Cs"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd",
+       "Cs"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F05_boundary_constant_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd",
+       "Cs"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd",
+       "Cs"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F06_assignment_rules_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {
+     "T~R1": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F06_assignment_rules_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {
+     "T~R1": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 36,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": [
+       "Bd"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F08_local_shadow_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F08_local_shadow_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F09_time_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 48,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 48,
+     "mismatch": 0
+    }
+   },
+   "n_points": 48,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 48,
+    "R2": 48
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F09_time_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 48,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 48,
+     "mismatch": 0
+    }
+   },
+   "n_points": 48,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 96,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 48,
+    "R2": 48
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "F10_inactive_exponent_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 13,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 13,
+     "mismatch": 0
+    }
+   },
+   "n_points": 13,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 13,
+    "R2": 13
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": [
+       "Bd1",
+       "Bd2"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": [
+       "Bd1",
+       "Bd2"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [
+    "r3"
+   ],
+   "dropped_initial_expressions_R2": []
+  },
+  "F10_inactive_exponent_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 13,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 13,
+     "mismatch": 0
+    }
+   },
+   "n_points": 13,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 26,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 13,
+    "R2": 13
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": [
+       "Bd1",
+       "Bd2"
+      ]
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": [
+       "Bd1",
+       "Bd2"
+      ]
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [
+    "r3"
+   ],
+   "dropped_initial_expressions_R2": []
+  },
+  "FBD_basis_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FBD_basis_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FBRa_abs_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 17,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 17,
+     "mismatch": 0
+    }
+   },
+   "n_points": 17,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 17,
+    "R2": 17
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "FBRa_abs_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 17,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 17,
+     "mismatch": 0
+    }
+   },
+   "n_points": 17,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 51,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 34,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 17,
+    "R2": 17
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A",
+     "B"
+    ],
+    "reader_floating": [
+     "A",
+     "B"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A",
+       "B"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "FBRb_max_min_L3V2": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 15,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 15,
+     "mismatch": 0
+    }
+   },
+   "n_points": 15,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 2.0
+    },
+    "R2": {
+     "c1": 2.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 30,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 15,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 15,
+    "R2": 15
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "A"
+    ],
+    "reader_floating": [
+     "A"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "A"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": []
+  },
+  "FIA1_sum_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA1_sum_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA2_certificate_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA2_certificate_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA3_state_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p"
+   ]
+  },
+  "FIA3_state_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x"
+    ],
+    "reader_floating": [
+     "x"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p"
+   ]
+  },
+  "FIA4_chain_mixed_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2",
+    "q"
+   ]
+  },
+  "FIA4_chain_mixed_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2",
+    "q"
+   ]
+  },
+  "FIA5_value_setting_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1"
+    ],
+    "reader_floating": [
+     "x1"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p1"
+   ]
+  },
+  "FIA5_value_setting_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1"
+    ],
+    "reader_floating": [
+     "x1"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p1"
+   ]
+  },
+  "FIA5z_value_zero_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1"
+    ],
+    "reader_floating": [
+     "x1"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p1"
+   ]
+  },
+  "FIA5z_value_zero_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 12,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1"
+    ],
+    "reader_floating": [
+     "x1"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p1"
+   ]
+  },
+  "FIA6_nonrational_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA6_nonrational_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2"
+   ]
+  },
+  "FIA7_chain_elimination_L2V4": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2",
+    "q"
+   ]
+  },
+  "FIA7_chain_elimination_L3V1": {
+   "grade": {
+    "L1-E": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-F": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-A": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-B": {
+     "verdict": "NOT APPLICABLE",
+     "expected": "NOT APPLICABLE",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-C": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "L1-D": {
+     "verdict": "PASS",
+     "expected": "PASS",
+     "as_expected": true,
+     "expectation_written": true
+    },
+    "hand": {
+     "disagreements": 0,
+     "as_expected": true
+    }
+   },
+   "sides": {},
+   "readback": {
+    "R1": {
+     "ok": 12,
+     "mismatch": 0
+    },
+    "R2": {
+     "ok": 12,
+     "mismatch": 0
+    }
+   },
+   "n_points": 12,
+   "compartment_sizes_held": {
+    "R1": {
+     "c1": 1.0
+    },
+    "R2": {
+     "c1": 1.0
+    }
+   },
+   "reader_X_equals_libsbml_reader": true,
+   "l1f_reader": "X",
+   "stat": {
+    "L1-B": {},
+    "L1-C": {
+     "T~R1": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 48,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    },
+    "L1-D": {
+     "T~R1": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~R2": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "T~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R1~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     },
+     "R2~H": {
+      "ok": 24,
+      "band": 0,
+      "bad": 0,
+      "skipped": 0
+     }
+    }
+   },
+   "finite_points": {
+    "R1": 12,
+    "R2": 12
+   },
+   "notes": [],
+   "examples": [],
+   "sets": {
+    "T_states": [
+     "x1",
+     "x2"
+    ],
+    "reader_floating": [
+     "x1",
+     "x2"
+    ],
+    "T_not_floating": [],
+    "floating_missing_in_T": [],
+    "reference_sets": {
+     "R1": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     },
+     "R2": {
+      "floating": [
+       "x1",
+       "x2"
+      ],
+      "boundary": []
+     }
+    },
+    "reference_floating_differs_from_reader": []
+   },
+   "removed": [],
+   "dropped_initial_expressions_R2": [
+    "p2",
+    "q"
+   ]
+  }
+ },
+ "p2": {
+  "F08_local_shadow_L2V4": {
+   "promoted_ids": {
+    "r1::k": "r1_k"
+   },
+   "one_to_one": true,
+   "equivalent_at_points": true,
+   "points": 6,
+   "comparisons": {
+    "ok": 96,
+    "bad": 0
+   },
+   "verdict": "PASS"
+  },
+  "F08_local_shadow_L3V1": {
+   "promoted_ids": {
+    "r1::k": "r1_k"
+   },
+   "one_to_one": true,
+   "equivalent_at_points": true,
+   "points": 6,
+   "comparisons": {
+    "ok": 96,
+    "bad": 0
+   },
+   "verdict": "PASS"
+  }
+ },
+ "p3": {
+  "F01_assembly_volume_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L2V4|c2|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L2V4|c2|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L3V1|c2|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F01_assembly_volume_L3V1|c2|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F02_amount_species_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F02_amount_species_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F02_amount_species_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F02_amount_species_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F03a_unset_size_L2V4|not perturbed": [
+   "c1"
+  ],
+  "F03a_unset_size_L3V1|not perturbed": [
+   "c1"
+  ],
+  "F03b_zero_dimensional_L2V4|not perturbed": [
+   "c1"
+  ],
+  "F03b_zero_dimensional_L3V1|not perturbed": [
+   "c1"
+  ],
+  "F03c_zero_size_L2V4|not perturbed": [
+   "c1"
+  ],
+  "F03c_zero_size_L3V1|not perturbed": [
+   "c1"
+  ],
+  "F04_unchanged_species_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F04_unchanged_species_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F04_unchanged_species_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F04_unchanged_species_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F05_boundary_constant_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F05_boundary_constant_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F05_boundary_constant_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F05_boundary_constant_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F06_assignment_rules_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F06_assignment_rules_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F06_assignment_rules_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F06_assignment_rules_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "PASS",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F08_local_shadow_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F08_local_shadow_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F08_local_shadow_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F08_local_shadow_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F09_time_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F09_time_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F09_time_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F09_time_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F10_inactive_exponent_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F10_inactive_exponent_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F10_inactive_exponent_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "F10_inactive_exponent_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBD_basis_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBD_basis_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBD_basis_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBD_basis_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRa_abs_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRa_abs_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRa_abs_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRa_abs_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRb_max_min_L3V2|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FBRb_max_min_L3V2|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA1_sum_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA1_sum_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA1_sum_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA1_sum_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA2_certificate_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA2_certificate_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA2_certificate_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA2_certificate_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA3_state_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA3_state_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA3_state_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA3_state_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA4_chain_mixed_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA4_chain_mixed_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA4_chain_mixed_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA4_chain_mixed_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5_value_setting_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5_value_setting_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5_value_setting_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5_value_setting_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5z_value_zero_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5z_value_zero_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5z_value_zero_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA5z_value_zero_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA6_nonrational_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA6_nonrational_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA6_nonrational_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA6_nonrational_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA7_chain_elimination_L2V4|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA7_chain_elimination_L2V4|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA7_chain_elimination_L3V1|c1|x0.5": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  },
+  "FIA7_chain_elimination_L3V1|c1|x3.0": {
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   },
+   "hand": 0
+  }
+ },
+ "l1h": {
+  "FBD_basis_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FBD_basis_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA1_sum_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 6,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA1_sum_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 6,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA2_certificate_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA2_certificate_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA3_state_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 6,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "x"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA3_state_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 6,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "x"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA4_chain_mixed_L2V4": {
+   "configs": 3,
+   "target_ok": 12,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1",
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 12,
+    "stale_value_rejected": 12
+   },
+   "verdict": "PASS"
+  },
+  "FIA4_chain_mixed_L3V1": {
+   "configs": 3,
+   "target_ok": 12,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1",
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 12,
+    "stale_value_rejected": 12
+   },
+   "verdict": "PASS"
+  },
+  "FIA5_value_setting_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA5_value_setting_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA5z_value_zero_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 0,
+    "stale_value_rejected": 0
+   },
+   "verdict": "PASS"
+  },
+  "FIA5z_value_zero_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 12,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "c1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 0,
+    "stale_value_rejected": 0
+   },
+   "verdict": "PASS"
+  },
+  "FIA6_nonrational_L2V4": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA6_nonrational_L3V1": {
+   "configs": 3,
+   "target_ok": 6,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 6,
+    "stale_value_rejected": 6
+   },
+   "verdict": "PASS"
+  },
+  "FIA7_chain_elimination_L2V4": {
+   "configs": 3,
+   "target_ok": 12,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 12,
+    "stale_value_rejected": 12
+   },
+   "verdict": "PASS"
+  },
+  "FIA7_chain_elimination_L3V1": {
+   "configs": 3,
+   "target_ok": 12,
+   "target_bad": 0,
+   "rate_ok": 24,
+   "rate_bad": 0,
+   "notes": [],
+   "dependencies": [
+    "p1"
+   ],
+   "stale_control": {
+    "targets_that_moved": 12,
+    "stale_value_rejected": 12
+   },
+   "verdict": "PASS"
+  }
+ },
+ "manifest": {
+  "F01_assembly_volume_L2V4": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F01_assembly_volume_L3V1": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F02_amount_species_L2V4": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F02_amount_species_L3V1": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F03a_unset_size_L2V4": {
+   "summary": {
+    "CONFORMING": 2,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "c1": [
+     "UNDOCUMENTED",
+     "unset compartment size taken as 1.0"
+    ]
+   }
+  },
+  "F03a_unset_size_L3V1": {
+   "summary": {
+    "CONFORMING": 2,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "c1": [
+     "UNDOCUMENTED",
+     "unset compartment size taken as 1.0"
+    ]
+   }
+  },
+  "F03b_zero_dimensional_L2V4": {
+   "summary": {
+    "CONFORMING": 2,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F03b_zero_dimensional_L3V1": {
+   "summary": {
+    "CONFORMING": 2,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F03c_zero_size_L2V4": {
+   "summary": {
+    "CONFORMING": 3
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F03c_zero_size_L3V1": {
+   "summary": {
+    "CONFORMING": 3
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F04_unchanged_species_L2V4": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "M": [
+     "UNDOCUMENTED",
+     "a state that no kept reaction changes; 'dynamic species' is not defined in the text"
+    ]
+   }
+  },
+  "F04_unchanged_species_L3V1": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "M": [
+     "UNDOCUMENTED",
+     "a state that no kept reaction changes; 'dynamic species' is not defined in the text"
+    ]
+   }
+  },
+  "F05_boundary_constant_L2V4": {
+   "summary": {
+    "CONFORMING": 5,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {
+    "Cs": [
+     "UNDOCUMENTED",
+     "constant non-boundary species treated as a parameter"
+    ]
+   }
+  },
+  "F05_boundary_constant_L3V1": {
+   "summary": {
+    "CONFORMING": 5,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {
+    "Cs": [
+     "UNDOCUMENTED",
+     "constant non-boundary species treated as a parameter"
+    ]
+   }
+  },
+  "F06_assignment_rules_L2V4": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F06_assignment_rules_L3V1": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F08_local_shadow_L2V4": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F08_local_shadow_L3V1": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F09_time_L2V4": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F09_time_L3V1": {
+   "summary": {
+    "CONFORMING": 5
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F10_inactive_exponent_L2V4": {
+   "summary": {
+    "CONFORMING": 7,
+    "NOT IN THE ANALYSED SYSTEM": 3
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "F10_inactive_exponent_L3V1": {
+   "summary": {
+    "CONFORMING": 7,
+    "NOT IN THE ANALYSED SYSTEM": 3
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "FBD_basis_L2V4": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FBD_basis_L3V1": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FBRa_abs_L2V4": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "FBRa_abs_L3V1": {
+   "summary": {
+    "CONFORMING": 7
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "FBRb_max_min_L3V2": {
+   "summary": {
+    "CONFORMING": 6
+   },
+   "expected_rows_checked": 0,
+   "differences": {},
+   "non_conforming": {}
+  },
+  "FIA1_sum_L2V4": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA1_sum_L3V1": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA2_certificate_L2V4": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA2_certificate_L3V1": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA3_state_L2V4": {
+   "summary": {
+    "CONFORMING": 2,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA3_state_L3V1": {
+   "summary": {
+    "CONFORMING": 2,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA4_chain_mixed_L2V4": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 2,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA4_chain_mixed_L3V1": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 2,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA5_value_setting_L2V4": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p1": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA5_value_setting_L3V1": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p1": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA5z_value_zero_L2V4": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p1": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA5z_value_zero_L3V1": {
+   "summary": {
+    "CONFORMING": 3,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p1": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA6_nonrational_L2V4": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA6_nonrational_L3V1": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA7_chain_elimination_L2V4": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  },
+  "FIA7_chain_elimination_L3V1": {
+   "summary": {
+    "CONFORMING": 6,
+    "UNDOCUMENTED": 1,
+    "NOT IN THE ANALYSED SYSTEM": 1
+   },
+   "expected_rows_checked": 1,
+   "differences": {},
+   "non_conforming": {
+    "p2": [
+     "UNDOCUMENTED",
+     "initial assignment evaluated, then the target is free"
+    ]
+   }
+  }
+ },
+ "l2c": {
+  "FBD_basis_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FBD_basis_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA1_sum_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 0,
+    "dpi_compatible": 0,
+    "support": [],
+    "support_compatible": [],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA1_sum_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 0,
+    "dpi_compatible": 0,
+    "support": [],
+    "support_compatible": [],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA2_certificate_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 0,
+    "dpi": 1,
+    "dpi_compatible": 0,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     0,
+     0
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 1,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA2_certificate_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 0,
+    "dpi": 1,
+    "dpi_compatible": 0,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     0,
+     0
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 1,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA3_state_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 0,
+    "dpi": 0,
+    "dpi_compatible": 0,
+    "support": [],
+    "support_compatible": [],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     0,
+     0
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p",
+      "expression": "x",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [
+     "p"
+    ],
+    "status": "certified compatible"
+   }
+  },
+  "FIA3_state_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 0,
+    "dpi": 0,
+    "dpi_compatible": 0,
+    "support": [],
+    "support_compatible": [],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     0,
+     0
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p",
+      "expression": "x",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [
+     "p"
+    ],
+    "status": "certified compatible"
+   }
+  },
+  "FIA4_chain_mixed_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA4_chain_mixed_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "2*p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA5_value_setting_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 1,
+    "dpi_compatible": 1,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [
+     "p1"
+    ],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p1",
+      "expression": "2",
+      "kind": "value-setting",
+      "rows": 0
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA5_value_setting_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 1,
+    "dpi_compatible": 1,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [
+     "p1"
+    ],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p1",
+      "expression": "2",
+      "kind": "value-setting",
+      "rows": 0
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA5z_value_zero_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 1,
+    "dpi_compatible": 1,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [
+     "p1"
+    ],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p1",
+      "expression": "0",
+      "kind": "value-setting",
+      "rows": 0
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA5z_value_zero_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 1,
+    "compatible": 1,
+    "dpi": 1,
+    "dpi_compatible": 1,
+    "support": [
+     "p1"
+    ],
+    "support_compatible": [
+     "p1"
+    ],
+    "status": "certified compatible",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 1,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p1",
+      "expression": "0",
+      "kind": "value-setting",
+      "rows": 0
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 2,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "certified compatible"
+   }
+  },
+  "FIA6_nonrational_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 0,
+    "dpi": 2,
+    "dpi_compatible": 0,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [],
+    "status": "unresolved",
+    "true_dimension_interval": [
+     0,
+     1
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "exp(p1)",
+      "kind": "sufficient only",
+      "rows": 2
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": {
+     "direction": 0,
+     "relation": "p2",
+     "relative_difference": 0.595526393308834
+    }
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "unresolved"
+   }
+  },
+  "FIA6_nonrational_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 0,
+    "dpi": 2,
+    "dpi_compatible": 0,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [],
+    "status": "unresolved",
+    "true_dimension_interval": [
+     0,
+     1
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "exp(p1)",
+      "kind": "sufficient only",
+      "rows": 2
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": {
+     "direction": 0,
+     "relation": "p2",
+     "relative_difference": 0.595526393308834
+    }
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 2,
+    "not_applied": [],
+    "status": "unresolved"
+   }
+  },
+  "FIA7_chain_elimination_L2V4": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  },
+  "FIA7_chain_elimination_L3V1": {
+   "as_expected": true,
+   "mismatches": {},
+   "got": {
+    "d": 2,
+    "compatible": 1,
+    "dpi": 2,
+    "dpi_compatible": 1,
+    "support": [
+     "p1",
+     "p2"
+    ],
+    "support_compatible": [
+     "p1",
+     "p2"
+    ],
+    "status": "demonstrated reduction",
+    "true_dimension_interval": [
+     1,
+     1
+    ],
+    "diagonal_extension_compatible": 0,
+    "basis_invariant": true,
+    "relations": [
+     {
+      "target": "p2",
+      "expression": "p1",
+      "kind": "exact",
+      "rows": 1
+     }
+    ],
+    "auxiliary_symbols": [],
+    "witness": null
+   },
+   "steady": {
+    "d": 4,
+    "compatible": 3,
+    "not_applied": [],
+    "status": "demonstrated reduction"
+   }
+  }
+ },
+ "layer3": {
+  "FX1_S_abs.jl": {
+   "L3-A": "PASS",
+   "notes": [],
+   "L3-C": "PARTIAL",
+   "L3-D": "PARTIAL",
+   "L3-E": "PARTIAL",
+   "L3-F": "PARTIAL",
+   "L3-B": "PASS",
+   "unmapped": [],
+   "parameters_file": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "parameters_torus": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "hand_equals_T": true,
+   "E-parser": "PASS",
+   "hand_equals_parser": true,
+   "domain_flags": {},
+   "L3-G": "PASS",
+   "output_problems": [],
+   "L3-H": "PASS",
+   "calls": [
+    "res = assess_identifiability(ode)"
+   ],
+   "F-parser": "PASS",
+   "F-parser counts": {
+    "ok": 48,
+    "bad": 0
+   },
+   "manifest_inconsistent": {},
+   "parser_based_as_expected": true
+  },
+  "FX1_S_panel.jl": {
+   "L3-A": "PASS",
+   "notes": [],
+   "L3-C": "PARTIAL",
+   "L3-D": "PARTIAL",
+   "L3-E": "PARTIAL",
+   "L3-F": "PARTIAL",
+   "L3-B": "PASS",
+   "unmapped": [],
+   "parameters_file": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "parameters_torus": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "hand_equals_T": true,
+   "E-parser": "PASS",
+   "hand_equals_parser": true,
+   "domain_flags": {},
+   "L3-G": "PASS",
+   "output_problems": [],
+   "L3-H": "PASS",
+   "calls": [
+    "res = assess_identifiability(ode)"
+   ],
+   "F-parser": "PASS",
+   "F-parser counts": {
+    "ok": 48,
+    "bad": 0
+   },
+   "manifest_inconsistent": {},
+   "parser_based_as_expected": true
+  },
+  "FX1_S_rel.jl": {
+   "L3-A": "PASS",
+   "notes": [],
+   "L3-C": "PARTIAL",
+   "L3-D": "PARTIAL",
+   "L3-E": "PARTIAL",
+   "L3-F": "PARTIAL",
+   "L3-B": "PASS",
+   "unmapped": [],
+   "parameters_file": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "parameters_torus": [
+    "p_k1",
+    "p_k2",
+    "p_k3"
+   ],
+   "hand_equals_T": true,
+   "E-parser": "PASS",
+   "hand_equals_parser": true,
+   "domain_flags": {},
+   "L3-G": "PASS",
+   "output_problems": [],
+   "L3-H": "PASS",
+   "calls": [
+    "res = assess_identifiability(ode)"
+   ],
+   "F-parser": "PASS",
+   "F-parser counts": {
+    "ok": 48,
+    "bad": 0
+   },
+   "manifest_inconsistent": {},
+   "parser_based_as_expected": true
+  },
+  "FX2_S_abs.jl": {
+   "L3-A": "PASS",
+   "notes": [],
+   "L3-C": "PARTIAL",
+   "L3-D": "PARTIAL",
+   "L3-E": "PARTIAL",
+   "L3-F": "PARTIAL",
+   "L3-B": "PASS",
+   "unmapped": [],
+   "parameters_file": [
+    "p_k",
+    "p_r1__k"
+   ],
+   "parameters_torus": [
+    "p_k",
+    "p_r1__k"
+   ],
+   "hand_equals_T": true,
+   "E-parser": "PASS",
+   "hand_equals_parser": true,
+   "domain_flags": {},
+   "L3-G": "PASS",
+   "output_problems": [],
+   "L3-H": "PASS",
+   "calls": [
+    "res = assess_identifiability(ode)"
+   ],
+   "F-parser": "PASS",
+   "F-parser counts": {
+    "ok": 48,
+    "bad": 0
+   },
+   "manifest_inconsistent": {},
+   "parser_based_as_expected": true
+  }
+ },
+ "mutations": [
+  {
+   "n": "1",
+   "what": "volume factor dropped on side T",
+   "fixture": "F01_assembly_volume",
+   "block": "L1-D",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "2",
+   "what": "hasOnlySubstanceUnits flipped on side T",
+   "fixture": "F02_amount_species",
+   "block": "L1-D",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "3",
+   "what": "boundary species made dynamic on side T",
+   "fixture": "F05_boundary_constant",
+   "block": "L1-E",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "FAIL",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "4",
+   "what": "assignment rule left unsubstituted on side T",
+   "fixture": "F06_assignment_rules",
+   "block": "L1-C",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "FAIL",
+    "L1-C": "FAIL",
+    "L1-D": "FAIL"
+   },
+   "spec_also_expects": {
+    "block": "L1-B",
+    "expect": "FAIL",
+    "got": "FAIL",
+    "as_expected": true
+   }
+  },
+  {
+   "n": "5",
+   "what": "local and global parameter swapped on side T",
+   "fixture": "F08_local_shadow",
+   "block": "L1-C",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "FAIL",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "6",
+   "what": "stoichiometric sign flipped on side T",
+   "fixture": "F01_assembly_volume",
+   "block": "L1-D",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "PASS",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "7",
+   "what": "time frozen at 0 on side T",
+   "fixture": "F09_time",
+   "block": "L1-C",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "NOT APPLICABLE",
+    "L1-C": "FAIL",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "8",
+   "what": "stale assignment-rule value after a dependency changes, side T",
+   "fixture": "F06_assignment_rules",
+   "block": "L1-B",
+   "expect": "FAIL",
+   "got": "FAIL",
+   "as_expected": true,
+   "blocks": {
+    "L1-E": "PASS",
+    "L1-F": "PASS",
+    "L1-A": "PASS",
+    "L1-B": "FAIL",
+    "L1-C": "PASS",
+    "L1-D": "PASS"
+   }
+  },
+  {
+   "n": "9",
+   "what": "known compartment size made an unknown on side T",
+   "fixture": "F01_assembly_volume",
+   "block": "manifest",
+   "expect": "INCONSISTENT",
+   "got": "INCONSISTENT",
+   "as_expected": true
+  },
+  {
+   "n": "10",
+   "what": "unknown parameter fixed at its value on side T",
+   "fixture": "F01_assembly_volume",
+   "block": "manifest",
+   "expect": "INCONSISTENT",
+   "got": "INCONSISTENT",
+   "as_expected": true
+  },
+  {
+   "n": "11",
+   "what": "initial-assignment dependency removed from the SBML-side record",
+   "fixture": "FIA2_certificate",
+   "block": "manifest",
+   "expect": "differs from the expected manifest",
+   "got": "differs from the expected manifest",
+   "as_expected": true
+  },
+  {
+   "n": "12",
+   "what": "initial condition declared known in the call line",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-H",
+   "expect": "FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "PASS",
+    "L3-D": "PARTIAL",
+    "E-parser": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "FAIL"
+   },
+   "manifest_inconsistent": {},
+   "as_expected": true,
+   "notes": [],
+   "pending": null
+  },
+  {
+   "n": "13",
+   "what": "two independent output gains shared",
+   "fixture": "FX1_S_rel.jl",
+   "block": "L3-G",
+   "expect": "FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "PASS",
+    "L3-D": "PARTIAL",
+    "E-parser": "PASS",
+    "L3-G": "FAIL",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {},
+   "as_expected": true,
+   "notes": [],
+   "pending": null
+  },
+  {
+   "n": "14",
+   "what": "absolute output made relative",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-G",
+   "expect": "FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "PASS",
+    "L3-D": "PARTIAL",
+    "E-parser": "PASS",
+    "L3-G": "FAIL",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {},
+   "as_expected": true,
+   "notes": [],
+   "pending": null
+  },
+  {
+   "n": "15a",
+   "what": "two parameters exchanged in one equation of the Julia source",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-A / L3-D / L3-E",
+   "expect": "L3-A FAIL; L3-D PASS (needs Julia); L3-E FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "PASS",
+    "L3-D": "PARTIAL",
+    "E-parser": "FAIL",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {},
+   "as_expected": true,
+   "notes": [],
+   "pending": "L3-D and L3-E proper need the Julia-side extraction"
+  },
+  {
+   "n": "15b",
+   "what": "two SBML identifiers mapped to one Julia symbol",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-B / manifest",
+   "expect": "FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "FAIL",
+    "L3-D": "PARTIAL",
+    "E-parser": "FAIL",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {
+    "k2": "TORUS role 'free parameter' but comparator role 'absent' (K8)"
+   },
+   "as_expected": true,
+   "notes": [],
+   "pending": "L3-D and L3-E proper need the Julia-side extraction"
+  },
+  {
+   "n": "15c",
+   "what": "a parameter replaced by its numerical value in the Julia source",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-E / manifest",
+   "expect": "FAIL",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "FAIL",
+    "L3-D": "PARTIAL",
+    "E-parser": "FAIL",
+    "L3-G": "PASS",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {
+    "k3": "TORUS role 'free parameter' but comparator role 'absent' (K8)"
+   },
+   "as_expected": true,
+   "notes": [],
+   "pending": "L3-D and L3-E proper need the Julia-side extraction"
+  },
+  {
+   "n": "15d",
+   "what": "control: consistent one-to-one renaming of every symbol",
+   "fixture": "FX1_S_abs.jl",
+   "block": "L3-E",
+   "expect": "PASS",
+   "got": {
+    "L3-A": "FAIL",
+    "L3-B": "FAIL",
+    "L3-D": "PARTIAL",
+    "E-parser": "PASS",
+    "L3-G": "PARTIAL",
+    "L3-H": "PASS"
+   },
+   "manifest_inconsistent": {
+    "A": "TORUS role 'state' but comparator role 'absent' (K8)",
+    "B": "TORUS role 'state' but comparator role 'absent' (K8)",
+    "k1": "TORUS role 'free parameter' but comparator role 'absent' (K8)",
+    "k2": "TORUS role 'free parameter' but comparator role 'absent' (K8)",
+    "k3": "TORUS role 'free parameter' but comparator role 'absent' (K8)"
+   },
+   "as_expected": true,
+   "notes": [
+    "names do not follow the naming rule; compared up to a one-to-one renaming"
+   ],
+   "pending": "L3-D and L3-E proper need the Julia-side extraction"
+  },
+  {
+   "n": "16",
+   "what": "L2-C computed vector by vector",
+   "fixture": "FBD_basis",
+   "block": "L2-C invariance",
+   "expect": "invariance check fails",
+   "got": "invariance check fails",
+   "as_expected": true,
+   "vectorwise": [
+    0,
+    1
+   ],
+   "subspace_invariant": true
+  }
+ ],
+ "loaders": {
+  "F01_assembly_volume_L2V4": true,
+  "F01_assembly_volume_L3V1": true,
+  "F02_amount_species_L2V4": true,
+  "F02_amount_species_L3V1": true,
+  "F03a_unset_size_L2V4": true,
+  "F03a_unset_size_L3V1": true,
+  "F03b_zero_dimensional_L2V4": true,
+  "F03b_zero_dimensional_L3V1": true,
+  "F03c_zero_size_L2V4": true,
+  "F03c_zero_size_L3V1": true,
+  "F04_unchanged_species_L2V4": true,
+  "F04_unchanged_species_L3V1": true,
+  "F05_boundary_constant_L2V4": true,
+  "F05_boundary_constant_L3V1": true,
+  "F06_assignment_rules_L2V4": true,
+  "F06_assignment_rules_L3V1": true,
+  "F08_local_shadow_L2V4": true,
+  "F08_local_shadow_L3V1": true,
+  "F09_time_L2V4": true,
+  "F09_time_L3V1": true,
+  "F10_inactive_exponent_L2V4": true,
+  "F10_inactive_exponent_L3V1": true,
+  "FBD_basis_L2V4": true,
+  "FBD_basis_L3V1": true,
+  "FBRa_abs_L2V4": true,
+  "FBRa_abs_L3V1": true,
+  "FBRb_max_min_L3V2": true,
+  "FIA1_sum_L2V4": true,
+  "FIA1_sum_L3V1": true,
+  "FIA2_certificate_L2V4": true,
+  "FIA2_certificate_L3V1": true,
+  "FIA3_state_L2V4": true,
+  "FIA3_state_L3V1": true,
+  "FIA4_chain_mixed_L2V4": true,
+  "FIA4_chain_mixed_L3V1": true,
+  "FIA5_value_setting_L2V4": true,
+  "FIA5_value_setting_L3V1": true,
+  "FIA5z_value_zero_L2V4": true,
+  "FIA5z_value_zero_L3V1": true,
+  "FIA6_nonrational_L2V4": true,
+  "FIA6_nonrational_L3V1": true,
+  "FIA7_chain_elimination_L2V4": true,
+  "FIA7_chain_elimination_L3V1": true
+ },
+ "not_run_as_specified": {
+  "L1-G": "support audit: defined over the cohort files; the hashed fixture set holds no file with an excluded construct and no scanner was written",
+  "L3-C": "Julia-side extraction: not available in this workspace; script prepared for the owner's machine, not executed",
+  "L3-D": "needs L3-C",
+  "L3-E": "needs L3-C; the comparison was made on the parser's reading instead (E-parser)",
+  "L3-F": "needs L3-C; the comparison was made on the parser's reading instead (F-parser)"
+ },
+ "verdict": {
+  "quotations": true,
+  "fixture_results_not_as_expected": [
+   "layer 1 F03c_zero_size_L2V4 L1-A: PARTIAL (expected PASS; no expectation was written for this block)",
+   "layer 1 F03c_zero_size_L2V4 L1-C: PARTIAL (expected PASS; no expectation was written for this block)",
+   "layer 1 F03c_zero_size_L3V1 L1-A: PARTIAL (expected PASS; no expectation was written for this block)",
+   "layer 1 F03c_zero_size_L3V1 L1-C: PARTIAL (expected PASS; no expectation was written for this block)"
+  ],
+  "mutations_not_as_expected": [],
+  "blocks_not_run_as_specified": [
+   "L1-G",
+   "L3-C",
+   "L3-D",
+   "L3-E",
+   "L3-F"
+  ],
+  "qualification": "NOT PASSED"
+ }
+}

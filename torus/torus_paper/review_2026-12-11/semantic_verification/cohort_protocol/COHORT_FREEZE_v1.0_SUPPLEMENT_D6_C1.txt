@@ -1,0 +1,6 @@
+# TORUS cohort semantic audit: supplementary manifest D6-C1 (owner decisions D6; aggregation correction C1 declared). Written 2026-12-12T19:50:04Z, before any aggregation code is changed.
+# Adds to the earlier manifests; replaces nothing. Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+175627b454d04a48b1a24949e334e76f78f0e8b57c38fa2337cd6e56a331b648  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D6_2026-12-12.md
+0cea4ca1ae9442d281c0b6f5e88552b86ab715be16b549a0497185b644ab695e  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/C1/AGGREGATION_v1_CORRECTION_C1.md
+281d7316438c954e5cc09c13e14ae7125f39827ca889d1bf92e8a84f4965d0bb  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/C1/C1_DECLARED.json

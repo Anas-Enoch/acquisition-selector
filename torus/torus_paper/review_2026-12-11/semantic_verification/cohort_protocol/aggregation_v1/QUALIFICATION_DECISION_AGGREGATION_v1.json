@@ -1,0 +1,56 @@
+{
+ "decision": "PASS",
+ "criteria": [
+  {
+   "criterion": "inputs are the frozen files",
+   "met": true
+  },
+  {
+   "criterion": "1. inventory builder reproduces every frozen count (with erratum E1)",
+   "met": true
+  },
+  {
+   "criterion": "2. exact ranks equal the record on every regular block",
+   "met": true
+  },
+  {
+   "criterion": "2. empty-domain blocks at their hand values, every hand value found",
+   "met": true
+  },
+  {
+   "criterion": "3. synthetic set accepted; every cell, per-model fact, invariant and structural rule as expected",
+   "met": true
+  },
+  {
+   "criterion": "4. every input mutation as expected",
+   "met": true
+  },
+  {
+   "criterion": "5. every output mutation rejected",
+   "met": true
+  },
+  {
+   "criterion": "5. the unmutated output passes the check",
+   "met": true
+  }
+ ],
+ "counts": {
+  "inventory_counts_compared": 19,
+  "rank_blocks_compared": {
+   "endpoint_acceptance": 176,
+   "targeted": 116,
+   "corrective": 80,
+   "input_building": 8
+  },
+  "rank_blocks_total": 380,
+  "empty_domain_blocks": 20,
+  "synthetic_cells": 82,
+  "synthetic_per_model_rows": 31,
+  "input_mutations_as_expected": 19,
+  "output_mutations_rejected": 12
+ },
+ "erratum_E1_original_typed_cells": {
+  "BM2-B historical errors": false
+ },
+ "note": "Under the expectations as originally typed, the cell(s) with value false in erratum_E1_original_typed_cells fail; erratum E1 was recorded and frozen before any aggregation code existed."
+}

@@ -1,0 +1,10 @@
+# Aggregation v1 correction C1: corrected code and regression script, hashed BEFORE the regression run of record. Written 2026-12-12T19:51:42Z.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+5e35e2b55bba114178779c18c12620f87d2c94170b944d5b1ef2f579c582d9b2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/agg_ranks.py
+c0d3a38d45b95b8932ba799c7d92d4c3f2c2f50c7665c2e75a50a20a8ec700e0  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/aggregate.py
+6a88b598d6193b809b1c3ed337099d910e6c1295b51305835923456ffa18eccc  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/check_output.py
+0d948e158b5c28d83244123d9298c1a515ef186bfeb4830037cc79d9e436f8e7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/inventory.py
+8521dad9a22c9c18c51f3aca9533cc92eaeb5979ee2cf7c34e96d040575971f9  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/qualify.py
+84db4763a2fa906930c721089f66e3a87bbae91e7c9688c1f7483a3b91cde373  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/decide.py
+b7201da5fa992bd7c7ee0410bf20813780daadecc78d85be3fd3315bdfe7ba72  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/impl_c1/regress_c1.py

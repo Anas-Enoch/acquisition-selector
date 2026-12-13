@@ -1,0 +1,63 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "Bmax",
+   "p_Bmax"
+  ],
+  [
+   "kde",
+   "p_kde"
+  ],
+  [
+   "kdi",
+   "p_kdi"
+  ],
+  [
+   "ke",
+   "p_ke"
+  ],
+  [
+   "kex",
+   "p_kex"
+  ],
+  [
+   "koff",
+   "p_koff"
+  ],
+  [
+   "kon",
+   "p_kon"
+  ],
+  [
+   "kt",
+   "p_kt"
+  ]
+ ],
+ "states": [
+  [
+   "Epo",
+   "x_Epo"
+  ],
+  [
+   "EpoR",
+   "x_EpoR"
+  ],
+  [
+   "Epo_EpoR",
+   "x_Epo_EpoR"
+  ],
+  [
+   "Epo_EpoRi",
+   "x_Epo_EpoRi"
+  ],
+  [
+   "dEpoe",
+   "x_dEpoe"
+  ],
+  [
+   "dEpoi",
+   "x_dEpoi"
+  ]
+ ]
+}

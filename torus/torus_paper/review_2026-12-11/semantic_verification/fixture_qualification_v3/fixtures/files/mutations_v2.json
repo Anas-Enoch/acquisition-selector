@@ -1,0 +1,267 @@
+{
+ "mutations": [
+  {
+   "n": "1",
+   "what": "volume factor dropped on side T",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "2",
+   "what": "hasOnlySubstanceUnits flipped on side T",
+   "fixture": "F02_amount_species",
+   "required": {
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "3",
+   "what": "boundary species made dynamic on side T",
+   "fixture": "F05_boundary_constant",
+   "required": {
+    "L1-E": "FAIL"
+   }
+  },
+  {
+   "n": "4",
+   "what": "assignment rule left unsubstituted on side T",
+   "fixture": "F06_assignment_rules",
+   "required": {
+    "L1-B": "FAIL",
+    "L1-C": "FAIL"
+   }
+  },
+  {
+   "n": "5",
+   "what": "local and global parameter swapped on side T",
+   "fixture": "F08_local_shadow",
+   "required": {
+    "L1-C": "FAIL"
+   }
+  },
+  {
+   "n": "6",
+   "what": "stoichiometric sign flipped on side T",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "7",
+   "what": "time frozen at 0 on side T",
+   "fixture": "F09_time",
+   "required": {
+    "L1-C": "FAIL"
+   }
+  },
+  {
+   "n": "8",
+   "what": "stale assignment-rule value after a dependency changes, side T",
+   "fixture": "F06_assignment_rules",
+   "required": {
+    "L1-B": "FAIL"
+   }
+  },
+  {
+   "n": "9",
+   "what": "known compartment size made an unknown on side T",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "manifest:c1": "INCONSISTENT"
+   }
+  },
+  {
+   "n": "10",
+   "what": "unknown parameter fixed at its value on side T",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "manifest:k1": "INCONSISTENT"
+   }
+  },
+  {
+   "n": "11",
+   "what": "initial-assignment dependency removed from the SBML-side record",
+   "fixture": "FIA2_certificate",
+   "required": {
+    "manifest:p2": "differs from the expected row"
+   }
+  },
+  {
+   "n": "12",
+   "what": "initial condition declared known in the call line",
+   "fixture": "m12",
+   "required": {
+    "L3-C": "PASS",
+    "L3-H": "FAIL"
+   }
+  },
+  {
+   "n": "13",
+   "what": "two independent output gains shared",
+   "fixture": "m13",
+   "required": {
+    "L3-C": "PASS",
+    "L3-G": "FAIL"
+   }
+  },
+  {
+   "n": "14",
+   "what": "absolute output made relative",
+   "fixture": "m14",
+   "required": {
+    "L3-C": "PASS",
+    "L3-G": "FAIL"
+   }
+  },
+  {
+   "n": "15a",
+   "what": "two parameters exchanged in one equation of the Julia source",
+   "fixture": "m15a",
+   "required": {
+    "L3-A": "FAIL",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "FAIL",
+    "L3-F": "FAIL"
+   }
+  },
+  {
+   "n": "15b",
+   "what": "two SBML identifiers written as one Julia symbol in the source",
+   "fixture": "m15b",
+   "required": {
+    "L3-B": "FAIL",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "FAIL",
+    "manifest:k2": "INCONSISTENT"
+   }
+  },
+  {
+   "n": "15c",
+   "what": "a parameter replaced by its numerical value in the Julia source",
+   "fixture": "m15c",
+   "required": {
+    "L3-B": "FAIL",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "FAIL",
+    "manifest:k3": "INCONSISTENT"
+   }
+  },
+  {
+   "n": "15d",
+   "what": "control: every symbol renamed one to one, with a declared map",
+   "fixture": "m15d",
+   "required": {
+    "L3-A": "FAIL",
+    "L3-B": "PASS",
+    "L3-C": "PASS",
+    "L3-D": "PASS",
+    "L3-E": "PASS",
+    "L3-F": "PASS",
+    "L3-G": "PASS",
+    "L3-H": "PASS",
+    "manifest:any": "no INCONSISTENT"
+   }
+  },
+  {
+   "n": "15e",
+   "what": "declared map sends two SBML parameters to one Julia symbol",
+   "fixture": "m15e",
+   "required": {
+    "L3-B": "FAIL"
+   }
+  },
+  {
+   "n": "15f",
+   "what": "a Julia symbol of the source missing from the declared map",
+   "fixture": "m15f",
+   "required": {
+    "L3-B": "PARTIAL",
+    "L3-E": "PARTIAL",
+    "L3-F": "PARTIAL"
+   }
+  },
+  {
+   "n": "16",
+   "what": "L2-C computed vector by vector",
+   "fixture": "FBD_basis",
+   "required": {
+    "L2-C invariance": "invariance check fails"
+   }
+  },
+  {
+   "n": "17",
+   "what": "side T reads the event fixture with its events removed",
+   "fixture": "FG01_event",
+   "required": {
+    "L1-G": "FAIL"
+   }
+  }
+ ],
+ "controls": [
+  {
+   "n": "C-O1a",
+   "what": "side T's rate of r1 forced to 0; references agree",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-C": "FAIL",
+    "R1-R2 (L1-C)": "agree",
+    "invariance of R1-R2": "unchanged"
+   }
+  },
+  {
+   "n": "C-O1b",
+   "what": "R2's rate of r1 x (1 + 1e-4); T_r x 1e12",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-C": "UNRESOLVED",
+    "R1-R2 (L1-C)": "disagree",
+    "invariance of R1-R2": "unchanged"
+   }
+  },
+  {
+   "n": "C-O1c",
+   "what": "limitation: side T's rate of r1 x (1 + 1e-4); T_r x 1e12",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-C": "PASS",
+    "invariance of R1-R2": "unchanged"
+   }
+  },
+  {
+   "n": "C-B1",
+   "what": "side T's double-precision rate of r1 x (1 + 5e-8); 50-digit evaluation untouched",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-C": "PASS",
+    "L1-D": "PASS",
+    "rounding labels in L1-C": ">= 1",
+    "rounding labels in L1-D": ">= 1"
+   }
+  },
+  {
+   "n": "C-B2",
+   "what": "side T's expression for r1 x (1 + 5e-8)",
+   "fixture": "F01_assembly_volume",
+   "required": {
+    "L1-C": "FAIL",
+    "L1-D": "FAIL"
+   }
+  },
+  {
+   "n": "C-D1",
+   "what": "cancelled common factor in the Julia source",
+   "fixture": "FX3_S_abs",
+   "required": {
+    "E-parser flag": "x_A + 1",
+    "L3-D flag": "x_A + 1",
+    "L3-E flag": "none"
+   }
+  }
+ ]
+}

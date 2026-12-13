@@ -1,0 +1,6389 @@
+{
+ "validation": {
+  "accepted": true,
+  "identical_duplicates": 1,
+  "missing": {
+   "endpoint": [
+    [
+     "v4.3",
+     "NC01_cancelled_factor_restricting_L3V1.xml",
+     "b"
+    ],
+    [
+     "v4.5",
+     "C2f_literal_without_exact_value_L3V1.xml",
+     "a"
+    ],
+    [
+     "v4.5",
+     "C2f_literal_without_exact_value_L3V1.xml",
+     "b"
+    ]
+   ],
+   "steady": [],
+   "reconstruction": [],
+   "layer1": [],
+   "manifest": [],
+   "l1g": [],
+   "comparator": []
+  }
+ },
+ "labels": {
+  "v4.5": "diagnostic; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)",
+  "applies_to": [
+   "endpoint.v4.5",
+   "per_model.v4.5",
+   "summary_rows.v4.5",
+   "evidence.v4.5",
+   "layer1.v4.5",
+   "manifest.v4.5",
+   "steady.v4.5",
+   "engines"
+  ]
+ },
+ "per_model": {
+  "v4.3": {
+   "B2a_rule_defined_symbol_L3V1.xml": {
+    "column_A": "not completed",
+    "incomplete": [
+     "endpoint a: time limit"
+    ],
+    "evidence_level": "E3",
+    "summary_row": 1,
+    "endpoint": {
+     "a": {
+      "execution": "time limit",
+      "status": "missing or not computed",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "not computed",
+      "O-abs": "not computed"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "B3a_identically_zero_restriction_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     },
+     "b": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     }
+    }
+   },
+   "B6c_fixed_target_denominator_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 4,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     }
+    }
+   },
+   "B7b_restricted_cap_without_closure_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E2a only, panel discrepancy",
+    "summary_row": 5,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "C1a_known_exponent_dependency_target_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "C2d_W2_rational_decimal_argument_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "C2f_literal_without_exact_value_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E1 only",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "F01_assembly_volume_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "F11_mm_cancel_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E2",
+    "summary_row": 7,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FBD_basis_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA1_sum_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "discrepancy at E2a",
+    "summary_row": 3,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R undefined (projected dimension 0)",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R undefined (projected dimension 0)",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA5_value_setting_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3, panel discrepancy",
+    "summary_row": 7,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "assignments present, none in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA6_nonrational_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "NC01_cancelled_factor_restricting_L3V1.xml": {
+    "column_A": "not completed",
+    "incomplete": [
+     "endpoint b: not run"
+    ],
+    "evidence_level": "discrepancy at E3",
+    "summary_row": 1,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "not run",
+      "status": "missing or not computed",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "not computed",
+      "O-abs": "not computed"
+     }
+    }
+   },
+   "NC07_observation_restricted_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "missing evidence",
+    "summary_row": 2,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "NC08_witness_closure_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 4,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   }
+  },
+  "v4.5": {
+   "B2a_rule_defined_symbol_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "B3a_identically_zero_restriction_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     },
+     "b": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     }
+    }
+   },
+   "B6c_fixed_target_denominator_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 4,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "no admissible configuration",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "no interval (no admissible configuration)",
+      "O-abs": "no interval (no admissible configuration)"
+     }
+    }
+   },
+   "B7b_restricted_cap_without_closure_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E2a only, panel discrepancy",
+    "summary_row": 5,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "C1a_known_exponent_dependency_target_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "undecided",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "C2d_W2_rational_decimal_argument_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "C2f_literal_without_exact_value_L3V1.xml": {
+    "column_A": "not completed",
+    "incomplete": [
+     "endpoint a: not run",
+     "endpoint b: not run"
+    ],
+    "evidence_level": "E1 only",
+    "summary_row": 1,
+    "endpoint": {
+     "a": {
+      "execution": "not run",
+      "status": "missing or not computed",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "not run",
+      "status": "missing or not computed",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "saved record",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "not established",
+      "source": null,
+      "d": null
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "not established"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "not established"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "not computed",
+      "O-abs": "not computed"
+     },
+     "b": {
+      "O-alg/O-rel": "not computed",
+      "O-abs": "not computed"
+     }
+    }
+   },
+   "F01_assembly_volume_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "F11_mm_cancel_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E2",
+    "summary_row": 7,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "no initial assignment"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA1_sum_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "discrepancy at E2a",
+    "summary_row": 3,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "certified compatible",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "no",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R undefined (projected dimension 0)",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R undefined (projected dimension 0)",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA5_value_setting_L3V1.xml": {
+    "column_A": "not completed",
+    "incomplete": [
+     "endpoint a: crash"
+    ],
+    "evidence_level": "E3, panel discrepancy",
+    "summary_row": 1,
+    "endpoint": {
+     "a": {
+      "execution": "crash",
+      "status": "missing or not computed",
+      "scope_class": "scope not established"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "not established",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "not computed",
+      "O-abs": "not computed"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "FIA6_nonrational_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 6,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "NC01_cancelled_factor_restricting_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "discrepancy at E3",
+    "summary_row": 3,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "unresolved",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 2
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   },
+   "NC07_observation_restricted_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "missing evidence",
+    "summary_row": 2,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "yes"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R < 1 certain"
+     },
+     "b": {
+      "O-alg/O-rel": "R = 1 certain",
+      "O-abs": "R < 1 certain"
+     }
+    }
+   },
+   "NC08_witness_closure_L3V1.xml": {
+    "column_A": "completed",
+    "incomplete": [],
+    "evidence_level": "E3",
+    "summary_row": 8,
+    "endpoint": {
+     "a": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     },
+     "b": {
+      "execution": "completed",
+      "status": "demonstrated reduction",
+      "scope_class": "assignments in scope"
+     }
+    },
+    "P3": {
+     "O-alg/O-rel": {
+      "member": "yes",
+      "source": "reconstruction",
+      "d": 1
+     },
+     "O-abs": {
+      "member": "no",
+      "source": "reconstruction",
+      "d": 0
+     }
+    },
+    "P4": {
+     "a": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     },
+     "b": {
+      "O-alg/O-rel": "yes",
+      "O-abs": "no"
+     }
+    },
+    "R_class": {
+     "a": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     },
+     "b": {
+      "O-alg/O-rel": "R < 1 certain",
+      "O-abs": "R undefined (projected dimension 0)"
+     }
+    }
+   }
+  }
+ },
+ "endpoint": {
+  "v4.3": {
+   "label": "primary (census of record)",
+   "a": {
+    "O-alg/O-rel": {
+     "populations": {
+      "P1": 16,
+      "P2": {
+       "yes": 10,
+       "no": 3,
+       "not established": 3
+      },
+      "P3": {
+       "yes": 15,
+       "no": 1,
+       "not established": 0,
+       "source": {
+        "reconstruction": 16,
+        "saved record": 0,
+        "none": 0
+       },
+       "saved_disagreements": [
+        "FIA1_sum_L3V1.xml"
+       ]
+      },
+      "P4": {
+       "yes": 9,
+       "no": 4,
+       "not established": 3
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 4,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 1,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 5,
+       "unresolved": 4,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 1,
+       "no admissible configuration": 1,
+       "missing or not computed": 1
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 5,
+       "unresolved": 4,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 1,
+       "no admissible configuration": 1,
+       "missing or not computed": 1
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/4"
+       },
+       "demonstrated reduction": {
+        "value": "5/16"
+       },
+       "unresolved": {
+        "value": "5/16"
+       },
+       "no admissible configuration": {
+        "value": "1/16"
+       },
+       "missing or not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "1/2",
+        "range": [
+         "5/13",
+         "1/2"
+        ]
+       },
+       "unresolved": {
+        "value": "2/5",
+        "range": [
+         "1/3",
+         "5/11"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "5/9",
+        "range": [
+         "5/12",
+         "5/9"
+        ]
+       },
+       "unresolved": {
+        "value": "4/9",
+        "range": [
+         "4/11",
+         "1/2"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 1,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 1
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "joint domain not established": 2,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available + joint domain not established": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "provenance_unavailable": 1,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 4,
+       "R < 1 certain": 6,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 6,
+       "undecided": 2,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 1,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 1
+      },
+      "P4": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 6,
+       "undecided": 2,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 1,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 1
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "1/4"
+       },
+       "R < 1 certain": {
+        "value": "3/8"
+       },
+       "undecided": {
+        "value": "3/16"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/16"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/16"
+       },
+       "not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "3/5",
+        "range": [
+         "6/13",
+         "3/5"
+        ]
+       },
+       "undecided": {
+        "value": "1/5",
+        "range": [
+         "1/6",
+         "3/11"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "1/9",
+        "range": [
+         "1/12",
+         "1/9"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "2/3",
+        "range": [
+         "1/2",
+         "2/3"
+        ]
+       },
+       "undecided": {
+        "value": "2/9",
+        "range": [
+         "2/11",
+         "3/10"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 13,
+       "sum_lo": 5,
+       "sum_hi": 12,
+       "sum_d": 19,
+       "interval": [
+        "5/19",
+        "12/19"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 9,
+       "sum_lo": 2,
+       "sum_hi": 7,
+       "sum_d": 14,
+       "interval": [
+        "1/7",
+        "1/2"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 1,
+       "sum_lo": 0,
+       "sum_hi": 2,
+       "sum_d": 2,
+       "interval": [
+        "0",
+        "1"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 9,
+       "sum_lo": 2,
+       "sum_hi": 7,
+       "sum_d": 14,
+       "interval": [
+        "1/7",
+        "1/2"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 1,
+       "sum_lo": 0,
+       "sum_hi": 2,
+       "sum_d": 2,
+       "interval": [
+        "0",
+        "1"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 14,
+      "total": {
+       "2,2": 1,
+       "1,2": 3,
+       "0,1": 1,
+       "1,1": 4,
+       "0,2": 1,
+       "0,0": 4
+      },
+      "projected": {
+       "2,2": 1,
+       "0,2": 2,
+       "0,1": 1,
+       "1,1": 3,
+       "0,0": 5,
+       "1,2": 2
+      }
+     },
+     "parameters": {
+      "retained": 9,
+      "lost": 5,
+      "unresolved": 12,
+      "retained_weight_not_moving": 0,
+      "certificates": 9,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": 2,
+      "identically_zero": 0
+     }
+    },
+    "O-abs": {
+     "populations": {
+      "P1": 16,
+      "P2": {
+       "yes": 10,
+       "no": 3,
+       "not established": 3
+      },
+      "P3": {
+       "yes": 3,
+       "no": 13,
+       "not established": 0,
+       "source": {
+        "reconstruction": 16,
+        "saved record": 0,
+        "none": 0
+       },
+       "saved_disagreements": []
+      },
+      "P4": {
+       "yes": 3,
+       "no": 13,
+       "not established": 0
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 4,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 1,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 5,
+       "unresolved": 4,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 1,
+       "no admissible configuration": 1,
+       "missing or not computed": 1
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 2,
+       "unresolved": 1,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/4"
+       },
+       "demonstrated reduction": {
+        "value": "5/16"
+       },
+       "unresolved": {
+        "value": "5/16"
+       },
+       "no admissible configuration": {
+        "value": "1/16"
+       },
+       "missing or not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "1/2",
+        "range": [
+         "5/13",
+         "1/2"
+        ]
+       },
+       "unresolved": {
+        "value": "2/5",
+        "range": [
+         "1/3",
+         "5/11"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/3",
+        "range": [
+         "2/3",
+         "2/3"
+        ]
+       },
+       "unresolved": {
+        "value": "1/3",
+        "range": [
+         "1/3",
+         "1/3"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 1,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 1
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "joint domain not established": 2,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available + joint domain not established": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "provenance_unavailable": 1,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 11,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 7,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 1
+      },
+      "P4": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "0"
+       },
+       "R < 1 certain": {
+        "value": "3/16"
+       },
+       "undecided": {
+        "value": "0"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "11/16"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/16"
+       },
+       "not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "3/10",
+        "range": [
+         "3/13",
+         "3/10"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "7/10",
+        "range": [
+         "7/12",
+         "8/11"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "1",
+        "range": [
+         "1",
+         "1"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 11,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 7,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 14,
+      "total": {
+       "0,0": 11,
+       "1,2": 1,
+       "1,1": 2
+      },
+      "projected": {
+       "0,0": 11,
+       "1,2": 1,
+       "1,1": 2
+      }
+     },
+     "parameters": {
+      "retained": 0,
+      "lost": 4,
+      "unresolved": 4,
+      "retained_weight_not_moving": 0,
+      "certificates": 0,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": null,
+      "identically_zero": 0
+     }
+    }
+   },
+   "b": {
+    "O-alg/O-rel": {
+     "populations": {
+      "P1": 16,
+      "P2": {
+       "yes": 14,
+       "no": 2,
+       "not established": 0
+      },
+      "P3": {
+       "yes": 15,
+       "no": 1,
+       "not established": 0,
+       "source": {
+        "reconstruction": 16,
+        "saved record": 0,
+        "none": 0
+       },
+       "saved_disagreements": [
+        "FIA1_sum_L3V1.xml"
+       ]
+      },
+      "P4": {
+       "yes": 13,
+       "no": 3,
+       "not established": 0
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "3/16"
+       },
+       "demonstrated reduction": {
+        "value": "5/16"
+       },
+       "unresolved": {
+        "value": "5/16"
+       },
+       "no admissible configuration": {
+        "value": "1/8"
+       },
+       "missing or not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "5/14",
+        "range": [
+         "5/14",
+         "5/14"
+        ]
+       },
+       "unresolved": {
+        "value": "5/14",
+        "range": [
+         "5/14",
+         "5/14"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "1/7",
+        "range": [
+         "1/7",
+         "1/7"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "unresolved": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 2,
+       "scope not established": 0
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 3,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available + joint domain not established": 1
+      },
+      "fallback": 3,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "provenance_unavailable": 1,
+      "joint_domain_not_established": 3
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 3,
+       "R < 1 certain": 5,
+       "undecided": 4,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 4,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 4,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "3/16"
+       },
+       "R < 1 certain": {
+        "value": "5/16"
+       },
+       "undecided": {
+        "value": "1/4"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/16"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/8"
+       },
+       "not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "5/14",
+        "range": [
+         "5/14",
+         "5/14"
+        ]
+       },
+       "undecided": {
+        "value": "2/7",
+        "range": [
+         "2/7",
+         "2/7"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/7",
+        "range": [
+         "1/7",
+         "1/7"
+        ]
+       },
+       "not computed": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "undecided": {
+        "value": "4/13",
+        "range": [
+         "4/13",
+         "4/13"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 12,
+       "sum_lo": 4,
+       "sum_hi": 12,
+       "sum_d": 17,
+       "interval": [
+        "4/17",
+        "12/17"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 10,
+       "sum_lo": 2,
+       "sum_hi": 10,
+       "sum_d": 15,
+       "interval": [
+        "2/15",
+        "2/3"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 10,
+       "sum_lo": 2,
+       "sum_hi": 10,
+       "sum_d": 15,
+       "interval": [
+        "2/15",
+        "2/3"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 13,
+      "total": {
+       "0,2": 2,
+       "1,2": 2,
+       "0,1": 1,
+       "1,1": 5,
+       "0,0": 3
+      },
+      "projected": {
+       "0,2": 3,
+       "0,1": 1,
+       "1,1": 4,
+       "0,0": 4,
+       "1,2": 1
+      }
+     },
+     "parameters": {
+      "retained": 8,
+      "lost": 4,
+      "unresolved": 12,
+      "retained_weight_not_moving": 0,
+      "certificates": 8,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": 2,
+      "identically_zero": 0
+     }
+    },
+    "O-abs": {
+     "populations": {
+      "P1": 16,
+      "P2": {
+       "yes": 14,
+       "no": 2,
+       "not established": 0
+      },
+      "P3": {
+       "yes": 3,
+       "no": 13,
+       "not established": 0,
+       "source": {
+        "reconstruction": 16,
+        "saved record": 0,
+        "none": 0
+       },
+       "saved_disagreements": []
+      },
+      "P4": {
+       "yes": 3,
+       "no": 13,
+       "not established": 0
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 5,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 2,
+       "unresolved": 1,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "3/16"
+       },
+       "demonstrated reduction": {
+        "value": "5/16"
+       },
+       "unresolved": {
+        "value": "5/16"
+       },
+       "no admissible configuration": {
+        "value": "1/8"
+       },
+       "missing or not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "5/14",
+        "range": [
+         "5/14",
+         "5/14"
+        ]
+       },
+       "unresolved": {
+        "value": "5/14",
+        "range": [
+         "5/14",
+         "5/14"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "1/7",
+        "range": [
+         "1/7",
+         "1/7"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/3",
+        "range": [
+         "2/3",
+         "2/3"
+        ]
+       },
+       "unresolved": {
+        "value": "1/3",
+        "range": [
+         "1/3",
+         "1/3"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 2,
+       "scope not established": 0
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 3,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available + joint domain not established": 1
+      },
+      "fallback": 3,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "exact value of a literal or attribute, or exact reading of a form, not available": 1
+      },
+      "provenance_unavailable": 1,
+      "joint_domain_not_established": 3
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 10,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 8,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "0"
+       },
+       "R < 1 certain": {
+        "value": "3/16"
+       },
+       "undecided": {
+        "value": "0"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "5/8"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/8"
+       },
+       "not computed": {
+        "value": "1/16"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "3/14",
+        "range": [
+         "3/14",
+         "3/14"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "4/7",
+        "range": [
+         "4/7",
+         "4/7"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/7",
+        "range": [
+         "1/7",
+         "1/7"
+        ]
+       },
+       "not computed": {
+        "value": "1/14",
+        "range": [
+         "1/14",
+         "1/14"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "1",
+        "range": [
+         "1",
+         "1"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 10,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 8,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 13,
+      "total": {
+       "0,0": 10,
+       "1,2": 1,
+       "1,1": 2
+      },
+      "projected": {
+       "0,0": 10,
+       "1,2": 1,
+       "1,1": 2
+      }
+     },
+     "parameters": {
+      "retained": 0,
+      "lost": 4,
+      "unresolved": 4,
+      "retained_weight_not_moving": 0,
+      "certificates": 0,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": null,
+      "identically_zero": 0
+     }
+    }
+   }
+  },
+  "v4.5": {
+   "label": "diagnostic; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)",
+   "a": {
+    "O-alg/O-rel": {
+     "populations": {
+      "P1": 15,
+      "P2": {
+       "yes": 10,
+       "no": 2,
+       "not established": 3
+      },
+      "P3": {
+       "yes": 14,
+       "no": 1,
+       "not established": 0,
+       "source": {
+        "reconstruction": 14,
+        "saved record": 1,
+        "none": 0
+       },
+       "saved_disagreements": [
+        "FIA1_sum_L3V1.xml"
+       ]
+      },
+      "P4": {
+       "yes": 9,
+       "no": 3,
+       "not established": 3
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 1,
+       "missing or not computed": 2
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 1,
+       "missing or not computed": 2
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 1,
+       "missing or not computed": 2
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/5"
+       },
+       "demonstrated reduction": {
+        "value": "4/15"
+       },
+       "unresolved": {
+        "value": "1/3"
+       },
+       "no admissible configuration": {
+        "value": "1/15"
+       },
+       "missing or not computed": {
+        "value": "2/15"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/5",
+        "range": [
+         "4/13",
+         "2/5"
+        ]
+       },
+       "unresolved": {
+        "value": "1/2",
+        "range": [
+         "5/13",
+         "1/2"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/6"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "4/9",
+        "range": [
+         "1/3",
+         "4/9"
+        ]
+       },
+       "unresolved": {
+        "value": "5/9",
+        "range": [
+         "5/12",
+         "5/9"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "2/11"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 2
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 2,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1
+      },
+      "provenance_unavailable": 0,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 3,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 2
+      },
+      "P2": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 2
+      },
+      "P4": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 2
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "1/5"
+       },
+       "R < 1 certain": {
+        "value": "1/3"
+       },
+       "undecided": {
+        "value": "1/5"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/15"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/15"
+       },
+       "not computed": {
+        "value": "2/15"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "1/2",
+        "range": [
+         "5/13",
+         "1/2"
+        ]
+       },
+       "undecided": {
+        "value": "3/10",
+        "range": [
+         "3/13",
+         "3/10"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/6"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "1/9",
+        "range": [
+         "1/12",
+         "1/9"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "5/9",
+        "range": [
+         "5/12",
+         "5/9"
+        ]
+       },
+       "undecided": {
+        "value": "1/3",
+        "range": [
+         "1/4",
+         "1/3"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/10"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "2/11"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 11,
+       "sum_lo": 3,
+       "sum_hi": 10,
+       "sum_d": 16,
+       "interval": [
+        "3/16",
+        "5/8"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 2,
+         "known_mass": 3,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 9,
+       "sum_lo": 1,
+       "sum_hi": 8,
+       "sum_d": 14,
+       "interval": [
+        "1/14",
+        "4/7"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 2,
+         "known_mass": 3,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 9,
+       "sum_lo": 1,
+       "sum_hi": 8,
+       "sum_d": 14,
+       "interval": [
+        "1/14",
+        "4/7"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 2,
+         "known_mass": 3,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 12,
+      "total": {
+       "0,2": 1,
+       "2,2": 1,
+       "1,2": 3,
+       "0,1": 1,
+       "1,1": 3,
+       "0,0": 3
+      },
+      "projected": {
+       "0,2": 2,
+       "2,2": 1,
+       "0,1": 1,
+       "1,1": 2,
+       "0,0": 4,
+       "1,2": 2
+      }
+     },
+     "parameters": {
+      "retained": 6,
+      "lost": 5,
+      "unresolved": 12,
+      "retained_weight_not_moving": 0,
+      "certificates": 6,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": 1,
+      "identically_zero": 0
+     }
+    },
+    "O-abs": {
+     "populations": {
+      "P1": 15,
+      "P2": {
+       "yes": 10,
+       "no": 2,
+       "not established": 3
+      },
+      "P3": {
+       "yes": 3,
+       "no": 11,
+       "not established": 1,
+       "source": {
+        "reconstruction": 14,
+        "saved record": 0,
+        "none": 1
+       },
+       "saved_disagreements": []
+      },
+      "P4": {
+       "yes": 3,
+       "no": 11,
+       "not established": 1
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 1,
+       "missing or not computed": 2
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 1,
+       "missing or not computed": 2
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 2,
+       "unresolved": 1,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 1
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/5"
+       },
+       "demonstrated reduction": {
+        "value": "4/15"
+       },
+       "unresolved": {
+        "value": "1/3"
+       },
+       "no admissible configuration": {
+        "value": "1/15"
+       },
+       "missing or not computed": {
+        "value": "2/15"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/10",
+        "range": [
+         "1/13",
+         "1/10"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/5",
+        "range": [
+         "4/13",
+         "2/5"
+        ]
+       },
+       "unresolved": {
+        "value": "1/2",
+        "range": [
+         "5/13",
+         "1/2"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/6"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/3",
+        "range": [
+         "1/2",
+         "2/3"
+        ]
+       },
+       "unresolved": {
+        "value": "1/3",
+        "range": [
+         "1/4",
+         "1/3"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/4"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 1
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 0,
+       "scope not established": 2
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 2,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1
+      },
+      "provenance_unavailable": 0,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 9,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 2
+      },
+      "P2": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 7,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 1,
+       "not computed": 2
+      },
+      "P4": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 1
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "0"
+       },
+       "R < 1 certain": {
+        "value": "1/5"
+       },
+       "undecided": {
+        "value": "0"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "3/5"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/15"
+       },
+       "not computed": {
+        "value": "2/15"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "3/10",
+        "range": [
+         "3/13",
+         "3/10"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "7/10",
+        "range": [
+         "7/13",
+         "7/10"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/11"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/6"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "1",
+        "range": [
+         "3/4",
+         "1"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/4"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 9,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      },
+      "P2": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 7,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      },
+      "P4": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 12,
+      "total": {
+       "0,0": 9,
+       "1,2": 1,
+       "1,1": 2
+      },
+      "projected": {
+       "0,0": 9,
+       "1,2": 1,
+       "1,1": 2
+      }
+     },
+     "parameters": {
+      "retained": 0,
+      "lost": 4,
+      "unresolved": 4,
+      "retained_weight_not_moving": 0,
+      "certificates": 0,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": null,
+      "identically_zero": 0
+     }
+    }
+   },
+   "b": {
+    "O-alg/O-rel": {
+     "populations": {
+      "P1": 15,
+      "P2": {
+       "yes": 13,
+       "no": 2,
+       "not established": 0
+      },
+      "P3": {
+       "yes": 14,
+       "no": 1,
+       "not established": 0,
+       "source": {
+        "reconstruction": 14,
+        "saved record": 1,
+        "none": 0
+       },
+       "saved_disagreements": [
+        "FIA1_sum_L3V1.xml"
+       ]
+      },
+      "P4": {
+       "yes": 12,
+       "no": 3,
+       "not established": 0
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/5"
+       },
+       "demonstrated reduction": {
+        "value": "4/15"
+       },
+       "unresolved": {
+        "value": "1/3"
+       },
+       "no admissible configuration": {
+        "value": "2/15"
+       },
+       "missing or not computed": {
+        "value": "1/15"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "4/13",
+        "range": [
+         "4/13",
+         "4/13"
+        ]
+       },
+       "unresolved": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "1/3",
+        "range": [
+         "1/3",
+         "1/3"
+        ]
+       },
+       "unresolved": {
+        "value": "5/12",
+        "range": [
+         "5/12",
+         "5/12"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "1/6",
+        "range": [
+         "1/6",
+         "1/6"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/12",
+        "range": [
+         "1/12",
+         "1/12"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 2,
+       "scope not established": 0
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 2,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1
+      },
+      "provenance_unavailable": 0,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 3,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 1,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4": {
+       "R = 1 certain": 1,
+       "R < 1 certain": 5,
+       "undecided": 3,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "1/5"
+       },
+       "R < 1 certain": {
+        "value": "1/3"
+       },
+       "undecided": {
+        "value": "1/5"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/15"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "2/15"
+       },
+       "not computed": {
+        "value": "1/15"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "undecided": {
+        "value": "3/13",
+        "range": [
+         "3/13",
+         "3/13"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "1/12",
+        "range": [
+         "1/12",
+         "1/12"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "5/12",
+        "range": [
+         "5/12",
+         "5/12"
+        ]
+       },
+       "undecided": {
+        "value": "1/4",
+        "range": [
+         "1/4",
+         "1/4"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "1/6",
+        "range": [
+         "1/6",
+         "1/6"
+        ]
+       },
+       "not computed": {
+        "value": "1/12",
+        "range": [
+         "1/12",
+         "1/12"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 11,
+       "sum_lo": 3,
+       "sum_hi": 10,
+       "sum_d": 15,
+       "interval": [
+        "1/5",
+        "2/3"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2": {
+       "eligible": 9,
+       "sum_lo": 1,
+       "sum_hi": 8,
+       "sum_d": 13,
+       "interval": [
+        "1/13",
+        "8/13"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 9,
+       "sum_lo": 1,
+       "sum_hi": 8,
+       "sum_d": 13,
+       "interval": [
+        "1/13",
+        "8/13"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 4,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 2,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 12,
+      "total": {
+       "0,2": 1,
+       "1,2": 3,
+       "0,1": 1,
+       "1,1": 4,
+       "0,0": 3
+      },
+      "projected": {
+       "0,2": 2,
+       "0,1": 1,
+       "1,1": 3,
+       "0,0": 4,
+       "1,2": 2
+      }
+     },
+     "parameters": {
+      "retained": 6,
+      "lost": 4,
+      "unresolved": 12,
+      "retained_weight_not_moving": 0,
+      "certificates": 6,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": 1,
+      "identically_zero": 0
+     }
+    },
+    "O-abs": {
+     "populations": {
+      "P1": 15,
+      "P2": {
+       "yes": 13,
+       "no": 2,
+       "not established": 0
+      },
+      "P3": {
+       "yes": 3,
+       "no": 11,
+       "not established": 1,
+       "source": {
+        "reconstruction": 14,
+        "saved record": 0,
+        "none": 1
+       },
+       "saved_disagreements": []
+      },
+      "P4": {
+       "yes": 3,
+       "no": 11,
+       "not established": 1
+      }
+     },
+     "status": {
+      "P1": {
+       "certified compatible": 3,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2": {
+       "certified compatible": 1,
+       "demonstrated reduction": 4,
+       "unresolved": 5,
+       "no admissible configuration": 2,
+       "missing or not computed": 1
+      },
+      "P2 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4": {
+       "certified compatible": 0,
+       "demonstrated reduction": 2,
+       "unresolved": 1,
+       "no admissible configuration": 0,
+       "missing or not computed": 0
+      },
+      "P4 not established": {
+       "certified compatible": 0,
+       "demonstrated reduction": 0,
+       "unresolved": 0,
+       "no admissible configuration": 0,
+       "missing or not computed": 1
+      }
+     },
+     "status_percent": {
+      "P1": {
+       "certified compatible": {
+        "value": "1/5"
+       },
+       "demonstrated reduction": {
+        "value": "4/15"
+       },
+       "unresolved": {
+        "value": "1/3"
+       },
+       "no admissible configuration": {
+        "value": "2/15"
+       },
+       "missing or not computed": {
+        "value": "1/15"
+       }
+      },
+      "P2": {
+       "certified compatible": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "4/13",
+        "range": [
+         "4/13",
+         "4/13"
+        ]
+       },
+       "unresolved": {
+        "value": "5/13",
+        "range": [
+         "5/13",
+         "5/13"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "missing or not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      },
+      "P4": {
+       "certified compatible": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "demonstrated reduction": {
+        "value": "2/3",
+        "range": [
+         "1/2",
+         "2/3"
+        ]
+       },
+       "unresolved": {
+        "value": "1/3",
+        "range": [
+         "1/4",
+         "1/3"
+        ]
+       },
+       "no admissible configuration": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "missing or not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/4"
+        ]
+       }
+      }
+     },
+     "status_by_scope": {
+      "certified compatible": {
+       "no initial assignment": 2,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      },
+      "demonstrated reduction": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 4,
+       "scope not established": 0
+      },
+      "unresolved": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 5,
+       "scope not established": 0
+      },
+      "no admissible configuration": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 2,
+       "scope not established": 0
+      },
+      "missing or not computed": {
+       "no initial assignment": 0,
+       "assignments present, none in scope": 0,
+       "assignments in scope": 1,
+       "scope not established": 0
+      }
+     },
+     "unresolved": {
+      "count": 5,
+      "reasons_overlapping": {
+       "auxiliary symbol": 1,
+       "dependencies not enumerated": 1,
+       "joint domain not established": 2,
+       "non-rational": 2,
+       "known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "reason_combinations": {
+       "auxiliary symbol + dependencies not enumerated + joint domain not established": 1,
+       "non-rational": 2,
+       "joint domain not established + known quantity: an assignment that targets it is a dependency": 1,
+       "domain": 1
+      },
+      "fallback": 2,
+      "fallback_reasons": {
+       "auxiliary quantity of unestablished status": 1,
+       "dependencies not enumerated": 1,
+       "known quantity: an assignment that targets it is a dependency": 1
+      },
+      "provenance_unavailable": 0,
+      "joint_domain_not_established": 2
+     },
+     "R_classes": {
+      "P1": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 9,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 7,
+       "no interval (no admissible configuration)": 2,
+       "not computed": 1
+      },
+      "P2 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 3,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 0
+      },
+      "P4 not established": {
+       "R = 1 certain": 0,
+       "R < 1 certain": 0,
+       "undecided": 0,
+       "R undefined (projected dimension 0)": 0,
+       "no interval (no admissible configuration)": 0,
+       "not computed": 1
+      }
+     },
+     "R_percent": {
+      "P1": {
+       "R = 1 certain": {
+        "value": "0"
+       },
+       "R < 1 certain": {
+        "value": "1/5"
+       },
+       "undecided": {
+        "value": "0"
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "3/5"
+       },
+       "no interval (no admissible configuration)": {
+        "value": "2/15"
+       },
+       "not computed": {
+        "value": "1/15"
+       }
+      },
+      "P2": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "3/13",
+        "range": [
+         "3/13",
+         "3/13"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "7/13",
+        "range": [
+         "7/13",
+         "7/13"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "2/13",
+        "range": [
+         "2/13",
+         "2/13"
+        ]
+       },
+       "not computed": {
+        "value": "1/13",
+        "range": [
+         "1/13",
+         "1/13"
+        ]
+       }
+      },
+      "P4": {
+       "R = 1 certain": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R < 1 certain": {
+        "value": "1",
+        "range": [
+         "3/4",
+         "1"
+        ]
+       },
+       "undecided": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "R undefined (projected dimension 0)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "no interval (no admissible configuration)": {
+        "value": "0",
+        "range": [
+         "0",
+         "0"
+        ]
+       },
+       "not computed": {
+        "value": "0",
+        "range": [
+         "0",
+         "1/4"
+        ]
+       }
+      }
+     },
+     "pooled": {
+      "P1": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 9,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      },
+      "P2": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 7,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 2,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      },
+      "P2 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4": {
+       "eligible": 3,
+       "sum_lo": 0,
+       "sum_hi": 1,
+       "sum_d": 4,
+       "interval": [
+        "0",
+        "1/4"
+       ],
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        }
+       }
+      },
+      "P4 not established": {
+       "eligible": 0,
+       "sum_lo": 0,
+       "sum_hi": 0,
+       "sum_d": 0,
+       "interval": null,
+       "excluded": {
+        "projected dimension 0": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "no admissible configuration": {
+         "count": 0,
+         "known_mass": 0,
+         "unknown_mass": 0
+        },
+        "not computed": {
+         "count": 1,
+         "known_mass": 0,
+         "unknown_mass": 1
+        }
+       }
+      }
+     },
+     "reductions": {
+      "blocks": 12,
+      "total": {
+       "0,0": 9,
+       "1,2": 1,
+       "1,1": 2
+      },
+      "projected": {
+       "0,0": 9,
+       "1,2": 1,
+       "1,1": 2
+      }
+     },
+     "parameters": {
+      "retained": 0,
+      "lost": 4,
+      "unresolved": 4,
+      "retained_weight_not_moving": 0,
+      "certificates": 0,
+      "dependent_targets": 10,
+      "dependent_changing_along_retained": null,
+      "identically_zero": 0
+     }
+    }
+   }
+  }
+ },
+ "summary_rows": {
+  "v4.3": {
+   "1": 2,
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 2,
+   "8": 3
+  },
+  "v4.5": {
+   "1": 2,
+   "2": 1,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 3,
+   "7": 1,
+   "8": 4
+  }
+ },
+ "evidence": {
+  "v4.3": {
+   "levels": {
+    "E3": 9,
+    "E3, panel discrepancy": 1,
+    "E2": 1,
+    "E2a only, panel discrepancy": 1,
+    "E2a only": 0,
+    "E1 only": 1,
+    "discrepancy at E1": 0,
+    "discrepancy at E2a": 1,
+    "discrepancy at E3": 1,
+    "missing evidence": 1
+   },
+   "panel_discrepancy": 2
+  },
+  "v4.5": {
+   "levels": {
+    "E3": 8,
+    "E3, panel discrepancy": 1,
+    "E2": 1,
+    "E2a only, panel discrepancy": 1,
+    "E2a only": 0,
+    "E1 only": 1,
+    "discrepancy at E1": 0,
+    "discrepancy at E2a": 1,
+    "discrepancy at E3": 1,
+    "missing evidence": 1
+   },
+   "panel_discrepancy": 2
+  }
+ },
+ "layer1": {
+  "v4.3": {
+   "L1-A": {
+    "verdicts": {
+     "PASS": 16,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 125,
+     "band_rounding_value_scaled": 2,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 1,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 192,
+    "configs_not_formed": 1
+   },
+   "L1-B": {
+    "verdicts": {
+     "PASS": 13,
+     "FAIL": 0,
+     "UNRESOLVED": 2,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 1
+    },
+    "outcomes": {
+     "value_scaled": 118,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 2,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   },
+   "L1-C": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 1,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 125,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 1,
+     "outside_qualified_regime": 1,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 1
+    },
+    "largest_kappa": 5000.0,
+    "configs_tested": 192,
+    "configs_not_formed": 0
+   },
+   "L1-D": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 1,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 126,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 2
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 192,
+    "configs_not_formed": 0
+   },
+   "L1-E": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 1,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 128,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 192,
+    "configs_not_formed": 0
+   },
+   "L1-F": {
+    "verdicts": {
+     "PASS": 16,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 127,
+     "band_rounding_value_scaled": 1,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 192,
+    "configs_not_formed": 0
+   },
+   "L1-H": {
+    "verdicts": {
+     "PASS": 16,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 128,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 192,
+    "configs_not_formed": 0
+   }
+  },
+  "v4.5": {
+   "L1-A": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 117,
+     "band_rounding_value_scaled": 2,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 1,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 1
+   },
+   "L1-B": {
+    "verdicts": {
+     "PASS": 12,
+     "FAIL": 0,
+     "UNRESOLVED": 2,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 1
+    },
+    "outcomes": {
+     "value_scaled": 110,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 2,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 168,
+    "configs_not_formed": 0
+   },
+   "L1-C": {
+    "verdicts": {
+     "PASS": 14,
+     "FAIL": 1,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 117,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 1,
+     "outside_qualified_regime": 1,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 1
+    },
+    "largest_kappa": 5000.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   },
+   "L1-D": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 120,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   },
+   "L1-E": {
+    "verdicts": {
+     "PASS": 14,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 1,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 120,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   },
+   "L1-F": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 119,
+     "band_rounding_value_scaled": 1,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   },
+   "L1-H": {
+    "verdicts": {
+     "PASS": 15,
+     "FAIL": 0,
+     "UNRESOLVED": 0,
+     "PARTIAL": 0,
+     "NOT APPLICABLE": 0
+    },
+    "outcomes": {
+     "value_scaled": 120,
+     "band_rounding_value_scaled": 0,
+     "band_rounding_term_scaled": 0,
+     "term_scaled_only": 0,
+     "outside_qualified_regime": 0,
+     "not_formed": 0,
+     "reference_disagreement": 0,
+     "discrepancy": 0
+    },
+    "largest_kappa": 1.0,
+    "configs_tested": 180,
+    "configs_not_formed": 0
+   }
+  }
+ },
+ "manifest": {
+  "v4.3": {
+   "sums": {
+    "CONFORMING": 78,
+    "UNDOCUMENTED": 1,
+    "INCONSISTENT": 1
+   },
+   "models_with_undocumented": 1,
+   "models_with_inconsistent": 1,
+   "models_with_domain_flag": 1
+  },
+  "v4.5": {
+   "sums": {
+    "CONFORMING": 73,
+    "UNDOCUMENTED": 1,
+    "INCONSISTENT": 1
+   },
+   "models_with_undocumented": 1,
+   "models_with_inconsistent": 1,
+   "models_with_domain_flag": 1
+  }
+ },
+ "steady": {
+  "v4.3": {
+   "a": {
+    "no initial assignment": 2,
+    "certified compatible": 13,
+    "demonstrated reduction": 0,
+    "unresolved": 1,
+    "missing or not computed": 0
+   },
+   "b": {
+    "no initial assignment": 2,
+    "certified compatible": 13,
+    "demonstrated reduction": 0,
+    "unresolved": 1,
+    "missing or not computed": 0
+   }
+  },
+  "v4.5": {
+   "a": {
+    "no initial assignment": 2,
+    "certified compatible": 12,
+    "demonstrated reduction": 0,
+    "unresolved": 1,
+    "missing or not computed": 0
+   },
+   "b": {
+    "no initial assignment": 2,
+    "certified compatible": 12,
+    "demonstrated reduction": 0,
+    "unresolved": 1,
+    "missing or not computed": 0
+   }
+  }
+ },
+ "l1g": {
+  "verdicts": {
+   "census": {
+    "PASS": 17,
+    "FAIL": 0,
+    "UNRESOLVED": 1,
+    "PARTIAL": 0,
+    "NOT APPLICABLE": 0
+   },
+   "v4.3": {
+    "PASS": 17,
+    "FAIL": 0,
+    "UNRESOLVED": 1,
+    "PARTIAL": 0,
+    "NOT APPLICABLE": 0
+   },
+   "v4.5": {
+    "PASS": 16,
+    "FAIL": 0,
+    "UNRESOLVED": 1,
+    "PARTIAL": 1,
+    "NOT APPLICABLE": 0
+   }
+  },
+  "unresolved": {
+   "census": [
+    "B7b_restricted_cap_without_closure_L3V1.xml"
+   ],
+   "v4.3": [
+    "B7b_restricted_cap_without_closure_L3V1.xml"
+   ],
+   "v4.5": [
+    "B7b_restricted_cap_without_closure_L3V1.xml"
+   ]
+  },
+  "partial": {
+   "census": [],
+   "v4.3": [],
+   "v4.5": [
+    "FBD_basis_L3V1.xml"
+   ]
+  },
+  "missing": 0
+ },
+ "comparator": {
+  "historical": {
+   "instances": 7,
+   "by_family": {
+    "BM2-B": 4,
+    "BM3": 3
+   },
+   "construction": {
+    "constructed": 5,
+    "not constructed": 2,
+    "not run": 0
+   },
+   "historical_record": {
+    "result": 5,
+    "error": 2,
+    "absent": 0
+   },
+   "labels": {
+    "not constructed — same error text at construction; historical stage not on record": 2
+   },
+   "math_status": {
+    "inconsistent: equations": 1,
+    "equal as rational functions": 3,
+    "not constructible": 2,
+    "not assessed": 1
+   },
+   "provenance": {
+    "matches": 7,
+    "differs": 0
+   },
+   "missing": 0,
+   "domain_flag": 1
+  },
+  "distinct_contents": {
+   "count": 5,
+   "conflicting": [
+    {
+     "content_id": "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c",
+     "statuses": {
+      "bm2b_sijl/BIOMD0000000003_S_abs.jl": "inconsistent: equations",
+      "bm3_sijl/BIOMD0000000003_S_abs.jl": "equal as rational functions"
+     }
+    }
+   ]
+  },
+  "contents": {
+   "6d9361c69d77cd39e230a075f05416e69e453e52df44a26cf682e1d49c7797f3": {
+    "bm2b_sijl/BIOMD0000000012_S_rel.jl": "not constructible"
+   },
+   "c4d44b31d3224a1569831498f8acf7645b6018cf104e78967cc2c949ea065597": {
+    "bm3_sijl/BIOMD0000000003_S_panel.jl": "not assessed"
+   },
+   "cc6853a7c6f15b1b3cf0766b4bc7a78bc0cbcba5f3a33385845b16bbd8327836": {
+    "bm2b_sijl/BIOMD0000000003_S_rel.jl": "equal as rational functions",
+    "bm3_sijl/BIOMD0000000003_S_rel.jl": "equal as rational functions"
+   },
+   "e853810b95a26cc316a2249e82001a64f444759f01a7d837030ebdee2e8e4b6c": {
+    "bm2b_sijl/BIOMD0000000003_S_abs.jl": "inconsistent: equations",
+    "bm3_sijl/BIOMD0000000003_S_abs.jl": "equal as rational functions"
+   },
+   "f1bf19f310fe2ca0cf78a69afa1eb315ff064f1d2ac400b8a79b2d91ee066a70": {
+    "bm2b_sijl/BIOMD0000000012_S_abs.jl": "not constructible"
+   }
+  },
+  "local_copies": {
+   "count": 2,
+   "math_status": {
+    "equal as rational functions": 2
+   },
+   "missing": 0
+  },
+  "runner": {
+   "count": 1,
+   "provenance": {
+    "matches": 1,
+    "differs": 0
+   },
+   "missing": 0
+  }
+ },
+ "engines": {
+  "label": "diagnostic comparison; R1 failed: v4.5 does not reproduce the census of record (BIOMD 579)",
+  "common": 15,
+  "a": {
+   "jointly_completed": 12,
+   "jointly_interval_evaluable": 11,
+   "jointly_ratio_evaluable": {
+    "O-alg/O-rel": 10,
+    "O-abs": 3
+   },
+   "status_crosstab": {
+    "no admissible configuration | no admissible configuration": 1,
+    "demonstrated reduction | demonstrated reduction": 4,
+    "unresolved | unresolved": 4,
+    "certified compatible | certified compatible": 3
+   }
+  },
+  "b": {
+   "jointly_completed": 13,
+   "jointly_interval_evaluable": 11,
+   "jointly_ratio_evaluable": {
+    "O-alg/O-rel": 10,
+    "O-abs": 3
+   },
+   "status_crosstab": {
+    "unresolved | unresolved": 4,
+    "no admissible configuration | no admissible configuration": 2,
+    "demonstrated reduction | demonstrated reduction": 4,
+    "certified compatible | certified compatible": 3
+   }
+  }
+ }
+}

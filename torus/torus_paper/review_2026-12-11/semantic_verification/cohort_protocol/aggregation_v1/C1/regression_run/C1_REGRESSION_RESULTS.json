@@ -1,0 +1,367 @@
+{
+ "inputs": {
+  "v1_output": {
+   "sha256": "17132b7400f06c96f14af40570cb8f2f05a867f3e481f48e93eaf08a2a624793",
+   "ok": true
+  },
+  "v1_results": {
+   "sha256": "27b6313f798ca9777717b657e42046bff07b10a1aaf408cd5b4f62ca71787c1a",
+   "ok": true
+  },
+  "declared": {
+   "sha256": "281d7316438c954e5cc09c13e14ae7125f39827ca889d1bf92e8a84f4965d0bb",
+   "ok": true
+  },
+  "expectations": {
+   "sha256": "70756d8b2ff823cd27287cfee3b1831adce76e591cacf5b81b9c6fc62635eeec",
+   "ok": true
+  },
+  "erratum": {
+   "sha256": "482e8b58ff1ed972a27d0c591bbcd28f46c6b2477a422342c3a726cdad5226ec",
+   "ok": true
+  },
+  "syn_inventory": {
+   "sha256": "7f323222897771f5b07fdc84a8308c0b07fc55e7e8ebe5bf31e4e0bf507e4cdc",
+   "ok": true
+  },
+  "syn_records": {
+   "sha256": "b0024520d331c8c4b6f496816b54509a5054b57ad83b715f08bd410e1b8d1c89",
+   "ok": true
+  },
+  "run_of_record": {
+   "sha256": "96848931620ac03feebb68c563a5599238beb908d91a03436c9dcfa4b3181746",
+   "ok": true
+  },
+  "noia": {
+   "sha256": "72fc1ed8768b9500f3dc9742c0082538540ede48110f7cd1f5c026d3be77eaec",
+   "ok": true
+  }
+ },
+ "differences": {
+  "found": [
+   [
+    "added",
+    [
+     "evidence",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "l1g",
+     "v4.5_column_label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "layer1",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "manifest",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "per_model",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "steady",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "summary_rows",
+     "v4.5",
+     "label"
+    ]
+   ]
+  ],
+  "declared": [
+   [
+    "added",
+    [
+     "per_model",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "summary_rows",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "evidence",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "layer1",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "manifest",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "steady",
+     "v4.5",
+     "label"
+    ]
+   ],
+   [
+    "added",
+    [
+     "l1g",
+     "v4.5_column_label"
+    ]
+   ]
+  ],
+  "exactly_declared": true
+ },
+ "check": [],
+ "input_mutations": [
+  {
+   "id": "IM01",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM02",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM03",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM04",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM05",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM06",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM07",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM08",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM09",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM10",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM11",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM12",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM13",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM14",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM15",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM16",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM17",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM18",
+   "ok": true,
+   "v1_ok": true
+  },
+  {
+   "id": "IM19",
+   "ok": true,
+   "v1_ok": true
+  }
+ ],
+ "output_mutations": [
+  {
+   "id": "OM01",
+   "rejected": true
+  },
+  {
+   "id": "OM02",
+   "rejected": true
+  },
+  {
+   "id": "OM03",
+   "rejected": true
+  },
+  {
+   "id": "OM04",
+   "rejected": true
+  },
+  {
+   "id": "OM05",
+   "rejected": true
+  },
+  {
+   "id": "OM06",
+   "rejected": true
+  },
+  {
+   "id": "OM07",
+   "rejected": true
+  },
+  {
+   "id": "OM08",
+   "rejected": true
+  },
+  {
+   "id": "OM09",
+   "rejected": true
+  },
+  {
+   "id": "OM10",
+   "rejected": true
+  },
+  {
+   "id": "OM11",
+   "rejected": true
+  },
+  {
+   "id": "OM12",
+   "rejected": true
+  },
+  {
+   "id": "OM-C1",
+   "rejected": true,
+   "by": [
+    "I8 v4.3: F01_assembly_volume_L3V1.xml has no summary row and is not accounted for (silent omission)",
+    "I8 v4.3: summary-row counts differ from the per-model rows"
+   ]
+  }
+ ],
+ "unmutated_passes": true,
+ "controls": [
+  {
+   "id": "K1",
+   "accepted": true,
+   "cell_mismatches": [],
+   "invariant_problems": [],
+   "ok": true
+  },
+  {
+   "id": "K2",
+   "accepted": true,
+   "cell_mismatches": [],
+   "invariant_problems": [],
+   "ok": true
+  },
+  {
+   "id": "K3",
+   "accepted": true,
+   "cell_mismatches": [],
+   "invariant_problems": [],
+   "ok": true
+  },
+  {
+   "id": "K4",
+   "accepted": true,
+   "cell_mismatches": [],
+   "invariant_problems": [],
+   "ok": true
+  }
+ ],
+ "historical_error_accounting": {
+  "got": {
+   "BM2-B": {
+    "error_rows": 5,
+    "instances_with_error": 5,
+    "models_with_error": [
+     "BIOMD0000000012",
+     "BIOMD0000000076",
+     "BIOMD0000000863"
+    ]
+   },
+   "BM3": {
+    "error_rows": 3,
+    "instances_with_error": 3,
+    "models_with_error": [
+     "BIOMD0000000863"
+    ]
+   }
+  },
+  "ok": true
+ },
+ "inventory_counts_as_v1": true,
+ "ranks_as_v1": "agg_ranks.py unchanged: True"
+}

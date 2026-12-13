@@ -1,0 +1,3 @@
+# TORUS cohort freeze v1.0 — supplement D7, 2026-12-12T21:38:37Z: owner decisions D7 and the append-only documentation erratum E3 of driver specification v1. Paths relative to the repository root.
+5da3ac9e0cdbb749c7a6ade35eddfce59a8db83565df8c24c4f22dfacab244cd  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D7_2026-12-12.md
+20b9e0290b48f3e8a5273bd27be7f8ded4b6aae540fa56cb77bf915d33a4562f  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/DRIVER_v1_ERRATUM_E3.md

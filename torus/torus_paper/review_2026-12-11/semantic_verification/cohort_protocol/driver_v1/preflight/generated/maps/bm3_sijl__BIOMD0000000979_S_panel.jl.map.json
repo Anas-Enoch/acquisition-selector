@@ -1,0 +1,56 @@
+{
+ "gains": [
+  [
+   "Exposed",
+   "c_Exposed"
+  ],
+  [
+   "Infected",
+   "c_Infected"
+  ],
+  [
+   "Recovered",
+   "c_Recovered"
+  ]
+ ],
+ "parameters": [
+  [
+   "R_fixed",
+   "p_R_fixed"
+  ],
+  [
+   "gamma",
+   "p_gamma"
+  ],
+  [
+   "omega",
+   "p_omega"
+  ],
+  [
+   "sigma",
+   "p_sigma"
+  ]
+ ],
+ "states": [
+  [
+   "Exposed",
+   "x_Exposed"
+  ],
+  [
+   "Infected",
+   "x_Infected"
+  ],
+  [
+   "Recovered",
+   "x_Recovered"
+  ],
+  [
+   "Susceptible",
+   "x_Susceptible"
+  ],
+  [
+   "Total_population",
+   "x_Total_population"
+  ]
+ ]
+}

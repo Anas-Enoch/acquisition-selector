@@ -1,0 +1,25 @@
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T20:58:22Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T20:58:23Z"}
+{"event": "run start", "max_seconds": null, "open_claims": 0, "pas": "A", "t": "2026-12-12T20:58:23Z", "tasks": 6, "terminal": 0}
+{"attempt": 1, "event": "claim", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T20:58:23Z"}
+{"event": "terminal", "key": "[\"reconstruction\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "4329c460f55617d8b6a3df33a95e599519a141947cd3c02011f8feffd655da9a", "seconds": 1.308, "status": "completed", "t": "2026-12-12T20:58:24Z"}
+{"attempt": 1, "event": "claim", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "t": "2026-12-12T20:58:24Z"}
+{"event": "terminal", "key": "[\"manifest\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",null]", "record_id": "2417bb69cec8903aea06d4e96491fc65f216d479a3161faf6bfa693ae83dd203", "seconds": 0.038, "status": "completed", "t": "2026-12-12T20:58:24Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T20:58:24Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "74fe72b04b79127921db56e10331ea07a492b69b12345cf312329b1c85f128f1", "seconds": 0.046, "status": "completed", "t": "2026-12-12T20:58:24Z"}
+{"attempt": 1, "event": "claim", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T20:58:24Z"}
+{"event": "terminal", "key": "[\"endpoint\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "d90664ae1566f4ebd690b2773d9b808f511204a598e97c92d8d3acab328b3e17", "seconds": 0.045, "status": "completed", "t": "2026-12-12T20:58:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "t": "2026-12-12T20:58:25Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"a\"]", "record_id": "4f5f1d128b7937ec0e235fee72ffc9193427bfe4113bd9c264665384d5558083", "seconds": 0.041, "status": "completed", "t": "2026-12-12T20:58:25Z"}
+{"attempt": 1, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T20:58:25Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "9b7f75df4ff513e8a4f8672ed9d35b02229baaa5ca3d98e670b366c51c70103c", "seconds": 0.042, "status": "completed", "t": "2026-12-12T20:58:25Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T20:58:25Z"}
+{"event": "run end", "open_claims": 0, "pas": "A", "ran": 6, "t": "2026-12-12T20:58:25Z", "terminal": 6}
+{"event": "bindings verified", "phase": "start", "problems": [], "t": "2026-12-12T20:58:25Z"}
+{"event": "environment", "packages": {"COPASI": "4.49.313", "libsbml": "5.21.2", "numpy": "2.4.4", "python-flint": "0.9.0", "roadrunner": "2.12.0", "scipy": "1.18.1", "sympy": "1.14.0"}, "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39", "python": "3.13.18", "t": "2026-12-12T20:58:25Z"}
+{"bytes": 721, "event": "quarantine", "kind": "records", "store": "A.jsonl", "t": "2026-12-12T20:58:25Z"}
+{"event": "run start", "max_seconds": null, "open_claims": 1, "pas": "A", "t": "2026-12-12T20:58:25Z", "tasks": 6, "terminal": 5}
+{"attempt": 2, "event": "claim", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "t": "2026-12-12T20:58:25Z"}
+{"event": "terminal", "key": "[\"steady\",\"v4.3\",\"F01_assembly_volume_L3V1.xml\",\"b\"]", "record_id": "9b7f75df4ff513e8a4f8672ed9d35b02229baaa5ca3d98e670b366c51c70103c", "seconds": 0.047, "status": "completed", "t": "2026-12-12T20:58:26Z"}
+{"event": "bindings verified", "phase": "end", "problems": [], "t": "2026-12-12T20:58:26Z"}
+{"event": "run end", "open_claims": 0, "pas": "A", "ran": 1, "t": "2026-12-12T20:58:26Z", "terminal": 6}

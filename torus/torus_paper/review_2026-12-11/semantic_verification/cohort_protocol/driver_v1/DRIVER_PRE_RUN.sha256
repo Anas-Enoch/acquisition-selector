@@ -1,0 +1,6 @@
+# TORUS cohort driver v1 — pre-run hashes of the implementation and qualification scripts, written before the run of record (2026-12-12T20:51:55Z)
+f9ed382366775ea66558195f1446807621bde1ce9e2d9b69ec70bddac059e990  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/impl/cohort_driver.py
+b50bb873a7c004e42e331f038030c3da556eac989461a4e7f9aeaa5cf89afafd  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/impl/drv_components.py
+fc8c72e1f9115db8e96189cbb76445bb7f9b768ee7cfcaa712ef5b3ccaca27ec  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/impl/build_case_table.py
+75b5d6f4fedcda9ddbfe52d462c6619e4e2c683d20e4b278a8e0665187a57c74  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/qual/qualify_driver.py
+47b42b33d8648ff53566cc029d160874951d56f46123bcabec5da9008f2bccf7  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1/qual/decide_driver.py

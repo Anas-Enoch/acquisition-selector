@@ -1,0 +1,20 @@
+{
+ "label": "MOCK components of the driver v1.1 qualification",
+ "mocks": [
+  {
+   "key": [
+    "reconstruction",
+    "v4.5",
+    "F01_assembly_volume_L3V1.xml",
+    null
+   ],
+   "mock": "guard_timing",
+   "pre_s": 0,
+   "cmp_s": 1.0,
+   "post_s": 0.3,
+   "end": "result",
+   "preflight_s": 2,
+   "rerun_s": 3
+  }
+ ]
+}

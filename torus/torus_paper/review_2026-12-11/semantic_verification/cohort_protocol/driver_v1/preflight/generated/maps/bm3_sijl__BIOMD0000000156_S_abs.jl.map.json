@@ -1,0 +1,43 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "Theta",
+   "p_Theta"
+  ],
+  [
+   "alpha_0",
+   "p_alpha_0"
+  ],
+  [
+   "alpha_xy",
+   "p_alpha_xy"
+  ],
+  [
+   "alpha_y",
+   "p_alpha_y"
+  ],
+  [
+   "beta_y",
+   "p_beta_y"
+  ],
+  [
+   "psi",
+   "p_psi"
+  ]
+ ],
+ "states": [
+  [
+   "x",
+   "x_x"
+  ],
+  [
+   "y",
+   "x_y"
+  ],
+  [
+   "y0",
+   "x_y0"
+  ]
+ ]
+}

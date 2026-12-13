@@ -1,0 +1,5 @@
+# TORUS cohort semantic audit: supplementary manifest D5-E1 (erratum E1 to the aggregation expectations v1). Written 2026-12-12T19:27:46Z, before any aggregation code exists.
+# Adds to supplement D5; replaces nothing. AGGREGATION_EXPECTATIONS_v1.json (70756d8b...) is unchanged.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+#
+482e8b58ff1ed972a27d0c591bbcd28f46c6b2477a422342c3a726cdad5226ec  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/AGGREGATION_EXPECTATIONS_v1_ERRATUM_E1.json

@@ -1,0 +1,63 @@
+{
+ "gains": [],
+ "parameters": [
+  [
+   "Km1",
+   "p_Km1"
+  ],
+  [
+   "Km2",
+   "p_Km2"
+  ],
+  [
+   "Km3",
+   "p_Km3"
+  ],
+  [
+   "Km4",
+   "p_Km4"
+  ],
+  [
+   "Km5",
+   "p_Km5"
+  ],
+  [
+   "MAPKK",
+   "p_MAPKK"
+  ],
+  [
+   "MKP3",
+   "p_MKP3"
+  ],
+  [
+   "k1cat",
+   "p_k1cat"
+  ],
+  [
+   "k2cat",
+   "p_k2cat"
+  ],
+  [
+   "k3cat",
+   "p_k3cat"
+  ],
+  [
+   "k4cat",
+   "p_k4cat"
+  ]
+ ],
+ "states": [
+  [
+   "M",
+   "x_M"
+  ],
+  [
+   "Mp",
+   "x_Mp"
+  ],
+  [
+   "Mpp",
+   "x_Mpp"
+  ]
+ ]
+}

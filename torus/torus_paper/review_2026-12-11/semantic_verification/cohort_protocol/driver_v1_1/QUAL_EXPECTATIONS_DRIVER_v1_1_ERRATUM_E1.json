@@ -1,0 +1,25 @@
+{
+ "label": "erratum E1 to QUAL_EXPECTATIONS_DRIVER_v1_1.json (append-only; see DRIVER_v1_1_ERRATUM_E1.md)",
+ "corrections": [
+  {
+   "path": [
+    "V8",
+    "V8-3"
+   ],
+   "frozen": {
+    "pre_s": 2.0,
+    "cmp_s": 0.2,
+    "post_s": 1.6,
+    "status": "time limit",
+    "error": "engine analysis limit 3 s"
+   },
+   "corrected": {
+    "pre_s": 1.4,
+    "cmp_s": 0.2,
+    "post_s": 2.0,
+    "status": "time limit",
+    "error": "engine analysis limit 3 s"
+   }
+  }
+ ]
+}

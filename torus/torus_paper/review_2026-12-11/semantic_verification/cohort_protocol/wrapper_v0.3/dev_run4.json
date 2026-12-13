@@ -1,0 +1,1798 @@
+{
+ "corrective": {
+  "compared": 3228,
+  "mismatched": [],
+  "errors": []
+ },
+ "controls": [
+  {
+   "list": "rule W2",
+   "name": "E/2 - exp(2)",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "2*E - E",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "2*exp(1/2) - E",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "3 - 2",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "1/(E + 1)",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(1/2) - 8/5",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "1/10 - 3/10",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": true
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(2) - E**2",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "E - E",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "0",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "1/(E + 1) - 1/(E + 1)",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "sqrt(2) - 1",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "pi - 3",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(sqrt(2)) - 1",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "log(2) - 1",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(pi) - 1",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(E) - 1",
+   "expected": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "exact",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(0.5) - 1.6",
+   "expected": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "E - 2.718281828459045",
+   "expected": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "0.1 - 0.3",
+   "expected": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "rule W2",
+   "name": "exp(1/2) - 1.6",
+   "expected": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "actual": {
+    "parse": "float",
+    "proved_nonzero": false
+   },
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '0.1'",
+   "expected": "1/10",
+   "actual": "1/10",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real ' 0.3 '",
+   "expected": "3/10",
+   "actual": "3/10",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '0.1000000000000000000001'",
+   "expected": "1000000000000000000001/10000000000000000000000",
+   "actual": "1000000000000000000001/10000000000000000000000",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '2.5e-1'",
+   "expected": "1/4",
+   "actual": "1/4",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '-.5'",
+   "expected": "-1/2",
+   "actual": "-1/2",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '1E3'",
+   "expected": "1000",
+   "actual": "1000",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn e-notation ['1', '-1']",
+   "expected": "1/10",
+   "actual": "1/10",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn e-notation ['2.5', '3']",
+   "expected": "2500",
+   "actual": "2500",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn integer '3'",
+   "expected": "3",
+   "actual": "3",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn rational ['1', '3']",
+   "expected": "1/3",
+   "actual": "1/3",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn rational ['1', '0']",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real 'NaN'",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real 'INF'",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '-INF'",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "cn real '0x10'",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "attribute double '0.5'",
+   "expected": "1/2",
+   "actual": "1/2",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "attribute double '1e-15'",
+   "expected": "1/1000000000000000",
+   "actual": "1/1000000000000000",
+   "ok": true
+  },
+  {
+   "list": "literal reader",
+   "name": "attribute double 'NaN'",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "1/10 against 0.1",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "1/10 against 0.2",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "1000000000000000000001/10000000000000000000000 against 0.1",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "2 <cn> against 1 nodes",
+   "expected": "unavailable",
+   "actual": "unavailable",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "3 <cn> against 3 nodes",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "assigned 2, engine 2.0",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "guard",
+   "name": "assigned 3, engine 2.0",
+   "expected": "fallback",
+   "actual": "fallback",
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "same tree, two decimals",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10",
+     "1/5"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10",
+     "1/5"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "same literals in the same number and order, same doubles, other structure",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "operator <minus/> against another node at (0,)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "same shape and literals, other operator",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "operator <plus/> against another node at ()"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "same shape and operator, one literal differs",
+   "expected": {
+    "outcome": "unavailable",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "leaves": null,
+    "reason": "no exact value at [(1,)]"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "literal longer than a double",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1000000000000000000001/10000000000000000000000",
+     "1/10"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1000000000000000000001/10000000000000000000000",
+     "1/10"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "sum of four terms, which libSBML nests",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10",
+     "1/5"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10",
+     "1/5"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "not a number",
+   "expected": {
+    "outcome": "unavailable",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "leaves": null,
+    "reason": "no exact value at [(1,)]"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "literal and name exchanged",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "literal against a node that is not numeric at (0,)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "other name",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "name at (0,)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "e-notation",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1/10"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "rational",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1/3"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1/3"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "text libSBML reads as zero",
+   "expected": {
+    "outcome": "unavailable",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "leaves": null,
+    "reason": "no exact value at [(1,)]"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "root without degree: the implied degree is the integer 2",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "root with degree",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "3"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "3"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "logarithm without base: the implied base is the integer 10",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "10"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "10"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "other function of the same shape",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "operator <sin/> at ()"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "call of a function definition",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "call of another function definition",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "function call at ()"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "unary minus",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1/2"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1/2"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "semantics wrapper",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "1"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "1"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "constant pi beside a literal",
+   "expected": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ]
+   },
+   "actual": {
+    "outcome": "paired",
+    "leaves": [
+     "2"
+    ],
+    "reason": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 pair",
+   "name": "piecewise is not supported: no correspondence, hence fallback",
+   "expected": {
+    "outcome": "no correspondence",
+    "leaves": null
+   },
+   "actual": {
+    "outcome": "no correspondence",
+    "leaves": null,
+    "reason": "element <piecewise> is not handled"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 build",
+   "name": "exact decimal cancellation",
+   "expected": {
+    "outcome": "exact",
+    "expression": "p1"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "p1"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 build",
+   "name": "floating-point leaves that cancel: the simplified result shows no floating-point number",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 build",
+   "name": "a missing leaf that cancels",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 build",
+   "name": "exact leaves that cancel",
+   "expected": {
+    "outcome": "exact",
+    "expression": "p1"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "p1"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 build",
+   "name": "literal longer than a double as coefficient",
+   "expected": {
+    "outcome": "exact",
+    "expression": "p1*(1000000000000000000001/10000000000000000000000)"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "1000000000000000000001*p1/10000000000000000000000"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "0.1",
+   "expected": "1/10",
+   "actual": "1/10",
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "2.0",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "0.30000000000000004",
+   "expected": "3/10",
+   "actual": "3/10",
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "0.3333333333333333",
+   "expected": "1/3",
+   "actual": "1/3",
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "2500000.0",
+   "expected": null,
+   "actual": null,
+   "ok": true
+  },
+  {
+   "list": "S1 engine exponent",
+   "name": "'nan'",
+   "expected": null,
+   "actual": null,
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "equal after rounding to a double, not equal exactly",
+   "expected": "fallback",
+   "actual": "fallback",
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "the engine replaced the double by a nearby fraction",
+   "expected": "fallback",
+   "actual": "fallback",
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "assigned 1/3; the engine used 1/3",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "the engine kept a floating-point exponent",
+   "expected": "fallback",
+   "actual": "fallback",
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "plain decimal",
+   "expected": "consistent",
+   "actual": "consistent",
+   "ok": true
+  },
+  {
+   "list": "S1 exponent guard",
+   "name": "engine value not finite",
+   "expected": "fallback",
+   "actual": "fallback",
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1c_known_quantities_as_arguments_L3V1 [v4.3]",
+   "expected": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1c_known_quantities_as_arguments_L3V1 [v4.5]",
+   "expected": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1a_known_exponent_dependency_target_L2V4 [v4.3]",
+   "expected": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1a_known_exponent_dependency_target_L2V4 [v4.5]",
+   "expected": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {
+     "n": "2"
+    },
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1d_known_compartment_value_set_target_L3V1 [v4.3]",
+   "expected": {
+    "exponents": {},
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {},
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 engine reproduction",
+   "name": "C1d_known_compartment_value_set_target_L3V1 [v4.5]",
+   "expected": {
+    "exponents": {},
+    "reproduced": true
+   },
+   "actual": {
+    "exponents": {},
+    "reproduced": true
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "constant",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "reviewer's counterexample: 3*(p1 - 1)/(p1 - 1) reduces to 3 and excludes p1 = 1",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "dependency",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "constant through an auxiliary target",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "6"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "6"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "restriction inherited through an auxiliary target",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "free global parameter",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "written denominator exactly zero after decimal cancellation",
+   "expected": {
+    "c1": {
+     "outcome": "empty"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "empty"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "size zero is not admissible",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "negative size is not admissible",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "value not rational",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "exact decimals in a constant",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "rule-defined or otherwise unestablished quantity",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "another known compartment as argument",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "1"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "1"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "two known targets that name each other",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    },
+    "c2": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    },
+    "c2": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "fixed exponent, assigned value equal to the engine's",
+   "expected": {
+    "n": {
+     "outcome": "value-set",
+     "value": "2"
+    }
+   },
+   "actual": {
+    "n": {
+     "outcome": "value-set",
+     "value": "2"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "fixed exponent, assigned value differs from the engine's",
+   "expected": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "fixed exponent, equal to the engine's only after rounding",
+   "expected": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "n": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "fixed exponent as argument, attribute equal to the engine's value",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "4"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "4"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 known targets",
+   "name": "fixed exponent as argument, attribute text not the engine's value",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "q0: free global parameter",
+   "expected": "free",
+   "actual": "free",
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "n: fixed exponent: a known quantity, never free",
+   "expected": "unresolved",
+   "actual": "unresolved",
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "c1: compartment",
+   "expected": "unresolved",
+   "actual": "unresolved",
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "q1: target of an initial assignment",
+   "expected": "unresolved",
+   "actual": "unresolved",
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "q2: defined by a rule",
+   "expected": "unresolved",
+   "actual": "unresolved",
+   "ok": true
+  },
+  {
+   "list": "S1 classifier",
+   "name": "n: fixed exponent that is also a target",
+   "expected": "unresolved",
+   "actual": "unresolved",
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "pi inside an exponential argument",
+   "expected": {
+    "unread": [
+     "exp"
+    ],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [
+     "exp"
+    ],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "pi as a coefficient",
+   "expected": {
+    "unread": [
+     "pi"
+    ],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [
+     "pi"
+    ],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "pi beside an exponential",
+   "expected": {
+    "unread": [
+     "exp",
+     "pi"
+    ],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [
+     "exp",
+     "pi"
+    ],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "e inside an exponential argument is not changed",
+   "expected": {
+    "unread": [
+     "exp",
+     "exponentiale"
+    ],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [
+     "exp",
+     "exponentiale"
+    ],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "integer exponent",
+   "expected": {
+    "unread": [],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "negative integer exponent",
+   "expected": {
+    "unread": [],
+    "denominators": 1
+   },
+   "actual": {
+    "unread": [],
+    "denominators": 1,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "exponent equal to 2 only as a double",
+   "expected": {
+    "unread": [
+     "power"
+    ],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [
+     "power"
+    ],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "decimal exponent that is exactly an integer",
+   "expected": {
+    "unread": [],
+    "denominators": 0
+   },
+   "actual": {
+    "unread": [],
+    "denominators": 0,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1 walker",
+   "name": "denominator inside an exponential argument with pi",
+   "expected": {
+    "unread": [
+     "exp"
+    ],
+    "denominators": 1
+   },
+   "actual": {
+    "unread": [
+     "exp"
+    ],
+    "denominators": 1,
+    "pairing": "paired"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "square root, integer degree 2: libSBML prints sqrt(x)",
+   "expected": {
+    "outcome": "exact",
+    "expression": "sqrt(x)"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "sqrt(x)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "square root without degree",
+   "expected": {
+    "outcome": "exact",
+    "expression": "sqrt(x)"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "sqrt(x)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "cube root: libSBML prints root(3, x), which sympy reads as 3**(1/x)",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "square root with a degree written as a real: libSBML prints root(2, x)",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "logarithm without base: libSBML prints log10(x), an undefined function for sympy",
+   "expected": {
+    "outcome": "exact",
+    "expression": "log10(x)"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "log10(x)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "logarithm base 2: libSBML prints log(2, x), which sympy reads as log(2)/log(x)",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "logarithm base 10 written as a real: libSBML prints log(10, x)",
+   "expected": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "actual": {
+    "outcome": "unavailable",
+    "expression": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 build",
+   "name": "natural logarithm",
+   "expected": {
+    "outcome": "exact",
+    "expression": "log(x)"
+   },
+   "actual": {
+    "outcome": "exact",
+    "expression": "log(x)"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known targets",
+   "name": "compartment without size attribute, targeted by a dependency",
+   "expected": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "dependency"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known targets",
+   "name": "compartment without size attribute, targeted by a constant",
+   "expected": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "value-set",
+     "value": "3"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known targets",
+   "name": "argument that is a compartment defined by a rule",
+   "expected": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "actual": {
+    "c1": {
+     "outcome": "fallback"
+    }
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "compartment, size 0.5",
+   "expected": {
+    "value": "1/2",
+    "why": null
+   },
+   "actual": {
+    "value": "1/2",
+    "why": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "compartment defined by a rule",
+   "expected": {
+    "value": null,
+    "why": "rule"
+   },
+   "actual": {
+    "value": null,
+    "why": "rule"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "fixed exponent, attribute equal to the engine's exponent",
+   "expected": {
+    "value": "2",
+    "why": null
+   },
+   "actual": {
+    "value": "2",
+    "why": null
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "fixed exponent, attribute text not the engine's exponent",
+   "expected": {
+    "value": null,
+    "why": "exponent"
+   },
+   "actual": {
+    "value": null,
+    "why": "exponent"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "attribute without exact value",
+   "expected": {
+    "value": null,
+    "why": "exact value"
+   },
+   "actual": {
+    "value": null,
+    "why": "exact value"
+   },
+   "ok": true
+  },
+  {
+   "list": "S1-A1 known value",
+   "name": "fixed exponent defined by a rule",
+   "expected": {
+    "value": null,
+    "why": "rule"
+   },
+   "actual": {
+    "value": null,
+    "why": "rule"
+   },
+   "ok": true
+  }
+ ],
+ "against_v02": {
+  "blocks": 344,
+  "differences": [],
+  "gained": {
+   "literals:exact": 344,
+   "known:argument-substituted": 16
+  }
+ }
+}

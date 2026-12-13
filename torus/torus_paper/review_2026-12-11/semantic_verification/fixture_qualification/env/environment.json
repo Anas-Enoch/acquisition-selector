@@ -1,0 +1,28 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+ "sympy": "1.14.0",
+ "libsbml": "5.21.2",
+ "python_flint": "0.9.0",
+ "numpy": "2.4.4",
+ "mpmath": "1.3.0",
+ "roadrunner": "2.12.0",
+ "copasi": "4.49.313 (Source)",
+ "roadrunner_libsbml": "LibSBML Version: 5.22.0",
+ "copasi_libsbml": {
+  "python_api_names": [],
+  "string_in_binary": "5.22.0 (found with strings in _COPASI*.so; not an API answer)"
+ },
+ "binary_sha256": {
+  "COPASI/_COPASI.cpython-313-x86_64-linux-gnu.so": "93aed2647625f13a5da570ec7537bc1a516340a8a1f844d2aac69d61a334a5a3",
+  "roadrunner/_roadrunner.so": "c90ac80a2db2e6ea01dd26fe2fe323ad4a781695a26a7bfe9cb0c490094a230a",
+  "libsbml/_libsbml.cpython-313-x86_64-linux-gnu.so": "20b053b9e091f3caeb406a3be0055a2b94fe2d6e360449a563d1b550182093df",
+  "flint/pyflint.cpython-313-x86_64-linux-gnu.so": "d25ab4ad06522f9199234b18451399b9f13d923cec99ebd3a794abfb519d3d73"
+ },
+ "engine_files_sha256": {
+  "biomodels_torus_v4_5.py": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52",
+  "biomodels_torus.py (v4.4)": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+  "exact_census.py (v0.1)": "857983e2a783af9d1a21395d263496a04200d05a44ae7850b167072621a8e470",
+  "exact_census_v0_2_r3.py (reader X)": "b556a3dfd7ac7723943497f9e4142f80ff0cef375dd5101c80aabff194ce1e68"
+ }
+}

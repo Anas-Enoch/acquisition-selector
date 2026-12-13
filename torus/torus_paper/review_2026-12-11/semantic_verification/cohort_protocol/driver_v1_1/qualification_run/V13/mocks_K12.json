@@ -1,0 +1,14 @@
+{
+ "label": "MOCK components of the driver qualification",
+ "mocks": [
+  {
+   "key": [
+    "comparator",
+    null,
+    "fixture_l3/FX1_S_rel",
+    null
+   ],
+   "mock": "layer3_r5"
+  }
+ ]
+}

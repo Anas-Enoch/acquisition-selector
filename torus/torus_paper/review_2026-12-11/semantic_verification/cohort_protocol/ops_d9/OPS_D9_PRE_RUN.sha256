@@ -1,0 +1,5 @@
+# TORUS production audit — operational supplement D9 v1 and its tools, hashed BEFORE their tests (2026-12-13T01:11:51Z). Paths relative to the repository root.
+25969f7c2258bff4b9720a009d58c05dbd7c13b9788ae3f16b8fecb11aff1799  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/OPS_SUPPLEMENT_D9_v1.md
+8565edfc8c981dae03db16f88284291c8e85ca97d560197c2a8065ae66b8c6cc  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/clearance.py
+052bb38df87943cf08e51b425a18a944a2210269e05b2141dbd13fb8ee12e9ea  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/run_chunk.py
+191fabce00db6452a85df7af751aa19b34717994365cdaf8d902ceb768d5c761  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/test_ops.py

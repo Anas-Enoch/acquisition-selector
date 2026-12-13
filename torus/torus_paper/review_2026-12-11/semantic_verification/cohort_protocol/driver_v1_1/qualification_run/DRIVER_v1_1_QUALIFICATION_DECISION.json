@@ -1,0 +1,72 @@
+{
+ "decision": "PASS",
+ "criteria": [
+  {
+   "criterion": "inputs are the frozen files",
+   "met": true
+  },
+  {
+   "criterion": "V1",
+   "met": true
+  },
+  {
+   "criterion": "V2",
+   "met": true
+  },
+  {
+   "criterion": "V3",
+   "met": true
+  },
+  {
+   "criterion": "V4",
+   "met": true
+  },
+  {
+   "criterion": "V5",
+   "met": true
+  },
+  {
+   "criterion": "V6",
+   "met": true
+  },
+  {
+   "criterion": "V7",
+   "met": true
+  },
+  {
+   "criterion": "V8",
+   "met": true
+  },
+  {
+   "criterion": "V9",
+   "met": true
+  },
+  {
+   "criterion": "V10",
+   "met": true
+  },
+  {
+   "criterion": "V11",
+   "met": true
+  },
+  {
+   "criterion": "V12",
+   "met": true
+  },
+  {
+   "criterion": "V13",
+   "met": true
+  },
+  {
+   "criterion": "V14",
+   "met": true
+  }
+ ],
+ "left_processes": [],
+ "seconds": 604.5,
+ "V13": {
+  "decision": "PASS",
+  "criteria": 26,
+  "s1_ok": 5
+ }
+}

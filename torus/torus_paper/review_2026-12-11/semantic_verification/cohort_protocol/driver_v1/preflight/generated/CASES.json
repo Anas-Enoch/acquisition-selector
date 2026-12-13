@@ -1,0 +1,4481 @@
+{
+ "cases": {
+  "bm2b_sijl/BIOMD0000000003_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000003_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000003_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000003_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000003_S_abs.jl",
+   "model": "BIOMD0000000003",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000003_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000003_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000003_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000003_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000003_S_rel.jl",
+   "model": "BIOMD0000000003",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000004_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000004_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000004_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000004_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000004_S_abs.jl",
+   "model": "BIOMD0000000004",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000004_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000004_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000004_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000004_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000004_S_rel.jl",
+   "model": "BIOMD0000000004",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000005_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000005_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000005_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000005_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000005_S_abs.jl",
+   "model": "BIOMD0000000005",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000005_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000005_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000005_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000005_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000005_S_rel.jl",
+   "model": "BIOMD0000000005",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000012_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000012_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000012_S_abs.jl",
+   "model": "BIOMD0000000012",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000012_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000012_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000012_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000012_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000012_S_rel.jl",
+   "model": "BIOMD0000000012",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000027_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000027_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000027_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000027_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000027_S_abs.jl",
+   "model": "BIOMD0000000027",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000027_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000027_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000027_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000027_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000027_S_rel.jl",
+   "model": "BIOMD0000000027",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000029_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000029_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000029_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000029_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000029_S_abs.jl",
+   "model": "BIOMD0000000029",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000029_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000029_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000029_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000029_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000029_S_rel.jl",
+   "model": "BIOMD0000000029",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000031_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000031_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000031_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000031_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000031_S_abs.jl",
+   "model": "BIOMD0000000031",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000031_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000031_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000031_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000031_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000031_S_rel.jl",
+   "model": "BIOMD0000000031",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000039_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000039_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000039_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000039_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000039_S_abs.jl",
+   "model": "BIOMD0000000039",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000039_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000039_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000039_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000039_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000039_S_rel.jl",
+   "model": "BIOMD0000000039",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000043_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000043_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000043_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000043_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000043_S_abs.jl",
+   "model": "BIOMD0000000043",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000043_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000043_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000043_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000043_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000043_S_rel.jl",
+   "model": "BIOMD0000000043",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000044_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000044_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000044_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000044_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000044_S_abs.jl",
+   "model": "BIOMD0000000044",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000044_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000044_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000044_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000044_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000044_S_rel.jl",
+   "model": "BIOMD0000000044",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000045_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000045_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000045_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000045_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000045_S_abs.jl",
+   "model": "BIOMD0000000045",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000045_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000045_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000045_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000045_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000045_S_rel.jl",
+   "model": "BIOMD0000000045",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000060_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000060_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000060_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000060_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000060_S_abs.jl",
+   "model": "BIOMD0000000060",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000060_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000060_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000060_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000060_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000060_S_rel.jl",
+   "model": "BIOMD0000000060",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000072_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000072_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000072_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000072_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000072_S_abs.jl",
+   "model": "BIOMD0000000072",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000072_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000072_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000072_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000072_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000072_S_rel.jl",
+   "model": "BIOMD0000000072",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000076_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000076_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000076_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000076_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000076_S_abs.jl",
+   "model": "BIOMD0000000076",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000076_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000076_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000076_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000076_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000076_S_rel.jl",
+   "model": "BIOMD0000000076",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000079_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000079_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000079_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000079_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000079_S_abs.jl",
+   "model": "BIOMD0000000079",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000079_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000079_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000079_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000079_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000079_S_rel.jl",
+   "model": "BIOMD0000000079",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000084_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000084_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000084_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000084_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000084_S_abs.jl",
+   "model": "BIOMD0000000084",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000084_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000084_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000084_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000084_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000084_S_rel.jl",
+   "model": "BIOMD0000000084",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000092_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000092_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000092_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000092_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000092_S_abs.jl",
+   "model": "BIOMD0000000092",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000092_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000092_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000092_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000092_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000092_S_rel.jl",
+   "model": "BIOMD0000000092",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000098_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000098_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000098_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000098_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000098_S_abs.jl",
+   "model": "BIOMD0000000098",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000098_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000098_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000098_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000098_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000098_S_rel.jl",
+   "model": "BIOMD0000000098",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000099_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000099_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000099_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000099_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000099_S_abs.jl",
+   "model": "BIOMD0000000099",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000099_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000099_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000099_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000099_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000099_S_rel.jl",
+   "model": "BIOMD0000000099",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000321_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000321_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000321_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000321_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000321_S_abs.jl",
+   "model": "BIOMD0000000321",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000321_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000321_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000321_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000321_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000321_S_rel.jl",
+   "model": "BIOMD0000000321",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/BIOMD0000000863_S_abs.jl": {
+   "file": "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "intended": "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "map": "bm2b_sijl__BIOMD0000000863_S_abs.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/BIOMD0000000863_S_rel.jl": {
+   "file": "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "intended": "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "map": "bm2b_sijl__BIOMD0000000863_S_rel.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_rel"
+  },
+  "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl": {
+   "file": "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl",
+   "intended": "bm2b_sijl/local863/BIOMD0000000863_S_abs_local.jl",
+   "map": "bm2b_sijl__local863__BIOMD0000000863_S_abs_local.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000863_S_abs.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_abs"
+  },
+  "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl": {
+   "file": "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl",
+   "intended": "bm2b_sijl/local863/BIOMD0000000863_S_rel_local.jl",
+   "map": "bm2b_sijl__local863__BIOMD0000000863_S_rel_local.jl.map.json",
+   "map_source": "bm2b_sijl/BIOMD0000000863_S_rel.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000003_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000003_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000003_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000003_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000003_S_abs.jl",
+   "model": "BIOMD0000000003",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000003_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000003_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000003_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000003_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000003_S_panel.jl",
+   "model": "BIOMD0000000003",
+   "panel": [
+    "C"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000003_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000003_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000003_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000003_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000003_S_rel.jl",
+   "model": "BIOMD0000000003",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000004_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000004_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000004_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000004_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000004_S_abs.jl",
+   "model": "BIOMD0000000004",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000004_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000004_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000004_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000004_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000004_S_panel.jl",
+   "model": "BIOMD0000000004",
+   "panel": [
+    "C",
+    "M",
+    "X"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000004_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000004_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000004_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000004_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000004_S_rel.jl",
+   "model": "BIOMD0000000004",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000005_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000005_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000005_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000005_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000005_S_abs.jl",
+   "model": "BIOMD0000000005",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000005_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000005_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000005_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000005_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000005_S_panel.jl",
+   "model": "BIOMD0000000005",
+   "panel": [
+    "C2"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000005_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000005_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000005_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000005_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000005_S_rel.jl",
+   "model": "BIOMD0000000005",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000027_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000027_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000027_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000027_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000027_S_abs.jl",
+   "model": "BIOMD0000000027",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000027_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000027_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000027_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000027_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000027_S_panel.jl",
+   "model": "BIOMD0000000027",
+   "panel": [
+    "M"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000027_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000027_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000027_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000027_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000027_S_rel.jl",
+   "model": "BIOMD0000000027",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000029_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000029_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000029_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000029_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000029_S_abs.jl",
+   "model": "BIOMD0000000029",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000029_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000029_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000029_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000029_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000029_S_panel.jl",
+   "model": "BIOMD0000000029",
+   "panel": [
+    "M"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000029_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000029_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000029_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000029_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000029_S_rel.jl",
+   "model": "BIOMD0000000029",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000031_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000031_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000031_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000031_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000031_S_abs.jl",
+   "model": "BIOMD0000000031",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000031_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000031_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000031_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000031_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000031_S_panel.jl",
+   "model": "BIOMD0000000031",
+   "panel": [
+    "M"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000031_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000031_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000031_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000031_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000031_S_rel.jl",
+   "model": "BIOMD0000000031",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000039_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000039_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000039_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000039_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000039_S_abs.jl",
+   "model": "BIOMD0000000039",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000039_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000039_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000039_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000039_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000039_S_panel.jl",
+   "model": "BIOMD0000000039",
+   "panel": [
+    "Ca_cyt"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000039_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000039_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000039_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000039_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000039_S_rel.jl",
+   "model": "BIOMD0000000039",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000043_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000043_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000043_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000043_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000043_S_abs.jl",
+   "model": "BIOMD0000000043",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000043_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000043_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000043_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000043_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000043_S_panel.jl",
+   "model": "BIOMD0000000043",
+   "panel": [
+    "EC"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000043_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000043_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000043_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000043_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000043_S_rel.jl",
+   "model": "BIOMD0000000043",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000044_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000044_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000044_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000044_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000044_S_abs.jl",
+   "model": "BIOMD0000000044",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000044_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000044_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000044_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000044_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000044_S_panel.jl",
+   "model": "BIOMD0000000044",
+   "panel": [
+    "A",
+    "EC"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000044_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000044_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000044_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000044_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000044_S_rel.jl",
+   "model": "BIOMD0000000044",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000045_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000045_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000045_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000045_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000045_S_abs.jl",
+   "model": "BIOMD0000000045",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000045_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000045_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000045_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000045_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000045_S_panel.jl",
+   "model": "BIOMD0000000045",
+   "panel": [
+    "EC"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000045_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000045_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000045_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000045_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000045_S_rel.jl",
+   "model": "BIOMD0000000045",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000072_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000072_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000072_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000072_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000072_S_abs.jl",
+   "model": "BIOMD0000000072",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000072_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000072_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000072_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000072_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000072_S_panel.jl",
+   "model": "BIOMD0000000072",
+   "panel": [
+    "G",
+    "L"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000072_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000072_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000072_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000072_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000072_S_rel.jl",
+   "model": "BIOMD0000000072",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000079_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000079_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000079_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000079_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000079_S_abs.jl",
+   "model": "BIOMD0000000079",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000079_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000079_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000079_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000079_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000079_S_panel.jl",
+   "model": "BIOMD0000000079",
+   "panel": [
+    "P"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000079_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000079_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000079_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000079_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000079_S_rel.jl",
+   "model": "BIOMD0000000079",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000084_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000084_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000084_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000084_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000084_S_abs.jl",
+   "model": "BIOMD0000000084",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000084_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000084_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000084_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000084_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000084_S_panel.jl",
+   "model": "BIOMD0000000084",
+   "panel": [
+    "R",
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000084_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000084_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000084_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000084_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000084_S_rel.jl",
+   "model": "BIOMD0000000084",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000092_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000092_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000092_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000092_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000092_S_abs.jl",
+   "model": "BIOMD0000000092",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000092_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000092_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000092_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000092_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000092_S_panel.jl",
+   "model": "BIOMD0000000092",
+   "panel": [
+    "z"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000092_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000092_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000092_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000092_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000092_S_rel.jl",
+   "model": "BIOMD0000000092",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000098_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000098_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000098_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000098_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000098_S_abs.jl",
+   "model": "BIOMD0000000098",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000098_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000098_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000098_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000098_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000098_S_panel.jl",
+   "model": "BIOMD0000000098",
+   "panel": [
+    "Z"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000098_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000098_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000098_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000098_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000098_S_rel.jl",
+   "model": "BIOMD0000000098",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000108_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000108_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000108_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000108_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000108_S_abs.jl",
+   "model": "BIOMD0000000108",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000108_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000108_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000108_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000108_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000108_S_panel.jl",
+   "model": "BIOMD0000000108",
+   "panel": [
+    "species_0000001"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000108_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000108_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000108_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000108_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000108_S_rel.jl",
+   "model": "BIOMD0000000108",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000113_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000113_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000113_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000113_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000113_S_abs.jl",
+   "model": "BIOMD0000000113",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000113_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000113_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000113_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000113_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000113_S_panel.jl",
+   "model": "BIOMD0000000113",
+   "panel": [
+    "Wt",
+    "Z"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000113_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000113_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000113_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000113_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000113_S_rel.jl",
+   "model": "BIOMD0000000113",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000114_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000114_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000114_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000114_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000114_S_abs.jl",
+   "model": "BIOMD0000000114",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000114_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000114_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000114_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000114_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000114_S_panel.jl",
+   "model": "BIOMD0000000114",
+   "panel": [
+    "x"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000114_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000114_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000114_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000114_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000114_S_rel.jl",
+   "model": "BIOMD0000000114",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000115_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000115_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000115_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000115_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000115_S_abs.jl",
+   "model": "BIOMD0000000115",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000115_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000115_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000115_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000115_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000115_S_panel.jl",
+   "model": "BIOMD0000000115",
+   "panel": [
+    "x"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000115_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000115_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000115_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000115_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000115_S_rel.jl",
+   "model": "BIOMD0000000115",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000116_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000116_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000116_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000116_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000116_S_abs.jl",
+   "model": "BIOMD0000000116",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000116_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000116_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000116_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000116_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000116_S_panel.jl",
+   "model": "BIOMD0000000116",
+   "panel": [
+    "species_0"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000116_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000116_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000116_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000116_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000116_S_rel.jl",
+   "model": "BIOMD0000000116",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000150_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000150_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000150_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000150_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000150_S_abs.jl",
+   "model": "BIOMD0000000150",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000150_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000150_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000150_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000150_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000150_S_panel.jl",
+   "model": "BIOMD0000000150",
+   "panel": [
+    "CDK2cycA"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000150_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000150_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000150_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000150_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000150_S_rel.jl",
+   "model": "BIOMD0000000150",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000156_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000156_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000156_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000156_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000156_S_abs.jl",
+   "model": "BIOMD0000000156",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000156_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000156_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000156_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000156_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000156_S_panel.jl",
+   "model": "BIOMD0000000156",
+   "panel": [
+    "x",
+    "y"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000156_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000156_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000156_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000156_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000156_S_rel.jl",
+   "model": "BIOMD0000000156",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000157_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000157_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000157_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000157_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000157_S_abs.jl",
+   "model": "BIOMD0000000157",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000157_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000157_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000157_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000157_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000157_S_panel.jl",
+   "model": "BIOMD0000000157",
+   "panel": [
+    "x",
+    "y"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000157_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000157_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000157_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000157_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000157_S_rel.jl",
+   "model": "BIOMD0000000157",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000159_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000159_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000159_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000159_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000159_S_abs.jl",
+   "model": "BIOMD0000000159",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000159_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000159_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000159_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000159_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000159_S_panel.jl",
+   "model": "BIOMD0000000159",
+   "panel": [
+    "x",
+    "y"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000159_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000159_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000159_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000159_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000159_S_rel.jl",
+   "model": "BIOMD0000000159",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000166_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000166_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000166_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000166_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000166_S_abs.jl",
+   "model": "BIOMD0000000166",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000166_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000166_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000166_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000166_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000166_S_panel.jl",
+   "model": "BIOMD0000000166",
+   "panel": [
+    "X",
+    "Y"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000166_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000166_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000166_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000166_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000166_S_rel.jl",
+   "model": "BIOMD0000000166",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000191_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000191_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000191_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000191_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000191_S_abs.jl",
+   "model": "BIOMD0000000191",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000191_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000191_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000191_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000191_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000191_S_panel.jl",
+   "model": "BIOMD0000000191",
+   "panel": [
+    "ORN"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000191_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000191_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000191_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000191_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000191_S_rel.jl",
+   "model": "BIOMD0000000191",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000197_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000197_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000197_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000197_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000197_S_abs.jl",
+   "model": "BIOMD0000000197",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000197_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000197_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000197_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000197_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000197_S_panel.jl",
+   "model": "BIOMD0000000197",
+   "panel": [
+    "x1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000197_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000197_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000197_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000197_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000197_S_rel.jl",
+   "model": "BIOMD0000000197",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000216_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000216_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000216_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000216_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000216_S_abs.jl",
+   "model": "BIOMD0000000216",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000216_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000216_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000216_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000216_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000216_S_panel.jl",
+   "model": "BIOMD0000000216",
+   "panel": [
+    "M",
+    "TF"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000216_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000216_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000216_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000216_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000216_S_rel.jl",
+   "model": "BIOMD0000000216",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000224_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000224_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000224_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000224_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000224_S_abs.jl",
+   "model": "BIOMD0000000224",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000224_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000224_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000224_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000224_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000224_S_panel.jl",
+   "model": "BIOMD0000000224",
+   "panel": [
+    "CaI",
+    "IP3"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000224_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000224_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000224_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000224_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000224_S_rel.jl",
+   "model": "BIOMD0000000224",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000231_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000231_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000231_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000231_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000231_S_abs.jl",
+   "model": "BIOMD0000000231",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000231_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000231_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000231_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000231_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000231_S_panel.jl",
+   "model": "BIOMD0000000231",
+   "panel": [
+    "ATP"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000231_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000231_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000231_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000231_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000231_S_rel.jl",
+   "model": "BIOMD0000000231",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000233_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000233_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000233_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000233_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000233_S_abs.jl",
+   "model": "BIOMD0000000233",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000233_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000233_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000233_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000233_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000233_S_panel.jl",
+   "model": "BIOMD0000000233",
+   "panel": [
+    "X"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000233_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000233_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000233_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000233_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000233_S_rel.jl",
+   "model": "BIOMD0000000233",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000240_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000240_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000240_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000240_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000240_S_abs.jl",
+   "model": "BIOMD0000000240",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000240_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000240_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000240_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000240_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000240_S_panel.jl",
+   "model": "BIOMD0000000240",
+   "panel": [
+    "AprE",
+    "DegU",
+    "mAprE",
+    "mDegU"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000240_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000240_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000240_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000240_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000240_S_rel.jl",
+   "model": "BIOMD0000000240",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000257_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000257_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000257_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000257_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000257_S_abs.jl",
+   "model": "BIOMD0000000257",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000257_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000257_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000257_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000257_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000257_S_panel.jl",
+   "model": "BIOMD0000000257",
+   "panel": [
+    "STU"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000257_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000257_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000257_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000257_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000257_S_rel.jl",
+   "model": "BIOMD0000000257",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000258_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000258_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000258_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000258_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000258_S_abs.jl",
+   "model": "BIOMD0000000258",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000258_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000258_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000258_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000258_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000258_S_panel.jl",
+   "model": "BIOMD0000000258",
+   "panel": [
+    "alpha"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000258_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000258_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000258_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000258_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000258_S_rel.jl",
+   "model": "BIOMD0000000258",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000271_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000271_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000271_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000271_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000271_S_abs.jl",
+   "model": "BIOMD0000000271",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000271_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000271_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000271_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000271_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000271_S_panel.jl",
+   "model": "BIOMD0000000271",
+   "panel": [
+    "EpoR"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000271_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000271_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000271_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000271_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000271_S_rel.jl",
+   "model": "BIOMD0000000271",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000272_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000272_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000272_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000272_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000272_S_abs.jl",
+   "model": "BIOMD0000000272",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000272_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000272_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000272_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000272_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000272_S_panel.jl",
+   "model": "BIOMD0000000272",
+   "panel": [
+    "EpoR"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000272_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000272_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000272_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000272_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000272_S_rel.jl",
+   "model": "BIOMD0000000272",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000282_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000282_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000282_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000282_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000282_S_abs.jl",
+   "model": "BIOMD0000000282",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000282_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000282_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000282_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000282_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000282_S_panel.jl",
+   "model": "BIOMD0000000282",
+   "panel": [
+    "e"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000282_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000282_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000282_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000282_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000282_S_rel.jl",
+   "model": "BIOMD0000000282",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000292_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000292_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000292_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000292_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000292_S_abs.jl",
+   "model": "BIOMD0000000292",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000292_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000292_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000292_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000292_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000292_S_panel.jl",
+   "model": "BIOMD0000000292",
+   "panel": [
+    "NADPH"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000292_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000292_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000292_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000292_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000292_S_rel.jl",
+   "model": "BIOMD0000000292",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000296_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000296_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000296_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000296_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000296_S_abs.jl",
+   "model": "BIOMD0000000296",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000296_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000296_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000296_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000296_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000296_S_panel.jl",
+   "model": "BIOMD0000000296",
+   "panel": [
+    "A1",
+    "C1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000296_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000296_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000296_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000296_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000296_S_rel.jl",
+   "model": "BIOMD0000000296",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000325_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000325_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000325_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000325_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000325_S_abs.jl",
+   "model": "BIOMD0000000325",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000325_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000325_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000325_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000325_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000325_S_panel.jl",
+   "model": "BIOMD0000000325",
+   "panel": [
+    "R"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000325_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000325_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000325_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000325_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000325_S_rel.jl",
+   "model": "BIOMD0000000325",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000361_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000361_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000361_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000361_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000361_S_abs.jl",
+   "model": "BIOMD0000000361",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000361_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000361_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000361_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000361_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000361_S_panel.jl",
+   "model": "BIOMD0000000361",
+   "panel": [
+    "VIIa_TF"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000361_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000361_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000361_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000361_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000361_S_rel.jl",
+   "model": "BIOMD0000000361",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000388_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000388_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000388_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000388_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000388_S_abs.jl",
+   "model": "BIOMD0000000388",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000388_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000388_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000388_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000388_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000388_S_panel.jl",
+   "model": "BIOMD0000000388",
+   "panel": [
+    "RuBP"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000388_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000388_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000388_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000388_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000388_S_rel.jl",
+   "model": "BIOMD0000000388",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000405_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000405_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000405_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000405_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000405_S_abs.jl",
+   "model": "BIOMD0000000405",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000405_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000405_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000405_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000405_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000405_S_panel.jl",
+   "model": "BIOMD0000000405",
+   "panel": [
+    "species_1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000405_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000405_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000405_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000405_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000405_S_rel.jl",
+   "model": "BIOMD0000000405",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000413_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000413_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000413_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000413_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000413_S_abs.jl",
+   "model": "BIOMD0000000413",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000413_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000413_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000413_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000413_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000413_S_panel.jl",
+   "model": "BIOMD0000000413",
+   "panel": [
+    "auxin"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000413_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000413_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000413_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000413_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000413_S_rel.jl",
+   "model": "BIOMD0000000413",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000456_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000456_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000456_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000456_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000456_S_abs.jl",
+   "model": "BIOMD0000000456",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000456_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000456_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000456_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000456_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000456_S_panel.jl",
+   "model": "BIOMD0000000456",
+   "panel": [
+    "x4"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000456_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000456_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000456_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000456_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000456_S_rel.jl",
+   "model": "BIOMD0000000456",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000458_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000458_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000458_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000458_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000458_S_abs.jl",
+   "model": "BIOMD0000000458",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000458_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000458_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000458_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000458_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000458_S_panel.jl",
+   "model": "BIOMD0000000458",
+   "panel": [
+    "php"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000458_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000458_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000458_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000458_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000458_S_rel.jl",
+   "model": "BIOMD0000000458",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000459_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000459_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000459_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000459_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000459_S_abs.jl",
+   "model": "BIOMD0000000459",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000459_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000459_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000459_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000459_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000459_S_panel.jl",
+   "model": "BIOMD0000000459",
+   "panel": [
+    "sigb"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000459_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000459_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000459_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000459_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000459_S_rel.jl",
+   "model": "BIOMD0000000459",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000460_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000460_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000460_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000460_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000460_S_abs.jl",
+   "model": "BIOMD0000000460",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000460_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000460_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000460_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000460_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000460_S_panel.jl",
+   "model": "BIOMD0000000460",
+   "panel": [
+    "sigb"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000460_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000460_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000460_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000460_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000460_S_rel.jl",
+   "model": "BIOMD0000000460",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000462_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000462_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000462_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000462_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000462_S_abs.jl",
+   "model": "BIOMD0000000462",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000462_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000462_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000462_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000462_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000462_S_panel.jl",
+   "model": "BIOMD0000000462",
+   "panel": [
+    "Nep"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000462_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000462_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000462_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000462_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000462_S_rel.jl",
+   "model": "BIOMD0000000462",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000484_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000484_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000484_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000484_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000484_S_abs.jl",
+   "model": "BIOMD0000000484",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000484_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000484_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000484_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000484_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000484_S_panel.jl",
+   "model": "BIOMD0000000484",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000484_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000484_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000484_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000484_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000484_S_rel.jl",
+   "model": "BIOMD0000000484",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000487_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000487_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000487_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000487_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000487_S_abs.jl",
+   "model": "BIOMD0000000487",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000487_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000487_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000487_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000487_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000487_S_panel.jl",
+   "model": "BIOMD0000000487",
+   "panel": [
+    "S1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000487_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000487_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000487_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000487_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000487_S_rel.jl",
+   "model": "BIOMD0000000487",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000517_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000517_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000517_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000517_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000517_S_abs.jl",
+   "model": "BIOMD0000000517",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000517_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000517_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000517_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000517_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000517_S_panel.jl",
+   "model": "BIOMD0000000517",
+   "panel": [
+    "N0"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000517_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000517_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000517_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000517_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000517_S_rel.jl",
+   "model": "BIOMD0000000517",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000518_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000518_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000518_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000518_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000518_S_abs.jl",
+   "model": "BIOMD0000000518",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000518_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000518_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000518_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000518_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000518_S_panel.jl",
+   "model": "BIOMD0000000518",
+   "panel": [
+    "N0"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000518_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000518_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000518_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000518_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000518_S_rel.jl",
+   "model": "BIOMD0000000518",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000519_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000519_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000519_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000519_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000519_S_abs.jl",
+   "model": "BIOMD0000000519",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000519_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000519_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000519_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000519_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000519_S_panel.jl",
+   "model": "BIOMD0000000519",
+   "panel": [
+    "N0"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000519_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000519_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000519_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000519_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000519_S_rel.jl",
+   "model": "BIOMD0000000519",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000539_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000539_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000539_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000539_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000539_S_abs.jl",
+   "model": "BIOMD0000000539",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000539_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000539_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000539_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000539_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000539_S_panel.jl",
+   "model": "BIOMD0000000539",
+   "panel": [
+    "A",
+    "rB"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000539_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000539_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000539_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000539_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000539_S_rel.jl",
+   "model": "BIOMD0000000539",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000546_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000546_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000546_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000546_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000546_S_abs.jl",
+   "model": "BIOMD0000000546",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000546_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000546_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000546_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000546_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000546_S_panel.jl",
+   "model": "BIOMD0000000546",
+   "panel": [
+    "s1",
+    "s3"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000546_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000546_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000546_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000546_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000546_S_rel.jl",
+   "model": "BIOMD0000000546",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000609_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000609_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000609_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000609_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000609_S_abs.jl",
+   "model": "BIOMD0000000609",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000609_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000609_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000609_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000609_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000609_S_panel.jl",
+   "model": "BIOMD0000000609",
+   "panel": [
+    "Sulphate__PAPS"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000609_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000609_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000609_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000609_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000609_S_rel.jl",
+   "model": "BIOMD0000000609",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000624_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000624_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000624_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000624_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000624_S_abs.jl",
+   "model": "BIOMD0000000624",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000624_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000624_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000624_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000624_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000624_S_panel.jl",
+   "model": "BIOMD0000000624",
+   "panel": [
+    "APAP"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000624_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000624_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000624_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000624_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000624_S_rel.jl",
+   "model": "BIOMD0000000624",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000626_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000626_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000626_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000626_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000626_S_abs.jl",
+   "model": "BIOMD0000000626",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000626_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000626_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000626_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000626_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000626_S_panel.jl",
+   "model": "BIOMD0000000626",
+   "panel": [
+    "Ime1",
+    "Ime2",
+    "pIme1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000626_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000626_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000626_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000626_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000626_S_rel.jl",
+   "model": "BIOMD0000000626",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000629_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000629_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000629_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000629_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000629_S_abs.jl",
+   "model": "BIOMD0000000629",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000629_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000629_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000629_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000629_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000629_S_panel.jl",
+   "model": "BIOMD0000000629",
+   "panel": [
+    "L"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000629_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000629_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000629_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000629_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000629_S_rel.jl",
+   "model": "BIOMD0000000629",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000630_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000630_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000630_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000630_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000630_S_abs.jl",
+   "model": "BIOMD0000000630",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000630_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000630_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000630_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000630_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000630_S_panel.jl",
+   "model": "BIOMD0000000630",
+   "panel": [
+    "species_1",
+    "species_3"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000630_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000630_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000630_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000630_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000630_S_rel.jl",
+   "model": "BIOMD0000000630",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000639_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000639_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000639_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000639_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000639_S_abs.jl",
+   "model": "BIOMD0000000639",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000639_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000639_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000639_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000639_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000639_S_panel.jl",
+   "model": "BIOMD0000000639",
+   "panel": [
+    "H2_HMPt"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000639_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000639_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000639_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000639_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000639_S_rel.jl",
+   "model": "BIOMD0000000639",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000657_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000657_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000657_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000657_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000657_S_abs.jl",
+   "model": "BIOMD0000000657",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000657_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000657_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000657_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000657_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000657_S_panel.jl",
+   "model": "BIOMD0000000657",
+   "panel": [
+    "Cdk1CycB"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000657_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000657_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000657_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000657_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000657_S_rel.jl",
+   "model": "BIOMD0000000657",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000661_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000661_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000661_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000661_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000661_S_abs.jl",
+   "model": "BIOMD0000000661",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000661_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000661_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000661_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000661_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000661_S_panel.jl",
+   "model": "BIOMD0000000661",
+   "panel": [
+    "LT",
+    "RT",
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000661_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000661_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000661_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000661_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000661_S_rel.jl",
+   "model": "BIOMD0000000661",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000663_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000663_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000663_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000663_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000663_S_abs.jl",
+   "model": "BIOMD0000000663",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000663_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000663_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000663_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000663_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000663_S_panel.jl",
+   "model": "BIOMD0000000663",
+   "panel": [
+    "v",
+    "x"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000663_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000663_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000663_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000663_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000663_S_rel.jl",
+   "model": "BIOMD0000000663",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000689_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000689_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000689_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000689_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000689_S_abs.jl",
+   "model": "BIOMD0000000689",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000689_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000689_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000689_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000689_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000689_S_panel.jl",
+   "model": "BIOMD0000000689",
+   "panel": [
+    "H2_HMPt"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000689_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000689_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000689_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000689_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000689_S_rel.jl",
+   "model": "BIOMD0000000689",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000690_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000690_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000690_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000690_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000690_S_abs.jl",
+   "model": "BIOMD0000000690",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000690_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000690_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000690_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000690_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000690_S_panel.jl",
+   "model": "BIOMD0000000690",
+   "panel": [
+    "H2_HMPt"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000690_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000690_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000690_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000690_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000690_S_rel.jl",
+   "model": "BIOMD0000000690",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000692_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000692_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000692_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000692_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000692_S_abs.jl",
+   "model": "BIOMD0000000692",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000692_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000692_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000692_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000692_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000692_S_panel.jl",
+   "model": "BIOMD0000000692",
+   "panel": [
+    "Pi"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000692_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000692_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000692_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000692_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000692_S_rel.jl",
+   "model": "BIOMD0000000692",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000707_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000707_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000707_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000707_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000707_S_abs.jl",
+   "model": "BIOMD0000000707",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000707_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000707_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000707_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000707_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000707_S_panel.jl",
+   "model": "BIOMD0000000707",
+   "panel": [
+    "Normal_Th_cells",
+    "Pathogen_Virus",
+    "Recombinant_Virus"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000707_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000707_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000707_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000707_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000707_S_rel.jl",
+   "model": "BIOMD0000000707",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000708_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000708_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000708_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000708_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000708_S_abs.jl",
+   "model": "BIOMD0000000708",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000708_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000708_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000708_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000708_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000708_S_panel.jl",
+   "model": "BIOMD0000000708",
+   "panel": [
+    "S_a",
+    "S_h"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000708_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000708_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000708_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000708_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000708_S_rel.jl",
+   "model": "BIOMD0000000708",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000709_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000709_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000709_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000709_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000709_S_abs.jl",
+   "model": "BIOMD0000000709",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000709_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000709_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000709_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000709_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000709_S_panel.jl",
+   "model": "BIOMD0000000709",
+   "panel": [
+    "S_a",
+    "S_h"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000709_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000709_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000709_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000709_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000709_S_rel.jl",
+   "model": "BIOMD0000000709",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000710_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000710_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000710_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000710_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000710_S_abs.jl",
+   "model": "BIOMD0000000710",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000710_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000710_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000710_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000710_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000710_S_panel.jl",
+   "model": "BIOMD0000000710",
+   "panel": [
+    "IFN",
+    "K",
+    "U_H",
+    "V"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000710_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000710_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000710_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000710_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000710_S_rel.jl",
+   "model": "BIOMD0000000710",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000713_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000713_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000713_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000713_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000713_S_abs.jl",
+   "model": "BIOMD0000000713",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000713_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000713_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000713_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000713_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000713_S_panel.jl",
+   "model": "BIOMD0000000713",
+   "panel": [
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000713_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000713_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000713_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000713_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000713_S_rel.jl",
+   "model": "BIOMD0000000713",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000716_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000716_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000716_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000716_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000716_S_abs.jl",
+   "model": "BIOMD0000000716",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000716_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000716_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000716_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000716_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000716_S_panel.jl",
+   "model": "BIOMD0000000716",
+   "panel": [
+    "S_h"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000716_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000716_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000716_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000716_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000716_S_rel.jl",
+   "model": "BIOMD0000000716",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000717_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000717_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000717_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000717_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000717_S_abs.jl",
+   "model": "BIOMD0000000717",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000717_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000717_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000717_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000717_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000717_S_panel.jl",
+   "model": "BIOMD0000000717",
+   "panel": [
+    "S_h"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000717_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000717_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000717_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000717_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000717_S_rel.jl",
+   "model": "BIOMD0000000717",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000721_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000721_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000721_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000721_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000721_S_abs.jl",
+   "model": "BIOMD0000000721",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000721_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000721_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000721_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000721_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000721_S_panel.jl",
+   "model": "BIOMD0000000721",
+   "panel": [
+    "Bone_volume__z",
+    "Osteoclasts__C",
+    "Osteocytes__S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000721_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000721_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000721_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000721_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000721_S_rel.jl",
+   "model": "BIOMD0000000721",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000726_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000726_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000726_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000726_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000726_S_abs.jl",
+   "model": "BIOMD0000000726",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000726_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000726_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000726_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000726_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000726_S_panel.jl",
+   "model": "BIOMD0000000726",
+   "panel": [
+    "S_d",
+    "S_h"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000726_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000726_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000726_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000726_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000726_S_rel.jl",
+   "model": "BIOMD0000000726",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000729_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000729_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000729_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000729_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000729_S_abs.jl",
+   "model": "BIOMD0000000729",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000729_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000729_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000729_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000729_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000729_S_panel.jl",
+   "model": "BIOMD0000000729",
+   "panel": [
+    "C"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000729_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000729_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000729_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000729_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000729_S_rel.jl",
+   "model": "BIOMD0000000729",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000745_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000745_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000745_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000745_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000745_S_abs.jl",
+   "model": "BIOMD0000000745",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000745_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000745_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000745_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000745_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000745_S_panel.jl",
+   "model": "BIOMD0000000745",
+   "panel": [
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000745_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000745_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000745_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000745_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000745_S_rel.jl",
+   "model": "BIOMD0000000745",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000748_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000748_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000748_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000748_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000748_S_abs.jl",
+   "model": "BIOMD0000000748",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000748_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000748_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000748_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000748_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000748_S_panel.jl",
+   "model": "BIOMD0000000748",
+   "panel": [
+    "z"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000748_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000748_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000748_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000748_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000748_S_rel.jl",
+   "model": "BIOMD0000000748",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000752_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000752_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000752_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000752_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000752_S_abs.jl",
+   "model": "BIOMD0000000752",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000752_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000752_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000752_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000752_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000752_S_panel.jl",
+   "model": "BIOMD0000000752",
+   "panel": [
+    "C",
+    "I"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000752_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000752_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000752_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000752_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000752_S_rel.jl",
+   "model": "BIOMD0000000752",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000765_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000765_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000765_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000765_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000765_S_abs.jl",
+   "model": "BIOMD0000000765",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000765_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000765_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000765_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000765_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000765_S_panel.jl",
+   "model": "BIOMD0000000765",
+   "panel": [
+    "A_T",
+    "C"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000765_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000765_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000765_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000765_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000765_S_rel.jl",
+   "model": "BIOMD0000000765",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000766_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000766_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000766_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000766_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000766_S_abs.jl",
+   "model": "BIOMD0000000766",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000766_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000766_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000766_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000766_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000766_S_panel.jl",
+   "model": "BIOMD0000000766",
+   "panel": [
+    "E",
+    "M",
+    "U"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000766_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000766_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000766_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000766_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000766_S_rel.jl",
+   "model": "BIOMD0000000766",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000770_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000770_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000770_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000770_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000770_S_abs.jl",
+   "model": "BIOMD0000000770",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000770_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000770_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000770_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000770_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000770_S_panel.jl",
+   "model": "BIOMD0000000770",
+   "panel": [
+    "H1",
+    "M1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000770_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000770_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000770_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000770_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000770_S_rel.jl",
+   "model": "BIOMD0000000770",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000773_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000773_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000773_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000773_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000773_S_abs.jl",
+   "model": "BIOMD0000000773",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000773_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000773_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000773_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000773_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000773_S_panel.jl",
+   "model": "BIOMD0000000773",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000773_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000773_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000773_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000773_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000773_S_rel.jl",
+   "model": "BIOMD0000000773",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000774_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000774_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000774_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000774_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000774_S_abs.jl",
+   "model": "BIOMD0000000774",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000774_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000774_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000774_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000774_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000774_S_panel.jl",
+   "model": "BIOMD0000000774",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000774_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000774_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000774_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000774_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000774_S_rel.jl",
+   "model": "BIOMD0000000774",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000777_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000777_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000777_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000777_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000777_S_abs.jl",
+   "model": "BIOMD0000000777",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000777_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000777_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000777_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000777_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000777_S_panel.jl",
+   "model": "BIOMD0000000777",
+   "panel": [
+    "M_Tumor_Cells",
+    "N_CTL"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000777_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000777_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000777_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000777_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000777_S_rel.jl",
+   "model": "BIOMD0000000777",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000783_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000783_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000783_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000783_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000783_S_abs.jl",
+   "model": "BIOMD0000000783",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000783_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000783_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000783_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000783_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000783_S_panel.jl",
+   "model": "BIOMD0000000783",
+   "panel": [
+    "x_Tumor_Cells",
+    "z_Helper_T_Cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000783_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000783_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000783_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000783_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000783_S_rel.jl",
+   "model": "BIOMD0000000783",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000788_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000788_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000788_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000788_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000788_S_abs.jl",
+   "model": "BIOMD0000000788",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000788_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000788_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000788_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000788_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000788_S_panel.jl",
+   "model": "BIOMD0000000788",
+   "panel": [
+    "AP",
+    "C_free"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000788_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000788_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000788_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000788_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000788_S_rel.jl",
+   "model": "BIOMD0000000788",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000790_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000790_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000790_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000790_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000790_S_abs.jl",
+   "model": "BIOMD0000000790",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000790_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000790_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000790_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000790_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000790_S_panel.jl",
+   "model": "BIOMD0000000790",
+   "panel": [
+    "E_1_Innate",
+    "E_2_Adaptive",
+    "T_1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000790_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000790_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000790_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000790_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000790_S_rel.jl",
+   "model": "BIOMD0000000790",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000796_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000796_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000796_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000796_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000796_S_abs.jl",
+   "model": "BIOMD0000000796",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000796_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000796_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000796_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000796_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000796_S_panel.jl",
+   "model": "BIOMD0000000796",
+   "panel": [
+    "C",
+    "E",
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000796_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000796_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000796_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000796_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000796_S_rel.jl",
+   "model": "BIOMD0000000796",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000798_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000798_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000798_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000798_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000798_S_abs.jl",
+   "model": "BIOMD0000000798",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000798_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000798_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000798_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000798_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000798_S_panel.jl",
+   "model": "BIOMD0000000798",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000798_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000798_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000798_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000798_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000798_S_rel.jl",
+   "model": "BIOMD0000000798",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000799_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000799_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000799_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000799_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000799_S_abs.jl",
+   "model": "BIOMD0000000799",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000799_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000799_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000799_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000799_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000799_S_panel.jl",
+   "model": "BIOMD0000000799",
+   "panel": [
+    "x_Normal_Hematopoietic_Stem_Cell"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000799_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000799_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000799_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000799_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000799_S_rel.jl",
+   "model": "BIOMD0000000799",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000800_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000800_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000800_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000800_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000800_S_abs.jl",
+   "model": "BIOMD0000000800",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000800_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000800_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000800_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000800_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000800_S_panel.jl",
+   "model": "BIOMD0000000800",
+   "panel": [
+    "x"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000800_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000800_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000800_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000800_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000800_S_rel.jl",
+   "model": "BIOMD0000000800",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000802_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000802_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000802_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000802_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000802_S_abs.jl",
+   "model": "BIOMD0000000802",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000802_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000802_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000802_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000802_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000802_S_panel.jl",
+   "model": "BIOMD0000000802",
+   "panel": [
+    "A"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000802_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000802_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000802_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000802_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000802_S_rel.jl",
+   "model": "BIOMD0000000802",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000807_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000807_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000807_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000807_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000807_S_abs.jl",
+   "model": "BIOMD0000000807",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000807_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000807_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000807_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000807_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000807_S_panel.jl",
+   "model": "BIOMD0000000807",
+   "panel": [
+    "normalized_normal_cell_n",
+    "normalized_pre_cancer_cell_g"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000807_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000807_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000807_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000807_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000807_S_rel.jl",
+   "model": "BIOMD0000000807",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000812_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000812_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000812_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000812_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000812_S_abs.jl",
+   "model": "BIOMD0000000812",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000812_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000812_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000812_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000812_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000812_S_panel.jl",
+   "model": "BIOMD0000000812",
+   "panel": [
+    "X_Complex"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000812_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000812_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000812_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000812_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000812_S_rel.jl",
+   "model": "BIOMD0000000812",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000830_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000830_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000830_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000830_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000830_S_abs.jl",
+   "model": "BIOMD0000000830",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000830_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000830_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000830_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000830_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000830_S_panel.jl",
+   "model": "BIOMD0000000830",
+   "panel": [
+    "s1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000830_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000830_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000830_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000830_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000830_S_rel.jl",
+   "model": "BIOMD0000000830",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000839_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000839_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000839_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000839_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000839_S_abs.jl",
+   "model": "BIOMD0000000839",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000839_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000839_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000839_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000839_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000839_S_panel.jl",
+   "model": "BIOMD0000000839",
+   "panel": [
+    "BMAL1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000839_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000839_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000839_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000839_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000839_S_rel.jl",
+   "model": "BIOMD0000000839",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000840_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000840_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000840_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000840_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000840_S_abs.jl",
+   "model": "BIOMD0000000840",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000840_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000840_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000840_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000840_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000840_S_panel.jl",
+   "model": "BIOMD0000000840",
+   "panel": [
+    "M"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000840_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000840_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000840_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000840_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000840_S_rel.jl",
+   "model": "BIOMD0000000840",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000846_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000846_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000846_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000846_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000846_S_abs.jl",
+   "model": "BIOMD0000000846",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000846_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000846_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000846_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000846_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000846_S_panel.jl",
+   "model": "BIOMD0000000846",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000846_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000846_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000846_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000846_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000846_S_rel.jl",
+   "model": "BIOMD0000000846",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000847_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000847_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000847_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000847_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000847_S_abs.jl",
+   "model": "BIOMD0000000847",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000847_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000847_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000847_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000847_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000847_S_panel.jl",
+   "model": "BIOMD0000000847",
+   "panel": [
+    "X_1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000847_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000847_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000847_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000847_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000847_S_rel.jl",
+   "model": "BIOMD0000000847",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000851_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000851_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000851_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000851_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000851_S_abs.jl",
+   "model": "BIOMD0000000851",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000851_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000851_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000851_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000851_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000851_S_panel.jl",
+   "model": "BIOMD0000000851",
+   "panel": [
+    "S"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000851_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000851_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000851_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000851_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000851_S_rel.jl",
+   "model": "BIOMD0000000851",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000852_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000852_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000852_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000852_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000852_S_abs.jl",
+   "model": "BIOMD0000000852",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000852_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000852_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000852_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000852_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000852_S_panel.jl",
+   "model": "BIOMD0000000852",
+   "panel": [
+    "s",
+    "x0"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000852_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000852_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000852_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000852_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000852_S_rel.jl",
+   "model": "BIOMD0000000852",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000863_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000863_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000863_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000863_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000863_S_abs.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000863_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000863_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000863_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000863_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000863_S_panel.jl",
+   "model": "BIOMD0000000863",
+   "panel": [
+    "TV",
+    "nTeff"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000863_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000863_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000863_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000863_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000863_S_rel.jl",
+   "model": "BIOMD0000000863",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000866_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000866_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000866_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000866_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000866_S_abs.jl",
+   "model": "BIOMD0000000866",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000866_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000866_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000866_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000866_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000866_S_panel.jl",
+   "model": "BIOMD0000000866",
+   "panel": [
+    "NIK",
+    "p100"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000866_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000866_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000866_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000866_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000866_S_rel.jl",
+   "model": "BIOMD0000000866",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000868_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000868_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000868_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000868_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000868_S_abs.jl",
+   "model": "BIOMD0000000868",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000868_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000868_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000868_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000868_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000868_S_panel.jl",
+   "model": "BIOMD0000000868",
+   "panel": [
+    "p100"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000868_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000868_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000868_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000868_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000868_S_rel.jl",
+   "model": "BIOMD0000000868",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000869_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000869_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000869_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000869_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000869_S_abs.jl",
+   "model": "BIOMD0000000869",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000869_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000869_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000869_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000869_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000869_S_panel.jl",
+   "model": "BIOMD0000000869",
+   "panel": [
+    "NIK",
+    "p100"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000869_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000869_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000869_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000869_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000869_S_rel.jl",
+   "model": "BIOMD0000000869",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000870_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000870_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000870_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000870_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000870_S_abs.jl",
+   "model": "BIOMD0000000870",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000870_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000870_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000870_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000870_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000870_S_panel.jl",
+   "model": "BIOMD0000000870",
+   "panel": [
+    "p100"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000870_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000870_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000870_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000870_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000870_S_rel.jl",
+   "model": "BIOMD0000000870",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000871_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000871_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000871_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000871_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000871_S_abs.jl",
+   "model": "BIOMD0000000871",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000871_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000871_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000871_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000871_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000871_S_panel.jl",
+   "model": "BIOMD0000000871",
+   "panel": [
+    "p100"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000871_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000871_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000871_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000871_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000871_S_rel.jl",
+   "model": "BIOMD0000000871",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000874_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000874_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000874_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000874_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000874_S_abs.jl",
+   "model": "BIOMD0000000874",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000874_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000874_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000874_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000874_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000874_S_panel.jl",
+   "model": "BIOMD0000000874",
+   "panel": [
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000874_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000874_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000874_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000874_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000874_S_rel.jl",
+   "model": "BIOMD0000000874",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000875_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000875_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000875_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000875_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000875_S_abs.jl",
+   "model": "BIOMD0000000875",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000875_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000875_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000875_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000875_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000875_S_panel.jl",
+   "model": "BIOMD0000000875",
+   "panel": [
+    "T",
+    "V_I"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000875_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000875_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000875_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000875_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000875_S_rel.jl",
+   "model": "BIOMD0000000875",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000876_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000876_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000876_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000876_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000876_S_abs.jl",
+   "model": "BIOMD0000000876",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000876_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000876_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000876_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000876_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000876_S_panel.jl",
+   "model": "BIOMD0000000876",
+   "panel": [
+    "C_Uninfected_CD4",
+    "V_Virus"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000876_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000876_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000876_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000876_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000876_S_rel.jl",
+   "model": "BIOMD0000000876",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000880_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000880_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000880_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000880_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000880_S_abs.jl",
+   "model": "BIOMD0000000880",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000880_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000880_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000880_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000880_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000880_S_panel.jl",
+   "model": "BIOMD0000000880",
+   "panel": [
+    "D_Dendritic_Cells",
+    "L_CD8_T_Cells",
+    "T_Tumor_Cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000880_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000880_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000880_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000880_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000880_S_rel.jl",
+   "model": "BIOMD0000000880",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000882_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000882_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000882_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000882_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000882_S_abs.jl",
+   "model": "BIOMD0000000882",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000882_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000882_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000882_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000882_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000882_S_panel.jl",
+   "model": "BIOMD0000000882",
+   "panel": [
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000882_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000882_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000882_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000882_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000882_S_rel.jl",
+   "model": "BIOMD0000000882",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000884_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000884_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000884_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000884_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000884_S_abs.jl",
+   "model": "BIOMD0000000884",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000884_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000884_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000884_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000884_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000884_S_panel.jl",
+   "model": "BIOMD0000000884",
+   "panel": [
+    "L"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000884_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000884_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000884_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000884_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000884_S_rel.jl",
+   "model": "BIOMD0000000884",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000885_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000885_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000885_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000885_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000885_S_abs.jl",
+   "model": "BIOMD0000000885",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000885_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000885_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000885_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000885_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000885_S_panel.jl",
+   "model": "BIOMD0000000885",
+   "panel": [
+    "A",
+    "B",
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000885_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000885_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000885_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000885_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000885_S_rel.jl",
+   "model": "BIOMD0000000885",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000887_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000887_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000887_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000887_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000887_S_abs.jl",
+   "model": "BIOMD0000000887",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000887_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000887_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000887_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000887_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000887_S_panel.jl",
+   "model": "BIOMD0000000887",
+   "panel": [
+    "x",
+    "z"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000887_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000887_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000887_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000887_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000887_S_rel.jl",
+   "model": "BIOMD0000000887",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000890_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000890_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000890_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000890_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000890_S_abs.jl",
+   "model": "BIOMD0000000890",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000890_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000890_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000890_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000890_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000890_S_panel.jl",
+   "model": "BIOMD0000000890",
+   "panel": [
+    "c",
+    "m"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000890_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000890_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000890_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000890_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000890_S_rel.jl",
+   "model": "BIOMD0000000890",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000891_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000891_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000891_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000891_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000891_S_abs.jl",
+   "model": "BIOMD0000000891",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000891_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000891_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000891_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000891_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000891_S_panel.jl",
+   "model": "BIOMD0000000891",
+   "panel": [
+    "w"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000891_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000891_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000891_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000891_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000891_S_rel.jl",
+   "model": "BIOMD0000000891",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000892_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000892_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000892_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000892_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000892_S_abs.jl",
+   "model": "BIOMD0000000892",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000892_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000892_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000892_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000892_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000892_S_panel.jl",
+   "model": "BIOMD0000000892",
+   "panel": [
+    "VI"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000892_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000892_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000892_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000892_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000892_S_rel.jl",
+   "model": "BIOMD0000000892",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000911_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000911_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000911_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000911_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000911_S_abs.jl",
+   "model": "BIOMD0000000911",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000911_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000911_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000911_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000911_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000911_S_panel.jl",
+   "model": "BIOMD0000000911",
+   "panel": [
+    "M",
+    "N"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000911_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000911_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000911_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000911_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000911_S_rel.jl",
+   "model": "BIOMD0000000911",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000922_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000922_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000922_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000922_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000922_S_abs.jl",
+   "model": "BIOMD0000000922",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000922_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000922_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000922_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000922_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000922_S_panel.jl",
+   "model": "BIOMD0000000922",
+   "panel": [
+    "Population_of_Eggs"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000922_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000922_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000922_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000922_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000922_S_rel.jl",
+   "model": "BIOMD0000000922",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000932_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000932_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000932_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000932_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000932_S_abs.jl",
+   "model": "BIOMD0000000932",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000932_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000932_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000932_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000932_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000932_S_panel.jl",
+   "model": "BIOMD0000000932",
+   "panel": [
+    "Gp"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000932_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000932_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000932_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000932_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000932_S_rel.jl",
+   "model": "BIOMD0000000932",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000935_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000935_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000935_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000935_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000935_S_abs.jl",
+   "model": "BIOMD0000000935",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000935_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000935_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000935_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000935_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000935_S_panel.jl",
+   "model": "BIOMD0000000935",
+   "panel": [
+    "CDK1_active"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000935_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000935_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000935_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000935_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000935_S_rel.jl",
+   "model": "BIOMD0000000935",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000944_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000944_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000944_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000944_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000944_S_abs.jl",
+   "model": "BIOMD0000000944",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000944_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000944_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000944_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000944_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000944_S_panel.jl",
+   "model": "BIOMD0000000944",
+   "panel": [
+    "Cyclin"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000944_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000944_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000944_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000944_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000944_S_rel.jl",
+   "model": "BIOMD0000000944",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000957_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000957_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000957_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000957_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000957_S_abs.jl",
+   "model": "BIOMD0000000957",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000957_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000957_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000957_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000957_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000957_S_panel.jl",
+   "model": "BIOMD0000000957",
+   "panel": [
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000957_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000957_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000957_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000957_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000957_S_rel.jl",
+   "model": "BIOMD0000000957",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000958_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000958_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000958_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000958_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000958_S_abs.jl",
+   "model": "BIOMD0000000958",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000958_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000958_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000958_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000958_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000958_S_panel.jl",
+   "model": "BIOMD0000000958",
+   "panel": [
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000958_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000958_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000958_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000958_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000958_S_rel.jl",
+   "model": "BIOMD0000000958",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000962_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000962_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000962_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000962_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000962_S_abs.jl",
+   "model": "BIOMD0000000962",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000962_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000962_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000962_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000962_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000962_S_panel.jl",
+   "model": "BIOMD0000000962",
+   "panel": [
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000962_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000962_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000962_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000962_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000962_S_rel.jl",
+   "model": "BIOMD0000000962",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000964_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000964_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000964_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000964_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000964_S_abs.jl",
+   "model": "BIOMD0000000964",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000964_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000964_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000964_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000964_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000964_S_panel.jl",
+   "model": "BIOMD0000000964",
+   "panel": [
+    "Pathogen_0",
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000964_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000964_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000964_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000964_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000964_S_rel.jl",
+   "model": "BIOMD0000000964",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000966_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000966_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000966_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000966_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000966_S_abs.jl",
+   "model": "BIOMD0000000966",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000966_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000966_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000966_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000966_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000966_S_panel.jl",
+   "model": "BIOMD0000000966",
+   "panel": [
+    "Py"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000966_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000966_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000966_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000966_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000966_S_rel.jl",
+   "model": "BIOMD0000000966",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000967_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000967_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000967_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000967_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000967_S_abs.jl",
+   "model": "BIOMD0000000967",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000967_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000967_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000967_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000967_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000967_S_panel.jl",
+   "model": "BIOMD0000000967",
+   "panel": [
+    "R",
+    "V"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000967_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000967_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000967_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000967_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000967_S_rel.jl",
+   "model": "BIOMD0000000967",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000970_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000970_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000970_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000970_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000970_S_abs.jl",
+   "model": "BIOMD0000000970",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000970_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000970_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000970_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000970_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000970_S_panel.jl",
+   "model": "BIOMD0000000970",
+   "panel": [
+    "Susceptible"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000970_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000970_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000970_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000970_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000970_S_rel.jl",
+   "model": "BIOMD0000000970",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000973_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000973_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000973_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000973_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000973_S_abs.jl",
+   "model": "BIOMD0000000973",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000973_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000973_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000973_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000973_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000973_S_panel.jl",
+   "model": "BIOMD0000000973",
+   "panel": [
+    "P"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000973_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000973_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000973_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000973_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000973_S_rel.jl",
+   "model": "BIOMD0000000973",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000974_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000974_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000974_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000974_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000974_S_abs.jl",
+   "model": "BIOMD0000000974",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000974_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000974_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000974_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000974_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000974_S_panel.jl",
+   "model": "BIOMD0000000974",
+   "panel": [
+    "Susceptible",
+    "Total_population"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000974_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000974_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000974_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000974_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000974_S_rel.jl",
+   "model": "BIOMD0000000974",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000979_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000979_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000979_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000979_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000979_S_abs.jl",
+   "model": "BIOMD0000000979",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000979_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000979_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000979_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000979_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000979_S_panel.jl",
+   "model": "BIOMD0000000979",
+   "panel": [
+    "Susceptible",
+    "Total_population"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000979_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000979_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000979_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000979_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000979_S_rel.jl",
+   "model": "BIOMD0000000979",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000000984_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000000984_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000000984_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000000984_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000984_S_abs.jl",
+   "model": "BIOMD0000000984",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000000984_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000000984_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000000984_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000000984_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000984_S_panel.jl",
+   "model": "BIOMD0000000984",
+   "panel": [
+    "Susceptible",
+    "Total_population"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000000984_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000000984_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000000984_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000000984_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000000984_S_rel.jl",
+   "model": "BIOMD0000000984",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001011_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001011_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001011_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001011_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001011_S_abs.jl",
+   "model": "BIOMD0000001011",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001011_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001011_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001011_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001011_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001011_S_panel.jl",
+   "model": "BIOMD0000001011",
+   "panel": [
+    "CAR_T_cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001011_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001011_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001011_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001011_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001011_S_rel.jl",
+   "model": "BIOMD0000001011",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001012_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001012_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001012_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001012_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001012_S_abs.jl",
+   "model": "BIOMD0000001012",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001012_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001012_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001012_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001012_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001012_S_panel.jl",
+   "model": "BIOMD0000001012",
+   "panel": [
+    "CAR_T_cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001012_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001012_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001012_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001012_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001012_S_rel.jl",
+   "model": "BIOMD0000001012",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001014_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001014_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001014_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001014_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001014_S_abs.jl",
+   "model": "BIOMD0000001014",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001014_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001014_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001014_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001014_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001014_S_panel.jl",
+   "model": "BIOMD0000001014",
+   "panel": [
+    "B_cells",
+    "CAR_T_cells_on_tumour",
+    "Tumour_cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001014_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001014_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001014_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001014_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001014_S_rel.jl",
+   "model": "BIOMD0000001014",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001016_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001016_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001016_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001016_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001016_S_abs.jl",
+   "model": "BIOMD0000001016",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001016_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001016_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001016_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001016_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001016_S_panel.jl",
+   "model": "BIOMD0000001016",
+   "panel": [
+    "C3",
+    "Factor_D"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001016_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001016_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001016_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001016_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001016_S_rel.jl",
+   "model": "BIOMD0000001016",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001021_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001021_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001021_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001021_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001021_S_abs.jl",
+   "model": "BIOMD0000001021",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001021_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001021_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001021_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001021_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001021_S_panel.jl",
+   "model": "BIOMD0000001021",
+   "panel": [
+    "IFN",
+    "Target_cells",
+    "Virions"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001021_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001021_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001021_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001021_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001021_S_rel.jl",
+   "model": "BIOMD0000001021",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001034_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001034_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001034_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001034_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001034_S_abs.jl",
+   "model": "BIOMD0000001034",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001034_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001034_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001034_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001034_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001034_S_panel.jl",
+   "model": "BIOMD0000001034",
+   "panel": [
+    "BCG",
+    "Effector_cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001034_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001034_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001034_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001034_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001034_S_rel.jl",
+   "model": "BIOMD0000001034",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001035_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001035_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001035_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001035_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001035_S_abs.jl",
+   "model": "BIOMD0000001035",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001035_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001035_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001035_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001035_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001035_S_panel.jl",
+   "model": "BIOMD0000001035",
+   "panel": [
+    "immune_cells"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001035_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001035_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001035_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001035_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001035_S_rel.jl",
+   "model": "BIOMD0000001035",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001045_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001045_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001045_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001045_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001045_S_abs.jl",
+   "model": "BIOMD0000001045",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001045_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001045_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001045_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001045_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001045_S_panel.jl",
+   "model": "BIOMD0000001045",
+   "panel": [
+    "Infected"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001045_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001045_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001045_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001045_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001045_S_rel.jl",
+   "model": "BIOMD0000001045",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001048_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001048_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001048_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001048_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001048_S_abs.jl",
+   "model": "BIOMD0000001048",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001048_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001048_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001048_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001048_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001048_S_panel.jl",
+   "model": "BIOMD0000001048",
+   "panel": [
+    "Ttum"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001048_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001048_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001048_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001048_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001048_S_rel.jl",
+   "model": "BIOMD0000001048",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001052_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001052_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001052_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001052_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001052_S_abs.jl",
+   "model": "BIOMD0000001052",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001052_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001052_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001052_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001052_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001052_S_panel.jl",
+   "model": "BIOMD0000001052",
+   "panel": [
+    "N",
+    "T"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001052_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001052_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001052_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001052_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001052_S_rel.jl",
+   "model": "BIOMD0000001052",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001053_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001053_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001053_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001053_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001053_S_abs.jl",
+   "model": "BIOMD0000001053",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001053_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001053_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001053_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001053_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001053_S_panel.jl",
+   "model": "BIOMD0000001053",
+   "panel": [
+    "Gp"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001053_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001053_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001053_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001053_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001053_S_rel.jl",
+   "model": "BIOMD0000001053",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001054_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001054_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001054_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001054_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001054_S_abs.jl",
+   "model": "BIOMD0000001054",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001054_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001054_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001054_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001054_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001054_S_panel.jl",
+   "model": "BIOMD0000001054",
+   "panel": [
+    "Fbna"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001054_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001054_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001054_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001054_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001054_S_rel.jl",
+   "model": "BIOMD0000001054",
+   "scenario": "S_rel"
+  },
+  "bm3_sijl/BIOMD0000001056_S_abs.jl": {
+   "file": "bm3_sijl/BIOMD0000001056_S_abs.jl",
+   "intended": "bm3_sijl/BIOMD0000001056_S_abs.jl",
+   "map": "bm3_sijl__BIOMD0000001056_S_abs.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001056_S_abs.jl",
+   "model": "BIOMD0000001056",
+   "scenario": "S_abs"
+  },
+  "bm3_sijl/BIOMD0000001056_S_panel.jl": {
+   "file": "bm3_sijl/BIOMD0000001056_S_panel.jl",
+   "intended": "bm3_sijl/BIOMD0000001056_S_panel.jl",
+   "map": "bm3_sijl__BIOMD0000001056_S_panel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001056_S_panel.jl",
+   "model": "BIOMD0000001056",
+   "panel": [
+    "C1"
+   ],
+   "scenario": "S_panel"
+  },
+  "bm3_sijl/BIOMD0000001056_S_rel.jl": {
+   "file": "bm3_sijl/BIOMD0000001056_S_rel.jl",
+   "intended": "bm3_sijl/BIOMD0000001056_S_rel.jl",
+   "map": "bm3_sijl__BIOMD0000001056_S_rel.jl.map.json",
+   "map_source": "bm3_sijl/BIOMD0000001056_S_rel.jl",
+   "model": "BIOMD0000001056",
+   "scenario": "S_rel"
+  }
+ },
+ "label": "cohort case table (build_case_table.py)"
+}

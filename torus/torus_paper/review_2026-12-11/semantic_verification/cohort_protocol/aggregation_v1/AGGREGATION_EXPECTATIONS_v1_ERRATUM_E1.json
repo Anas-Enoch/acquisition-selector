@@ -1,0 +1,36 @@
+{
+ "erratum": "E1 to AGGREGATION_EXPECTATIONS_v1.json (70756d8b2ff823cd27287cfee3b1831adce76e591cacf5b81b9c6fc62635eeec)",
+ "date": "2026-12-12",
+ "status": "recorded and hashed BEFORE any aggregation code exists; the expectations file itself is unchanged",
+ "found_by": "reading the frozen historical result files while writing the inventory reader; no aggregation output existed or was observed",
+ "corrections": [
+  {
+   "section": "inventory",
+   "key": "BM2-B historical errors",
+   "typed_value_count": 2,
+   "defect": "incomplete: only the two BIOMD 12 rows were typed; the frozen BM2-B result file holds five __error__ rows, three of them timeouts, and the specification (section 3.1) records every error row with its first line",
+   "source": {"path": "bm2b_sijl/sijl_results.tsv", "sha256": "ef99603695a66c8338c971fdc9f90de3c48564180304954adaa1a519c9b98703"},
+   "corrected_value": {
+    "bm2b_sijl/BIOMD0000000012_S_abs.jl": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "bm2b_sijl/BIOMD0000000012_S_rel.jl": "LoadError: ArgumentError: The system does not seem to have rational (polynomial divided by polynomial) right-hand side.",
+    "bm2b_sijl/BIOMD0000000076_S_abs.jl": "timeout after 900 s (see logs/BIOMD0000000076_S_abs.jl.log)",
+    "bm2b_sijl/BIOMD0000000863_S_abs.jl": "timeout after 900 s (see logs/BIOMD0000000863_S_abs.jl.log)",
+    "bm2b_sijl/BIOMD0000000863_S_rel.jl": "timeout after 10800 s (see logs/BIOMD0000000863_S_rel.jl.log)"
+   }
+  }
+ ],
+ "additions": [
+  {
+   "section": "inventory",
+   "key": "BM3 historical errors",
+   "reason": "the same reader classifies the BM3 rows; no typed cell covered them",
+   "source": {"path": "bm3_sijl/sijl_results.tsv", "sha256": "a2ec3ac8f5618500b3e5daeaabc51db76672f5b51e6d723e71b7eb8032226986"},
+   "value": {
+    "bm3_sijl/BIOMD0000000863_S_abs.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_abs.jl.log)",
+    "bm3_sijl/BIOMD0000000863_S_panel.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_panel.jl.log)",
+    "bm3_sijl/BIOMD0000000863_S_rel.jl": "timeout after 300 s (see logs/BIOMD0000000863_S_rel.jl.log)"
+   }
+  }
+ ],
+ "decision_rule": "The qualification decision applies the expectations as amended here. The report also states the outcome of the cell as originally typed."
+}

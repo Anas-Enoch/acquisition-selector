@@ -1,0 +1,6 @@
+# TORUS cohort freeze v1.0 — supplement D8 (driver v1.1 correction specification), frozen 2026-12-12T22:03:42Z BEFORE any v1.1 code. Paths relative to the repository root.
+c4cf960df40d4cd98ee277614abf8fedafff68508266d113c03de07dc64bb2a6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D8_2026-12-12.md
+feccefd43ece49b26992fd4f140e6bc117e1b604bf04a2754d7ad1eb00803dd6  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/COHORT_DRIVER_CORRECTION_SPEC_v1.1.md
+027ce05ee0c73d57bdfe5bd02d6f2976f920020a01d2433c4e09043723bf1e31  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/QUAL_EXPECTATIONS_DRIVER_v1_1.json
+95bc33193026137de122ecbb235ba45269f93444da8e3ee9e4f01b2f5a3d54af  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/COVERAGE_MATRIX_DRIVER_v1_1.md
+301b0c52b4882bb6992ea04b50e3438cd25c172b2a6d7f227c63d7c814690751  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1/RECORD_SCHEMA_v1.2.json

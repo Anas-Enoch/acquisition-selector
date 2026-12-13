@@ -1,0 +1,4 @@
+{"clear": false, "event": "clearance pre", "remaining_s": 86394.0, "stop": ["live processes in recorded sessions: ['0af94fbfb2154ac689437c4f4c5e1ea4']"], "t": 1797125437.8148828, "used_conservative_s": 6.0, "utc": "2026-12-13T01:30:37Z"}
+{"event": "confirmed inactive", "exec_id": "0af94fbfb2154ac689437c4f4c5e1ea4", "how": "contained by clearance", "sid": 624, "t": 1797125437.9489841, "utc": "2026-12-13T01:30:37Z"}
+{"contained": true, "event": "containment", "killed": [{"cmd": "sleep 120", "exec_id": "0af94fbfb2154ac689437c4f4c5e1ea4", "pid": 624, "ppid": 623, "sid": 624, "state": "S"}], "t": 1797125437.9499233, "utc": "2026-12-13T01:30:37Z"}
+{"clear": true, "event": "clearance pre", "remaining_s": 86391.626, "stop": [], "t": 1797125438.1400406, "used_conservative_s": 8.374, "utc": "2026-12-13T01:30:38Z"}

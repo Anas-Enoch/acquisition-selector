@@ -1,0 +1,16 @@
+# TORUS cohort semantic audit: supplementary manifest D5 (owner ruling D5; aggregation specification v0.2, record schema, synthetic records, hand-derived expectations, coverage matrix). Written 2026-12-12T19:22:51Z.
+# It adds to freeze v1.0 and supplements E1, B1, D1, D2, S1, S1-A1 and D4; it replaces nothing (draft v0.1 and D4 unchanged). Paths are relative to the repository root.
+# Verify from the repository root with:  grep -v '^#' <this file> | shasum -a 256 -c -
+# Frozen BEFORE any aggregation code exists. No cohort model was read or run. The two NOIA payloads come from the frozen wrapper v0.3 run unchanged on two qualified fixture files (input building). No git commit was made.
+#
+ab261b362cb7215686de590da705c0e565db107bcd6c030c43c2a54950fcd2b0  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/OWNER_DECISIONS_D5_2026-12-12.md
+603ed9c735f1af50c2220b8c1833addba43db7d28bd0ec7fd031337775009a82  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/AGGREGATION_SPECIFICATION_v0.2.md
+920e97a9b418c4fa116ebd2b66ac15ac0a547c646c761b09802c7b205ac8a8f2  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/RECORD_SCHEMA_v1.json
+d9e54dfe6041542cb927f427653fb6df47cdc44be37c8fa370d218f7b7699672  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/COVERAGE_MATRIX_v1.md
+70756d8b2ff823cd27287cfee3b1831adce76e591cacf5b81b9c6fc62635eeec  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/AGGREGATION_EXPECTATIONS_v1.json
+5e3f7ae7bc2b8f7bcb8de50c902154ed7d4177fee1724f2d469e9b461bc4e86b  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/write_aggregation_expectations_v1.py
+a6fdca31ce0ab56f55e145a0fec19acd1f5146fe709c7bdb00147e62f2e50599  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/build_synthetic_records_v1.py
+7f323222897771f5b07fdc84a8308c0b07fc55e7e8ebe5bf31e4e0bf507e4cdc  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/synthetic_v1/SYNTHETIC_INVENTORY_v1.json
+b0024520d331c8c4b6f496816b54509a5054b57ad83b715f08bd410e1b8d1c89  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/synthetic_v1/SYNTHETIC_RECORDS_v1.jsonl
+73c9ed229318872625862d1eeca8c83cec66dcee6e3a24eb8d883bb6de6fae11  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/make_noia_payloads_v1.py
+72fc1ed8768b9500f3dc9742c0082538540ede48110f7cd1f5c026d3be77eaec  torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1/NOIA_PAYLOADS_v1.json

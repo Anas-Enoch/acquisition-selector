@@ -1,0 +1,135 @@
+{
+ "item3_lattice_fingerprints": {
+  "census_models_with_hnf_sha256": 474,
+  "census_models_without_record": 0,
+  "of_which_gT_equals_gODE": 470,
+  "path": "torus_paper/review_2026-12-01/ode_scaling_results.jsonl",
+  "records": 626,
+  "sha256": "32af2c28136c3b4a37ab7557c058cdd8c88c80466a6c42a7f3accceb8406b604",
+  "status": {
+   "nonrational": 139,
+   "ok": 487
+  }
+ },
+ "populations": {
+  "analysed_v43": 628,
+  "analysed_v45": 625,
+  "census_of_record_v44_derived": 626,
+  "not_analysed_v44": {
+   "crash": 2,
+   "skipped": 423,
+   "timeout": 7
+  },
+  "snapshot": 1058,
+  "v43_minus_v44": [
+   "BIOMD0000000225.xml",
+   "BIOMD0000000236.xml"
+  ],
+  "v44_minus_v43": [],
+  "v44_minus_v45": [
+   "BIOMD0000000579.xml"
+  ],
+  "v45_minus_v44": []
+ },
+ "symbol_map_dry_run": {
+  "BM2-B": {
+   "ambiguous": 0,
+   "bound": 793,
+   "bound: global parameter": 204,
+   "bound: local parameter": 294,
+   "bound: observation gain of species": 93,
+   "bound: species value used as a parameter (boundaryCondition)": 2,
+   "bound: species value used as a parameter (constant)": 14,
+   "bound: state": 186,
+   "files": 42,
+   "files fully bound": 40,
+   "files with ambiguous": 0,
+   "files with in_export_record_not_in_source": 0,
+   "files with in_source_not_in_export_record": 2,
+   "files with many_to_one": 0,
+   "files with missing": 0,
+   "files with unrecognised": 2,
+   "in_export_record_not_in_source": 0,
+   "in_source_not_in_export_record": 2,
+   "many_to_one": 0,
+   "missing": 0,
+   "symbols": 795,
+   "unrecognised": 2
+  },
+  "BM3": {
+   "ambiguous": 0,
+   "bound": 7936,
+   "bound: global parameter": 3627,
+   "bound: local parameter": 1038,
+   "bound: observation gain of species": 1108,
+   "bound: species value used as a parameter (boundaryCondition)": 135,
+   "bound: species value used as a parameter (constant)": 30,
+   "bound: state": 1998,
+   "files": 450,
+   "files fully bound": 450,
+   "files with ambiguous": 0,
+   "files with in_export_record_not_in_source": 0,
+   "files with in_source_not_in_export_record": 0,
+   "files with many_to_one": 0,
+   "files with missing": 0,
+   "files with unrecognised": 0,
+   "in_export_record_not_in_source": 0,
+   "in_source_not_in_export_record": 0,
+   "many_to_one": 0,
+   "missing": 0,
+   "symbols": 7936,
+   "unrecognised": 0
+  }
+ }
+}
+{
+ "bm2b": {
+  "digest_concatenated_computed": "8e8dd237e4547194b585477d4bf5a6031e0657104c111c1ecd73016de81a3202",
+  "digest_frozen_BM2B_FREEZE_amend1": "8e8dd237e4547194b585477d4bf5a6031e0657104c111c1ecd73016de81a3202",
+  "digest_matches": true,
+  "files_with_same_name_in_bm3": 32,
+  "jl_files_in_folder": 43,
+  "local863_files": [
+   "BIOMD0000000863_S_abs_local.jl",
+   "BIOMD0000000863_S_rel_local.jl"
+  ],
+  "local863_model_block_identical_to_frozen": {
+   "BIOMD0000000863_S_abs_local.jl": true,
+   "BIOMD0000000863_S_rel_local.jl": true
+  },
+  "manifest_equals_model_file_set": true,
+  "model_files": 42,
+  "models": 21,
+  "models_also_in_bm3": 16,
+  "models_not_in_census_of_record": [],
+  "of_which_byte_identical": 32,
+  "runner_script": [
+   "run_bm2b.jl"
+  ]
+ },
+ "bm3": {
+  "digest_computed": "be072758e9d91f0a80abf242942c8e1007c7dccca2c22b44ec923453fe513687",
+  "digest_frozen_BM3_FREEZE_B": "be072758e9d91f0a80abf242942c8e1007c7dccca2c22b44ec923453fe513687",
+  "digest_matches": true,
+  "files": 450,
+  "manifest_equals_file_set": true,
+  "models": 150,
+  "models_all_in_census_of_record": true,
+  "models_all_in_v45": true,
+  "scenarios": {
+   "abs": 150,
+   "panel": 150,
+   "rel": 150
+  }
+ },
+ "copies_byte_identical": {
+  "bm2b_sijl == lie/bm2/bm2b_sijl": true,
+  "bm2b_sijl == torus/bm2b_sijl": true,
+  "bm2b_sijl/local863 == local863": true,
+  "bm2b_sijl/local863 == torus/bm2b_sijl/local863": true,
+  "bm3_sijl == torus/bm3_sijl": true
+ },
+ "distinct_model_files_to_extract": 460
+}
+records: [('lie/biomodels_torus.py', True), ('biomodels_torus.py', True), ('biomodels_torus_v4_5.py', True), ('torus_paper/review_2026-11-30/exact_census.py', True), ('torus_paper/review_2026-12-01/ode_scaling.py', True), ('torus_paper/review_2026-12-01/ode_scaling_results.jsonl', True), ('lie/bm3/bm3.py', True), ('lie/bm3/bm3_A.jsonl', True), ('bm3_sijl/manifest.txt', True), ('bm3_sijl/predictions.json', True), ('bm3_sijl/sijl_results.tsv', None), ('lie/bm2/bm2b_sijl.py', True), ('lie/bm2/bm2b_strikepy.py', True), ('bm2b_sijl/manifest.txt', True), ('bm2b_sijl/predictions.json', True), ('bm2b_sijl/sijl_results.tsv', None), ('lie/bm2/bm2b_strikepy_runs/bm2b_results.jsonl', None), ('lie/bm2/sijl_user_run1/sijl_version.txt', None), ('lie/runs/ebi_user_full_v44_derived/torus_results.jsonl', True)]
+sbml: {"files": 1058, "digest_of_sha256sum_lines_by_name": "36276bf613ec637b9242e3f2b55c4dcfa51dceff6702dcf997a7e85f44a86b00", "same_file_set_in_all_runs": true, "file_hash_differs_from_run_record": {"v4.3": [], "v4.4-derived": [], "v4.5": []}, "provenance_json_entries": 946, "files_without_provenance_json_entry": 112, "files_without_provenance_json_entry_in_census_of_record": 89, "file_hash_differs_from_provenance_json_entry": 0, "packaged_tarball": {"path": "torus/biomodels_cache_ebi_full.tar.xz", "present": true, "sha256": "f683b13728bd941d9391ca0985e2ec826457bc076fc3511a31e8d70c8ede1c98", "xml_members": 1058, "members_differing_from_working_copy": [], "working_files_not_in_tarball": []}, "bytes_total": 185685809, "bytes_census_of_record": 58282453}

@@ -1,0 +1,60 @@
+{
+ "gains": [
+  [
+   "beta",
+   "c_beta"
+  ],
+  [
+   "gamma",
+   "c_gamma"
+  ]
+ ],
+ "parameters": [
+  [
+   "Chi14",
+   "p_Chi14"
+  ],
+  [
+   "Ks1",
+   "p_Ks1"
+  ],
+  [
+   "Ks2",
+   "p_Ks2"
+  ],
+  [
+   "Ks3",
+   "p_Ks3"
+  ],
+  [
+   "Ks4",
+   "p_Ks4"
+  ],
+  [
+   "Vm1",
+   "p_Vm1"
+  ],
+  [
+   "r24",
+   "p_r24"
+  ],
+  [
+   "r31",
+   "p_r31"
+  ]
+ ],
+ "states": [
+  [
+   "alpha",
+   "x_alpha"
+  ],
+  [
+   "beta",
+   "x_beta"
+  ],
+  [
+   "gamma",
+   "x_gamma"
+  ]
+ ]
+}

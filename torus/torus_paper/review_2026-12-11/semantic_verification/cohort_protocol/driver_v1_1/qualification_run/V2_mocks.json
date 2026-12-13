@@ -1,0 +1,18 @@
+{
+ "label": "MOCK components of the driver v1.1 qualification",
+ "mocks": [
+  {
+   "key": [
+    "endpoint",
+    "v4.3",
+    "F01_assembly_volume_L3V1.xml",
+    "a"
+   ],
+   "mock": "spawn_grandchild",
+   "seconds": 120,
+   "attempts": [
+    1
+   ]
+  }
+ ]
+}
