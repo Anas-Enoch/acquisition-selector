@@ -1,0 +1,32 @@
+classification under the frozen rule: {'robust': 17, 'borderline': 4} | borderline: ['PRP43', 'VPS21', 'ALG1', 'CSL4'] | under U15: {'robust': 18, 'borderline': 3}
+J (weights box) lower end relative to R18 lower end: max excess 2.41% | nesting violations 0 | deletion sets evaluated 13589072
+separate-code-path check of the minimising set: max relative difference 1.1e-14
+     name           well  n_plate  k  point_lo  ties_excluded_lo  R15plus3point_lo  R18_lo  R18_hi  J_fixedw_min_lo  J_box_min_lo  J_box_n_below  J_subsets classification anchor
+     ALG1   DAmP 3 / C01       85  4   0.01305           0.00674           0.00687 0.00674 0.02371          0.00705       0.00674         611135    2028355     borderline exact 
+    PRP43   DAmP 1 / E03       56  3   0.01687           0.00961           0.00982 0.00903 0.02339          0.00943       0.00903           2917      27775     borderline approx
+    VPS21 KO Mix 1 / H02       85  4   0.01256           0.01292           0.01052 0.00955 0.01586          0.01044       0.00973            272    2028355     borderline exact 
+     CSL4  DAmP 10 / D03       76  3   0.01281           0.00965           0.00964 0.00956 0.02867          0.01002       0.00957           8696      70375     borderline exact 
+     GCN2    KO 70 / C12       85  4   0.01666           0.01077           0.01052 0.01051 0.02649          0.01105       0.01052              0    2028355         robust approx
+     ACS1    KO 37 / F02       86  3   0.02013           0.01795           0.01804 0.01795 0.02403          0.01917       0.01798              0     102425         robust exact 
+     CIT2    KO 16 / F02       89  4    0.0269           0.02122           0.02243 0.01996  0.0413          0.02117       0.02007              0    2445542         robust exact 
+     TRZ1   DAmP 8 / E07       72  3    0.0317           0.02158           0.02174 0.02146 0.04743          0.02283        0.0215              0      59711         robust exact 
+    HSP60   DAmP 9 / B05       68  3   0.03987           0.02645           0.02622 0.02554 0.06831          0.02681       0.02562              0      50183         robust exact 
+     PGK1   DAmP 3 / F02       85  4   0.04328           0.02722            0.0275  0.0274 0.06997          0.02877       0.02746              0    2028355         robust exact 
+     PRE8   DAmP 2 / B09       83  4   0.04353           0.02833           0.02836 0.02833 0.06517          0.02974       0.02836              0    1841023         robust exact 
+     POL5   DAmP 1 / B12       56  3   0.06463           0.03701           0.04933 0.04656 0.09431          0.04819       0.04658              0      27775         robust approx
+    RRT13    KO 36 / B09       86  3   0.06025           0.04722           0.04752 0.04732 0.07591          0.04997       0.04741              0     102425         robust exact 
+     HSF1   DAmP 1 / D09       56  3   0.10509           0.05939           0.05906 0.05814 0.13835          0.06039        0.0582              0      27775         robust approx
+YJR151W-A    KO 72 / H06       78  3   0.07777           0.05551           0.06552 0.06062 0.10561          0.06419       0.06208              0      76153         robust approx
+     ISM1    KO 25 / B09       86  3   0.11894           0.06928           0.07193 0.07042 0.15365          0.07335       0.07077              0     102425         robust exact 
+     ENB1    KO 36 / E01       86  3   0.21412           0.17463           0.18257 0.17607 0.27501          0.18524       0.17672              0     102425         robust exact 
+  YCR101C    KO 26 / C09       90  3   0.28602           0.25031           0.26637 0.26506  0.3245          0.27911       0.26718              0     117569         robust exact 
+     MET5    KO 36 / G02       86  3   0.46656           0.31781           0.36656 0.33819 0.55903           0.3522       0.34067              0     102425         robust exact 
+     YRR1    KO 20 / B01       88  3   0.48242           0.17951            0.4452 0.44015  0.5237          0.45943        0.4439              0     109823         robust exact 
+   RPL31A    KO 50 / D04       88  3   0.58902           0.47365           0.52219 0.51823 0.65268          0.53214       0.52418              0     109823         robust approx
+
+VPS21 decomposition (lower end):
+  all 18 recomputed, deposited weights, no reference variation: 0.01256
+  + weights box only: 0.01168
+  + joint deletion only (deposited weights): 0.01044
+  + joint deletion and weights box: 0.00973 | rectangular R18: 0.00955 | R18 at deposited weights: 0.01024
+  deletion sets below 0.01: 272 of 2028355 = 0.0134% | five worst: [(0.009731362593967393, 0.010446935563199202, ['G01', 'G12', 'H01', 'H11']), (0.009732625340412958, 0.010438905474476363, ['G12', 'H01', 'H06', 'H11']), (0.009733363994238183, 0.010439776558610824, ['H01', 'H06', 'H08', 'H11']), (0.009733363994238183, 0.010439776558610824, ['G12', 'H01', 'H08', 'H11']), (0.009733503696189657, 0.010439974239206298, ['F12', 'G12', 'H01', 'H11'])]

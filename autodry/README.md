@@ -134,7 +134,14 @@ reads it. `make_figs.py` also writes the Fig 4 of 1.0.0-rc1, which the Fig 4 of 
 
 ### 5.4 Replay of 14 December 2026
 
-See `reproduce/replay_2026-12-14/`.
+A fresh clone of commit `9024443`, new Python and R environments, every step except the second bootstrap
+(`reproduce/replay_2026-12-14/REPLAY_RECORD.md`). Of 106 compared outputs, 89 are byte-identical, among them the
+recovered and refitted sicegar fits, the extended-domain results that give 17 robust losses and 4 borderline cases,
+the tie conventions, the constrained rescoring and S1, S3 and S4 Tables. The other 17 differ in the last digits of
+optimiser results (the improved fits agree to 1.2 × 10⁻⁷), in parameters that the likelihood does not identify, or in
+font rendering of the figures. No interval, call, class or rejection count changes; for POL5 the replay picks the
+polished instead of the raw copy of the same fit (log-likelihoods equal to ten decimals). The replay ran on a Linux cloud
+container of the same kind as the originating one, by an AI tool; it is not independent human replication.
 
 ## 6. Known gaps
 

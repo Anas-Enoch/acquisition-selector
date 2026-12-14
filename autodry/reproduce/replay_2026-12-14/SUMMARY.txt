@@ -1,0 +1,53 @@
+s2_map             exit 0,    14.6 s  log same apart from timing
+a01                exit 0,     4.6 s  log identical
+a02_R              exit 0,    64.8 s  log same apart from timing
+a03                exit 0,    35.4 s  log same apart from timing
+a02_R_with_python  exit 0,    70.2 s  log same apart from timing
+a04                exit 0,     5.2 s  log identical
+a05                exit 0,     1.4 s  log identical
+a06                exit 0,     4.9 s  log differs
+a07                exit 0,     1.0 s  log differs
+a08                exit 0,     0.6 s  log identical
+a09                exit 0,     6.2 s  log identical
+a10                exit 0,    13.8 s  log identical
+a11                exit 0,     7.9 s  log identical
+a13                exit 0,     2.1 s  
+a14                exit 0,     7.2 s  log identical
+a15                exit 0,     0.4 s  log identical
+a16                exit 0,     0.8 s  log identical
+a17                exit 0,     1.9 s  log identical
+a18_all            exit 0,   137.8 s  log same apart from timing
+a18_VPS21          exit 0,    25.7 s  log same apart from timing
+a19                exit 0,     6.0 s  log identical
+b00                exit 0,     6.4 s  log differs
+b01                exit 0,    61.8 s  log same apart from timing
+b02                not run: archived bootstrap results copied in as inputs of b06, c01 and make_si
+b03                exit 0,     3.2 s  
+b04_R              exit 0,     1.9 s  
+b05                exit 0,     5.8 s  log identical
+b06_70.77          exit 0,     0.3 s  log identical
+b06_82.1           exit 0,     0.3 s  log identical
+c01                exit 0,     0.3 s  
+evidence_table_full not regenerated: archived file copied in as an input of the next step (no script in the package writes it)
+make_si            exit 0,     0.4 s  
+figs_1_3           exit 0,     2.7 s  
+fig_4              exit 0,     1.0 s  
+
+outputs compared with the archived files: {'identical': 89, 'differs': 17, 'missing': 0}
+  differs   recomputation_21/out/candidates.csv  329 cells differ; non-numeric 0; max abs diff 166; max rel diff 1
+  differs   recomputation_21/out/fits_R_with_python.csv  shape differs
+  differs   recomputation_21/out/curves_R_with_python.csv  shape differs
+  differs   recomputation_21/out/evidence_table.csv  9 cells differ; non-numeric 1; max abs diff 1.07e-13; max rel diff 1.46e-14
+  differs   recomputation_21/out/descriptor_detail.csv  826 cells differ; non-numeric 0; max abs diff 1.07e-06; max rel diff 8.55e-06
+  differs   recomputation_21/out/all_candidates_scored.csv  shape differs
+  differs   recomputation_21/out/posthoc_stationarity.csv  19 cells differ; non-numeric 0; max abs diff 1.07e-13; max rel diff 0.00395
+  differs   recomputation_21/out/per_well_audit_figure.png  346333 of 3200680 pixels differ
+  differs   final_qualification/outB/lr_asymptotic.csv  1311 cells differ; non-numeric 0; max abs diff 3.77e+03; max rel diff 0.833
+  differs   final_qualification/wellsB/index.csv  524 cells differ; non-numeric 0; max abs diff 5.31e-07; max rel diff 0.00194
+  differs   final_qualification/outB/constrained_desc.csv  1523 cells differ; non-numeric 0; max abs diff 6.06e-07; max rel diff 0.00194
+  differs   final_qualification/outB/constrained_curves.csv  4264 cells differ; non-numeric 0; max abs diff 5.03e-06; max rel diff 5.02e-07
+  differs   supporting_information/S2_Table.csv  826 cells differ; non-numeric 0; max abs diff 1.07e-06; max rel diff 8.55e-06
+  differs   figures/Fig1.tif  83519 of 1755000 pixels differ
+  differs   figures/Fig2.tif  55726 of 2902500 pixels differ
+  differs   figures/Fig3.tif  42155 of 1813500 pixels differ
+  differs   figures/Fig4.tif  64291 of 2193750 pixels differ

@@ -1,0 +1,30 @@
+Replay of 14 December 2026
+Commit replayed: 9024443f69d37fe6f36c6c8ba64231d80f611e77 (branch autodry, fresh clone; integrity check passed with and without core.autocrlf=true)
+Command: python -I autodry/reproduce/run_pipeline.py --xlsx Data_File_S2.xlsx --work WORKDIR --rscript <R 4.3.3>/bin/Rscript --python <venv>/bin/python
+Workbook: Data_File_S2.xlsx, 52,670,822 bytes, SHA-256 a016f8b36468dba0a737fcf7e485a63918338d4dad49a0ef2481419a37dfb240 (copy from the author's computer)
+
+Machine: Anthropic cloud container, Ubuntu 24.04.5 LTS, kernel 6.18.44-fc-v1607, Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores
+Python: 3.13.18 in a new virtual environment built from PyPI (packages: python-freeze.txt in reproduce/)
+R: R version 4.3.3 (2024-02-29), new conda-forge environment (r-env-explicit-linux-64.txt in reproduce/); sicegar 0.2.4 from github.com/cran/sicegar tag 0.2.4 (03de5477d549237f930cd4cbe99414149331b4db); minpack.lm 1.2-4
+BLAS/LAPACK of R: OpenBLAS 0.3.34 (conda-forge)
+Fonts: fonts-liberation 1:2.1.5-3; matplotlib 3.11.2 with FreeType 2.14.3
+
+R sessionInfo():
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-conda-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: <R env>/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: Africa/Casablanca
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.3.3

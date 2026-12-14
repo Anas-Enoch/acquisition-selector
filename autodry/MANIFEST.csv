@@ -5,7 +5,7 @@ FINAL_CLAIM_EVIDENCE_MATRIX.csv,Package documentation,Record or documentation,de
 LICENSE.md,Package documentation,Record or documentation,05eb46ad11d91fde4243c2c916569ce6430b2e3446c3eee9ef06a2e92ed06dbd,this package,CC-BY-4.0
 LICENSE_CC_BY_4.0.txt,Package documentation,Licence text,d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744,Creative Commons,licence text
 LICENSE_MIT.txt,Package documentation,Licence text,cec91490a86bbadbe5ccc721c6b04f38cf810acba32b9c37e2536a1b4a0d3068,MIT License,licence text
-README.md,Package documentation,Record or documentation,ba4fe407b434dbb6066712e66a987df22c82c31b29578fc91aa41db8156a498c,this package,CC-BY-4.0
+README.md,Package documentation,Record or documentation,d3232e2a50d2a4c70277676759f5ebde4a54cbe62e38996519ecb32d3cc7f5fa,this package,CC-BY-4.0
 RELEASE_NOTES.md,Package documentation,Record or documentation,f63923b23e7208da1293a6e3d0bff88c2b7876b6bfd9c00bc625a5097566f913,this package,CC-BY-4.0
 archives/Paper_III_v0.6_review_evidence.zip,Archived primary analysis,Verbatim archive,cfada622de9648e3d1161a245c390a78a249a0715ce63200b9097aaa91604d74,this study,see LICENSE.md
 archives/autodry_kinetic_reproduction_v1.1_2026-12-03.zip,Archived primary analysis,Verbatim archive,1a5008dcda9cb30e87e5838a31b4bc72a6ec0e4a6eed081b2b1e2cfbb08bc013,this study,see LICENSE.md
@@ -220,6 +220,44 @@ reproduce/diagnose_differences.py,Reproduction (1.0.0),Code,38b6f82b0bb00c4e23d7
 reproduce/environment-r.yml,Reproduction (1.0.0),Environment record,8e2aa214cc55ea7c6eb3e6e78b27e0bf7a2e774ddeb0c28b319a6762e04a72c1,this package,CC-BY-4.0
 reproduce/python-freeze.txt,Reproduction (1.0.0),Environment record,04a173c654b75afbba3bf31cf85dbb09dab9b5dba9d3714583df6acd4c824bc2,this package,CC-BY-4.0
 reproduce/r-env-explicit-linux-64.txt,Reproduction (1.0.0),Environment record,9d938faa6304f27ccb129b172bb58f0eec47b14964491400204f1481dbbc8c9a,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/REPLAY_RECORD.md,Reproduction (1.0.0),Replay record,2e717da548aaed0a4c6aabf8dde5a82dfa8a2920356e5e85c0a6594c91ee87bf,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/SUMMARY.txt,Reproduction (1.0.0),Replay record,a2cf036102076bfbc6b4264116d04cc5404c47354e4f49a841f3787b9d4f2856,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/comparison.csv,Reproduction (1.0.0),Replay record,59a6da570924325f10cb70ccbb3c887bfd7787bf793bc2f1ee822009969a9437,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/diagnosis.txt,Reproduction (1.0.0),Replay record,22d2401e1bd350932923433b0291cbac9e71071b5834b4779198316d3684e4bb,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/environment.txt,Reproduction (1.0.0),Replay record,f4f24960b8ada40e46816bcc478e808e8a8c30fe28d696f397186c5304cd7723,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a01_log.txt,Reproduction (1.0.0),Replay record,c59b96c846176031ca55e912e21707dd42a8e886adab3e19186e9eda15b4dc21,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a02_R_log.txt,Reproduction (1.0.0),Replay record,1ee3221daa964e5e6ce68da8d184e367fab6c81de418c03f53476471ba71321e,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a02_R_with_python_log.txt,Reproduction (1.0.0),Replay record,1ee3221daa964e5e6ce68da8d184e367fab6c81de418c03f53476471ba71321e,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a03_log.txt,Reproduction (1.0.0),Replay record,8af654f00138bdff7f134c5c13f515e36155c8e97d42d5df7865d189b12c76d7,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a04_log.txt,Reproduction (1.0.0),Replay record,3ecd0dbc32bf9b1e11f56e98baf4eac8f56798a0589b07efaddb62ce742e6819,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a05_log.txt,Reproduction (1.0.0),Replay record,56d55329589be73e2d6e9db125513326a201b882aaedb2e8ee7146509b680b38,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a06_log.txt,Reproduction (1.0.0),Replay record,8a670b8519094c74d1595598feac974a9dec13b47d6558b3908b8a2048460c4d,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a07_log.txt,Reproduction (1.0.0),Replay record,c078b87cf3a8c61aa173cb0246cf852a4bae9c843d42f34e4600d47c8011657c,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a08_log.txt,Reproduction (1.0.0),Replay record,d02c6df4767a49025a051d674fd12b5f7c7e2d07371fab9e7bfbcceab2cc8a37,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a09_log.txt,Reproduction (1.0.0),Replay record,9ebee348f9888e12f0acd7b3588531ad38f9c933ae4d9b1ba63180e966560121,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a10_log.txt,Reproduction (1.0.0),Replay record,fd66ed93d6cc58451e0f6241555755482e48f6eb1f545aa33f820ac1d4a16f08,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a11_log.txt,Reproduction (1.0.0),Replay record,903c5156f11dd7eeed72576511f5bff50a99f1776389e798a5e37f01781eb453,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a13_log.txt,Reproduction (1.0.0),Replay record,184d1f08d8ea7f8f8e4b9013c67d3e79116b777377108e9971b51f58eb2af459,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a14_log.txt,Reproduction (1.0.0),Replay record,a11e348373b52ec3e09d9edf71e2087e4ed66b0be29751077f1e90f79d504f88,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a15_log.txt,Reproduction (1.0.0),Replay record,b49e0b8fe406993a992caaffdfdb96e5208db73cb007e604a9446a880cf41f5e,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a16_log.txt,Reproduction (1.0.0),Replay record,bee894b01db169605ebeb32c31807e8ca730438e57668471f4eb67c9c7d60de1,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a17_log.txt,Reproduction (1.0.0),Replay record,f7638ae7026439faee3d554d09c2a13c89a346ea2bb44040ab047e902721e4da,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a18_VPS21_log.txt,Reproduction (1.0.0),Replay record,491061a118d652392f77ed008571228e280b197ceba9db117a75cf3b32a10c4a,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a18_all_log.txt,Reproduction (1.0.0),Replay record,9a6094d293fd01ec3a9782e0738a1587b0905ec35513d4491e4e8a03e754b1b0,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/a19_log.txt,Reproduction (1.0.0),Replay record,386fa9eab32083c539dcbbd2c176006ebfae4040b9a601d5615c7f9bd02ada40,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b00_log.txt,Reproduction (1.0.0),Replay record,152ed7211ab446edaf8a62706997442e57001a40a8058fa1b10e49eff93e559a,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b01_log.txt,Reproduction (1.0.0),Replay record,2b122de00e75aaa65a43e68cdc3a299ac347eb239f3ff441ad6571f4451addeb,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b03_log.txt,Reproduction (1.0.0),Replay record,11befedc501d5bb811ef3379df0edafe92a3cfe296bbffe822f1a873e1c692ea,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b04_R_log.txt,Reproduction (1.0.0),Replay record,f33c63340ed52e8e63507a7ad65351b5ba1e1ac8d8a81cd409f5239bcba8cf0e,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b05_log.txt,Reproduction (1.0.0),Replay record,5f64a09720e1c430b2b3fd758b1517cc12cf7952f81d2a1054576d93e88a5660,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b06_70.77_log.txt,Reproduction (1.0.0),Replay record,84f700dd1f27260df3d0ec8fed05cea81b09282d8442362c882ac7c4c6e090e1,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/b06_82.1_log.txt,Reproduction (1.0.0),Replay record,7e31a58d322ec1131eff225bc1eb0a9528986610a618c42f0ff690c1c828ffee,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/c01_log.txt,Reproduction (1.0.0),Replay record,c1b7aa574c0b3f64ba16399b20d3905d6c33fd8b7e8d1cef350d9582419da203,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/fig_4_log.txt,Reproduction (1.0.0),Replay record,4ae284b654356f1627b7bbf7a3a0c3f79a1d9faf0bf36432ad932882dd684381,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/figs_1_3_log.txt,Reproduction (1.0.0),Replay record,b07b212cf81d4722a8efbf5c83b49f6d69cfab493d60460f58321cc36a61b18c,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/make_si_log.txt,Reproduction (1.0.0),Replay record,dd32f22a1cf70b1cf709f90d40e5b041a4b096d0d5f574a8f722a71469de761c,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/logs/s2_map_log.txt,Reproduction (1.0.0),Replay record,bcb1f24f0bfebf5ac64ad77b500ff9d12c1ad6f874f86d9d0db25851223e9f40,this package,CC-BY-4.0
+reproduce/replay_2026-12-14/staging.csv,Reproduction (1.0.0),Replay record,f7c769fff05db09d9075235fd76e2e31700da732e0e71b97e34d6329ba5edd9f,this package,CC-BY-4.0
 reproduce/run_pipeline.py,Reproduction (1.0.0),Code,d2f610808b8bac93aa228ac2b0e0e62a104a237e6f70f78194be44f05049872a,this package,MIT
 reproduce/verify_integrity.py,Reproduction (1.0.0),Code,424afb38460395207b29a308477fa23f229d0fe216f7310b219b025601b9700d,this package,MIT
 requirements.txt,Package documentation,Record or documentation,79902098944cc2fa0cfca94180cc4ed0be3c317509c66da6b7b3921d1448a632,this package,CC-BY-4.0
