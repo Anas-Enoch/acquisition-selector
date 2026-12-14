@@ -1,0 +1,94 @@
+match    N01 relaxed O-rel | 582 | 582
+match    N02 relaxed O-abs | 264 | 264
+match    K-IA(a) O-alg/O-rel P1 certain | 562 | 562
+match    K-IA(a) O-alg/O-rel P1 undecided | 16 | 16
+match    K-IA(a) O-alg/O-rel P1 eliminated | 3 | 3
+match    K-IA(a) O-alg/O-rel P1 undefined | 44 | 44
+match    K-IA(a) O-alg/O-rel P1 missing | 1 | 1
+match    K-IA(a) O-alg/O-rel P4 certain | 50 | 50
+match    K-IA(a) O-alg/O-rel P4 undecided | 16 | 16
+match    K-IA(a) O-alg/O-rel P4 eliminated | 3 | 3
+match    K-IA(a) O-alg/O-rel P4 notest | 1 | 1
+match    K-IA(a) O-alg/O-rel P1 full | 549 | 549
+match    K-IA(a) O-alg/O-rel P4 full | 37 | 37
+match    K-IA(a) O-alg/O-rel P4 members | 69 | 69
+match    K-IA(a) O-abs P1 certain | 254 | 254
+match    K-IA(a) O-abs P1 undecided | 7 | 7
+match    K-IA(a) O-abs P1 eliminated | 3 | 3
+match    K-IA(a) O-abs P1 undefined | 361 | 361
+match    K-IA(a) O-abs P1 missing | 1 | 1
+match    K-IA(a) O-abs P4 certain | 27 | 27
+match    K-IA(a) O-abs P4 undecided | 7 | 7
+match    K-IA(a) O-abs P4 eliminated | 3 | 3
+match    K-IA(a) O-abs P4 notest | 1 | 1
+match    K-IA(a) O-abs P1 full | 245 | 245
+match    K-IA(a) O-abs P4 full | 18 | 18
+match    K-IA(a) O-abs P4 members | 37 | 37
+match    K-IA(b) O-alg/O-rel P1 certain | 561 | 561
+match    K-IA(b) O-alg/O-rel P1 undecided | 17 | 17
+match    K-IA(b) O-alg/O-rel P1 eliminated | 3 | 3
+match    K-IA(b) O-alg/O-rel P1 undefined | 44 | 44
+match    K-IA(b) O-alg/O-rel P1 missing | 1 | 1
+match    K-IA(b) O-alg/O-rel P4 certain | 50 | 50
+match    K-IA(b) O-alg/O-rel P4 undecided | 17 | 17
+match    K-IA(b) O-alg/O-rel P4 eliminated | 3 | 3
+match    K-IA(b) O-alg/O-rel P4 missing | 1 | 1
+match    K-IA(b) O-alg/O-rel P1 full | 548 | 548
+match    K-IA(b) O-alg/O-rel P4 full | 37 | 37
+match    K-IA(b) O-alg/O-rel P4 members | 71 | 71
+match    K-IA(b) O-abs P1 certain | 254 | 254
+match    K-IA(b) O-abs P1 undecided | 7 | 7
+match    K-IA(b) O-abs P1 eliminated | 3 | 3
+match    K-IA(b) O-abs P1 undefined | 361 | 361
+match    K-IA(b) O-abs P1 missing | 1 | 1
+match    K-IA(b) O-abs P4 certain | 28 | 28
+match    K-IA(b) O-abs P4 undecided | 7 | 7
+match    K-IA(b) O-abs P4 eliminated | 3 | 3
+match    K-IA(b) O-abs P4 notest | 1 | 1
+match    K-IA(b) O-abs P1 full | 245 | 245
+match    K-IA(b) O-abs P4 full | 19 | 19
+match    K-IA(b) O-abs P4 members | 38 | 38
+match    562/626 % | 89.8 | 89.8
+match    254/626 % | 40.6 | 40.6
+match    784 endpoint | crash,crash | crash,crash
+match    784 P4 | a:NE,NE b:yes,NE | a:NE,NE b:yes,NE
+match    608 P4 | a:no,no b:yes,yes | a:no,no b:yes,yes
+match    steady reduced (a), (b), unresolved | 7,9,1,1 | 7,9,1,1
+match    L1-H partial | 75 | 75
+match    reconstruction E3, E2, not computed | 470,154,2 | 470,154,2
+match    not reconstructed | 579,723 | 579,723
+match    240 s limit in report | True | True
+match    v4.5 summary-row changes | 0 | 0
+match    579 outside v4.5 | True | True
+match    Layer 1 completed | 624 | 624
+match    Layer 1 crashed | 498,739 | 498,739
+match    rates and RHS agree at every tested configuration | 609 | 609
+match    L1-C partial | 12 | 12
+match    L1-C fail | 393 | 393
+match    L1-C unresolved | 183,966 | 183,966
+match    L1-B fail | 393,584,608 | 393,584,608
+match    584, 608 rates | PASS,PASS,PASS,PASS | PASS,PASS,PASS,PASS
+match    L1-G census | 1045,12,1,633 | 1045,12,1,633
+match    manifest | 32999,1475,292,346,110 | 32999,1475,292,346,110
+match    mechanisms | 153,132,61 | 153,132,61
+match    reviewer 346, 342, 324, 22 | True | True
+match    Layer 3 inputs | 492,450,42 | 492,450,42
+match    rebuilt, not run | 485,7 | 485,7
+match    L3-E pass, fail | 479,6 | 479,6
+match    L3-F fail inputs, models | 44,14 | 44,14
+match    explained 41/13, unexplained 3/1, passes with parameter 0 | 41,13,3,1,0 | 41,13,3,1,0
+match    BM2-B rebuilt, completed+76, L3-E pass, L3-F fail | 38,42,37,1,38,2 | 38,42,37,1,38,2
+match    BM3 rebuilt, equal, F-fail runs, F-fail models, D-only runs, E-fail | 447,441,42,14,3,6 | 447,441,42,14,3,6
+match    B2 equal strata 107,14,1,2; exceptions 25 no FAIL; evaluable 149 | 107,14,1,2,25,149 | 107,14,1,2,25,149
+match    716/717 equal in B2 | True | True
+match    D16 flagged rows, distinct model-symbol pairs, distinct names, models | 346,346,236,110 | 346,346,236,110
+match    D16 rows without positive-base witness | 51 vPFK::nPFK; 246 n_ex1 | 51 vPFK::nPFK; 246 n_ex1
+match    D16 rows without kinetic-law witness | 22 | 22
+match    D16 rows with the parameter itself as exponent | 342 | 342
+match    D16 E3 applies / E2 only | 470,154 | 470,154
+match    D16 183 unresolved by reference disagreement | True | True
+match    D16 966 unresolved by reference disagreement | True | True
+match    D16 584 rates and RHS: all 12 configurations formed and value-scaled; L1-B FAIL | True | True
+match    D16 608 rates and RHS: all 12 configurations formed and value-scaled; L1-B FAIL | True | True
+match    D16 PASS rate/RHS blocks with any term-scaled-only or outside-regime outcome | 0 | 0
+93 entries, 0 mismatches

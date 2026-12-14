@@ -1,0 +1,303 @@
+[
+ {
+  "value": "015425d05213fb2a65dfa50a183cb68423ed960468e5660392d390e67267af78",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/TORUS_D11_ADJUDICATION_PACKET.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "174e7924c0c8fb0aece1adc50345cdcb803ec7c46658f9d38e5b38e5e14678b0",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/PRODUCTION_AUDIT_REPORT_2026-12-13.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "194ef5c524c03f850f3fa2bb4aa59acb25563ec23b32ff869e5946c94184bff2",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz::d1_reproduction_kit_2026-12-13/d11/D1_FIXED_PARAMETER_RECONCILIATION.json",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/D1_FIXED_PARAMETER_RECONCILIATION.json"
+  ],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d1_reproduction_kit_2026-12-13/d11/D1_FIXED_PARAMETER_RECONCILIATION.json",
+    "extracted copy of D1_REPRODUCTION_KIT_2026-12-13.tar.gz (byte-identical to its 171 members); the frozen archive is included"
+   ]
+  ]
+ },
+ {
+  "value": "1d5e1ef0bee938aed14b52c5791f19142f6ca597669fe668cce7581a8c2c3e7b",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d10_2026-12-13/TORUS_D10_INTERPRETATION_PACKET.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170",
+  "status": "RESOLVED",
+  "where": [
+   "biomodels_torus.py"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "365d9a7deb9e1d943493341acaab1cec5b48d2a04b06f66111564f24f001fff1",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d13_independent_audit_2026-12-13/D1_CLOSURE_RECORD.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "4620fff1e70fc4115becec4a0c54694d8ce35c931660f4a6643a91d441c7ea9b",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/TORUS_CORRECTIVE_AMENDMENT_CA1_v1.0.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "4dcfb6e0280b7538ca90fd2fc17ee1b6de97f6419da9868eba25e3be73b23bb0",
+  "status": "WITHHELD",
+  "where": [],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d13_independent_audit_2026-12-13/D13_INDEPENDENT_XML_CHECK.py",
+    "WITHHELD: reviewer-authored; redistribution permission not established"
+   ]
+  ]
+ },
+ {
+  "value": "502374c295f14b15f7b67dc5aa863d618fe3a2c6a0f99c3e7f7ae35e6ceb96be",
+  "status": "RESOLVED",
+  "where": [
+   "lie/runs/ebi_user_full_v45/torus_results.jsonl"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "5420cac4b6d42a04b32f2d3ea89a6fe91ec94c579789f45729427316c563fdbd",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz::d1_reproduction_kit_2026-12-13/inputs/PRODUCTION_INTEGRITY_2026-12-13.sha256",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/PRODUCTION_INTEGRITY_2026-12-13.sha256"
+  ],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d1_reproduction_kit_2026-12-13/inputs/PRODUCTION_INTEGRITY_2026-12-13.sha256",
+    "extracted copy of D1_REPRODUCTION_KIT_2026-12-13.tar.gz (byte-identical to its 171 members); the frozen archive is included"
+   ]
+  ]
+ },
+ {
+  "value": "62016e0962179f2e563588247325b3450490982be595cd6af51779553b298728",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/exact_census_v0_2/EXACT_CENSUS_v0_2_REDUCED_SPEC.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "67570ed8a434c9edb34b137461500dcee27cc29c2dde32f26fc6da962d180f33",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_SEMANTIC_AUDIT_PROTOCOL_v0.2_AMENDMENT_A2.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "722ccc9ef527826ba9070a6d78eb41eeeb268712e8f06148ab2da737f321f703",
+  "status": "RESOLVED",
+  "where": [
+   "SHA256SUMS.txt"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "74af99330e64f7635ab9760b73ed13147dd90fd10b3aee6553dc9b71a7038a18",
+  "status": "WITHHELD",
+  "where": [],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d13_independent_audit_2026-12-13/D13_INDEPENDENT_XML_RESULTS.json",
+    "WITHHELD: reviewer-authored; redistribution permission not established"
+   ]
+  ]
+ },
+ {
+  "value": "766cb490a04758f7ed2db514b3642e6b2e19a39f07ec03f1884cc44b2f9f7cf5",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/bm3_partA_reduced/BM3_PARTA_REDUCED_POSTHOC_SPEC.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "7acda3dc0af42d6b070cbac18189e7b921b50cd451d1ca13354d6f05c26a1dea",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/D2_LAYER1_L3F_CORRESPONDENCE.json"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52",
+  "status": "RESOLVED",
+  "where": [
+   "biomodels_torus_v4_5.py"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "9ab912ba5d96ee1c4b02054dd46c8838cffb1756c60c07dfabeeabf75c068a5e",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/exact_census_v0_2/run_reduced/exact_census_v0_2_reduced.jsonl"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "9bba3d03c3185dc08d02c9f1e91e419ffa457984a1ba147aefcbe8b163a82caf",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/exact_census_v0_2/run/exact_census_v0_2_r3_results.jsonl"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "9d8c584c35b5e9a475cc206ed430c5429e943037b6eb6cd215b320437b09c28d",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/AGGREGATION_OUTPUT.json",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz::d1_reproduction_kit_2026-12-13/inputs/torus_production/RUN/aggregation/AGGREGATION_OUTPUT.json",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_final_after_aggregation_2026-12-13.tar.gz::RUN/aggregation/AGGREGATION_OUTPUT.json"
+  ],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d1_reproduction_kit_2026-12-13/inputs/torus_production/RUN/aggregation/AGGREGATION_OUTPUT.json",
+    "extracted copy of D1_REPRODUCTION_KIT_2026-12-13.tar.gz (byte-identical to its 171 members); the frozen archive is included"
+   ]
+  ]
+ },
+ {
+  "value": "a4af3d21e6be8cc32e896ab38a430c17eb386f343adbcc06784a16ac51ccd981",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/RECORD_LEVEL_L3_TALLY_2026-12-13.json"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "b7f11f0717d8f6ac3ec47b81da58d7495e7ae8e97571aeeb2a9229125f269347",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/exact_census_v0_2/EXACT_CENSUS_v0_2_R3_SPEC.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "bdb18bd4f47f59e5721e55328f04f5bafb4cb2414857605eb5e47042487ca62a",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_SEMANTIC_AUDIT_PROTOCOL_DRAFT_v0.2.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "c515ad70fd0db5f9f4c749025c3958421837523d29518b1354858c6902399224",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/D4_D5_RETENTION_AND_STRATA.json"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "cb4e151be1059ccb00c171ef6bf9f5c33a0f70afc74c5c370950fb655026e0a2",
+  "status": "RESOLVED",
+  "where": [
+   "tests_v4_5/acceptance/acceptance_R1_R4.json"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "d4838d2a764ed3daf9850ced9c5acc5b5f22aa7214395bf087648892b4b3ad7a",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/D3_HISTORICAL_JOIN.json"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "d83ddfb331734671fadbc7a564ba73d37481c8f2a489f6812e1adc7cecc4f288",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/bm3_partA_reduced/run/bm3_A_reduced.jsonl"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "dc858d7ba49741f4cc74ef4a7e4c975a0cde0fe6d8c3969174f25b1fe27a85d5",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d10_2026-12-13/PRODUCTION_AUDIT_REPORT_2026-12-13_ERRATUM_E1.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "e48e44cb92359aadddc65f4984f8d9fa86d0c4c95e7ca7cca0f60ecfd802b106",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz::d1_reproduction_kit_2026-12-13/d11/D12_RECORD_AND_D11_ERRATUM_N1.md",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d11_2026-12-13/D12_RECORD_AND_D11_ERRATUM_N1.md"
+  ],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d1_reproduction_kit_2026-12-13/d11/D12_RECORD_AND_D11_ERRATUM_N1.md",
+    "extracted copy of D1_REPRODUCTION_KIT_2026-12-13.tar.gz (byte-identical to its 171 members); the frozen archive is included"
+   ]
+  ]
+ },
+ {
+  "value": "eaf18f2154ce1439ae21d84e1f69ee5b733a71953684e226af0e1ee336688b20",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/COHORT_SEMANTIC_AUDIT_PROTOCOL_v0.2_AMENDMENT_A1.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35",
+  "status": "RESOLVED",
+  "where": [
+   "lie/biomodels_torus.py",
+   "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz::d1_reproduction_kit_2026-12-13/frozen_sources/biomodels_torus_v4.3.py"
+  ],
+  "withheld": [
+   [
+    "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/d1_reproduction_kit_2026-12-13/frozen_sources/biomodels_torus_v4.3.py",
+    "extracted copy of D1_REPRODUCTION_KIT_2026-12-13.tar.gz (byte-identical to its 171 members); the frozen archive is included"
+   ]
+  ]
+ },
+ {
+  "value": "d7ed7ace",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/TORUS_REVIEW_CHECK_2026-12-11.md"
+  ],
+  "withheld": []
+ },
+ {
+  "value": "fdac33d3",
+  "status": "RESOLVED",
+  "where": [
+   "torus_paper/review_2026-12-11/census_probe.jsonl"
+  ],
+  "withheld": []
+ }
+]

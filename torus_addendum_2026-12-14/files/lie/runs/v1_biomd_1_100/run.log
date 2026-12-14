@@ -1,0 +1,232 @@
+[1/100] BIOMD0000000001.xml skipped (0.0s): events
+[2/100] BIOMD0000000002.xml ok (2.2s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 13, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[3/100] BIOMD0000000003.xml ok (0.1s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 4, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[4/100] BIOMD0000000004.xml ok (0.4s): dyn: dim g 3, param 3, after abs conc 0 | steady: param 8, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[5/100] BIOMD0000000005.xml ok (0.2s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 4, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[6/100] BIOMD0000000006.xml skipped (0.0s): rate/algebraic rules
+[7/100] BIOMD0000000007.xml skipped (0.0s): events
+[8/100] BIOMD0000000008.xml ok (1.0s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 8, after conc 5, +flux 2 | numeric True/True | traj ok PASS
+[9/100] BIOMD0000000009.xml skipped (0.0s): assignment rule on a dynamic species
+[10/100] BIOMD0000000010.xml ok (1.4s): dyn: dim g 3, param 3, after abs conc 0 | steady: param 11, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[11/100] BIOMD0000000011.xml ok (1.8s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 20, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[12/100] BIOMD0000000012.xml ok (0.2s): dyn: dim g 2, param 2, after abs conc 0 | steady: param 4, after conc 2, +flux 0 | numeric True/True | traj ok PASS
+[13/100] BIOMD0000000013.xml ok (5.3s): dyn: dim g 7, param 7, after abs conc 6 | steady: param 25, after conc 7, +flux 6 | numeric True/True | traj ok PASS
+[14/100] BIOMD0000000014.xml ok (62.7s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 87, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[15/100] BIOMD0000000015.xml ok (2.7s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 19, after conc 3, +flux 2 | numeric True/True | traj ok PASS
+[16/100] BIOMD0000000016.xml skipped (0.0s): assignment rule on a dynamic species
+[17/100] BIOMD0000000017.xml ok (3.3s): dyn: dim g 8, param 8, after abs conc 7 | steady: param 19, after conc 8, +flux 7 | numeric True/True | traj ok PASS
+[18/100] BIOMD0000000018.xml ok (3.7s): dyn: dim g 13, param 13, after abs conc 11 | steady: param 33, after conc 13, +flux 11 | numeric True/True | traj ok PASS
+[19/100] BIOMD0000000019.xml skipped (0.0s): MathML construct piecewise
+[20/100] BIOMD0000000020.xml skipped (0.0s): rate/algebraic rules
+[21/100] BIOMD0000000021.xml ok (1.2s): dyn: dim g 3, param 3, after abs conc 0 | steady: param 13, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[22/100] BIOMD0000000022.xml ok (3.1s): dyn: dim g 7, param 7, after abs conc 2 | steady: param 17, after conc 7, +flux 2 | numeric True/True | traj ok PASS
+[23/100] BIOMD0000000023.xml ok (1.5s): dyn: dim g 7, param 7, after abs conc 6 | steady: param 12, after conc 7, +flux 6 | numeric True/True | traj ok PASS
+[24/100] BIOMD0000000024.xml skipped (0.0s): MathML construct delay
+[25/100] BIOMD0000000025.xml skipped (0.0s): assignment rule on a dynamic species
+[26/100] BIOMD0000000026.xml ok (0.9s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 10, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[27/100] BIOMD0000000027.xml ok (0.1s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 6, after conc 3, +flux 2 | numeric True/True | traj ok PASS
+[28/100] BIOMD0000000028.xml ok (2.6s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 15, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[29/100] BIOMD0000000029.xml ok (0.3s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 7, after conc 3, +flux 2 | numeric True/True | traj ok PASS
+[30/100] BIOMD0000000030.xml ok (2.6s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 17, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[31/100] BIOMD0000000031.xml ok (0.1s): dyn: dim g 4, param 4, after abs conc 3 | steady: param 7, after conc 4, +flux 3 | numeric True/True | traj ok PASS
+[32/100] BIOMD0000000032.xml ok (5.3s): dyn: dim g 4, param 4, after abs conc 0 | steady: param 35, after conc 5, +flux 0 | numeric True/True | traj ok PASS
+[33/100] BIOMD0000000033.xml ok (3.8s): dyn: dim g 17, param 17, after abs conc 4 | steady: param 42, after conc 17, +flux 4 | numeric True/True | traj ok PASS
+[34/100] BIOMD0000000034.xml skipped (0.0s): rate/algebraic rules
+[35/100] BIOMD0000000035.xml ok (2.5s): dyn: dim g 3, param 3, after abs conc 0 | steady: param 12, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[36/100] BIOMD0000000036.xml ok (0.2s): dyn: dim g 2, param 2, after abs conc 0 | steady: param 4, after conc 2, +flux 0 | numeric True/True | traj ok PASS
+[37/100] BIOMD0000000037.xml ok (1.3s): dyn: dim g 4, param 4, after abs conc 1 | steady: param 10, after conc 6, +flux 1 | numeric True/True | traj ok PASS
+[38/100] BIOMD0000000038.xml ok (2.4s): dyn: dim g 5, param 5, after abs conc 4 | steady: param 18, after conc 5, +flux 4 | numeric True/True | traj ok PASS
+[39/100] BIOMD0000000039.xml ok (0.2s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 5, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[40/100] BIOMD0000000040.xml skipped (0.0s): variable stoichiometry
+[41/100] BIOMD0000000041.xml ok (1.5s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 6, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[42/100] BIOMD0000000042.xml ok (0.2s): dyn: dim g 0, param 0, after abs conc 0 | steady: param 1, after conc 0, +flux 0 | numeric True/True | traj no symmetry
+[43/100] BIOMD0000000043.xml ok (0.4s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 6, after conc 4, +flux 2 | numeric True/True | traj ok PASS
+[44/100] BIOMD0000000044.xml ok (0.4s): dyn: dim g 3, param 3, after abs conc 1 | steady: param 6, after conc 3, +flux 1 | numeric True/True | traj ok PASS
+[45/100] BIOMD0000000045.xml ok (0.4s): dyn: dim g 2, param 2, after abs conc 1 | steady: param 5, after conc 2, +flux 1 | numeric True/True | traj ok PASS
+[46/100] BIOMD0000000046.xml ok (0.9s): dyn: dim g 2, param 2, after abs conc 1 | steady: param 13, after conc 2, +flux 1 | numeric True/True | traj ok PASS
+[47/100] BIOMD0000000047.xml skipped (0.0s): rate/algebraic rules
+[48/100] BIOMD0000000048.xml ok (4.6s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 23, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[49/100] BIOMD0000000049.xml ok (38.4s): dyn: dim g 9, param 9, after abs conc 4 | steady: param 79, after conc 7, +flux 4 | numeric True/True | traj ok FAIL
+[50/100] BIOMD0000000050.xml ok (1.8s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 9, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[51/100] BIOMD0000000051.xml ok (6.1s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 19, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[52/100] BIOMD0000000052.xml ok (1.0s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 6, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[53/100] BIOMD0000000053.xml ok (1.5s): dyn: dim g 18, param 18, after abs conc 17 | steady: param 23, after conc 18, +flux 17 | numeric True/True | traj ok PASS
+[54/100] BIOMD0000000054.xml ok (0.3s): dyn: dim g 2, param 2, after abs conc 1 | steady: param 4, after conc 2, +flux 1 | numeric True/True | traj ok PASS
+[55/100] BIOMD0000000055.xml skipped (0.0s): MathML construct ceiling
+[56/100] BIOMD0000000056.xml skipped (0.1s): events
+[57/100] BIOMD0000000057.xml ok (0.4s): dyn: dim g 3, param 2, after abs conc 2 | steady: param 7, after conc 3, +flux 2 | numeric True/True | traj ok PASS
+[58/100] BIOMD0000000058.xml ok (0.4s): dyn: dim g 3, param 3, after abs conc 2 | steady: param 5, after conc 4, +flux 2 | numeric True/True | traj ok PASS
+[59/100] BIOMD0000000059.xml skipped (0.0s): rate/algebraic rules
+[60/100] BIOMD0000000060.xml ok (0.1s): dyn: dim g 3, param 2, after abs conc 2 | steady: param 6, after conc 3, +flux 2 | numeric True/True | traj ok PASS
+[61/100] BIOMD0000000061.xml ok (6.6s): dyn: dim g 8, param 8, after abs conc 7 | steady: param 26, after conc 8, +flux 7 | numeric True/True | traj ok PASS
+[62/100] BIOMD0000000062.xml skipped (0.0s): assignment rule on a dynamic species
+[63/100] BIOMD0000000063.xml ok (3.4s): dyn: dim g 2, param 2, after abs conc 0 | steady: param 7, after conc 3, +flux 2 | numeric False/False | traj ok PASS
+[64/100] BIOMD0000000064.xml skipped (0.1s): assignment rule on a dynamic species
+[65/100] BIOMD0000000065.xml ok (1.1s): dyn: dim g 5, param 5, after abs conc 1 | steady: param 6, after conc 2, +flux 1 | numeric True/True | traj ok PASS
+[66/100] BIOMD0000000066.xml ok (2.4s): dyn: dim g 5, param 5, after abs conc 4 | steady: param 16, after conc 5, +flux 4 | numeric True/True | traj ok PASS
+[67/100] BIOMD0000000067.xml ok (1.5s): dyn: dim g 3, param 3, after abs conc 1 | steady: param 8, after conc 3, +flux 1 | numeric True/True | traj ok PASS
+[68/100] BIOMD0000000068.xml ok (0.1s): dyn: dim g 4, param 4, after abs conc 3 | steady: param 5, after conc 4, +flux 3 | numeric True/True | traj ok PASS
+[69/100] BIOMD0000000069.xml ok (1.2s): dyn: dim g 5, param 5, after abs conc 2 | steady: param 12, after conc 5, +flux 2 | numeric True/True | traj ok PASS
+[70/100] BIOMD0000000070.xml ok (10.7s): dyn: dim g 7, param 7, after abs conc 6 | steady: param 43, after conc 7, +flux 6 | numeric True/True | traj ok PASS
+[71/100] BIOMD0000000071.xml skipped (0.0s): assignment rule on a dynamic species
+[72/100] BIOMD0000000072.xml ok (1.0s): dyn: dim g 2, param 2, after abs conc 0 | steady: param 7, after conc 2, +flux 0 | numeric True/True | traj ok PASS
+[73/100] BIOMD0000000073.xml ok (2.9s): dyn: dim g 4, param 4, after abs conc 0 | steady: param 20, after conc 4, +flux 0 | numeric True/True | traj ok PASS
+[74/100] BIOMD0000000074.xml ok (6.1s): dyn: dim g 6, param 6, after abs conc 0 | steady: param 25, after conc 6, +flux 0 | numeric True/True | traj ok PASS
+[75/100] BIOMD0000000075.xml skipped (0.0s): MathML construct piecewise
+[76/100] BIOMD0000000076.xml ok (0.2s): dyn: dim g 8, param 8, after abs conc 7 | steady: param 9, after conc 8, +flux 7 | numeric True/True | traj ok PASS
+[77/100] BIOMD0000000077.xml skipped (0.0s): events
+[78/100] BIOMD0000000078.xml skipped (0.0s): MathML construct ceiling
+[79/100] BIOMD0000000079.xml ok (0.2s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 4, after conc 3, +flux 0 | numeric True/True | traj ok PASS
+[80/100] BIOMD0000000080.xml ok (1.5s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 8, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[81/100] BIOMD0000000081.xml skipped (0.0s): events
+[82/100] BIOMD0000000082.xml ok (1.5s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 8, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[83/100] BIOMD0000000083.xml skipped (0.0s): MathML construct ceiling
+[84/100] BIOMD0000000084.xml ok (1.7s): dyn: dim g 5, param 5, after abs conc 1 | steady: param 13, after conc 5, +flux 1 | numeric True/True | traj ok PASS
+[85/100] BIOMD0000000085.xml ok (2.5s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 17, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[86/100] BIOMD0000000086.xml ok (2.8s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 17, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[87/100] BIOMD0000000087.xml skipped (0.0s): events
+[88/100] BIOMD0000000088.xml skipped (0.0s): events
+[89/100] BIOMD0000000089.xml ok (5.4s): dyn: dim g 11, param 11, after abs conc 0 | steady: param 27, after conc 11, +flux 0 | numeric True/True | traj ok PASS
+[90/100] BIOMD0000000090.xml ok (1.8s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 14, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[91/100] BIOMD0000000091.xml ok (2.7s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 13, after conc 2, +flux 0 | numeric True/True | traj ok PASS
+[92/100] BIOMD0000000092.xml ok (0.0s): dyn: dim g 1, param 1, after abs conc 0 | steady: param 3, after conc 1, +flux 0 | numeric True/True | traj ok PASS
+[93/100] BIOMD0000000093.xml ok (3.5s): dyn: dim g 3, param 3, after abs conc 1 | steady: param 36, after conc 3, +flux 1 | numeric True/True | traj ok PASS
+[94/100] BIOMD0000000094.xml ok (3.2s): dyn: dim g 3, param 3, after abs conc 1 | steady: param 36, after conc 3, +flux 1 | numeric True/True | traj ok PASS
+[95/100] BIOMD0000000095.xml skipped (0.0s): events
+[96/100] BIOMD0000000096.xml skipped (0.0s): events
+[97/100] BIOMD0000000097.xml skipped (0.0s): events
+[98/100] BIOMD0000000098.xml ok (0.3s): dyn: dim g 2, param 2, after abs conc 1 | steady: param 4, after conc 2, +flux 1 | numeric True/True | traj ok PASS
+[99/100] BIOMD0000000099.xml ok (1.3s): dyn: dim g 7, param 7, after abs conc 0 | steady: param 14, after conc 7, +flux 0 | numeric True/True | traj ok PASS
+[100/100] BIOMD0000000100.xml ok (0.8s): dyn: dim g 4, param 4, after abs conc 2 | steady: param 8, after conc 5, +flux 2 | numeric True/True | traj ok PASS
+{
+  "models": 100,
+  "analysed": 72,
+  "not_analysed": {
+    "MathML construct ceiling": 3,
+    "MathML construct delay": 1,
+    "MathML construct piecewise": 2,
+    "assignment rule on a dynamic species": 6,
+    "events": 10,
+    "rate/algebraic rules": 5,
+    "variable stoichiometry": 1
+  },
+  "dynamic": {
+    "median_dim_g": 3.0,
+    "relative_data_leave_param_symmetry": {
+      "share": 0.986,
+      "n": 72
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.5,
+      "n": 72
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.5,
+      "n": 72
+    },
+    "flux_needed": {
+      "share": 0.0,
+      "n": 72
+    },
+    "median_abs_conc_needed": 1.0,
+    "median_species": 10.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 70
+    },
+    "has_synergy_pair": {
+      "share": 0.0,
+      "n": 61
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.0,
+      "n": 69
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 64
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 61
+    },
+    "numeric_check_match": {
+      "share": 0.986,
+      "n": 72
+    },
+    "numeric_dims_differ": [
+      "BIOMD0000000063.xml"
+    ]
+  },
+  "steady": {
+    "median_dim_g": 12.5,
+    "relative_data_leave_param_symmetry": {
+      "share": 1.0,
+      "n": 72
+    },
+    "all_abs_conc_leave_param_symmetry": {
+      "share": 0.986,
+      "n": 72
+    },
+    "conc_and_flux_leave_param_symmetry": {
+      "share": 0.514,
+      "n": 72
+    },
+    "flux_needed": {
+      "share": 0.986,
+      "n": 72
+    },
+    "median_abs_conc_needed": 9.0,
+    "median_species": 10.0,
+    "greedy_eq_bruteforce": {
+      "share": 1.0,
+      "n": 71
+    },
+    "has_synergy_pair": {
+      "share": 0.339,
+      "n": 62
+    },
+    "param_greedy_stalls_conc": {
+      "share": 0.306,
+      "n": 72
+    },
+    "param_greedy_suboptimal_conc": {
+      "share": 0.0,
+      "n": 50
+    },
+    "param_greedy_suboptimal_conc_flux": {
+      "share": 0.0,
+      "n": 26
+    },
+    "numeric_check_match": {
+      "share": 0.986,
+      "n": 72
+    },
+    "numeric_dims_differ": [
+      "BIOMD0000000063.xml"
+    ]
+  },
+  "trajectory": {
+    "n": 71,
+    "statuses": {
+      "no symmetry": 1,
+      "ok": 71
+    },
+    "pass_rate": 0.986,
+    "max_rel_err": 2.1191051579371814e-05,
+    "control_ok_rate": 1.0,
+    "failures": [
+      "BIOMD0000000049.xml"
+    ]
+  },
+  "parse_check": {
+    "n": 72,
+    "max_rel_err": 2523913043478.2607,
+    "over_1e_6": [
+      "BIOMD0000000054.xml",
+      "BIOMD0000000079.xml"
+    ]
+  },
+  "code_sha256": "6ab6a0057fff7019a072731c2606b94cec15de201f20773635a2236f611d7fae",
+  "seed": 20261011
+}

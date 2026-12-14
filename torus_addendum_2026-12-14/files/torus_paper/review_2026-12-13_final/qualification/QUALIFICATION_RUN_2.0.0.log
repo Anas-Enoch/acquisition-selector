@@ -1,0 +1,39 @@
+TORUS reproduction package 2.0.0: qualification run, 2026-12-13T22:59:09Z
+machine: Linux x86_64, 2 cores, Python 3.13.18
+archive check: torus-reproduction-2.0.0.tar.gz: OK
+SHA256SUMS.txt sha256: 722ccc9ef527826ba9070a6d78eb41eeeb268712e8f06148ab2da737f321f703
+=== 1. Reader run: ./reconstruct.sh in a fresh extraction (no manuscript sources, no withheld file)
+
+PASS    package checksums (SHA256SUMS.txt) and no unlisted files  (0 s)  3066 of 3066 files match; 0 unlisted
+FAIL    frozen hash manifests inside the package, line by line  (3 s)  line statuses {'PATH_UPDATED_CONTENT_KEPT': 7, 'OK': 3418, 'OK_AS_PREFIX': 14, 'EXCLUDED': 280, 'MISMATCH': 11, 'OK_COMPOSITE': 2, 'MOVED_OR_ARCHIVED': 1443}; details in reconstruct_out/manifests.json
+SKIPPED SHA-256 values printed in the manuscript resolve to package files  (0 s)  the manuscript sources are not in this package; rerun with --tex DIR pointing to a folder that holds torus_main.tex and the five other source files
+PASS    version 1.2.0 record-level checks (tests/reproduce.py)  (5 s)  PASS  SBML files: per-model checksums (checksums/sbml_sha256.txt); PASS  census figures (census_numbers.py on the v4.4-derived results); PASS  v4.4-derived results rebuilt byte for byte (derive_v44_results.py); PASS  BM2-B comparison recomputed from the recorded verdicts (bm2b_sijl.py compare); PASS  BM3 Part B endpoints recomputed from the recorded StructuralIdentifiability.jl verdicts (bm3.py compare)
+SKIPPED census numbers vs manuscript text (check_manuscript_numbers.py, written for patch 5)  (0 s)  the manuscript sources are not in this package; rerun with --tex DIR pointing to a folder that holds torus_main.tex and the five other source files
+SKIPPED ODE-level numbers vs manuscript text (check_odelevel_numbers.py, written for patch 7)  (0 s)  the manuscript sources are not in this package; rerun with --tex DIR pointing to a folder that holds torus_main.tex and the five other source files
+SKIPPED BM3 numbers vs manuscript text (check_bm3_numbers.py, written for patch 9)  (0 s)  the manuscript sources are not in this package; rerun with --tex DIR pointing to a folder that holds torus_main.tex and the five other source files
+SKIPPED CA-1, v4.5, exact census v0.2 and reduced-pool numbers vs manuscript text (check_patch13_numbers.py)  (0 s)  the manuscript sources are not in this package; rerun with --tex DIR pointing to a folder that holds torus_main.tex and the five other source files
+SKIPPED audit numbers from the frozen audit records (verify_d16_numbers.py, 93 entries)  (0 s)  needs the withheld reviewer file D13_INDEPENDENT_XML_RESULTS.json (sha256 74af9933...); rerun with --rev PATH to run it
+
+2 passed, 1 failed, 6 skipped; outputs in reconstruct_out/
+exit status: 1
+=== 2. Author run in a second fresh extraction: --tex (final manuscript sources) --rev (withheld reviewer file)
+manuscript sources: 0fd5f1cb01441f74  torus_main.tex;62c2e84294a190d7  torus_intro.tex;739c26b3cac95d74  torus_methods.tex;5929eb7fb07b715d  torus_results.tex;c3c1c698a95b0fbd  torus_discussion.tex;91c4fb8e714925ca  torus_supplement.tex;
+withheld file sha256: 74af99330e64f7635ab9760b73ed13147dd90fd10b3aee6553dc9b71a7038a18
+
+PASS    package checksums (SHA256SUMS.txt) and no unlisted files  (0 s)  3066 of 3066 files match; 0 unlisted
+FAIL    frozen hash manifests inside the package, line by line  (3 s)  line statuses {'PATH_UPDATED_CONTENT_KEPT': 7, 'OK': 3418, 'OK_AS_PREFIX': 14, 'EXCLUDED': 280, 'MISMATCH': 11, 'OK_COMPOSITE': 2, 'MOVED_OR_ARCHIVED': 1443}; details in reconstruct_out/manifests.json
+PASS    SHA-256 values printed in the manuscript resolve to package files  (0 s)  31 full and 2 abbreviated values: {'RESOLVED': 31, 'WITHHELD': 2, 'UNRESOLVED': 0}; details in reconstruct_out/manuscript_hashes.json
+PASS    version 1.2.0 record-level checks (tests/reproduce.py)  (5 s)  PASS  SBML files: per-model checksums (checksums/sbml_sha256.txt); PASS  census figures (census_numbers.py on the v4.4-derived results); PASS  v4.4-derived results rebuilt byte for byte (derive_v44_results.py); PASS  BM2-B comparison recomputed from the recorded verdicts (bm2b_sijl.py compare); PASS  BM3 Part B endpoints recomputed from the recorded StructuralIdentifiability.jl verdicts (bm3.py compare)
+FAIL    census numbers vs manuscript text (check_manuscript_numbers.py, written for patch 5)  (0 s)  exit 0; 1 item(s) not matched in the text: ['4']; full output in reconstruct_out/census_text.txt
+PASS    ODE-level numbers vs manuscript text (check_odelevel_numbers.py, written for patch 7)  (0 s)  exit 0; 0 item(s) not matched in the text; full output in reconstruct_out/odelevel_text.txt
+PASS    BM3 numbers vs manuscript text (check_bm3_numbers.py, written for patch 9)  (0 s)  exit 0; 0 item(s) not matched in the text; full output in reconstruct_out/bm3_text.txt
+FAIL    CA-1, v4.5, exact census v0.2 and reduced-pool numbers vs manuscript text (check_patch13_numbers.py)  (0 s)  exit 1; 2 item(s) not matched in the text: ['BM3 frozen: completed / B2 / extra parameters / models:', 'abstract length: 252 words (limit 242)']; full output in reconstruct_out/patch13_text.txt
+PASS    audit numbers from the frozen audit records (verify_d16_numbers.py, 93 entries)  (0 s)  93 entries, 0 mismatches
+
+6 passed, 3 failed, 0 skipped; outputs in reconstruct_out/
+exit status: 1
+=== 3. Rerun of the reader checks in the same folder (counts must not change after the SBML folder is extracted)
+PASS    package checksums (SHA256SUMS.txt) and no unlisted files  (0 s)  3066 of 3066 files match; 0 unlisted
+FAIL    frozen hash manifests inside the package, line by line  (3 s)  line statuses {'PATH_UPDATED_CONTENT_KEPT': 7, 'OK': 3418, 'OK_AS_PREFIX': 14, 'EXCLUDED': 280, 'MISMATCH': 11, 'OK_COMPOSITE': 2, 'MOVED_OR_ARCHIVED': 1443}; details in reconstruct_out/manifests.json
+--- environment of the checks (venv)
+mpmath==1.3.0 numpy==2.4.4 python-flint==0.9.0 python-libsbml==5.21.2 scipy==1.17.1 sympy==1.14.0 

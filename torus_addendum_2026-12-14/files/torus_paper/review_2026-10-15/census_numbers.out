@@ -1,0 +1,63 @@
+models 1058 analysed 628
+species min/q1/med/q3/max (1, 4, 7.0, 17, 194)
+reactions (2, 6, 11.0, 25, 576)
+parameters (0, 9, 17.0, 40, 304)
+
+== dynamic ==
+dim_g quartiles (0, 1, 3.0, 5, 47) dim_g==0: 27 dim_g>=2: 444
+param_acting_dim>0 (relative-only leave param symmetry): 584 / 628  quartiles (0, 1, 3.0, 5, 47)
+rank_abs_conc quartiles (0, 1, 2.0, 3, 22) median 2.0
+floor_conc>0: 266  floor_both>0: 266
+all symmetries broken by abs conc (rank_conc==dim_g): 362
+all symmetries broken by conc+flux (rank_both==dim_g): 362
+flux lowers param floor (among floor_conc>0): 0 / 628
+flux raises rank: 0
+param floor reduced by abs conc at all (pd>fc): 557
+floor_conc==param_acting (abs conc useless for params) among pd>0: 27
+greedy==bruteforce models: 579 / 579  total budget checks: 1222
+synergy pair models: 5 / 481  total pairs: 40
+param_selection_conc: run 557, stalled 5, brute-force min found 495, greedy larger 0 []
+param_selection_conc_flux: run 557, stalled 5, brute-force min found 428, greedy larger 0 []
+numeric status {'ok': 628}
+subspace match: 617 / 628
+validated (g in H, g finite ok, no extra exact): 620 / 628
+g not subset of H: ['246', '385']
+g finite fail: [('385', 4.856082725782172e-08)]
+extra exact >0: [('293', 1), ('321', 3), ('320', 3), ('463', 1), ('863', 1), ('1042', 1)]
+extra not-symmetry >0: [('217', 1), ('246', 2), ('426', 1), ('1022', 1)]
+mismatch models: ['217', '246', '293', '321', '320', '385', '426', '463', '863', '1022', '1042']
+
+== steady ==
+dim_g quartiles (0, 5, 8.0, 18, 182) dim_g==0: 4 dim_g>=2: 614
+param_acting_dim>0 (relative-only leave param symmetry): 624 / 628  quartiles (0, 5, 8.0, 16, 130)
+rank_abs_conc quartiles (0, 3, 5.0, 12, 181) median 5.0
+floor_conc>0: 610  floor_both>0: 266
+all symmetries broken by abs conc (rank_conc==dim_g): 18
+all symmetries broken by conc+flux (rank_both==dim_g): 362
+flux lowers param floor (among floor_conc>0): 602 / 628
+flux raises rank: 602
+param floor reduced by abs conc at all (pd>fc): 607
+floor_conc==param_acting (abs conc useless for params) among pd>0: 17
+greedy==bruteforce models: 615 / 615  total budget checks: 1942
+synergy pair models: 104 / 517  total pairs: 10568
+param_selection_conc: run 607, stalled 120, brute-force min found 443, greedy larger 2 [(10, 9), (10, 9)]
+param_selection_conc_flux: run 624, stalled 139, brute-force min found 279, greedy larger 1 [(3, 2)]
+numeric status {'ok': 628}
+subspace match: 616 / 628
+validated (g in H, g finite ok, no extra exact): 619 / 628
+g not subset of H: ['246', '385']
+g finite fail: []
+extra exact >0: [('293', 1), ('321', 3), ('320', 3), ('463', 1), ('608', 2), ('863', 1), ('1042', 1)]
+extra not-symmetry >0: [('217', 3), ('246', 3), ('426', 1), ('608', 1), ('1022', 1)]
+mismatch models: ['217', '246', '293', '321', '320', '385', '426', '463', '608', '863', '1022', '1042']
+
+trajectory statuses {'ok': 601, 'no symmetry': 27}
+passed 600 / 601  fails [('182', 1.235628972483066e-05)]
+max err among passed 7.786650202220039e-06
+control ok 588 / 596  control None: 5  control fails [('72', 0.00010091112066943721), ('306', 0.0), ('307', 0.0), ('308', 0.0), ('310', 0.0), ('311', 0.0), ('486', 0.0), ('487', 0.0)]
+integrators {'Radau': 590, 'LSODA': 11}
+parse statuses {'ok': 628} max 2.1225867650461116e-08
+
+dynamic abs-floor>0 set == steady conc+flux floor>0 set: True 266 266 266
+models with time-dependent rates: 28  fixed exponents: 135  with inactive reactions: 16
+seconds median/max 1.3 189.2 total h 0.5520555555555556

@@ -1,0 +1,59 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "results": [
+  {
+   "check": "package checksums (SHA256SUMS.txt) and no unlisted files",
+   "status": "PASS",
+   "message": "3066 of 3066 files match; 0 unlisted",
+   "seconds": 0.2
+  },
+  {
+   "check": "frozen hash manifests inside the package, line by line",
+   "status": "FAIL",
+   "message": "line statuses {'PATH_UPDATED_CONTENT_KEPT': 7, 'OK': 3418, 'OK_AS_PREFIX': 14, 'EXCLUDED': 280, 'MISMATCH': 11, 'OK_COMPOSITE': 2, 'MOVED_OR_ARCHIVED': 1443}; details in reconstruct_out/manifests.json",
+   "seconds": 3.0
+  },
+  {
+   "check": "SHA-256 values printed in the manuscript resolve to package files",
+   "status": "PASS",
+   "message": "31 full and 2 abbreviated values: {'RESOLVED': 31, 'WITHHELD': 2, 'UNRESOLVED': 0}; details in reconstruct_out/manuscript_hashes.json",
+   "seconds": 0.0
+  },
+  {
+   "check": "version 1.2.0 record-level checks (tests/reproduce.py)",
+   "status": "PASS",
+   "message": "PASS  SBML files: per-model checksums (checksums/sbml_sha256.txt); PASS  census figures (census_numbers.py on the v4.4-derived results); PASS  v4.4-derived results rebuilt byte for byte (derive_v44_results.py); PASS  BM2-B comparison recomputed from the recorded verdicts (bm2b_sijl.py compare); PASS  BM3 Part B endpoints recomputed from the recorded StructuralIdentifiability.jl verdicts (bm3.py compare)",
+   "seconds": 4.7
+  },
+  {
+   "check": "census numbers vs manuscript text (check_manuscript_numbers.py, written for patch 5)",
+   "status": "FAIL",
+   "message": "exit 0; 1 item(s) not matched in the text: ['4']; full output in reconstruct_out/census_text.txt",
+   "seconds": 0.1
+  },
+  {
+   "check": "ODE-level numbers vs manuscript text (check_odelevel_numbers.py, written for patch 7)",
+   "status": "PASS",
+   "message": "exit 0; 0 item(s) not matched in the text; full output in reconstruct_out/odelevel_text.txt",
+   "seconds": 0.1
+  },
+  {
+   "check": "BM3 numbers vs manuscript text (check_bm3_numbers.py, written for patch 9)",
+   "status": "PASS",
+   "message": "exit 0; 0 item(s) not matched in the text; full output in reconstruct_out/bm3_text.txt",
+   "seconds": 0.1
+  },
+  {
+   "check": "CA-1, v4.5, exact census v0.2 and reduced-pool numbers vs manuscript text (check_patch13_numbers.py)",
+   "status": "FAIL",
+   "message": "exit 1; 2 item(s) not matched in the text: ['BM3 frozen: completed / B2 / extra parameters / models:', 'abstract length: 252 words (limit 242)']; full output in reconstruct_out/patch13_text.txt",
+   "seconds": 0.1
+  },
+  {
+   "check": "audit numbers from the frozen audit records (verify_d16_numbers.py, 93 entries)",
+   "status": "PASS",
+   "message": "93 entries, 0 mismatches",
+   "seconds": 0.3
+  }
+ ]
+}

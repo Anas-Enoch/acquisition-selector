@@ -1,0 +1,64 @@
+POST-D17 STATE CHECK, 2026-12-13T21:45:56Z
+--- manuscript sources against review_2026-12-13_d16a1/POST_D16A1_HASHES.sha256
+  torus_main.tex: OK
+  torus_intro.tex: OK
+  torus_methods.tex: OK
+  torus_results.tex: OK
+  torus_discussion.tex: OK
+  torus_supplement.tex: OK
+  torus_references.bib: OK
+  torus_main.bbl: FAILED
+  sha256sum: torus_main.pdf: No such file or directory
+  torus_main.pdf: FAILED open or read
+  sha256sum: torus_supplement.pdf: No such file or directory
+  torus_supplement.pdf: FAILED open or read
+  sha256sum: WARNING: 2 listed files could not be read
+  sha256sum: WARNING: 1 computed checksum did NOT match
+--- D16A1_MANIFEST.sha256 (in its folder)
+  OK lines: 12
+--- production integrity manifest
+       15 FAILED open or read
+       21 OK
+        1 WARNING
+        1 store/B_PROD.json
+        1 store/RUN.exec/checkpoints.jsonl
+        1 store/RUN.exec/executions.jsonl
+        1 store/RUN.exec/supervisor.jsonl
+        1 store/RUN/claims/A.jsonl
+        1 store/RUN/claims/B.jsonl
+        1 store/RUN/claims/C.jsonl
+        1 store/RUN/claims/D.jsonl
+        1 store/RUN/guard/D.jsonl
+        1 store/RUN/log.jsonl
+        1 store/RUN/records/A.jsonl
+        1 store/RUN/records/B.jsonl
+        1 store/RUN/records/C.jsonl
+        1 store/RUN/records/D.jsonl
+        1 store/ops/ops_ledger.jsonl
+--- version 1.2.0 folder torus/ against its SHA256SUMS.txt
+      627 OK
+--- engines
+  f50f50498d4c3fc65f45007380c59e56c5b348d5e5203077a9d360c26497ad35  lie/biomodels_torus.py
+  21131e7bd5b1992cab84339efd63c21a0bb51803bf19be136821df1e668f8170  biomodels_torus.py
+  7cf19f2ba50176bb09c607c7789d6442ae082936eaa29b1ce7cb468249950f52  biomodels_torus_v4_5.py
+--- git
+  HEAD 5f0123b
+  tracked change:  M .gitignore
+  tracked change:  D CONSOLIDATED_ACQUISITION_PAPER_OUTLINE_v0.3.md
+  tracked change:  D NHANES_FA_STABILITY_PREDICTION_PROTOCOL_v0.2.md
+  tracked change:  D NHANES_FA_STABILITY_PREDICTION_PROTOCOL_v0.3.md
+  tracked change:  M README.md
+  untracked torus_paper/: ?? torus_paper/
+  torus_main.bbl (36174a75) -> NOT FOUND in revised_compiled
+  torus_main.pdf (050022d8) -> revised_compiled/torus_main_D16A1_2026-12-13.pdf
+  torus_supplement.pdf (d6df4edd) -> revised_compiled/torus_supplement_D16A1_2026-12-13.pdf
+--- notes
+  POST_D16A1_HASHES.sha256 also lists build outputs (torus_main.bbl and the two PDFs) by bare name. Those files are
+  in review_2026-12-13_d16a1/revised_compiled/ under dated names (matched by hash above); torus_paper/torus_main.bbl is
+  the older bbl left untouched since D16-A1. The seven manuscript sources match.
+  The 15 store/ entries of the production integrity manifest are not present as loose files; they exist inside the
+  production archives (and B_PROD.json in the D1 kit), as before D17. The package check `manifests` finds them there.
+  Git: HEAD and the five pre-existing tracked changes are as before D17; D17 material is under the untracked torus_paper/.
+  Correction to the first note: the D16-A1 torus_main.bbl (36174a75...) is not in revised_compiled/ or anywhere checked;
+  it was a build intermediate that was not preserved when D16-A1 was compiled (before D17). The two D16-A1 PDFs are
+  preserved and match.

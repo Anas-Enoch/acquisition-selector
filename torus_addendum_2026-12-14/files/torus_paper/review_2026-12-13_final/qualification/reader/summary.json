@@ -1,0 +1,17 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "results": [
+  {
+   "check": "package checksums (SHA256SUMS.txt) and no unlisted files",
+   "status": "PASS",
+   "message": "3066 of 3066 files match; 0 unlisted",
+   "seconds": 0.4
+  },
+  {
+   "check": "frozen hash manifests inside the package, line by line",
+   "status": "FAIL",
+   "message": "line statuses {'PATH_UPDATED_CONTENT_KEPT': 7, 'OK': 3418, 'OK_AS_PREFIX': 14, 'EXCLUDED': 280, 'MISMATCH': 11, 'OK_COMPOSITE': 2, 'MOVED_OR_ARCHIVED': 1443}; details in reconstruct_out/manifests.json",
+   "seconds": 2.8
+  }
+ ]
+}

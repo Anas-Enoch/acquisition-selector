@@ -1,0 +1,407 @@
+{
+ "torus_paper/review_2026-12-11/semantic_verification/fixture_qualification_2026-12-11.tar.gz": {
+  "size": 70224,
+  "members": 67,
+  "same": 67,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/fixture_qualification_v2_prep_2026-12-12.tar.gz": {
+  "size": 65689,
+  "members": 118,
+  "same": 118,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/fixture_qualification_v3_prep_2026-12-12.tar.gz": {
+  "size": 64526,
+  "members": 119,
+  "same": 119,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_S1_A1_2026-12-12.tar.gz": {
+  "size": 13897,
+  "members": 11,
+  "same": 11,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D6_C1_2026-12-12.tar.gz": {
+  "size": 6475,
+  "members": 4,
+  "same": 4,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.3_run_2026-12-12.tar.gz": {
+  "size": 424798,
+  "members": 33,
+  "same": 33,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D8_SPEC_E1_2026-12-12.tar.gz": {
+  "size": 1529,
+  "members": 3,
+  "same": 3,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D5_2026-12-12.tar.gz": {
+  "size": 135389,
+  "members": 12,
+  "same": 12,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/cohort_A1_2026-12-12.tar.gz": {
+  "size": 28527,
+  "members": 32,
+  "same": 32,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_S1_prerun_2026-12-12.tar.gz": {
+  "size": 5504,
+  "members": 3,
+  "same": 3,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_S1_2026-12-12.tar.gz": {
+  "size": 38589,
+  "members": 10,
+  "same": 10,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2_prerun_2026-12-12.tar.gz": {
+  "size": 26789,
+  "members": 7,
+  "same": 7,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9_A1_tests_2026-12-13.tar.gz": {
+  "size": 9388,
+  "members": 20,
+  "same": 20,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9_prerun_2026-12-13.tar.gz": {
+  "size": 11940,
+  "members": 5,
+  "same": 5,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1_deliverables_2026-12-12.tar.gz": {
+  "size": 510688,
+  "members": 339,
+  "same": 339,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D6_DRIVER_E1.tar.gz": {
+  "size": 1750,
+  "members": 3,
+  "same": 3,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D4_2026-12-12.tar.gz": {
+  "size": 9864,
+  "members": 5,
+  "same": 5,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_prerun_2026-12-12.tar.gz": {
+  "size": 21167,
+  "members": 7,
+  "same": 7,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/cohort_A2_2026-12-12.tar.gz": {
+  "size": 22072,
+  "members": 10,
+  "same": 10,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9_A1_prerun_2026-12-13.tar.gz": {
+  "size": 8389,
+  "members": 6,
+  "same": 5,
+  "diff": 1,
+  "missing": 0,
+  "examples": [
+   "DIFF:torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9/clearance.py"
+  ]
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D2_2026-12-12.tar.gz": {
+  "size": 26319,
+  "members": 30,
+  "same": 30,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.3_prerun_2026-12-12.tar.gz": {
+  "size": 223947,
+  "members": 21,
+  "same": 21,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D6_DRIVER_2026-12-12.tar.gz": {
+  "size": 94980,
+  "members": 108,
+  "same": 108,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production_sources_transfer_2026-12-12.tar.gz": {
+  "size": 15644315,
+  "members": 1557,
+  "same": 1557,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_deliverables_2026-12-12.tar.gz": {
+  "size": 340247,
+  "members": 115,
+  "same": 115,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_1_prerun_2026-12-12.tar.gz": {
+  "size": 49087,
+  "members": 12,
+  "same": 12,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D8_SPEC_E2_2026-12-12.tar.gz": {
+  "size": 1352,
+  "members": 3,
+  "same": 3,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D1_prerun_2026-12-12.tar.gz": {
+  "size": 13103,
+  "members": 7,
+  "same": 7,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D6_DRIVER_E2.tar.gz": {
+  "size": 3196,
+  "members": 3,
+  "same": 3,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/aggregation_v1_deliverables_2026-12-12.tar.gz": {
+  "size": 276963,
+  "members": 17,
+  "same": 17,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D8_SPEC_2026-12-12.tar.gz": {
+  "size": 12374,
+  "members": 6,
+  "same": 6,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D5_E1_2026-12-12.tar.gz": {
+  "size": 1418,
+  "members": 2,
+  "same": 2,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/branch_qualification_v1_2026-12-12.tar.gz": {
+  "size": 28575,
+  "members": 40,
+  "same": 40,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/c1_prerun_2026-12-12.tar.gz": {
+  "size": 24379,
+  "members": 8,
+  "same": 8,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_preflight_2026-12-12.tar.gz": {
+  "size": 223273,
+  "members": 515,
+  "same": 515,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.2_2026-12-12.tar.gz": {
+  "size": 194166,
+  "members": 25,
+  "same": 25,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/ops_d9_A1_v2_prerun_2026-12-13.tar.gz": {
+  "size": 8936,
+  "members": 6,
+  "same": 6,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/wrapper_v0.1_2026-12-12.tar.gz": {
+  "size": 333863,
+  "members": 27,
+  "same": 27,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/supplement_D9_OPS_2026-12-13.tar.gz": {
+  "size": 14409,
+  "members": 9,
+  "same": 9,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/driver_v1_prerun_2026-12-12.tar.gz": {
+  "size": 23970,
+  "members": 6,
+  "same": 6,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_after_pass_A_2026-12-13.tar.gz": {
+  "size": 1809607,
+  "members": 19,
+  "same": 0,
+  "diff": 0,
+  "missing": 19,
+  "examples": [
+   "RUN/records/A.jsonl",
+   "RUN/claims/A.jsonl",
+   "RUN/environment.json",
+   "RUN/log.jsonl",
+   "RUN.exec/supervisor.jsonl",
+   "RUN.exec/chunks/A_20261213T021726Z.txt"
+  ]
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_after_pass_D_2026-12-13.tar.gz": {
+  "size": 5149646,
+  "members": 61,
+  "same": 0,
+  "diff": 0,
+  "missing": 61,
+  "examples": [
+   "RUN/records/C.jsonl",
+   "RUN/records/B.jsonl",
+   "RUN/records/D.jsonl",
+   "RUN/records/A.jsonl",
+   "RUN/claims/C.jsonl",
+   "RUN/claims/B.jsonl"
+  ]
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/D1_REPRODUCTION_KIT_2026-12-13.tar.gz": {
+  "size": 3207833,
+  "members": 171,
+  "same": 171,
+  "diff": 0,
+  "missing": 0,
+  "examples": []
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_after_pass_B_2026-12-13.tar.gz": {
+  "size": 2074836,
+  "members": 26,
+  "same": 0,
+  "diff": 0,
+  "missing": 26,
+  "examples": [
+   "RUN/records/B.jsonl",
+   "RUN/records/A.jsonl",
+   "RUN/claims/B.jsonl",
+   "RUN/claims/A.jsonl",
+   "RUN/environment.json",
+   "RUN/log.jsonl"
+  ]
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_after_pass_C_2026-12-13.tar.gz": {
+  "size": 2757023,
+  "members": 43,
+  "same": 0,
+  "diff": 0,
+  "missing": 43,
+  "examples": [
+   "RUN/records/C.jsonl",
+   "RUN/records/B.jsonl",
+   "RUN/records/A.jsonl",
+   "RUN/claims/C.jsonl",
+   "RUN/claims/B.jsonl",
+   "RUN/claims/A.jsonl"
+  ]
+ },
+ "torus_paper/review_2026-12-11/semantic_verification/cohort_protocol/production/archive_final_after_aggregation_2026-12-13.tar.gz": {
+  "size": 5200505,
+  "members": 64,
+  "same": 1,
+  "diff": 0,
+  "missing": 63,
+  "examples": [
+   "RUN/records/C.jsonl",
+   "RUN/records/B.jsonl",
+   "RUN/records/D.jsonl",
+   "RUN/records/A.jsonl",
+   "RUN/aggregation/CHECK.json",
+   "RUN/aggregation/AGGREGATION_OUTPUT.json"
+  ]
+ }
+}
