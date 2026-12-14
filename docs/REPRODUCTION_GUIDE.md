@@ -1,8 +1,8 @@
 # Detailed reproduction guide: *From prediction gain to measurement choice in budget-one metabolite reconstruction*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-This guide is part of package version 1.19.1. It documents every study's computation, file roles and replay
-commands in detail. Start with `README.md`, which explains what the paper's numbers rest on and runs the checks with
+This guide is part of package version 1.19.2. It documents every study's computation, file roles and replay
+commands in detail. Start with `README.md` at the repository root, which explains what the paper's numbers rest on and runs the checks with
 one command (`reproduce.py`). Section numbers in this guide are its own. Section numbers in parentheses, such as
 (§3.1), refer to manuscript version 1.19. Version 1.19 changes two phrases in the Discussion of version 1.18 and
 no number or section number.
@@ -12,14 +12,23 @@ Manuscript version 1.15 stopped reporting the results recorded on an earlier arc
 Version 1.18 moved two of the post hoc analyses, and the full benchmark-sensitivity and loss-excess calculations,
 from §4.5 to S1 Appendix S1.5; §14 of this guide says which.
 
-This package contains every protocol, script, frozen record and saved result that the manuscript's numbers rest on. It
-also includes the scripts needed to recompute those numbers, and nothing else. Every file sits at the same relative path
-it had in the research repository, [Anas-Enoch/Pathway_Identifiability](https://github.com/Anas-Enoch/Pathway_Identifiability),
-because the scripts hard-code those paths and check many inputs by SHA-256. `MANIFEST.csv` gives each file's role,
-SHA-256 and source commit. `SHA256SUMS.txt` verifies every package file except itself and the two repository
-metadata files, `CITATION.cff` and `.gitignore`.
+**Where things are.** Since package version 1.19.2 the repository has three folders. `study_files/` holds the
+study files; this guide calls it the *package root*, and every command below runs from there (`cd study_files`).
+`checks/` holds the four scripts that check saved results (`paper_number_check_v0.1.py`,
+`h_result_check.py` and the two review checks of §14.1) with the review checks' saved outputs; from the package root
+they run as `python3 -I -B ../checks/SCRIPT …`. This guide is in `docs/`. `reproduce.py`, `MANIFEST.csv` and
+`SHA256SUMS.txt` are at the repository root, and the two hash lists give every path from there. File names in this
+guide without a folder are relative to the package root.
 
-> **Do not move or rename files.** Several scripts refuse to run when a pinned input has a different hash or path.
+This package contains every protocol, script, frozen record and saved result that the manuscript's numbers rest on. It
+also includes the scripts needed to recompute those numbers, and nothing else. Every study file sits in `study_files/`
+at the same relative path it had in the research repository, [Anas-Enoch/Pathway_Identifiability](https://github.com/Anas-Enoch/Pathway_Identifiability),
+because the scripts hard-code those paths and check many inputs by SHA-256. `MANIFEST.csv` gives each file's role,
+SHA-256 and source commit. `SHA256SUMS.txt` verifies every package file except itself and the three repository
+metadata files, `CITATION.cff`, `.gitignore` and `.gitattributes`.
+
+> **Do not move or rename files inside `study_files/`.** Several scripts refuse to run when a pinned input has a
+> different hash or path.
 
 ---
 
@@ -59,7 +68,8 @@ metadata files, `CITATION.cff` and `.gitignore`.
 Start with Level A:
 
 ```bash
-python3 -I -B paper_number_check_v0.1.py .
+cd study_files
+python3 -I -B ../checks/paper_number_check_v0.1.py .
 ```
 
 It prints each manuscript value next to the value recomputed from the saved file, with OK or MISMATCH. The script
@@ -91,7 +101,7 @@ pandas is needed only to read the CDC XPT files. All scripts use `python3 -I` (i
 ### 2.2 Public NHANES files (not redistributed here)
 
 The NHANES scripts use the CDC public-release XPT files. Put the files required for each replay in a directory named
-`nhanes_data` next to the package folder, using the exact names below. Run the examples from the working copy’s
+`nhanes_data` next to the package folder (for `study_files/` itself, at the repository root), using the exact names below. Run the examples from the working copy’s
 package root so that `../nhanes_data` resolves to that directory. The development-only diagnostics in §12 use
 that sibling directory directly.
 
@@ -687,7 +697,7 @@ The planning record `NHANES_VALUE_TRANSPORT_E1_PLANNING_v0.1.md` describes the b
 **Check the saved evaluation.**
 
 ```bash
-python3 -I -B h_result_check.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json \
+python3 -I -B ../checks/h_result_check.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json \
     NHANES_FA_ADJACENT_CYCLE_H_AUTHORISATION.json NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json .
 ```
 
@@ -757,8 +767,8 @@ changed to add them.
 
 | Script | Output | Computes |
 |---|---|---|
-| `reviewer_validity_checks_v0.1.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json NEW.json` | `REVIEWER_VALIDITY_CHECKS_v0.1.json` | **Fixed choice versus the average candidate (§4.5; S1 Appendix S1.4).** The mean of a block's nine saved 2013–14 candidate gains is the expected gain of a uniformly random choice. The fixed-minus-average difference is one ninth of the sum of the block's eight saved fixed-choice-versus-alternative contrasts. Its conservative standard error is one ninth of the sum of their saved standard errors, an upper bound for the linearised estimator. Equal-block means: 18.37% against 7.04%, difference 11.33 points, conservative 95% interval 7.51 to 15.15 (`t`, 15 df). **Fixed-pair power bound (§2.3; S1 Appendix S1.3).** Checks the boundary-population algebra and recomputes the Neyman–Pearson power at a 2% gap and ν = 389 by two quadrature routes: 0.0741555. |
-| `nhanes_simple_rule_and_residual_checks_v0.1.py . NEW.json` | `NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json` | Reads `nhanes_fa_stab_out/dev_fit.json` (the saved 2011–12 covariance of the 29 analytes and the G1 picks), `nhanes_fa_blocks_v0.4.json` and the 2013–14 result. **Simple selection rules (§4.5; S1 Appendix S1.4).** Six rules each pick one candidate per block from the 2011–12 covariance and are scored with the saved 2013–14 gains. The closest target-blind rule reaches 14.51%, 79% of G1's 18.37%; the difference is 3.86 points, conservative 95% interval 2.70 to 5.02, and arises in blocks 3 and 5 only. **Candidate residual dependence (§5; S1 Appendix S1.4).** Absolute residual correlations among a block's nine candidates after linear adjustment for the ten observed analytes: block medians 0.115 to 0.189, block maxima 0.575 to 0.640. The G1-R populations set these to zero. **Target roles (§4.2; S1 Appendix S1.4).** The 50 target positions cover 28 of the 29 analytes. |
+| `../checks/reviewer_validity_checks_v0.1.py NHANES_FA_ADJACENT_CYCLE_H_RESULT.json NEW.json` | `../checks/REVIEWER_VALIDITY_CHECKS_v0.1.json` | **Fixed choice versus the average candidate (§4.5; S1 Appendix S1.4).** The mean of a block's nine saved 2013–14 candidate gains is the expected gain of a uniformly random choice. The fixed-minus-average difference is one ninth of the sum of the block's eight saved fixed-choice-versus-alternative contrasts. Its conservative standard error is one ninth of the sum of their saved standard errors, an upper bound for the linearised estimator. Equal-block means: 18.37% against 7.04%, difference 11.33 points, conservative 95% interval 7.51 to 15.15 (`t`, 15 df). **Fixed-pair power bound (§2.3; S1 Appendix S1.3).** Checks the boundary-population algebra and recomputes the Neyman–Pearson power at a 2% gap and ν = 389 by two quadrature routes: 0.0741555. |
+| `../checks/nhanes_simple_rule_and_residual_checks_v0.1.py . NEW.json` | `../checks/NHANES_SIMPLE_RULE_AND_RESIDUAL_CHECKS_v0.1.json` | Reads `nhanes_fa_stab_out/dev_fit.json` (the saved 2011–12 covariance of the 29 analytes and the G1 picks), `nhanes_fa_blocks_v0.4.json` and the 2013–14 result. **Simple selection rules (§4.5; S1 Appendix S1.4).** Six rules each pick one candidate per block from the 2011–12 covariance and are scored with the saved 2013–14 gains. The closest target-blind rule reaches 14.51%, 79% of G1's 18.37%; the difference is 3.86 points, conservative 95% interval 2.70 to 5.02, and arises in blocks 3 and 5 only. **Candidate residual dependence (§5; S1 Appendix S1.4).** Absolute residual correlations among a block's nine candidates after linear adjustment for the ten observed analytes: block medians 0.115 to 0.189, block maxima 0.575 to 0.640. The G1-R populations set these to zero. **Target roles (§4.2; S1 Appendix S1.4).** The 50 target positions cover 28 of the 29 analytes. |
 
 `reproduce.py verify` runs both scripts with the output directed to a temporary directory, compares each new output
 with the saved one and compares 15 printed figures with the new outputs. The saved output of the first script
@@ -827,7 +837,7 @@ author's records.
 - The five hash-only inputs came from the author's files. Each was checked against the full SHA-256 recorded by the
   script that hashes it.
 
-**Checks.**
+**Checks** (run in the flat layout of that version, before `study_files/`, `checks/` and `docs/` existed).
 1. `sha256sum -c SHA256SUMS.txt`: all files OK.
 2. `python3 -I -B paper_number_check_v0.1.py .`: 49 checks, 0 mismatches.
 3. `h_result_check.py` on the 2013–14 result: every chain, design, interval, block, E2 and E3 line OK.
@@ -855,6 +865,11 @@ of the five blocks (from `per_block[*].inference.picks` of the saved development
 disagreements among 50 within-block refit pairs recorded for 2013–14, this is the evidence for the manuscript's
 statement that G1's pick did not vary across refits within either cycle. The saved 2013–14 record holds counts only;
 it does not show which candidates the 2013–14 refits selected.
+
+Package v1.19.2 reorganises the repository into `study_files/`, `checks/` and `docs/`. Every file kept its bytes;
+only its location changed, and `study_files/` keeps the relative paths the scripts expect. `reproduce.py`, this
+guide, `README.md`, `LICENSE.md`, `CITATION.cff` and the hash lists were updated for the new locations, and two
+files were added: `study_files/README.md`, an index of the study files, and `docs/CHANGELOG.md`.
 
 Package v1.19.1 adds `.gitattributes` (`* -text`), so that Git never converts line endings. A checkout with
 `core.autocrlf=true` previously changed 106 of the 116 hashed files. No script, record or saved result changed.

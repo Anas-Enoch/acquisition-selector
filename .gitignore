@@ -3,13 +3,15 @@
 *.XPT
 DATA/
 *_participants.csv
-nhanes_fa_stab_out/dev_rows.npy
-nhanes_fa_stab_out/dev_ids.json
-nhanes_fa_stab_out/parts/
+**/nhanes_fa_stab_out/dev_rows.npy
+**/nhanes_fa_stab_out/dev_ids.json
+**/nhanes_fa_stab_out/parts/
+# Public CDC files for the NHANES replays (docs/REPRODUCTION_GUIDE.md §2.2)
+nhanes_data/
 # Local re-run outputs and Python caches
 NEW*.json
-g1r_out/replicates.jsonl
+**/g1r_out/replicates.jsonl
 __pycache__/
 .venv/
-# Output of the replay commands in README.md
+# Output of the replay commands in docs/REPRODUCTION_GUIDE.md
 replay_*

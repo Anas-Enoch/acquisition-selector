@@ -17,9 +17,15 @@ Section labels follow manuscript version 1.19, which numbers its sections as ver
 versions 1.12 to 1.14 only (results recorded on an earlier study-record archive, removed in version 1.15); their saved
 records are still in the package and are still checked.
 
-No step reads participant-level data, downloads anything or modifies this package. Replay copies only the files
-listed in SHA256SUMS.txt and MANIFEST.csv into a temporary directory and runs there. The exit status is 0 only if every
-check passes. This script is not part of the frozen analyses; it calls them unchanged.
+Layout. study_files/ holds the study files at the relative paths the frozen scripts expect; this script runs them
+with study_files/ as the working directory. checks/ holds the four scripts that check saved results and the saved
+outputs of the two review checks. SHA256SUMS.txt and MANIFEST.csv at the repository root list every file by its path
+from the root.
+
+No step reads participant-level data, downloads anything or modifies this package. Replay copies only the files of
+study_files/ that SHA256SUMS.txt and MANIFEST.csv list into a temporary directory, at their paths relative to
+study_files/, and runs there. The exit status is 0 only if every check passes. This script is not part of the frozen
+analyses; it calls them unchanged.
 """
 from __future__ import annotations
 
@@ -39,8 +45,11 @@ import tempfile
 import time
 from pathlib import Path
 
-PKG = Path(__file__).resolve().parent
-VERSION = "1.2.0"
+ROOT = Path(__file__).resolve().parent
+PKG = ROOT / "study_files"        # the study files; the frozen scripts run with this as working directory
+CHECKS = ROOT / "checks"          # scripts that check saved results, and the saved review-check outputs
+STUDY_PREFIX = "study_files/"
+VERSION = "1.3.0"
 RESULTS: list[dict] = []
 
 
@@ -84,33 +93,34 @@ def environment() -> dict:
 # Level A: saved outputs only
 # ----------------------------------------------------------------------------------------------------------------------
 def package_files() -> list[str]:
-    """Files that make up the package: every path in SHA256SUMS.txt and MANIFEST.csv, plus those two files."""
+    """Files that make up the package, by path from the repository root: every path in SHA256SUMS.txt and
+    MANIFEST.csv, plus those two files."""
     paths = {"SHA256SUMS.txt", "MANIFEST.csv"}
-    for line in (PKG / "SHA256SUMS.txt").read_text().splitlines():
+    for line in (ROOT / "SHA256SUMS.txt").read_text().splitlines():
         if line.strip():
             paths.add(line.split(None, 1)[1].lstrip("*").strip())
-    with open(PKG / "MANIFEST.csv", newline="") as fh:
+    with open(ROOT / "MANIFEST.csv", newline="") as fh:
         paths.update(row["path"] for row in csv.DictReader(fh))
     return sorted(paths)
 
 
 def check_hashes() -> bool:
     bad, n = [], 0
-    for line in (PKG / "SHA256SUMS.txt").read_text().splitlines():
+    for line in (ROOT / "SHA256SUMS.txt").read_text().splitlines():
         if not line.strip():
             continue
         digest, name = line.split(None, 1)
         name = name.lstrip("*").strip()
         n += 1
-        p = PKG / name
+        p = ROOT / name
         if not p.is_file() or sha(p) != digest:
             bad.append(name)
     ok1 = record("A", "SHA256SUMS.txt", not bad, f"{n - len(bad)} of {n} files match" + (f"; differ or missing: {bad[:5]}" if bad else ""))
     mbad, m = [], 0
-    with open(PKG / "MANIFEST.csv", newline="") as fh:
+    with open(ROOT / "MANIFEST.csv", newline="") as fh:
         for row in csv.DictReader(fh):
             m += 1
-            p = PKG / row["path"]
+            p = ROOT / row["path"]
             if not p.is_file() or sha(p) != row["sha256"]:
                 mbad.append(row["path"])
     ok2 = record("A", "MANIFEST.csv", not mbad, f"{m - len(mbad)} of {m} listed hashes match" + (f"; differ or missing: {mbad[:5]}" if mbad else ""))
@@ -122,7 +132,7 @@ LEGACY_NUMBER_CHECKS = ("G1 minus RIG mean", "Gate 3A refit agreement")
 
 
 def check_paper_numbers() -> bool:
-    code, out = run(["paper_number_check_v0.1.py", "."], PKG)
+    code, out = run([str(CHECKS / "paper_number_check_v0.1.py"), "."], PKG)
     last = [l for l in out.splitlines() if l.strip()][-1:] or [""]
     mism = sum(1 for l in out.splitlines() if l.startswith("MISMATCH"))
     legacy = sum(1 for l in out.splitlines() if any(tag in l for tag in LEGACY_NUMBER_CHECKS))
@@ -132,7 +142,7 @@ def check_paper_numbers() -> bool:
 
 
 def check_h_result() -> bool:
-    code, out = run(["h_result_check.py", "NHANES_FA_ADJACENT_CYCLE_H_RESULT.json",
+    code, out = run([str(CHECKS / "h_result_check.py"), "NHANES_FA_ADJACENT_CYCLE_H_RESULT.json",
                      "NHANES_FA_ADJACENT_CYCLE_H_AUTHORISATION.json", "NHANES_FA_ADJACENT_CYCLE_H_ATTEMPT.json", "."], PKG)
     ok_n = sum(1 for l in out.splitlines() if re.search(r"\bOK\b", l))
     mm_n = sum(1 for l in out.splitlines() if "MISMATCH" in l)
@@ -305,13 +315,13 @@ def check_review_response_numbers() -> bool:
         ok, new = True, {}
         for script, args, saved in jobs:
             out = tmp / saved
-            code, log = run([script, *args, str(out)], PKG)
+            code, log = run([str(CHECKS / script), *args, str(out)], PKG)
             if code != 0 or not out.is_file():
                 print(log[-600:])
                 ok &= record("A", script, False, "did not run")
                 continue
             # "input" holds the absolute path the script was given, which differs between machines.
-            same, msg = compare_json(PKG / saved, out, extra_ignored=frozenset({"input"}))
+            same, msg = compare_json(CHECKS / saved, out, extra_ignored=frozenset({"input"}))
             ok &= record("A", f"{script} -> {saved}", same, msg)
             new[saved] = json.loads(out.read_text())
         if len(new) < len(jobs):
@@ -443,12 +453,17 @@ def compare_json(saved: Path, new: Path, extra_ignored: frozenset = frozenset())
 
 
 def make_copy(base: Path, name: str) -> Path:
+    """Copy the listed study files into base/name at their paths relative to study_files/, so that the frozen
+    scripts find every input where they expect it."""
     dest = base / name
     for rel in package_files():
-        src = PKG / rel
+        if not rel.startswith(STUDY_PREFIX):
+            continue
+        src = ROOT / rel
         if src.is_file():
-            (dest / rel).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src, dest / rel)
+            target = dest / rel[len(STUDY_PREFIX):]
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, target)
     return dest
 
 
@@ -529,7 +544,7 @@ def step_g1r(base: Path) -> bool:
     for f in ("g1r_out/integrity.json", "g1r_out/g1r_result.json"):
         same, msg = compare_json(PKG / f, w / f)
         ok &= record("B", f"  {f}", same, msg)
-    code, out = run(["paper_number_check_v0.1.py", "."], w)
+    code, out = run([str(CHECKS / "paper_number_check_v0.1.py"), "."], w)
     last = [l for l in out.splitlines() if l.strip()][-1:] or [""]
     ok &= record("B", "  paper_number_check on the re-analysed outputs", code == 0 and "0 mismatches" in last[0], last[0].strip())
     return ok
