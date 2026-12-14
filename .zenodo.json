@@ -1,0 +1,38 @@
+{
+  "title": "Reproduction package: Sensitivity of discovery calls to kinetic fit choice in the AutoDRY yeast screen",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "creators": [
+    {
+      "name": "Enoch, Anas",
+      "affiliation": "Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco",
+      "orcid": "0009-0000-2920-622X"
+    }
+  ],
+  "description": "Code, frozen protocols, result tables, logs and SHA-256 manifests for a computational reanalysis of the public AutoDRY yeast autophagy screen: how sensitive the screen's hit calls are to the choice of kinetic fit. The package is the directory autodry/ of branch autodry of github.com/Anas-Enoch/acquisition-selector. It includes a runner that reruns the separate implementation from the Dryad workbook without editing any archived script (autodry/reproduce/). All computation was executed by AI tools under the author's direction; none of it is independent human replication (autodry/README.md, section 2).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "AutoDRY",
+    "Saccharomyces cerevisiae",
+    "kinetic curve fitting",
+    "hit calling",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.cfxpnvxdh",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41556-025-01837-0",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Licences (autodry/LICENSE.md): project-authored code (*.py, *.R) under the MIT License; protocols, records, logs, result tables, figures and documentation under CC BY 4.0; extracts of the AutoDRY Dryad deposit under the deposit's CC0 waiver. Zenodo records one licence per deposit; CC BY 4.0 is given here because it covers most files."
+}

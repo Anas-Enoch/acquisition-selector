@@ -1,13 +1,15 @@
 # Reproduction package: *Sensitivity of discovery calls to kinetic fit choice in the AutoDRY yeast screen*
 
 Author: Anas Enoch, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.
-Package prepared 8 December 2026. The manuscript itself is not part of this package.
+Version 1.0.0, 14 December 2026. The manuscript itself is not part of this package.
 
-This directory is self-contained. Nothing outside `autodry/` belongs to it.
+This directory is self-contained. Nothing outside `autodry/` belongs to it, except `.zenodo.json` at the root of the
+branch, which holds the archive metadata.
 
-> **Release candidate 1.0.0-rc1, not released.** No tag, release or DOI exists. The package holds the separate
-> recomputation of 7–8 December 2026 in full and nine archives of the primary analysis. The archived compute release
-> (180 MB) is not in the repository. Two reported checks cannot be traced from this package. See [Known gaps](#6-known-gaps).
+> **Version 1.0.0, not yet tagged or archived.** No tag, GitHub release or DOI exists. The package holds the separate
+> recomputation of 7–8 December 2026 in full, a runner that reruns it from the Dryad workbook (section 5), and nine
+> archives of the primary analysis. The archived compute release (180 MB) and its two supplements are not in the
+> repository. Two reported checks cannot be traced from this package. See [Known gaps](#6-known-gaps).
 
 ---
 
@@ -31,6 +33,7 @@ human replication. `EVIDENCE_STATUS.md` gives the status of every analysis repor
 | `recomputation_21/` | Claude (Fable 5.2) | Separate implementation, written without access to the archived analysis code |
 | `median_tie/` | Claude (Fable 5.2) | Separate implementation |
 | `final_qualification/` | Claude (Fable 5.2) | Separate implementation |
+| `reproduce/` and its replay record | Claude (Opus 5.5) | Runner and fresh-environment replay of the separate implementation |
 
 The separate implementation had read the manuscript drafts, the audit records and the original AutoDRY scripts.
 It did not read the archived analysis code or its output tables until the recomputation was finished, with one exception
@@ -49,11 +52,12 @@ final_qualification/       perturbation means, extended domain, cohort, second b
   PROTOCOL_FINAL_QUALIFICATION_FROZEN.md
   code/  logs/  out/  outB/  wellsB/
 supporting_information/    S1–S4 Tables and S1 File, with the script that builds them
-figures/                   Figs 1–4 (TIFF, 300 dpi, and PDF masters), make_figs.py and its small source tables
+figures/                   Figs 1–4 (TIFF, 300 dpi; PDF masters for Figs 1–3), their two scripts and small source tables
+reproduce/                 integrity check, runner, difference diagnosis, environment records, replay record
 EVIDENCE_STATUS.md         status of every reported analysis
 FINAL_CLAIM_EVIDENCE_MATRIX.csv
-RELEASE_NOTES.md  ZENODO_METADATA_DRAFT.json
-MANIFEST.csv  SHA256SUMS.txt  requirements.txt  CITATION.cff  LICENSE.md
+RELEASE_NOTES.md  MANIFEST.csv  SHA256SUMS.txt  requirements.txt  CITATION.cff
+LICENSE.md  LICENSE_MIT.txt  LICENSE_CC_BY_4.0.txt
 ```
 
 The three extracted directories are the contents of the matching archives in `archives/`, file for file. Each keeps
@@ -64,50 +68,89 @@ its own `MANIFEST.txt`.
 The input is `Data_File_S2.xlsx` from the AutoDRY Dryad deposit, 52,670,822 bytes, SHA-256
 `a016f8b36468dba0a737fcf7e485a63918338d4dad49a0ef2481419a37dfb240`. It is not redistributed here.
 `recomputation_21/wells/` and `final_qualification/wellsB/` hold small extracts for the wells analysed.
+(`recomputation_21/S2.sha256` records the path of the copy used on 7 December 2026; the runner checks the hash itself.)
 
 `recomputation_21/code/s2_map.py` converts the workbook to one CSV per sheet. All other scripts read those CSV files.
 
-## 5. Running the scripts
+## 5. Checking and rerunning
 
-The scripts are archived exactly as they were run, so that they match their logs and manifests. Two consequences:
+### 5.1 Integrity
 
-- Several scripts load one another by the absolute path `/home/claude/p3/code/`. To rerun, place the union of the
-  three `code/` directories there, or edit those lines.
-- Inputs and outputs are passed as arguments. The header of each script gives its usage line.
+```
+python3 -I autodry/reproduce/verify_integrity.py
+```
 
-Order of execution, with `S2CSV` the directory written by `s2_map.py`:
+checks every file against `SHA256SUMS.txt` with Python alone and reports files that are missing, changed or not listed.
+`.gitattributes` at the root of the branch stops Git from converting line endings, so the check also holds for clones
+made with `core.autocrlf=true`.
+
+### 5.2 Environments
+
+- Python 3.13 with `requirements.txt` (exact versions; `reproduce/python-freeze.txt` lists every package of the replay).
+- R 4.3.3 with minpack.lm 1.2-4 and sicegar 0.2.4: `reproduce/environment-r.yml` (conda-forge), with sicegar installed
+  from <https://github.com/cran/sicegar>, tag 0.2.4, as the frozen protocol names it. `reproduce/r-env-explicit-linux-64.txt`
+  pins every package of the replay's R environment by URL and MD5.
+- Figures use Liberation Sans (metric-compatible with Arial).
+
+### 5.3 The runner
+
+The scripts are archived exactly as they were run, so that they match their logs, their `MANIFEST.txt` files and their
+archives. They load one another from `/home/claude/p3/code` and use `/tmp/_a09_scratch`. Do not edit them; run
+
+```
+python3 -I autodry/reproduce/run_pipeline.py --xlsx Data_File_S2.xlsx --work /some/new/dir \
+        --rscript /path/to/Rscript --python /path/to/python3
+```
+
+The runner checks the workbook's hash, copies the scripts into the work directory, replaces the two path prefixes in the
+copies only (each replacement is listed in `staging.csv`), runs every step in the recorded order and compares every output
+and every log with the archived file of the same name. It writes nothing into the package. Logs are compared after
+removing elapsed-time lines. Results: `comparison.csv` and `SUMMARY.txt` in the work directory.
+`reproduce/diagnose_differences.py WORKDIR` explains the outputs that are not byte-identical.
 
 | Step | Script | Writes |
 |---|---|---|
+| Workbook to CSV | `s2_map.py` | one CSV per sheet |
 | Global checks and well export | `a01_global_checks_and_export.py` | `wells/` |
-| Recovery of deposited fits, sicegar refits, reruns of the original call | `a02_fits.R` | `out/fits_R*.csv`, `out/curves_R*.csv` |
+| Recovery of deposited fits, sicegar refits, reruns of the original call | `a02_fits.R` | `out/fits_R.csv`, `out/curves_R.csv` |
 | Own model, 61 starts | `a03_python_fits.py` | `out/candidates.csv` |
+| sicegar polishing of the Python candidates | `a02_fits.R` with `candidates.csv` | `out/fits_R_with_python.csv`, `out/curves_R_with_python.csv` |
+| Median probes | `a04`, `a05` | `out/median_cells.csv` |
 | Scoring and frozen checks | `a06_score.py` | `out/evidence_table.csv` and two more |
-| Post hoc: solver behaviour, expanded interval | `a07`–`a11` | `out/posthoc_*.csv` |
-| Tie rules | `a14`, `a16` | `median_tie/` |
+| Post hoc: solver behaviour, expanded interval, audit figure | `a07`–`a11`, `a13` | `out/posthoc_*.csv`, `out/per_well_audit_figure.png` |
+| Tie rules | `a14`–`a16` | `median_tie/` |
 | Domain evidence, extended domain | `a17`, `a18`, `a19` | `final_qualification/out/` |
+| Compiled-model check | `b00` | log |
 | Cohort, threshold, asymptotic test | `b01` | `outB/lr_asymptotic.csv` |
-| Bootstrap, second run | `b02` | `outB/bootstrap_*.csv` |
-| Constrained rescoring and comparison | `b03`–`b06` | `outB/` |
+| Bootstrap, second run (only with `--with-bootstrap`) | `b02` | `outB/bootstrap_*_shard*.csv` |
+| Cohort export, constrained descriptors and rescoring, comparison, report | `b03`–`b06`, `c01` | `outB/`, `wellsB/`, report |
+| Supporting information | `supporting_information/make_si.py` | S1–S4 Tables, S1 File |
+| Figures | `figures/make_figs.py` (Figs 1–3), `figures/make_fig4_r2.py` (Fig 4) | TIFF files |
 
-Versions used: Python 3.13.18 with the packages in `requirements.txt`; R 4.3.3 with sicegar 0.2.4 and minpack.lm 1.2-4.
-The bootstrap takes about 35 minutes per threshold on two cores. Everything else takes seconds to minutes.
+Without `--with-bootstrap` the archived bootstrap results are copied in as inputs of the later steps; the bootstrap takes
+about 35 minutes per threshold on two cores. `out/evidence_table_full.csv`, `out/evidence_table.md` and the a12 summary
+log were written by code that is not in the package; the runner copies `evidence_table_full.csv` in, because `make_si.py`
+reads it. `make_figs.py` also writes the Fig 4 of 1.0.0-rc1, which the Fig 4 of `make_fig4_r2.py` replaces.
 
-**Figures.** `python3 figures/make_figs.py <output directory>` rebuilds Figs 1–4 from files inside this package and
-needs no path edits. On 8 December 2026 it reproduced the four TIFF files byte for byte in the originating environment.
-Figure text uses Liberation Sans, which has the metrics of Arial.
+### 5.4 Replay of 14 December 2026
 
-**Checked when this package was built.** In the originating environment, `a06_score.py` regenerated
-`evidence_table.csv`, `descriptor_detail.csv` and `all_candidates_scored.csv` byte for byte. The archives match the
-SHA-256 values cited for them. No script was rerun in a fresh environment.
+See `reproduce/replay_2026-12-14/`.
 
 ## 6. Known gaps
 
-1. **The archived compute release is not in the repository.** `Paper_III_reproducibility_v0.6.zip` is 179,532,241
-   bytes, SHA-256 `39220eaca6fb2f99019e6c1e1879803cad055d6f9be8d17c222591546ab25156`. GitHub does not accept files
-   above 100 MB, and the archive bundles the two Dryad workbooks and the original R code. Its README, its human
-   verification checklist and its checksum file are in `release_v0.6_records/`. Its evidence-only companion,
-   `Paper_III_v0.6_review_evidence.zip`, is in `archives/`.
+1. **The archived compute release and its two supplements are not in the repository.**
+
+   | Archive | Bytes | SHA-256 |
+   |---|---|---|
+   | `Paper_III_reproducibility_v0.6.zip`, compute release | 179,532,241 | `39220eaca6fb2f99019e6c1e1879803cad055d6f9be8d17c222591546ab25156` |
+   | `Paper_III_reproducibility_v0.7_trackA_supplement.zip`, 18-ranking and 17-case analyses | 45,896,218 | `16b5facf35d20c3a69275b168890b31b97b3a06f7f0f127f855f7ea443a30aa6` |
+   | `Paper_III_reproducibility_v0.8_clean_replay.zip`, same-environment replay of v0.7 | 392,542 | `fe3aabe082a88df131c4cfc649935128d5c5ca5678a40fa84c69bd583f1561de` |
+
+   GitHub does not accept files above 100 MB, and v0.6 bundles the two Dryad workbooks and the original R code. Its
+   README, its human verification checklist and its checksum file are in `release_v0.6_records/`. Its evidence-only
+   companion, `Paper_III_v0.6_review_evidence.zip`, is in `archives/`. Supplements v0.7 and v0.8 name the package
+   1.0.0-rc1 as their prerequisite: the zip with SHA-256 `a04f7b1ccc12a69f2fed5473e2122c508f4e2940872382f36dc14e52097313a4`
+   (31,711,990 bytes). Its files are those of `autodry/` at commit `901bd9c` of this branch.
 2. **Two checks cannot be traced from this package:** the equal-budget rerun with the tied-candidate check, and the
    calibration simulations of the conditional test. Their records are in the compute release or in later check
    records that are not here.
@@ -115,13 +158,17 @@ SHA-256 values cited for them. No script was rerun in a fresh environment.
    counts are not. The annotation audit is here for the map set sizes; the count of 337 of 390 directional terms is
    not. The TORC1 results and rankings are here; the R script that produced them is in the compute release.
 4. The record of the earlier 199-replicate bootstrap check is not here.
-5. There is no one-command rerun of the analysis. See section 5. The figure script is self-contained.
-6. **Independent human verification has not been done.** `release_v0.6_records/HUMAN_VERIFICATION.md` is the
+5. `out/evidence_table_full.csv`, `out/evidence_table.md` and the a12 summary log have no script in the package.
+6. The submitted S1 File adds a cross-reference block to the S1 File in `supporting_information/`, which is the file
+   that `make_si.py` writes.
+7. **Independent human verification has not been done.** `release_v0.6_records/HUMAN_VERIFICATION.md` is the
    checklist written for it. Every check recorded in this package was run by an AI tool.
 
-`FINAL_CLAIM_EVIDENCE_MATRIX.csv` marks each claim with the file that supports it, or with "not in this package".
+`FINAL_CLAIM_EVIDENCE_MATRIX.csv` marks each claim with the file that supports it and says where that file is: in this
+package, in an archive, in a supplement, or in the submission folder.
 
 ## 7. Licences
 
-See `LICENSE.md`. In short: code under MIT, records and result tables under CC BY 4.0, extracts of the AutoDRY
-deposit under the deposit's own terms. `MANIFEST.csv` gives the licence of every file.
+See `LICENSE.md`. The author confirmed the terms on 14 December 2026: code under MIT, records and result tables under
+CC BY 4.0, extracts of the AutoDRY deposit under the deposit's own terms (CC0). `MANIFEST.csv` gives the licence of
+every file.

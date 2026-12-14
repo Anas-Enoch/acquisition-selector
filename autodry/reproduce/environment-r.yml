@@ -1,0 +1,15 @@
+# R environment of the replay of 14 December 2026 (conda-forge, linux-64). Create it with
+#   micromamba create -f environment-r.yml -p ./autodry-r     (or conda env create -f environment-r.yml)
+# then install sicegar 0.2.4 from the CRAN mirror on GitHub, which is the source named in the frozen protocol:
+#   git clone https://github.com/cran/sicegar && git -C sicegar checkout 0.2.4 && ./autodry-r/bin/R CMD INSTALL sicegar
+# (tag 0.2.4 is commit 03de5477d549237f930cd4cbe99414149331b4db). r-env-explicit-linux-64.txt pins every package
+# of that environment by URL and MD5 for an exact rebuild on linux-64.
+name: autodry-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.3.3
+  - r-minpack.lm=1.2_4
+  - r-dplyr=1.1.4
+  - r-ggplot2=3.5.2
+  - r-fbasics=4041.97
