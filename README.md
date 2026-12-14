@@ -14,7 +14,7 @@ The manuscript itself is not in this repository.
 | Folder | What it is |
 |---|---|
 | [`torus/`](torus/) | **The reproduction package the paper cites, version 2.0.0.** Code, frozen specifications, per-model records and the checks that trace each reported number to its source. Start with [`torus/README.md`](torus/README.md). |
-| [`torus_addendum_2026-12-14/`](torus_addendum_2026-12-14/) | **Records added after the release, and a dated erratum** to the package's text. Start with [`torus_addendum_2026-12-14/README.md`](torus_addendum_2026-12-14/README.md). |
+| [`torus_addendum_2026-12-14/`](torus_addendum_2026-12-14/) | **Records added after the release, three lost code states rebuilt byte for byte, and a dated erratum** to the package's text. Start with [`torus_addendum_2026-12-14/README.md`](torus_addendum_2026-12-14/README.md). |
 
 The package is frozen: nothing in `torus/` changes after release, so the SHA-256 printed in the paper keeps
 identifying it. Corrections and later records go beside it, in the addendum.
@@ -55,7 +55,7 @@ sha256sum -c SHA256SUMS.txt                     # macOS: shasum -a 256 -c SHA256
 | Outcome | Checks | Why |
 |---|---|---|
 | **PASS** | 2 | `package`: all 3,066 files match their hashes. `v120_records`: the record-level checks of version 1.2.0 (SBML checksums, census figures, v4.4-derived records, BM2-B and BM3 endpoints). |
-| **FAIL** | 1 | `manifests`: 11 freeze-record lines name code and specification states that were not kept. The failure is expected and documented. |
+| **FAIL** | 1 | `manifests`: 11 freeze-record lines name code and specification states that were not kept. The failure is expected and documented. Three of the 11 have since been rebuilt byte for byte; see the addendum. |
 | **SKIPPED** | 6 | Five checks read the manuscript text, which is not distributed. One needs the D13 reviewer's results file, which is withheld. |
 
 [`torus/README.md`](torus/README.md) Section 8 lists every outcome when the package was built. It also gives the
@@ -81,6 +81,11 @@ give them.
 - **11 code and specification states were not kept.** They are engine versions v2 to v4.2, three working versions of
   `ode_scaling.py`, and one state of its specification. A search of the author's Mac on 14 December 2026 did not find
   them ([`torus_addendum_2026-12-14/SEARCH_RECORD.md`](torus_addendum_2026-12-14/SEARCH_RECORD.md)).
+  - **Three have since been rebuilt byte for byte:** engines v4.1 and v4.2, and `ode_scaling.py` v0.3. Each is
+    derived from a later packaged version, and each one's SHA-256 equals its freeze-record hash
+    ([recovery record](torus_addendum_2026-12-14/files/torus_paper/review_2026-12-14_addendum/recovered/RECOVERY_RECORD.md)).
+  - **Eight remain lost:** engine versions v2, v3, v3.1, v3.2 and v4, the two v0.2 states of `ode_scaling.py`, and
+    the specification state.
 - **BM2-B amendment 3 has no surviving specification or freeze record.** See erratum E1.4.
 - **No third party has executed this package.** The only independent check in its history is the D13 reviewer's static
   audit of the D1 manifest rows.

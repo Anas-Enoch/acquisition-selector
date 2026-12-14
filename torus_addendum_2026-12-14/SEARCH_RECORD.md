@@ -81,3 +81,14 @@ The build script of package 2.0.0, `build_rc.py` (SHA-256 `27bb1644…`), existe
 the desktop app's virtual machine. It is now kept at
 `torus_paper/review_2026-12-14_addendum/build_2.0.0/build_rc.py`, and this addendum adds it. The copy in
 `torus_paper/review_2026-12-13_d17/tools/` is the release-candidate version (`38bc1f6a…`).
+
+## Afterwards: three states rebuilt
+
+After this search, three of the 11 states were rebuilt byte for byte from the packaged later versions:
+- engine v4.2;
+- engine v4.1;
+- `ode_scaling.py` v0.3.
+
+Each rebuilt file's SHA-256 equals its freeze-record hash. See
+`files/torus_paper/review_2026-12-14_addendum/recovered/RECOVERY_RECORD.md` in this addendum. Eight states remain
+lost.

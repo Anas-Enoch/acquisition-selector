@@ -17,7 +17,15 @@ SELF_DIR = 'torus_paper/review_2026-12-14_addendum'
 A = 'A: evidence the paper relies on'
 B = 'B: how the package was built and checked'
 C = 'C: records of 29-30 November 2026'
+D = 'D: lost code rebuilt byte for byte'
+REC = SELF_DIR + '/recovered/'
 ADD = [
+    (D, REC + 'biomodels_torus_v4_2.py', 'engine v4.2, rebuilt; SHA-256 equals lie/TORUS_FREEZE_v4_2.sha256 (8032cd1b...)'),
+    (D, REC + 'biomodels_torus_v4_1.py', 'engine v4.1, rebuilt; SHA-256 equals lie/TORUS_FREEZE_v4_1.sha256 (420fd40b...)'),
+    (D, REC + 'ode_scaling_v0.3.py', 'ode_scaling.py v0.3, rebuilt; SHA-256 equals the A1-revision line of FREEZE_ITEM3_A1.txt (516bc505...)'),
+    (D, REC + 'reconstruct_lost_code.py', 'rebuilds the three files above from the packaged later versions and checks their hashes'),
+    (D, REC + 'RECOVERY_RECORD.md', 'how the three files were rebuilt, how to check them, and what could not be rebuilt'),
+] + [
     (A, 'BM2B_STATUS.md', 'final BM2-B status, 14 Oct 2026 (amendments 1-3, closed); the package holds the 13 Oct state at lie/bm2/BM2B_STATUS.md'),
     (A, 'torus_bm2a_report.md', 'BM2-A report, 14 Oct 2026, with the BIOMD 863 invariant corrected to alpha*U^2; the package holds the 12 Oct state at lie/bm2/BM2A_REPORT.md'),
     (A, 'TORUS_REPRO_RUN_2026-12-02.md', 'record of the default re-execution run of package 1.1.0, 2 Dec 2026 (8 of 8 checks passed)'),

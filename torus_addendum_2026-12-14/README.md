@@ -59,6 +59,7 @@ Dated 14 December 2026. Each item gives the text of package 2.0.0 that it correc
 - *Correction:* read "was not found in the places searched on 14 December 2026". Those places are listed in
   [`SEARCH_RECORD.md`](SEARCH_RECORD.md). The Trash, backups and other machines were not searched.
   `torus/KNOWN_LIMITATIONS.md` Section 4, "not kept anywhere in the research repository", stands as written.
+- Three of the 11 states have since been rebuilt byte for byte, and eight remain lost (Section 2, group D).
 
 **E1.4 The BM2-B status, and amendment 3.**
 - *Corrected text:* `torus/lie/bm2/BM2B_STATUS.md` is the state of 13 October 2026, which has amendments 1 and 2 only.
@@ -83,8 +84,25 @@ Dated 14 December 2026. Each item gives the text of package 2.0.0 that it correc
 
 ## 2. What is added
 
-52 files, 7.2 MB, under [`files/`](files/). Each keeps the path it has in the research repository.
+57 files, 7.3 MB, under [`files/`](files/). Each keeps the path it has in the research repository.
 [`MANIFEST.csv`](MANIFEST.csv) gives, for each file, its size, its SHA-256, its group and a one-line description.
+
+**Group D: lost code rebuilt byte for byte (5 files).** Three of the 11 lost states, each rebuilt and identical to
+the frozen original:
+- engine v4.2 (`8032cd1b…`);
+- engine v4.1 (`420fd40b…`);
+- `ode_scaling.py` v0.3 (`516bc505…`).
+
+Each was derived from a later version in the package by reversing only the changes that version's own notes
+document. Each was accepted only because its SHA-256 equals the hash in the freeze record; equal SHA-256 means
+identical bytes. The saved run summaries of engines v4.1 and v4.2 record the same hashes as the code that produced
+them. The group also holds:
+- the script that rebuilds the three files and checks their hashes;
+- a record of the method, and of the eight states that could not be rebuilt.
+
+All five files are in
+[`files/torus_paper/review_2026-12-14_addendum/recovered/`](files/torus_paper/review_2026-12-14_addendum/recovered/);
+start with its [`RECOVERY_RECORD.md`](files/torus_paper/review_2026-12-14_addendum/recovered/RECOVERY_RECORD.md).
 
 **Group A: evidence the paper relies on (25 files, 6.9 MB).**
 - **BM2-B and BM2-A.** The final BM2-B status of 14 October and the corrected BM2-A report (E1.4 and E1.5).
@@ -130,13 +148,14 @@ Dated 14 December 2026. Each item gives the text of package 2.0.0 that it correc
 
 ## 3. What is still missing
 
-- **The 11 lost code and specification states** named by the package's freeze records:
-  - engine versions v2, v3, v3.1, v3.2, v4, v4.1 and v4.2;
-  - three working versions of `ode_scaling.py`;
+- **Eight of the 11 lost code and specification states** named by the package's freeze records:
+  - engine versions v2, v3, v3.1, v3.2 and v4;
+  - the two v0.2 states of `ode_scaling.py`, before and after the A1 fix;
   - one state of `ODE_SCALING_SPEC_v0.1.md`.
 
   They were searched for by SHA-256 across 72,404 files and 369 archives on the author's Mac and not found
-  ([`SEARCH_RECORD.md`](SEARCH_RECORD.md)).
+  ([`SEARCH_RECORD.md`](SEARCH_RECORD.md)). They could not be rebuilt byte for byte either (group D). The other
+  three, engines v4.1 and v4.2 and `ode_scaling.py` v0.3, were rebuilt.
 - **Any specification text, freeze record or terminal log of BM2-B amendment 3** (E1.4).
 - **The package versions used by the October 2026 census run.** They were not recorded
   (`torus/KNOWN_LIMITATIONS.md` Section 4).
