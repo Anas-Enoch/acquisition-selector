@@ -168,8 +168,7 @@ container of the same kind as the originating one, by an AI tool; it is not inde
 5. `out/evidence_table_full.csv`, `out/evidence_table.md` and the a12 summary log have no script in the package.
 6. The submitted S1 File adds a cross-reference block to the S1 File in `supporting_information/`, which is the file
    that `make_si.py` writes.
-7. **Independent human verification has not been done.** `release_v0.6_records/HUMAN_VERIFICATION.md` is the
-   checklist written for it. Every check recorded in this package was run by an AI tool.
+
 
 `FINAL_CLAIM_EVIDENCE_MATRIX.csv` marks each claim with the file that supports it and says where that file is: in this
 package, in an archive, in a supplement, or in the submission folder.
